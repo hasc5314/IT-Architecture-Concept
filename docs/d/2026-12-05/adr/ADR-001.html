@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADR-001</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../../d/2026-12-05/concept.html">Konzept</a>
+    <div class="menu"><a href="../../../d/2026-12-05/history.html">Zeitreise ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>Zeitreise 2010 bis heute</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../../d/2026-12-05/strategy.html">Strategische Szenarien bis 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/roles.html">Rollen ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management-Cockpit</a>
+        <a href="../../../d/2026-12-05/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../../d/2026-12-05/services.html">Service-Katalog (Service Owner)</a>
+        <a href="../../../d/2026-12-05/ops.html">Betrieb und Governance</a><a href="../../../d/2026-12-05/org.html">Organisation und Abteilungen</a><a href="../../../d/2026-12-05/me.html">Mein Arbeitsplatz</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model</a>
+        <a href="../../../d/2026-12-05/ea/capabilities.html">Capability map</a>
+        <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
+        <a href="../../../d/2026-12-05/history.html">Zeitreise 2010 bis heute</a>
+        <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2026-12-05/strategy.html">Strategische Szenarien</a>
+        <hr>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Standorte</span>
+      <div class="drop"><a href="../../../d/2026-12-05/locations.html"><b>Alle Standorte</b></a><a href="../../../d/2026-12-05/map.html"><b>Weltkarte</b></a><hr>
+        <a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Grafik</span>
+      <div class="drop"><a href="../../../d/2026-12-05/map.html">Standorte weltweit (Karte)</a><a href="../../../d/2026-12-05/graph__a9ada4047c.html">Capability Map (grafisch)</a>
+        <a href="../../../d/2026-12-05/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Datenquellen</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2026-12-05/discovery/devices.html">Geräte</a><a href="../../../d/2026-12-05/discovery/software.html">Software → Capability</a></div></div>
+    <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+    <select id="static-date"><option value="2026-12-05" selected>2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+<div class="crumbs"><a href="../../../d/2026-12-05/history.html">Zeitreise</a> / <a href="../../../d/2026-12-05/adr.html">ADRs</a> / ADR-001</div>
+<h1>ADR-001: Neue Client-Betriebssystem-Generation als Standard</h1>
+<p><span class="chip none">abgelöst</span>
+<span class="chip">Lebensdauer / End of Life</span> <span class="muted">entschieden 2010-02-15</span>
+
+ · abgelöst durch <a href="../../../d/2026-12-05/adr/ADR-007.html">ADR-007</a></p>
+<div class="cols"><section>
+<h2>Kontext</h2><p>Der bisherige Client-Standard erreicht im April 2014 das Support-Ende. Neue Hardware wird mit dem alten System kaum noch unterstützt.</p>
+<h2>Entscheidung</h2><p>Neue Clients erhalten ab sofort Windows 7. Altgeräte werden mit dem Hardware-Tausch umgestellt, der Rest in einem Programm bis Ende 2013.</p>
+<h2>Folgen</h2><p>Zwei Client-Generationen parallel bis 2013, Paketierung doppelt.</p>
+<h2>Verworfene Alternativen</h2><p>Abwarten bis zum Support-Ende; Wechsel auf Terminalserver.</p>
+<h2>Auslöser</h2><p>Support-Ende Windows XP (2014-04-08) · <a href="../../../d/2026-12-05/history.html#ereignisse">Ereigniskatalog</a></p>
+</section><section>
+
+<h2>Client-Betriebssystem (Office, R&amp;D)</h2><table class="grid"><thead><tr><th>Version</th><th>Standard ab</th><th>Support-Ende</th></tr></thead><tbody>
+<tr><td>Windows XP</td><td>2001</td><td>2014-04-08</td></tr><tr><td>Windows 7</td><td>2010</td><td>2020-01-14</td></tr><tr><td>Windows 10</td><td>2016</td><td>2025-10-14</td></tr><tr><td>Windows 11</td><td>2023</td><td>2027-10-12</td></tr></tbody></table>
+<h2>Weitere Entscheidungen dieser Linie</h2><ul><li><a href="../../../d/2026-12-05/adr/ADR-007.html">ADR-007</a> Client-Betriebssystem: neue Generation mit Feature-Updates <span class="muted small">2016-03-01</span></li><li><a href="../../../d/2026-12-05/adr/ADR-020.html">ADR-020</a> Client-Betriebssystem: nächste Generation, Migration vor Support-Ende 2025 <span class="muted small">2023-03-01</span></li></ul>
+<p><a href="../../../d/2026-12-05/history.html#y2010">Kennzahlen im Jahr 2010</a></p>
+</section></div>
+</main>
+<footer>v0.4.0 · Stichtag 2026-12-05 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "adr/ADR-001.html", "route": "/adr/ADR-001", "routeFile": "adr/ADR-001.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>

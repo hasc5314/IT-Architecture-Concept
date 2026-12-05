@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ausstieg aus der Virtualisierungsplattform</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../../d/2027-12-31/concept.html">Konzept</a>
+    <div class="menu"><a href="../../../d/2027-12-31/history.html">Zeitreise ▾</a>
+      <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>Zeitreise 2010 bis heute</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategische Szenarien bis 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2027-12-31/roles.html">Rollen ▾</a>
+      <div class="drop"><a href="../../../d/2027-12-31/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../../d/2027-12-31/cockpit.html">Management-Cockpit</a>
+        <a href="../../../d/2027-12-31/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../../d/2027-12-31/services.html">Service-Katalog (Service Owner)</a>
+        <a href="../../../d/2027-12-31/ops.html">Betrieb und Governance</a><a href="../../../d/2027-12-31/org.html">Organisation und Abteilungen</a><a href="../../../d/2027-12-31/me.html">Mein Arbeitsplatz</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../../d/2027-12-31/ea/metamodel.html">Meta model</a>
+        <a href="../../../d/2027-12-31/ea/capabilities.html">Capability map</a>
+        <a href="../../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2027-12-31/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
+        <a href="../../../d/2027-12-31/history.html">Zeitreise 2010 bis heute</a>
+        <a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2027-12-31/strategy.html">Strategische Szenarien</a>
+        <hr>
+        <a href="../../../d/2027-12-31/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../../d/2027-12-31/t/asset/person.html">People</a><a href="../../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Standorte</span>
+      <div class="drop"><a href="../../../d/2027-12-31/locations.html"><b>Alle Standorte</b></a><a href="../../../d/2027-12-31/map.html"><b>Weltkarte</b></a><hr>
+        <a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Grafik</span>
+      <div class="drop"><a href="../../../d/2027-12-31/map.html">Standorte weltweit (Karte)</a><a href="../../../d/2027-12-31/graph__a9ada4047c.html">Capability Map (grafisch)</a>
+        <a href="../../../d/2027-12-31/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2027-12-31/discovery/sources.html">Datenquellen</a><a href="../../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2027-12-31/discovery/devices.html">Geräte</a><a href="../../../d/2027-12-31/discovery/software.html">Software → Capability</a></div></div>
+    <a href="../../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2027-12-31/vci.html">Virtual CIs</a>
+    <a href="../../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+    <select id="static-date"><option value="2026-12-05" >2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" selected>2027-12-31</option></select></div>
+  
+</header>
+<main>
+<div class="crumbs"><a href="../../../d/2027-12-31/history.html">Zeitreise</a> / <a href="../../../d/2027-12-31/strategy.html">Strategie</a> / Ausstieg aus der Virtualisierungsplattform</div>
+<h1>Ausstieg aus der Virtualisierungsplattform</h1>
+<p class="lead">Nach der Lizenzänderung 2024: Abo verlängern oder in drei Jahren auf eine Alternative migrieren. Zeitraum 2027 bis 2036, Ausgangspunkt ist der heutige Bestand.
+Entscheidungsvorlage: <a href="../../../d/2027-12-31/adr/ADR-030.html">ADR-030 Virtualisierungsplattform: Abo verlängern oder wechseln</a>.</p>
+
+
+<div class="kpis"><div class="kpi"><b>34</b><span>Hosts</span></div><div class="kpi"><b>2.176</b><span>Kerne (Annahme 64 je Host)</span></div>
+<div class="kpi"><b>774</b><span>VMs</span></div><div class="kpi"><b>2028</b><span>Wechsel rechnet sich ab</span></div></div>
+<table class="grid list yeartab"><thead><tr><th>Jahr</th><th class="num">Abo verlängern (TEUR)</th><th class="num">Wechsel (TEUR)</th><th class="num">kumuliert Abo</th><th class="num">kumuliert Wechsel</th><th class="num">VMs migriert</th><th class="num">Rest auf Altplattform</th></tr></thead><tbody>
+<tr><td><b>2027</b></td><td class="num">762</td><td class="num">850</td>
+<td class="num">762</td><td class="num ">850</td>
+<td class="num">258</td><td class="num">67 %</td></tr><tr><td><b>2028</b></td><td class="num">823</td><td class="num">708</td>
+<td class="num">1.584</td><td class="num ok">1.558</td>
+<td class="num">258</td><td class="num">33 %</td></tr><tr><td><b>2029</b></td><td class="num">888</td><td class="num">532</td>
+<td class="num">2.472</td><td class="num ok">2.090</td>
+<td class="num">258</td><td class="num">0 %</td></tr><tr><td><b>2030</b></td><td class="num">959</td><td class="num">285</td>
+<td class="num">3.432</td><td class="num ok">2.375</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2031</b></td><td class="num">1.036</td><td class="num">294</td>
+<td class="num">4.468</td><td class="num ok">2.669</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2032</b></td><td class="num">1.119</td><td class="num">303</td>
+<td class="num">5.587</td><td class="num ok">2.972</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2033</b></td><td class="num">1.209</td><td class="num">312</td>
+<td class="num">6.796</td><td class="num ok">3.283</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2034</b></td><td class="num">1.305</td><td class="num">321</td>
+<td class="num">8.101</td><td class="num ok">3.605</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2035</b></td><td class="num">1.410</td><td class="num">331</td>
+<td class="num">9.511</td><td class="num ok">3.935</td>
+<td class="num">0</td><td class="num">0 %</td></tr><tr><td><b>2036</b></td><td class="num">1.522</td><td class="num">341</td>
+<td class="num">11.033</td><td class="num ok">4.276</td>
+<td class="num">0</td><td class="num">0 %</td></tr></tbody></table>
+<h2>Annahmen</h2><ul class="small"><li>Abo 350 EUR je Kern und Jahr, Steigerung 8 % pro Jahr. Alternative 120 EUR je Kern, +3 % pro Jahr.</li>
+<li>Migration 600 EUR je VM, Projekt (Pilot, Werkzeuge, Schulung) 300 TEUR, verteilt auf 2027, 2028, 2029.</li>
+<li>Keine Herstellerpreise, sondern Modellwerte; das Ergebnis ist vor allem eine Aussage über die Hebel.</li></ul>
+<h2>Was das für die Architektur bedeutet</h2><ul class="small"><li>Backup, Monitoring, Discovery und Virtual-CI-Regeln hängen an der Plattform und müssen mitwandern.</li>
+<li>Der Wechsel passt in die Hardware-Welle: Hosts der nächsten Welle direkt mit der neuen Plattform.</li></ul>
+
+
+</main>
+<footer>v0.4.0 · Stichtag 2027-12-31 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2027-12-31", "file": "strategy/hypervisor.html", "route": "/strategy/hypervisor", "routeFile": "strategy/hypervisor.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>

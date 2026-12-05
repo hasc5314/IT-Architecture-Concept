@@ -32,6 +32,14 @@ findet sich unter **Rollen**.
 | IT-Leitung Standort | Standortseite mit eigener Verantwortung |
 | Abteilungsleitung, User | Organisation und Abteilungen, Mein Arbeitsplatz |
 
+## Zeitreise und Strategie
+
+- **Zeitreise 2010 bis heute:** Simulation der Umgebung mit Wachstum und Schrumpfung (±10 % je fünf Jahre), Hardware-Zyklen,
+  Betriebssystem- und Versionswechseln. Jeder Wechsel ist als Architecture Decision Record begründet, echte Ereignisse seit 2010 stehen daneben.
+- **Strategische Szenarien bis 2036:** Laptops bis zum Ausfall, Produktions-Clients auf Langzeit-Kanälen, Wechsel der
+  Virtualisierungsplattform, längere Server-Laufzeit. Jeweils mit Kennzahlen je Jahr und einem vorgeschlagenen ADR.
+  Preise und Raten sind Modellannahmen.
+
 ## Hinweise
 
 - Alle Daten sind fiktiv und simuliert. Personen erscheinen nur als Rollen.
