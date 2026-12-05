@@ -106,6 +106,7 @@
     const ln = CFG.links[c];
     if (ln) { const u = S.url('/t/' + ln[0] + '/' + ln[1] + '/row/' + encodeURIComponent(v)); return '<a href="' + u + '">' + L.esc(v) + '</a>'; }
     if (c === 'status' || c === 'asset_lifecycle_status') return '<span class="chip st-' + String(v).replace(/ /g, '-').toLowerCase() + '">' + L.esc(v) + '</span>';
+    if (CFG.table === 'fact_sheet' && c === 'type') return '<span class="fsdot fs-' + L.esc(v) + '"></span>' + L.esc(v);
     return L.esc(v);
   };
   const part = rows.slice((page - 1) * size, page * size);
