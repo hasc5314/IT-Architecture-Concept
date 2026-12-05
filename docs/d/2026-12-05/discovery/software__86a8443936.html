@@ -47,6 +47,7 @@
     <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
     <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
     <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
     <a href="../../../d/2026-12-05/trace.html">Traceability</a>
     <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
   </nav>
@@ -58,7 +59,7 @@
 <h1>Software → capability <span class="muted small">as of 2026-12-05</span></h1>
 <p class="muted">Installed software from Defender (and Configuration Manager for devices without Defender), normalized by rules:
 raw name → product → IT Component or Application → capability in the EAM tool.
-1441 installations, 13 distinct raw names, 96.6 % mapped.</p>
+1458 installations, 13 distinct raw names, 95.7 % mapped.</p>
 <form class="toolbar" method="get">
   <select name="region" onchange="this.form.submit()"><option value="">All regions</option>
     <option >APAC</option><option >Americas</option><option >EMEA</option><option >Germany Central</option><option >Germany North</option><option >Germany South</option></select>
@@ -117,12 +118,12 @@ raw name → product → IT Component or Application → capability in the EAM t
 <td class="num">166</td><td class="num">1</td><td class="small muted">7-Zip 23.01 (x64)</td></tr><tr><td><b>Notepad++</b></td>
 <td class="small"></td>
 <td></td>
-<td class="num">64</td><td class="num">1</td><td class="small muted">Notepad++ (64-bit x64)</td></tr></tbody></table>
+<td class="num">67</td><td class="num">1</td><td class="small muted">Notepad++ (64-bit x64)</td></tr></tbody></table>
 
 <h2>Not mapped <span class="count">3</span></h2>
 <p class="muted small">Candidates for new rules or shadow IT.</p>
 <table class="grid"><thead><tr><th>Raw name</th><th>Publisher</th><th>Versions</th><th class="num">Devices</th></tr></thead>
-<tbody><tr><td>Zoom Workplace (64-bit)</td><td class="small">Zoom Video Communications, Inc.</td><td class="small">6.2.11</td><td class="num">34</td></tr><tr><td>WinRAR 6.24 (64-bit)</td><td class="small">win.rar GmbH</td><td class="small">6.24.0</td><td class="num">9</td></tr><tr><td>TeamViewer</td><td class="small">TeamViewer</td><td class="small">15.59.5</td><td class="num">6</td></tr></tbody></table>
+<tbody><tr><td>Zoom Workplace (64-bit)</td><td class="small">Zoom Video Communications, Inc.</td><td class="small">6.2.11</td><td class="num">40</td></tr><tr><td>WinRAR 6.24 (64-bit)</td><td class="small">win.rar GmbH</td><td class="small">6.24.0</td><td class="num">12</td></tr><tr><td>TeamViewer</td><td class="small">TeamViewer</td><td class="small">15.59.5</td><td class="num">11</td></tr></tbody></table>
 <h2>Normalization rules</h2>
 <p class="muted small">Table <code>sw_norm_rule</code>, the first matching rule by priority wins. Pattern is a regular expression on "name version"; <code>{1}</code> takes the first group.</p>
 <table class="grid"><thead><tr><th class="num">Prio</th><th>Pattern</th><th>Product</th><th>IT Component</th><th>Application</th><th>Capability</th></tr></thead>

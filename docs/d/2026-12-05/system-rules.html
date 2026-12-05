@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System rules</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2026-12-05/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Capability map</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Capability map (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Capabilities by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → capability</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">As-of date</label>
+    <select id="static-date"><option value="2026-12-05" selected>2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>System rules</h1>
+<p class="lead">The binding rules for the EAM tool, the CMDB and the Asset Management tool: how objects are named, when a Virtual CI is
+created, which attributes and relations are mandatory and who is accountable. The last section checks every rule against the current data.
+Which devices belong to which Virtual CI is defined in the <a href="../../d/2026-12-05/rules.html">mapping rules</a>.</p>
+<p class="small">Contents: <a href="#naming">1. Naming</a> · <a href="#vci">2. Creating Virtual CIs</a> · <a href="#mandatory">3. Mandatory attributes and relations</a> ·
+<a href="#accountable">4. Accountability</a> · <a href="#check">5. Conformance check</a></p>
+
+<h2 id="naming">1. Naming conventions</h2>
+<p>Every object has a technical ID that never changes and a name. IDs are upper case, parts are joined with a hyphen. <b>LOC</b> always means the
+location code.</p>
+<table class="grid"><thead><tr><th>Object</th><th>Tool</th><th>ID</th><th>Name</th><th>Example</th></tr></thead><tbody>
+<tr><td><b>Location</b></td><td>EAM tool (master), CMDB, Asset Management tool</td><td><code>&lt;CITY&gt;-&lt;TYPE&gt;</code>: CITY three letters, TYPE DC (datacenter), OF (office), PL (plant), RD (R&amp;D center)</td><td>&lt;type&gt; &lt;city&gt;</td><td>MUC-DC · Datacenter Munich</td></tr>
+<tr><td><b>EAM objects</b></td><td>EAM tool</td><td><code>&lt;PREFIX&gt;-&lt;CODE&gt;</code>, prefix by object type (table below)</td><td>business name, no location</td><td>APP-ERP · ITC-WS2025</td></tr>
+<tr><td><b>Building block (IT service)</b></td><td>EAM tool</td><td><code>BB-&lt;CODE&gt;</code>, CODE 2 to 8 letters, unique</td><td>service name</td><td>BB-MWS · Managed Windows Server (VM)</td></tr>
+<tr><td><b>Virtual CI</b></td><td>CMDB</td><td><code>VCI-&lt;10 hex&gt;</code>, generated</td><td><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code> (section 2)</td><td>MUC-DC-MWS</td></tr>
+<tr><td><b>Computer system CI</b></td><td>CMDB</td><td><code>CS-&lt;asset ID&gt;</code></td><td>host name as discovered</td><td>CS-AST-00001</td></tr>
+<tr><td><b>Operating system CI</b></td><td>CMDB</td><td><code>&lt;computer system ID&gt;-OS</code></td><td>product and version</td><td>CS-AST-00001-OS · Windows Server 2025</td></tr>
+<tr><td><b>Installed product CI</b></td><td>CMDB</td><td><code>&lt;computer system ID&gt;-SW-&lt;PRODUCT&gt;</code></td><td>normalized product and version</td><td>…-SW-M365APPS</td></tr>
+<tr><td><b>Virtual system (VM)</b></td><td>CMDB</td><td><code>VSE-&lt;asset ID&gt;</code></td><td>&lt;host name&gt; (VM)</td><td>VSE-AST-00150</td></tr>
+<tr><td><b>Physical location CI</b></td><td>CMDB</td><td><code>LOC-&lt;LOC&gt;</code></td><td>name of the location</td><td>LOC-MUC-DC</td></tr>
+<tr><td><b>Asset</b></td><td>Asset Management tool</td><td><code>AST-&lt;5 digits&gt;</code></td><td>host name</td><td>AST-00001 · MUC-NB-001</td></tr>
+<tr><td><b>Host name (new devices)</b></td><td>sources</td><td colspan="2"><code>&lt;LOC&gt;-&lt;DEVICE TYPE&gt;-&lt;NUMBER&gt;</code>, device type NB (notebook), WS (workstation), IPC (industrial PC), servers <code>&lt;loc&gt;-vm-&lt;os&gt;&lt;number&gt;</code> in lower case</td><td>MIL-PL-IPC-00042</td></tr>
+<tr><td><b>Rule template</b></td><td>CMDB</td><td><code>TPL-&lt;CODE of the building block&gt;</code>; client classes <code>CLS-&lt;CLASS&gt;</code></td><td>pattern of the Virtual CI name</td><td>TPL-MWS</td></tr>
+</tbody></table>
+<p class="small">ID prefixes of the EAM objects:
+<code>CAP</code> BusinessCapability · <code>BC</code> BusinessContext · <code>OBJ</code> Objective · <code>ORG</code> Organization · <code>APP</code> Application · <code>IF</code> Interface · <code>DO</code> DataObject · <code>SYS</code> System · <code>PLT</code> Platform · <code>ITC</code> ITComponent · <code>TC</code> TechCategory · <code>PRV</code> Provider · <code>INI</code> Initiative · <code>BB</code> building block (IT component of subtype service).</p>
+
+<h2 id="vci">2. Creating Virtual CIs</h2>
+<ol>
+<li><b>What it is.</b> A Virtual CI is the hardware of one IT service at one location. It is a CMDB object of class collection and has
+exactly one building block, one location and one rule. Services themselves have no location, they are provided for locations.</li>
+<li><b>When it is created.</b> Automatically from a rule template as soon as hardware that meets the rule stands at a location, and only for
+locations the building block is provided for. Manually only for a building block without a template; then a template is added afterwards.</li>
+<li><b>Name.</b> <code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code>. CODE is the short code of the object whose hardware is grouped:
+  <table class="grid" style="margin-top:6px"><thead><tr><th>Pattern</th><th>Grouped by</th><th>Rule looks at</th><th>Example</th></tr></thead><tbody>
+  <tr><td><code>&lt;LOC&gt;-&lt;IT component, hardware&gt;</code></td><td>building block based on a device type</td><td>device type, tier, hardware capability</td><td>MUC-OF-DSW, MIL-PL-SHOP</td></tr>
+  <tr><td><code>&lt;LOC&gt;-&lt;IT component, software&gt;</code></td><td>building block based on an operating system or product</td><td>operating system, installed software</td><td>MUC-DC-MWS, FRA-DC-ORA</td></tr>
+  <tr><td><code>&lt;LOC&gt;-&lt;Platform&gt;</code></td><td>platform</td><td>no own rule: the Virtual CIs of the platform's building blocks at the location</td><td>FRA-DC-HDC (not created yet)</td></tr>
+  </tbody></table>
+  The building block code is used, not the code of a single product version (ITC-…), so the name survives a version change.</li>
+<li><b>Qualifier.</b> Only for a defined subset of the same building block at the same location, for example the client classes
+(<code>-OFFICE</code>, <code>-PROD</code>, <code>-RD</code>). Non-compliant clients have no building block yet: <code>&lt;LOC&gt;-CLIENT-NC</code>,
+accountable is the site IT.</li>
+<li><b>Uniqueness.</b> At most one Virtual CI without qualifier per building block and location.</li>
+<li><b>Members.</b> Computer system CIs that meet the rule at the reference date. The rule always includes the location. End of life comes from the
+IT component in the EAM tool, so a lifecycle change in the EAM tool changes the membership.</li>
+<li><b>Lifecycle.</b> A Virtual CI without members stays and is reported; it is removed only when the building block is no longer provided for the location.</li>
+</ol>
+<table class="grid"><thead><tr><th>Template</th><th>Building block</th><th>Basis</th><th>Example name</th></tr></thead><tbody>
+<tr><td>TPL-BKP</td><td><a href="../../d/2026-12-05/service/BB-BKP.html">BB-BKP</a> Backup Service</td><td>software</td><td>FRA-DC-BKP</td></tr><tr><td>TPL-CH</td><td><a href="../../d/2026-12-05/service/BB-CH.html">BB-CH</a> ClickHouse Analytics Cluster</td><td>software</td><td>FRA-DC-CH</td></tr><tr><td>TPL-DIR</td><td><a href="../../d/2026-12-05/service/BB-DIR.html">BB-DIR</a> Directory Service</td><td>software</td><td>FRA-DC-DIR</td></tr><tr><td>TPL-DSW</td><td><a href="../../d/2026-12-05/service/BB-DSW.html">BB-DSW</a> Distribution Switching</td><td>hardware</td><td>ASH-DC-DSW</td></tr><tr><td>TPL-IFW</td><td><a href="../../d/2026-12-05/service/BB-IFW.html">BB-IFW</a> Internet Firewall</td><td>hardware</td><td>ASH-DC-IFW</td></tr><tr><td>TPL-M365A</td><td><a href="../../d/2026-12-05/service/BB-M365A.html">BB-M365A</a> Microsoft 365 Apps (Office)</td><td>software</td><td>BCN-OF-M365A</td></tr><tr><td>TPL-M365BKP</td><td><a href="../../d/2026-12-05/service/BB-M365BKP.html">BB-M365BKP</a> M365 Backup (Veeam)</td><td>software</td><td>FRA-DC-M365BKP</td></tr><tr><td>TPL-MLS</td><td><a href="../../d/2026-12-05/service/BB-MLS.html">BB-MLS</a> Managed Linux Server (VM)</td><td>software</td><td>ASH-DC-MLS</td></tr><tr><td>TPL-MSSQL</td><td><a href="../../d/2026-12-05/service/BB-MSSQL.html">BB-MSSQL</a> Managed MS SQL Server</td><td>software</td><td>ASH-DC-MSSQL</td></tr><tr><td>TPL-MWC</td><td><a href="../../d/2026-12-05/service/BB-MWC.html">BB-MWC</a> Managed Windows Client</td><td>hardware</td><td>BCN-OF-MWC</td></tr><tr><td>TPL-MWS</td><td><a href="../../d/2026-12-05/service/BB-MWS.html">BB-MWS</a> Managed Windows Server (VM)</td><td>software</td><td>ASH-DC-MWS</td></tr><tr><td>TPL-NCB</td><td><a href="../../d/2026-12-05/service/BB-NCB.html">BB-NCB</a> Network Config Backup</td><td>software</td><td>FRA-DC-NCB</td></tr><tr><td>TPL-ORA</td><td><a href="../../d/2026-12-05/service/BB-ORA.html">BB-ORA</a> Managed Oracle Database</td><td>software</td><td>ASH-DC-ORA</td></tr><tr><td>TPL-OT</td><td><a href="../../d/2026-12-05/service/BB-OT.html">BB-OT</a> OT Network (Shopfloor)</td><td>hardware</td><td>DET-PL-OT</td></tr><tr><td>TPL-RDW</td><td><a href="../../d/2026-12-05/service/BB-RDW.html">BB-RDW</a> R&amp;D Workstation</td><td>hardware</td><td>BLR-RD-RDW</td></tr><tr><td>TPL-SHOP</td><td><a href="../../d/2026-12-05/service/BB-SHOP.html">BB-SHOP</a> Shopfloor Client (LTSC)</td><td>hardware</td><td>DET-PL-SHOP</td></tr><tr><td>TPL-STO</td><td><a href="../../d/2026-12-05/service/BB-STO.html">BB-STO</a> Enterprise Storage (NetApp AFF)</td><td>hardware</td><td>FRA-DC-STO</td></tr><tr><td>TPL-VIRT</td><td><a href="../../d/2026-12-05/service/BB-VIRT.html">BB-VIRT</a> Virtualization Platform</td><td>hardware</td><td>ASH-DC-VIRT</td></tr><tr><td>TPL-WAN</td><td><a href="../../d/2026-12-05/service/BB-WAN.html">BB-WAN</a> WAN Routing</td><td>hardware</td><td>ASH-DC-WAN</td></tr>
+<tr><td class="muted">none</td><td>PLT-DATA Data Platform</td><td>platform</td><td class="muted">DATA: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-DWP Digital Workplace Platform</td><td>platform</td><td class="muted">DWP: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-HDC Hybrid Datacenter Platform</td><td>platform</td><td class="muted">HDC: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-M365 Microsoft 365 Platform</td><td>platform</td><td class="muted">M365: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-NET Enterprise Network Platform</td><td>platform</td><td class="muted">NET: not created yet</td></tr>
+</tbody></table>
+
+<h2 id="mandatory">3. Mandatory attributes and relations</h2>
+<table class="grid"><thead><tr><th>Object</th><th>Mandatory attributes</th><th>Mandatory relations</th></tr></thead><tbody>
+<tr><td><b>Location</b></td><td>code, name, type, city, country, coordinates</td><td>physical location CI in the CMDB with the same code</td></tr>
+<tr><td><b>Business capability</b></td><td>ID, name, level, description</td><td>parent capability (from level 2)</td></tr>
+<tr><td><b>Application</b></td><td>ID, name, lifecycle, business criticality, functional and technical fit</td><td>capability, organization, IT components or platform</td></tr>
+<tr><td><b>Platform</b></td><td>ID, name, owner role</td><td>building blocks it consists of, capability</td></tr>
+<tr><td><b>Building block</b></td><td>ID, name, service scope (global, regional, local), lifecycle, owner role</td><td>locations it is provided for (not for global), IT components it requires, capability</td></tr>
+<tr><td><b>IT component (product version)</b></td><td>ID, name, release, vendor end of support and end of life, lifecycle phases</td><td>provider, tech category</td></tr>
+<tr><td><b>Virtual CI</b></td><td>name by rule, building block, location, rule, accountable group</td><td>members (computer system CIs)</td></tr>
+<tr><td><b>Computer system CI</b></td><td>reconciliation ID, class, name, location, lifecycle status, last scan</td><td>asset, operating system CI, IT component (EAM ID)</td></tr>
+<tr><td><b>Asset</b></td><td>asset ID, name, status, type and tiers, location, serial number, cost center</td><td>CI, support group (Supported by), owner for non-compliant clients (Owned by)</td></tr>
+</tbody></table>
+
+<h2 id="accountable">4. Accountability</h2>
+<table class="grid"><thead><tr><th>Object</th><th>Accountable</th><th>Maintained by</th></tr></thead><tbody>
+<tr><td>Business capabilities, business contexts</td><td>business unit heads</td><td>Enterprise Architecture</td></tr>
+<tr><td>Applications, platforms</td><td>application owner, platform owner</td><td>Enterprise Architecture with the owners</td></tr>
+<tr><td>Building blocks, their scope and locations</td><td>service owner</td><td>service owner</td></tr>
+<tr><td>IT components and lifecycle dates</td><td>head of the IT domain</td><td>Enterprise Architecture (lifecycle source)</td></tr>
+<tr><td>Locations</td><td>Enterprise Architecture</td><td>Enterprise Architecture with the site IT lead</td></tr>
+<tr><td>Rule templates and mapping rules</td><td>configuration manager</td><td>configuration manager with the service owner</td></tr>
+<tr><td>Virtual CIs and members</td><td>service owner (accountable group)</td><td>automatic from the rules</td></tr>
+<tr><td>Non-compliant clients</td><td>site IT lead of the location</td><td>site IT</td></tr>
+<tr><td>CIs</td><td>configuration manager</td><td>automatic from discovery and reconciliation</td></tr>
+<tr><td>Assets</td><td>asset management</td><td>asset management, procurement, site IT</td></tr>
+</tbody></table>
+
+<h2 id="check">5. Conformance check</h2>
+<p class="small">Evaluated live against the current data.</p>
+<table class="grid"><thead><tr><th>Rule</th><th>Expected</th><th class="num">Checked</th><th class="num">Deviations</th><th>Examples and notes</th></tr></thead><tbody>
+<tr><td><b>Location codes</b></td><td class="small"><code>&lt;CITY&gt;-&lt;TYPE&gt;</code></td><td class="num">30</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>EAM object IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by object type</code></td><td class="num">233</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Virtual CI names</b></td><td class="small"><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code></td><td class="num">222</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>One Virtual CI per building block and location</b></td><td class="small"><code>at most one Virtual CI without qualifier</code></td><td class="num">162</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Qualified Virtual CIs next to an unqualified one</b></td><td class="small"><code>a qualified Virtual CI is a subset; its members must not also be counted in the unqualified one</code></td><td class="num">34</td>
+<td class="num"><span class="warn">34</span></td>
+<td class="small">BCN-OF-MWC-OFFICE, BER-OF-MWC-OFFICE, BLR-RD-MWC-OFFICE, CHI-OF-MWC-OFFICE, DET-PL-MWC-OFFICE<br>Gap: the client class Virtual CIs (…-MWC-OFFICE, …-SHOP-PROD, …-RDW-RD) overlap with the older device-type Virtual CIs (…-MWC, …-SHOP, …-RDW). Target: keep the class-based ones, retire templates TPL-MWC, TPL-SHOP and TPL-RDW once the classification is the standard.</td></tr><tr><td><b>Virtual CIs with a building block</b></td><td class="small"><code>every Virtual CI belongs to a building block (exception: non-compliant clients, accountable site IT)</code></td><td class="num">222</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Non-compliant client Virtual CIs with an accountable site IT</b></td><td class="small"><code>accountable group = site IT of the location</code></td><td class="num">26</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Asset IDs</b></td><td class="small"><code>AST-&lt;5 digits&gt;</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Assets with a location</b></td><td class="small"><code>every hardware asset stands at exactly one location</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Assets linked to a CI</b></td><td class="small"><code>every asset has its computer system CI (reconciliation ID)</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Assets with a support group</b></td><td class="small"><code>role &#39;Supported by&#39; set</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Computer system CI IDs</b></td><td class="small"><code>CS-&lt;asset ID&gt;</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Computer system CIs with a location</b></td><td class="small"><code>same location as the asset</code></td><td class="num">11,914</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Physical location CI IDs</b></td><td class="small"><code>LOC-&lt;LOC&gt;</code></td><td class="num">30</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Building blocks with a service scope</b></td><td class="small"><code>global, regional or local</code></td><td class="num">33</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Regional and local building blocks provided for locations</b></td><td class="small"><code>at least one location assigned</code></td><td class="num">33</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Client host names start with the location code</b></td><td class="small"><code>&lt;LOC&gt;-&lt;DEVICE TYPE&gt;-&lt;NUMBER&gt;</code></td><td class="num">10,000</td>
+<td class="num"><span class="warn">9,524</span></td>
+<td class="small">MUC-NB-001, MUC-NB-002, MUC-NB-003, MUC-NB-004, MUC-NB-005<br>Gap: client names carry only the city code (MUC-NB-…), so in a city with several sites the name does not show the location. Host names come from the sources and are not renamed here; the location comes from the asset record. Apply the rule to new devices.</td></tr>
+</tbody></table>
+</main>
+<footer>v0.4.0 · as of 2026-12-05 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "system-rules.html", "route": "/system-rules", "routeFile": "system-rules.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
