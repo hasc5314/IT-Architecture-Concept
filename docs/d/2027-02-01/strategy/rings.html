@@ -1,32 +1,32 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gestaffelte Verteilung für Sicherheits-Agenten und Updates</title>
+<title>Staged rollout for security agents and updates</title>
 <link rel="stylesheet" href="../../../static/app.css">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../../d/2027-02-01/concept.html">Konzept</a>
-    <div class="menu"><a href="../../../d/2027-02-01/history.html">Zeitreise ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>Zeitreise 2010 bis heute</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategische Szenarien bis 2036</a></div></div>
-    <div class="menu"><a href="../../../d/2027-02-01/roles.html">Rollen ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../../d/2027-02-01/cockpit.html">Management-Cockpit</a>
-        <a href="../../../d/2027-02-01/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../../d/2027-02-01/services.html">Service-Katalog (Service Owner)</a>
-        <a href="../../../d/2027-02-01/ops.html">Betrieb und Governance</a><a href="../../../d/2027-02-01/org.html">Organisation und Abteilungen</a><a href="../../../d/2027-02-01/me.html">Mein Arbeitsplatz</a></div></div>
+    <a href="../../../d/2027-02-01/concept.html">Concept</a>
+    <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
+      <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../d/2027-02-01/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2027-02-01/cockpit.html">Management cockpit</a>
+        <a href="../../../d/2027-02-01/domain/infra.html">IT leadership domains</a><a href="../../../d/2027-02-01/services.html">Service catalog (service owners)</a>
+        <a href="../../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../../d/2027-02-01/org.html">Organization and departments</a><a href="../../../d/2027-02-01/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
         <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Capability map</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
-        <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
-        <a href="../../../d/2027-02-01/history.html">Zeitreise 2010 bis heute</a>
+        <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../d/2027-02-01/history.html">History 2010 to today</a>
         <a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a>
-        <a href="../../../d/2027-02-01/strategy.html">Strategische Szenarien</a>
+        <a href="../../../d/2027-02-01/strategy.html">Strategic scenarios</a>
         <hr>
         <a href="../../../d/2027-02-01/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -34,44 +34,44 @@
       <div class="drop"><a href="../../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span>Assets (AM)</span>
       <div class="drop"><a href="../../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../../d/2027-02-01/t/asset/person.html">People</a><a href="../../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
-    <div class="menu"><span>Standorte</span>
-      <div class="drop"><a href="../../../d/2027-02-01/locations.html"><b>Alle Standorte</b></a><a href="../../../d/2027-02-01/map.html"><b>Weltkarte</b></a><hr>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../d/2027-02-01/locations.html"><b>All locations</b></a><a href="../../../d/2027-02-01/map.html"><b>World map</b></a><hr>
         <a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2027-02-01/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2027-02-01/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2027-02-01/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2027-02-01/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2027-02-01/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2027-02-01/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2027-02-01/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2027-02-01/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2027-02-01/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2027-02-01/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2027-02-01/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2027-02-01/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2027-02-01/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
       </div></div>
-    <div class="menu"><span>Grafik</span>
-      <div class="drop"><a href="../../../d/2027-02-01/map.html">Standorte weltweit (Karte)</a><a href="../../../d/2027-02-01/graph__a9ada4047c.html">Capability Map (grafisch)</a>
-        <a href="../../../d/2027-02-01/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../d/2027-02-01/map.html">Locations worldwide (map)</a><a href="../../../d/2027-02-01/graph__a9ada4047c.html">Capability map (graphical)</a>
+        <a href="../../../d/2027-02-01/graph__a930e45c2a.html">Capabilities by location (matrix)</a></div></div>
     <div class="menu"><span>Discovery</span>
-      <div class="drop"><a href="../../../d/2027-02-01/discovery/sources.html">Datenquellen</a><a href="../../../d/2027-02-01/discovery.html">Client-Funnel</a>
-        <a href="../../../d/2027-02-01/discovery/devices.html">Geräte</a><a href="../../../d/2027-02-01/discovery/software.html">Software → Capability</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../../d/2027-02-01/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../../d/2027-02-01/discovery/software.html">Software → capability</a></div></div>
     <a href="../../../d/2027-02-01/software.html">Software &amp; EoL</a>
     <a href="../../../d/2027-02-01/vci.html">Virtual CIs</a>
     <a href="../../../d/2027-02-01/trace.html">Traceability</a>
     <a href="../../../d/2027-02-01/dictionary.html">Data dictionary</a>
   </nav>
-  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">As-of date</label>
     <select id="static-date"><option value="2026-12-05" >2026-12-05</option><option value="2027-02-01" selected>2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
   
 </header>
 <main>
-<div class="crumbs"><a href="../../../d/2027-02-01/history.html">Zeitreise</a> / <a href="../../../d/2027-02-01/strategy.html">Strategie</a> / Gestaffelte Verteilung für Sicherheits-Agenten und Updates</div>
-<h1>Gestaffelte Verteilung für Sicherheits-Agenten und Updates</h1>
-<p class="lead">Updates in Ringen (IT, Pilot je Standort, Rest) statt an alle Geräte gleichzeitig. Zeitraum 2027 bis 2036, Ausgangspunkt ist der heutige Bestand.
-Entscheidungsvorlage: <a href="../../../d/2027-02-01/adr/ADR-032.html">ADR-032 Updates für Sicherheits-Agenten und Betriebssysteme in Ringen</a>.</p>
+<div class="crumbs"><a href="../../../d/2027-02-01/history.html">History</a> / <a href="../../../d/2027-02-01/strategy.html">Strategy</a> / Staged rollout for security agents and updates</div>
+<h1>Staged rollout for security agents and updates</h1>
+<p class="lead">Updates in rings (IT, pilot per site, rest) instead of to all devices at once. Period 2027 to 2036, starting from today's inventory.
+Decision proposal: <a href="../../../d/2027-02-01/adr/ADR-032.html">ADR-032 Updates for security agents and operating systems in rings</a>.</p>
 
 
-<div class="kpis"><div class="kpi"><b>11.000</b><span>Clients, Linien-PCs und Server heute</span></div><div class="kpi"><b>6 %</b><span>Ring 0 und 1 (IT, Pilot je Standort)</span></div><div class="kpi"><b>35 %</b><span>Wahrscheinlichkeit eines fehlerhaften Updates pro Jahr</span></div>
-<div class="kpi"><b>-11.183 TEUR</b><span>Differenz über 10 Jahre</span></div></div>
+<div class="kpis"><div class="kpi"><b>11,000</b><span>Clients, line PCs and servers today</span></div><div class="kpi"><b>6 %</b><span>Ring 0 and 1 (IT, pilot per site)</span></div><div class="kpi"><b>35 %</b><span>Probability of a faulty update per year</span></div>
+<div class="kpi"><b>-11,183 kEUR</b><span>Difference over 10 years</span></div></div>
 
-<table class="grid list yeartab"><thead><tr><th>Jahr</th><th class="num">Geräte</th><th class="num">betroffen ohne Ringe (Erwartung)</th><th class="num">betroffen mit Ringen</th><th class="num">Schaden ohne Ringe (TEUR)</th><th class="num">Ringe inkl. Betrieb (TEUR)</th></tr></thead><tbody>
-<tr><td><b>2027</b></td><td class="num">10.776</td><td class="num">3.772</td><td class="num">226</td><td class="num">1.245</td><td class="num">109</td></tr><tr><td><b>2028</b></td><td class="num">10.551</td><td class="num">3.693</td><td class="num">222</td><td class="num">1.219</td><td class="num">108</td></tr><tr><td><b>2029</b></td><td class="num">10.327</td><td class="num">3.614</td><td class="num">217</td><td class="num">1.193</td><td class="num">106</td></tr><tr><td><b>2030</b></td><td class="num">10.102</td><td class="num">3.536</td><td class="num">212</td><td class="num">1.167</td><td class="num">105</td></tr><tr><td><b>2031</b></td><td class="num">10.304</td><td class="num">3.606</td><td class="num">216</td><td class="num">1.190</td><td class="num">106</td></tr><tr><td><b>2032</b></td><td class="num">10.506</td><td class="num">3.677</td><td class="num">221</td><td class="num">1.213</td><td class="num">107</td></tr><tr><td><b>2033</b></td><td class="num">10.708</td><td class="num">3.748</td><td class="num">225</td><td class="num">1.237</td><td class="num">109</td></tr><tr><td><b>2034</b></td><td class="num">10.910</td><td class="num">3.818</td><td class="num">229</td><td class="num">1.260</td><td class="num">110</td></tr><tr><td><b>2035</b></td><td class="num">11.112</td><td class="num">3.889</td><td class="num">233</td><td class="num">1.283</td><td class="num">112</td></tr><tr><td><b>2036</b></td><td class="num">10.890</td><td class="num">3.811</td><td class="num">229</td><td class="num">1.258</td><td class="num">110</td></tr>
-<tr><td><b>Summe</b></td><td></td><td></td><td></td><td class="num"><b>12.264</b></td><td class="num"><b>1.082</b></td></tr>
+<table class="grid list yeartab"><thead><tr><th>Year</th><th class="num">Devices</th><th class="num">affected without rings (expected)</th><th class="num">affected with rings</th><th class="num">Damage without rings (kEUR)</th><th class="num">Rings incl. operation (kEUR)</th></tr></thead><tbody>
+<tr><td><b>2027</b></td><td class="num">10,776</td><td class="num">3,772</td><td class="num">226</td><td class="num">1,245</td><td class="num">109</td></tr><tr><td><b>2028</b></td><td class="num">10,551</td><td class="num">3,693</td><td class="num">222</td><td class="num">1,219</td><td class="num">108</td></tr><tr><td><b>2029</b></td><td class="num">10,327</td><td class="num">3,614</td><td class="num">217</td><td class="num">1,193</td><td class="num">106</td></tr><tr><td><b>2030</b></td><td class="num">10,102</td><td class="num">3,536</td><td class="num">212</td><td class="num">1,167</td><td class="num">105</td></tr><tr><td><b>2031</b></td><td class="num">10,304</td><td class="num">3,606</td><td class="num">216</td><td class="num">1,190</td><td class="num">106</td></tr><tr><td><b>2032</b></td><td class="num">10,506</td><td class="num">3,677</td><td class="num">221</td><td class="num">1,213</td><td class="num">107</td></tr><tr><td><b>2033</b></td><td class="num">10,708</td><td class="num">3,748</td><td class="num">225</td><td class="num">1,237</td><td class="num">109</td></tr><tr><td><b>2034</b></td><td class="num">10,910</td><td class="num">3,818</td><td class="num">229</td><td class="num">1,260</td><td class="num">110</td></tr><tr><td><b>2035</b></td><td class="num">11,112</td><td class="num">3,889</td><td class="num">233</td><td class="num">1,283</td><td class="num">112</td></tr><tr><td><b>2036</b></td><td class="num">10,890</td><td class="num">3,811</td><td class="num">229</td><td class="num">1,258</td><td class="num">110</td></tr>
+<tr><td><b>Total</b></td><td></td><td></td><td></td><td class="num"><b>12,264</b></td><td class="num"><b>1,082</b></td></tr>
 </tbody></table>
-<h2>Annahmen</h2><ul class="small"><li>Ein fehlerhaftes Update trifft ohne Ringe alle Geräte, mit Ringen nur Ring 0 und 1 (6 %).</li><li>6 Stunden Ausfall je Gerät zu 55 EUR; Ring-Betrieb 25 TEUR pro Jahr; Risikoaufschlag für den späteren Patch in Ring 2.</li><li>Linien-PCs bekommen Agent-Updates nur im Wartungsfenster der Linie.</li></ul>
-<h2>Was das für die Architektur bedeutet</h2><ul class="small"><li>Update-Ringe werden ein Attribut der Virtual CIs: Ring je Standort und Service, gepflegt in der CMDB.</li><li>Kritische Patches brauchen einen Schnellweg durch alle Ringe innerhalb von 72 Stunden.</li><li>Der Hersteller muss gestaffelte Verteilung unterstützen; das wird ein Auswahlkriterium.</li></ul>
+<h2>Assumptions</h2><ul class="small"><li>Without rings, a faulty update hits all devices. With rings, it hits only ring 0 and 1 (6 %).</li><li>6 hours of downtime per device at 55 EUR; ring operation 25 kEUR per year; risk premium for the later patch in ring 2.</li><li>Line PCs get agent updates only in the line&#39;s maintenance window.</li></ul>
+<h2>What this means for the architecture</h2><ul class="small"><li>Update rings become an attribute of the virtual CIs: ring per site and service, maintained in the CMDB.</li><li>Critical patches need a fast path through all rings within 72 hours.</li><li>The vendor must support staged rollout; this becomes a selection criterion.</li></ul>
 
 </main>
-<footer>v0.4.0 · Stichtag 2027-02-01 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<footer>v0.4.0 · as of 2027-02-01 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>
 <script>window.SITE={"root": "../../..", "date": "2027-02-01", "file": "strategy/rings.html", "route": "/strategy/rings", "routeFile": "strategy/rings.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
 
 </body>

@@ -1,4 +1,4 @@
-/* Static edition: Stichtag switch, URL mapping and pre-computed GET filters. window.SITE is set by the export. */
+/* Static edition: reference date switch, URL mapping and pre-computed GET filters. window.SITE is set by the export. */
 (function () {
   const S = window.SITE;
   if (!S) return;
@@ -40,7 +40,7 @@
     return S.routes;
   }
 
-  // Stichtag: same page under another pre-computed date
+  // reference date: same page under another pre-computed date
   const sel = document.getElementById('static-date');
   if (sel) sel.addEventListener('change', () => {
     location.href = datePath(sel.value) + S.file + location.search + location.hash;
@@ -58,7 +58,7 @@
         const r = await routes();
         if (!qs) { location.href = datePath() + S.routeFile; return; }
         if (r[key]) { location.href = datePath() + r[key]; return; }
-        alert('Diese Filterkombination ist in der statischen Version nicht vorberechnet. Bitte jeweils einen Filter wählen.');
+        alert('This filter combination is not precomputed in the static version. Please choose one filter at a time.');
       };
       f.submit = go;
       f.addEventListener('submit', (e) => { e.preventDefault(); go(); });
@@ -83,9 +83,9 @@ window.StaticList = {
     const pages = Math.max(1, Math.ceil(total / size));
     if (pages <= 1) return '';
     const a = (p, t) => '<a href="' + this.with(sp, 'page', String(p)) + '">' + t + '</a>';
-    return '<nav class="pager">' + (page > 1 ? a(1, '« erste') + a(page - 1, '‹ zurück') : '') +
-      '<span>Seite ' + page + ' von ' + pages + ' · ' + total.toLocaleString('de-DE') + ' Einträge</span>' +
-      (page < pages ? a(page + 1, 'weiter ›') + a(pages, 'letzte »') : '') + '</nav>';
+    return '<nav class="pager">' + (page > 1 ? a(1, '« first') + a(page - 1, '‹ back') : '') +
+      '<span>Page ' + page + ' of ' + pages + ' · ' + total.toLocaleString('en-US') + ' entries</span>' +
+      (page < pages ? a(page + 1, 'next ›') + a(pages, 'last »') : '') + '</nav>';
   },
   async load(file) {
     const r = await fetch(window.SITE.root + '/data/' + file);

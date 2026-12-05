@@ -1,51 +1,51 @@
-# IT Architecture Concept: von der Capability zum Asset
+# IT Architecture Concept: from capability to asset
 
-Ein klickbares Konzept, das Enterprise Architecture, CMDB und Asset Management verbindet. Es zeigt den Weg von einer
-Business Capability über IT Services (Building Blocks), Standorte und Virtual CIs bis zum einzelnen Asset, inklusive
-Lebenszyklus (End of Life) und automatischer Befüllung aus den Werkzeugen des IT-Betriebs.
+A clickable concept that connects Enterprise Architecture, CMDB and Asset Management. It shows the path from a business
+capability via IT services (building blocks), locations and virtual CIs down to the single asset, including the
+lifecycle (end of life) and automatic population from the tools of IT operations.
 
-**Ansehen:** über GitHub Pages, ohne Installation. Einstieg ist die Seite **Konzept**, die Sicht der eigenen Rolle
-findet sich unter **Rollen**.
+**View it** on GitHub Pages, no installation needed. Start with the **Concept** page; the view for your own role is
+under **Roles**.
 
-## Die Idee in fünf Schritten
+## The idea in five steps
 
-1. **Business Capabilities** kommen vom Business. Sie beschreiben, was das Unternehmen können muss.
-2. **IT Services erfüllen Capabilities.** Ein IT Service (Building Block) besteht aus Plattformen, Anwendungen und
-   IT Components für Software und Hardware, die den Lebenszyklus tragen.
-3. **Services werden für Standorte erbracht, nur Hardware steht in Standorten.** Jeder Service hat einen Scope:
-   global, regional oder lokal.
-4. **Service-Hardware im Standort ist ein Virtual CI.** Eine Regel bestimmt, welche CIs dazugehören. An ihnen hängen
-   Betriebssystem, Software und das Asset.
-5. **Automatisch aus dem Betrieb.** Quellen wie Verzeichnisdienste, Endpoint Management, Softwareverteilung, Endpoint
-   Protection, Netzwerk und Virtualisierung liefern Rohdaten. Sie werden den Assets zugeordnet, klassifiziert und
-   normalisiert.
+1. **Business capabilities** come from the business. They describe what the company must be able to do.
+2. **IT services fulfil capabilities.** An IT service (building block) consists of platforms, applications and
+   IT components for software and hardware, which carry the lifecycle.
+3. **Services are provided for locations, only hardware sits in locations.** Every service has a scope:
+   global, regional or local.
+4. **Service hardware at a location is a virtual CI.** A rule decides which CIs belong to it. Operating system,
+   software and the asset hang off them.
+5. **Automatically from operations.** Sources such as directory services, endpoint management, software distribution,
+   endpoint protection, network and virtualization deliver raw data. It is matched to assets, classified and normalized.
 
-## Sichten nach Rolle
+## Views by role
 
-| Rolle | Ansicht |
+| Role | View |
 |---|---|
-| Unternehmensleitung, CIO, CFO, Bereichsleitung | Management-Cockpit: Capabilities, Risiken, Initiativen, Kosten, Verträge |
-| Leitungen der IT-Bereiche (Infrastruktur, Cloud, Daten, Engineering, Manufacturing) | Bereichssicht: Services, Anwendungen, Lebenszyklus-Risiken, Initiativen |
-| Enterprise Architecture | Konzept, Metamodell, Capabilities je Standort, Lifecycle |
-| Service Owner | Service-Katalog und Sicht je IT Service |
-| Asset Management, ITSM, Governance, Security, Software Asset Management, Einkauf | Betrieb und Governance |
-| IT-Leitung Standort | Standortseite mit eigener Verantwortung |
-| Abteilungsleitung, User | Organisation und Abteilungen, Mein Arbeitsplatz |
+| Executive board, CIO, CFO, business unit heads | Management cockpit: capabilities, risks, initiatives, costs, contracts |
+| Heads of IT domains (infrastructure, cloud, data, engineering, manufacturing) | Domain view: services, applications, lifecycle risks, initiatives |
+| Enterprise Architecture | Concept, meta model, capabilities per location, lifecycle |
+| Service owner | Service catalog and view per IT service |
+| Asset management, ITSM, governance, security, software asset management, procurement | Operations and governance |
+| Site IT lead | Location page with own responsibility |
+| Department head, user | Organization and departments, my workplace |
 
-## Zeitreise und Strategie
+## History and strategy
 
-- **Zeitreise 2010 bis heute:** Simulation der Umgebung mit Wachstum und Schrumpfung (±10 % je fünf Jahre), Hardware-Zyklen,
-  Betriebssystem- und Versionswechseln. Jeder Wechsel ist als Architecture Decision Record begründet, echte Ereignisse seit 2010 stehen daneben.
-- **Strategische Szenarien bis 2036:** Laptops bis zum Ausfall, Produktions-Clients auf Langzeit-Kanälen, Wechsel der
-  Virtualisierungsplattform, längere Server-Laufzeit. Jeweils mit Kennzahlen je Jahr und einem vorgeschlagenen ADR.
-  Preise und Raten sind Modellannahmen.
+- **History 2010 to today:** simulation of the environment with growth and shrinkage (±10 % per five years), hardware
+  cycles, operating system and version changes. Every change is justified as an architecture decision record, with real
+  events since 2010 alongside.
+- **Strategic scenarios to 2036:** ten what-if scenarios, for example laptops run until they fail, production clients on
+  long-term servicing channels, a virtualization platform change, longer server lifetime, staged update rings, site
+  consolidation and NIS2 evidence from the asset inventory. Each with figures per year and a proposed ADR. Prices and
+  rates are model assumptions.
 
-## Hinweise
+## Notes
 
-- Alle Daten sind fiktiv und simuliert. Personen erscheinen nur als Rollen.
-- Die Werkzeuge werden neutral benannt: EAM-Tool, CMDB, Asset Management Tool.
-- Lebenszyklusdaten der Software stammen von [endoflife.date](https://endoflife.date) (Snapshot).
-- Die Auswertungen sind für drei Stichtage vorberechnet: 05.12.2026, 01.02.2027 und 31.12.2027. Umschalten oben rechts.
-- Statische Fassung: Große Listen werden im Browser gefiltert. Filter auf vorberechneten Seiten funktionieren
-  jeweils einzeln.
-- Die Seite zeigt nur an und speichert nichts.
+- All data is fictitious and simulated. People appear only as roles.
+- Tools are named neutrally: EAM tool, CMDB, Asset Management tool.
+- Software lifecycle data comes from [endoflife.date](https://endoflife.date) (snapshot).
+- Evaluations are precomputed for three reference dates: 2026-12-05, 2027-02-01 and 2027-12-31. Switch at the top right.
+- Static edition: large lists are filtered in the browser. Filters on precomputed pages work one at a time.
+- The site only displays data and stores nothing.
