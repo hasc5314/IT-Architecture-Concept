@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapping rules</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2027-12-31/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/roles.html"><b>Views by role</b></a><hr><a href="../../d/2027-12-31/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-12-31/domain/infra.html">IT leadership domains</a><a href="../../d/2027-12-31/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model</a>
+        <a href="../../d/2027-12-31/ea/capabilities.html">Capability map</a>
+        <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
+        <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <hr>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../d/2027-12-31/t/asset/person.html">People</a><a href="../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-12-31/locations.html"><b>All locations</b></a><a href="../../d/2027-12-31/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-12-31/map.html">Locations worldwide (map)</a><a href="../../d/2027-12-31/graph__a9ada4047c.html">Capability map (graphical)</a>
+        <a href="../../d/2027-12-31/graph__a930e45c2a.html">Capabilities by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-12-31/discovery/sources.html">Data sources</a><a href="../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-12-31/discovery/devices.html">Devices</a><a href="../../d/2027-12-31/discovery/software.html">Software → capability</a></div></div>
+    <a href="../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-12-31/vci.html">Virtual CIs</a>
+    <a href="../../d/2027-12-31/rules.html">Mapping rules</a>
+    <a href="../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">As-of date</label>
+    <select id="static-date"><option value="2026-12-05" >2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" selected>2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Mapping rules by device class</h1>
+<p class="lead">How a device becomes part of an IT service. Each rule template creates one Virtual CI per location; its members are
+the CIs that meet all conditions. Clients are classified first from the discovery sources, servers and network components are mapped
+directly by operating system, role, installed software or device type. Every rule also requires the CI to stand at the Virtual CI's location.</p>
+<p class="small">Jump to: <a href="#clients">Clients</a> · <a href="#servers">Servers and platforms</a> · <a href="#network">Network components</a> ·
+<a href="#software">Software</a>. Edit and test a rule on the <a href="../../d/2027-12-31/vci.html">Virtual CI page</a>; client rules live in the <a href="../../d/2027-12-31/discovery.html">client funnel</a>.</p>
+
+<h2 id="clients">Clients</h2>
+<h3>Step 1: classify discovered devices</h3>
+<p class="small">Applied in order to every device the sources report (directory service, endpoint management, software distribution,
+endpoint protection, network). The first matching class rule wins; a device is compliant only if it meets all compliance rules.</p>
+<table class="grid"><thead><tr><th>Step</th><th>Rule</th><th>Condition</th><th>Meaning</th></tr></thead><tbody>
+<tr><td class="small"><b>1. Scope</b></td><td><b>Windows client operating system</b><br><span class="muted small">CR-SCOPE</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Operating system (source with highest priority: Intune, Configuration Manager, Defender, AD) <b>matches</b> Windows…</li><li>Operating system (source with highest priority: Intune, Configuration Manager, Defender, AD) <b>does not match</b> …Server…</li></ul></td><td class="small">Devices with a Windows client OS, servers excluded.</td></tr><tr><td class="small"><b>2. Client class</b></td><td><b>Office-Client</b><br><span class="muted small">CR-OFFICE</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OU from Active Directory <b>matches</b> …OU=Office Computers…</li></ul></td><td class="small">Computer object in an office OU.</td></tr><tr><td class="small"></td><td><b>Shopfloor-Client</b><br><span class="muted small">CR-SHOP</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OU from Active Directory <b>matches</b> …OU=Shopfloor…</li></ul></td><td class="small">Computer object in a shopfloor OU.</td></tr><tr><td class="small"></td><td><b>R&amp;D-Client</b><br><span class="muted small">CR-RD</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OU from Active Directory <b>matches</b> …OU=R&amp;D…</li></ul></td><td class="small">Computer object in an R&amp;D OU.</td></tr><tr><td class="small"><b>3. Standard</b></td><td><b>Standard office client</b><br><span class="muted small">CR-STD</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OU from Active Directory <b>matches</b> …OU=Office Computers…</li><li>Operating system (source with highest priority: Intune, Configuration Manager, Defender, AD) <b>matches</b> Windows 11 Enterprise…</li><li>Operator according to Intune / Configuration Manager <b>=</b> Central Client Service</li><li>Defender onboarded (true/false) <b>is true</b> </li></ul></td><td class="small">Windows 11 Enterprise, OU Office Computers, centrally managed, Defender onboarded.</td></tr><tr><td class="small"><b>4. Operated by</b></td><td><b>Central (Central Client Service)</b><br><span class="muted small">CR-OP-CENTRAL</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Operator according to Intune / Configuration Manager <b>=</b> Central Client Service</li></ul></td><td class="small">Intune or central collection.</td></tr><tr><td class="small"></td><td><b>Site IT</b><br><span class="muted small">CR-OP-SITE</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Operator according to Intune / Configuration Manager <b>matches</b> Site IT…</li></ul></td><td class="small">Collection of a site IT.</td></tr><tr><td class="small"><b>5. Compliance</b></td><td><b>Defender onboarded</b><br><span class="muted small">CR-C-EDR</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Defender onboarded (true/false) <b>is true</b> </li></ul></td><td class="small"></td></tr><tr><td class="small"></td><td><b>OS supported</b><br><span class="muted small">CR-C-OS</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Operating system past end of life at the as-of date <b>is false</b> </li></ul></td><td class="small">No end of life at the as-of date (lifecycle from the EAM tool).</td></tr><tr><td class="small"></td><td><b>Managed</b><br><span class="muted small">CR-C-MGMT</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Operator according to Intune / Configuration Manager <b>is set</b> </li></ul></td><td class="small">In Intune or Configuration Manager.</td></tr><tr><td class="small"></td><td><b>Management contact &lt; 30 days</b><br><span class="muted small">CR-C-SEEN</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Last management contact older than 30 days <b>is false</b> </li></ul></td><td class="small"></td></tr><tr><td class="small"></td><td><b>Recorded in Asset Management</b><br><span class="muted small">CR-C-AM</span></td>
+<td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Recorded in Asset Management <b>is true</b> </li></ul></td><td class="small"></td></tr>
+</tbody></table>
+<h3>Step 2: map classified clients to IT services</h3>
+<table class="grid"><thead><tr><th>Rule template</th><th>IT service (building block)</th><th>Virtual CI per location</th>
+<th>Members if</th><th class="num">Virtual CIs</th><th class="num">CIs</th></tr></thead><tbody>
+<tr><td><b>CLS-OFFICE</b></td><td><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="small">Office Clients {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Client class: Office-Client, Shopfloor-Client, R&amp;D-Client (discovery) <b>=</b> Office-Client</li><li>Meets all compliance rules (discovery) <b>=</b> yes</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">24</a></td><td class="num">3,916</td></tr><tr><td><b>CLS-PROD</b></td><td><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="small">Production Clients {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Client class: Office-Client, Shopfloor-Client, R&amp;D-Client (discovery) <b>=</b> Shopfloor-Client</li><li>Meets all compliance rules (discovery) <b>=</b> yes</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">7</a></td><td class="num">2,924</td></tr><tr><td><b>CLS-RD</b></td><td><a href="../../d/2027-12-31/service/BB-RDW.html">R&amp;D Workstation</a></td>
+<td class="small">R&amp;D Clients {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Client class: Office-Client, Shopfloor-Client, R&amp;D-Client (discovery) <b>=</b> R&amp;D-Client</li><li>Meets all compliance rules (discovery) <b>=</b> yes</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">3</a></td><td class="num">375</td></tr><tr><td><b>CLS-NC</b></td><td>none yet (site IT accountable)</td>
+<td class="small">Non-compliant Windows Clients {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Windows client by the scope rules (discovery) <b>=</b> yes</li><li>Meets all compliance rules (discovery) <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">25</a></td><td class="num">2,718</td></tr>
+</tbody></table>
+<p class="small">Non-compliant clients belong to no IT service yet; the site IT of the location is accountable for them until they are compliant.</p>
+<h3>Further client-related rules</h3><table class="grid"><thead><tr><th>Rule template</th><th>IT service (building block)</th><th>Virtual CI per location</th>
+<th>Members if</th><th class="num">Virtual CIs</th><th class="num">CIs</th></tr></thead><tbody>
+<tr><td><b>TPL-MWC</b></td><td><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="small">Virtual Managed Windows Client {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OS market version <b>matches</b> Windows 1…</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Primary capability <b>is one of</b> Laptop, Desktop</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">26</a></td><td class="num">7,945</td></tr><tr><td><b>TPL-SHOP</b></td><td><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="small">Virtual Shopfloor Client {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Product tier 3 <b>=</b> Industrial PC</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">7</a></td><td class="num">3,215</td></tr><tr><td><b>TPL-RDW</b></td><td><a href="../../d/2027-12-31/service/BB-RDW.html">R&amp;D Workstation</a></td>
+<td class="small">Virtual R&amp;D Workstation {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Product tier 3 <b>=</b> Workstation</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">3</a></td><td class="num">476</td></tr><tr><td><b>TPL-M365A</b></td><td><a href="../../d/2027-12-31/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td>
+<td class="small">Virtual Microsoft 365 Apps {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …Microsoft 365 Apps…</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">25</a></td><td class="num">6,232</td></tr>
+</tbody></table>
+
+
+<h2 id="servers">Servers and platforms</h2>
+<table class="grid"><thead><tr><th>Rule template</th><th>IT service (building block)</th><th>Virtual CI per location</th>
+<th>Members if</th><th class="num">Virtual CIs</th><th class="num">CIs</th></tr></thead><tbody>
+<tr><td><b>TPL-MWS</b></td><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td class="small">Virtual Managed Windows Server {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OS market version <b>matches</b> Windows Server…</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Is virtual <b>=</b> yes</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">534</td></tr><tr><td><b>TPL-MLS</b></td><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td class="small">Virtual Managed Linux Server {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OS type <b>=</b> Linux</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Is virtual <b>=</b> yes</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">222</td></tr><tr><td><b>TPL-VIRT</b></td><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td class="small">Virtual Virtualization Platform {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>OS market version <b>matches</b> VMware ESXi…</li><li>Is virtual <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">34</td></tr><tr><td><b>TPL-DIR</b></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td class="small">Virtual Directory Service {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>System role <b>=</b> Domain Controller</li><li>OS is end of life (from EA IT component) <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">2</a></td><td class="num">4</td></tr><tr><td><b>TPL-BKP</b></td><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td>
+<td class="small">Virtual Backup Service {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>System role <b>is one of</b> Backup Server, Backup Repository (hardened)</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">2</a></td><td class="num">4</td></tr><tr><td><b>TPL-MSSQL</b></td><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
+<td class="small">Virtual MS SQL Server {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …Microsoft SQL Server…</li><li>Any installed product is end of life <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">58</td></tr><tr><td><b>TPL-ORA</b></td><td><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></td>
+<td class="small">Virtual Oracle Database {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …Oracle Database…</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">11</td></tr><tr><td><b>TPL-CH</b></td><td><a href="../../d/2027-12-31/service/BB-CH.html">ClickHouse Analytics Cluster</a></td>
+<td class="small">Virtual ClickHouse {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …ClickHouse…</li><li>Any installed product is end of life <b>=</b> no</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">2</a></td><td class="num">3</td></tr><tr><td><b>TPL-M365BKP</b></td><td><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
+<td class="small">Virtual M365 Backup {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …Veeam Backup for Microsoft 365…</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">1</a></td><td class="num">1</td></tr><tr><td><b>TPL-NCB</b></td><td><a href="../../d/2027-12-31/service/BB-NCB.html">Network Config Backup</a></td>
+<td class="small">Virtual Network Config Backup {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Installed products (list, use like %…%) <b>matches</b> …Oxidized…</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">1</a></td><td class="num">1</td></tr><tr><td><b>TPL-STO</b></td><td><a href="../../d/2027-12-31/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
+<td class="small">Virtual Enterprise Storage {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Product tier 3 <b>=</b> Storage Array</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">2</a></td><td class="num">2</td></tr>
+</tbody></table>
+
+<h2 id="network">Network components</h2>
+<table class="grid"><thead><tr><th>Rule template</th><th>IT service (building block)</th><th>Virtual CI per location</th>
+<th>Members if</th><th class="num">Virtual CIs</th><th class="num">CIs</th></tr></thead><tbody>
+<tr><td><b>TPL-DSW</b></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td class="small">Virtual Distribution Switching {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Primary capability <b>=</b> Switch</li><li>Product tier 3 <b>=</b> Switch</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">30</a></td><td class="num">332</td></tr><tr><td><b>TPL-WAN</b></td><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td>
+<td class="small">Virtual WAN Routing {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Primary capability <b>=</b> Router</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">30</a></td><td class="num">52</td></tr><tr><td><b>TPL-IFW</b></td><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td>
+<td class="small">Virtual Internet Firewall {city}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Primary capability <b>=</b> Firewall</li><li>Site group (Datacenters, Offices, Plants, R&amp;D) <b>=</b> Datacenters</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">4</a></td><td class="num">12</td></tr><tr><td><b>TPL-OT</b></td><td><a href="../../d/2027-12-31/service/BB-OT.html">OT Network (Shopfloor)</a></td>
+<td class="small">Virtual OT Network {location_name}</td><td><span class="muted small">all of:</span><ul class="small" style="margin:2px 0 0 16px;padding:0">
+<li>Product tier 3 <b>=</b> Industrial Switch</li><li>Asset location <b>=</b> the Virtual CI&#39;s location</li></ul></td><td class="num"><a href="../../d/2027-12-31/vci.html">7</a></td><td class="num">140</td></tr>
+</tbody></table>
+
+
+<h2 id="software">Software</h2>
+<p>Installed software is not mapped to Virtual CIs but normalized: raw name → product → IT component → capability.
+25 normalization rules, see <a href="../../d/2027-12-31/discovery/software.html">software normalization</a>.</p>
+</main>
+<footer>v0.4.0 · as of 2027-12-31 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "rules.html", "route": "/rules", "routeFile": "rules.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
