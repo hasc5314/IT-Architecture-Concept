@@ -1,0 +1,1509 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software & EoL</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2027-12-31/concept.html">Konzept</a>
+    <div class="menu"><a href="../../d/2027-12-31/roles.html">Rollen ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../d/2027-12-31/cockpit.html">Management-Cockpit</a>
+        <a href="../../d/2027-12-31/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../d/2027-12-31/services.html">Service-Katalog (Service Owner)</a>
+        <a href="../../d/2027-12-31/ops.html">Betrieb und Governance</a><a href="../../d/2027-12-31/org.html">Organisation und Abteilungen</a><a href="../../d/2027-12-31/me.html">Mein Arbeitsplatz</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model</a>
+        <a href="../../d/2027-12-31/ea/capabilities.html">Capability map</a>
+        <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-12-31/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
+        <hr>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../d/2027-12-31/t/asset/person.html">People</a><a href="../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Standorte</span>
+      <div class="drop"><a href="../../d/2027-12-31/locations.html"><b>Alle Standorte</b></a><a href="../../d/2027-12-31/map.html"><b>Weltkarte</b></a><hr>
+        <a href="../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Grafik</span>
+      <div class="drop"><a href="../../d/2027-12-31/map.html">Standorte weltweit (Karte)</a><a href="../../d/2027-12-31/graph__a9ada4047c.html">Capability Map (grafisch)</a>
+        <a href="../../d/2027-12-31/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-12-31/discovery/sources.html">Datenquellen</a><a href="../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-12-31/discovery/devices.html">Geräte</a><a href="../../d/2027-12-31/discovery/software.html">Software → Capability</a></div></div>
+    <a href="../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-12-31/vci.html">Virtual CIs</a>
+    <a href="../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+    <select id="static-date"><option value="2026-12-05" >2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" selected>2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Software und Betriebssysteme mit End of Life</h1>
+<p class="muted">Alle Betriebssysteme (Server, Clients, Switches, Router, Firewalls, Storage) und installierten Produkte aus der CMDB,
+verknüpft mit dem Lifecycle der IT Component in der EA. Stichtag 2027-12-31, „bald" = EoL bis 2028-12-30.</p>
+<div class="kpis">
+  <div class="kpi"><b>16</b><span>Produkte / Versionen</span></div>
+  <div class="kpi"><b>1421</b><span>Installationen</span></div>
+  <div class="kpi bad"><b>500</b><span>Installationen EoL</span></div>
+  <div class="kpi warn"><b>0</b><span>EoL in 12 Monaten</span></div>
+</div>
+<form class="toolbar" method="get">
+  <input type="search" name="q" value="" placeholder="Produkt oder Hersteller …">
+  <select name="kind" onchange="this.form.submit()"><option value="">Art: alle</option>
+    <option value="OS" >Betriebssystem</option><option value="Product" >Installiertes Produkt</option><option value="SaaS" >SaaS</option></select>
+  <select name="platform" onchange="this.form.submit()"><option value="">Plattform: alle</option>
+    <option >Server</option><option >Client</option><option >Network</option><option >Storage</option><option >Cloud</option></select>
+  <select name="cat" onchange="this.form.submit()"><option value="">Kategorie: alle</option>
+    <option >Backup</option><option >Client Hardware</option><option >Databases</option><option >Endpoint Security</option><option >Identity &amp; Access</option><option >Network Management</option><option >Network Operating Systems</option><option >Operating Systems</option><option >Productivity &amp; Collaboration</option><option >Storage Systems</option><option >Virtualization</option></select>
+  <select name="loc" onchange="this.form.submit()"><option value="">Standort: alle</option>
+    <option value="ASH-DC" >ASH-DC · Datacenter Ashburn</option><option value="BCN-OF" >BCN-OF · Office Barcelona</option><option value="BER-OF" >BER-OF · Office Berlin</option><option value="BLR-RD" >BLR-RD · R&amp;D Center Bangalore</option><option value="CHI-OF" >CHI-OF · Office Chicago</option><option value="DET-PL" >DET-PL · Plant Detroit</option><option value="DXB-OF" >DXB-OF · Office Dubai</option><option value="FRA-DC" >FRA-DC · Datacenter Frankfurt</option><option value="FRA-OF" >FRA-OF · Office Frankfurt</option><option value="GOT-RD" >GOT-RD · R&amp;D Center Gothenburg</option><option value="HAM-OF" >HAM-OF · Office Hamburg</option><option value="ING-PL" >ING-PL · Plant Ingolstadt</option><option value="JNB-PL" >JNB-PL · Plant Johannesburg</option><option value="LON-OF" >LON-OF · Office London</option><option value="MIL-PL" >MIL-PL · Plant Milan</option><option value="MTY-PL" selected>MTY-PL · Plant Monterrey</option><option value="MUC-DC" >MUC-DC · Datacenter Munich</option><option value="MUC-OF" >MUC-OF · Office Munich</option><option value="MUC-RD" >MUC-RD · R&amp;D Center Munich</option><option value="PAR-OF" >PAR-OF · Office Paris</option><option value="SAO-OF" >SAO-OF · Office Sao Paulo</option><option value="SEL-OF" >SEL-OF · Office Seoul</option><option value="SHA-PL" >SHA-PL · Plant Shanghai</option><option value="SIN-DC" >SIN-DC · Datacenter Singapore</option><option value="SYD-OF" >SYD-OF · Office Sydney</option><option value="TOR-OF" >TOR-OF · Office Toronto</option><option value="TYO-OF" >TYO-OF · Office Tokyo</option><option value="VIE-OF" >VIE-OF · Office Vienna</option><option value="WAW-PL" >WAW-PL · Plant Warsaw</option><option value="ZRH-OF" >ZRH-OF · Office Zurich</option></select>
+  <select name="status" onchange="this.form.submit()"><option value="">Status: alle</option>
+    <option value="bad" >EoL</option><option value="warn" >EoL &lt; 12 Monate</option><option value="ok" >supported</option><option value="none" >kein EoL-Datum</option></select>
+  <button>Filtern</button><a class="btn ghost" href="../../d/2027-12-31/software.html">Zurücksetzen</a>
+  <span class="spacer"></span>
+  <a class="btn ghost" href="../../d/2027-12-31/software/export__998b4cb216.csv">CSV</a>
+</form>
+<div class="scroll">
+<table class="grid list">
+<thead><tr><th>Produkt / Version</th><th>Art</th><th>Kategorie</th><th>Hersteller</th><th>Plattform</th><th class="num">Installationen</th>
+<th>Standorte</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Tage</th><th>Status</th><th>Quelle</th></tr></thead>
+<tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WES7#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WES7.html">Windows Embedded Standard 7</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">29</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2015-10-13</td>
+<td><b>2020-10-13</b></td><td class="num">-2635</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WS2012R2#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WS2012R2.html">Windows Server 2012 R2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2018-10-09</td>
+<td><b>2023-10-10</b></td><td class="num">-1543</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-PANOS102#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-PANOS102.html">PAN-OS 10.2</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-08-27</td>
+<td><b>2025-08-27</b></td><td class="num">-856</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-W10-22H2.html">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">45</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-808</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-IOSXE179#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-IOSXE179.html">Cisco IOS XE 17.9</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">30</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-03-30</td>
+<td><b>2026-09-30</b></td><td class="num">-457</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-OFFLTSC21#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-OFFLTSC21.html">Office LTSC 2021</a></td>
+<td>Produkt</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">21</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
+<td><b>2026-10-13</b></td><td class="num">-444</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-W11-23H2.html">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">76</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-416</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WS2016#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WS2016.html">Windows Server 2016</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2022-01-11</td>
+<td><b>2027-01-12</b></td><td class="num">-353</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-IOSXE1712#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-IOSXE1712.html">Cisco IOS XE 17.12</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">21</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-03-30</td>
+<td><b>2027-09-30</b></td><td class="num">-92</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-W11-24H2#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-W11-24H2.html">Windows 11 Enterprise 24H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">272</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2027-10-12</td>
+<td><b>2027-10-12</b></td><td class="num">-80</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-W10LTSC19#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-W10LTSC19.html">Windows 10 Enterprise LTSC 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">115</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">375</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WS2019#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WS2019.html">Windows Server 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">5</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">375</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WS2022#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WS2022.html">Windows Server 2022</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">10</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-10-13</td>
+<td><b>2031-10-14</b></td><td class="num">1383</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-W10IOT21#detail'" class="sel">
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-W10IOT21.html">Windows 10 IoT Enterprise LTSC 2021</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">413</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2027-01-12</td>
+<td><b>2032-01-13</b></td><td class="num">1474</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-WS2025#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-WS2025.html">Windows Server 2025</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">6</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2029-11-13</td>
+<td><b>2034-11-14</b></td><td class="num">2510</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MTY-PL&itc=ITC-M365APPS#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/ITC-M365APPS.html">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+<td>Produkt</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">372</td>
+<td class="small"><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">No fixed end of life</td></tr>
+</tbody></table></div>
+
+<section id="detail" style="margin-top:16px">
+<h2>Windows 10 IoT Enterprise LTSC 2021 <span class="count">413</span> <span class="chip ok">supported</span></h2>
+<p class="muted">Source: https://endoflife.date/windows (release 10-21h2-iot-lts, refreshed 2026-12-05)</p>
+<table class="grid"><thead><tr><th>Asset</th><th>Gerät</th><th>Rolle</th><th>Standort</th><th>Asset-Status</th><th>CI</th></tr></thead>
+<tbody><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08077">MTY-IPC-00001</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08077-OS">CS-AST-08077-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08084">MTY-IPC-00008</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08084-OS">CS-AST-08084-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08087">MTY-IPC-00011</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08087-OS">CS-AST-08087-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08090">MTY-IPC-00014</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08090-OS">CS-AST-08090-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08091">MTY-IPC-00015</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08091-OS">CS-AST-08091-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08092">MTY-IPC-00016</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08092-OS">CS-AST-08092-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08093">MTY-IPC-00017</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08093-OS">CS-AST-08093-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08094">MTY-IPC-00018</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08094-OS">CS-AST-08094-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08097">MTY-IPC-00021</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08097-OS">CS-AST-08097-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08099">MTY-IPC-00023</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08099-OS">CS-AST-08099-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08101">MTY-IPC-00025</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08101-OS">CS-AST-08101-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08106">MTY-IPC-00030</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08106-OS">CS-AST-08106-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08107">MTY-IPC-00031</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08107-OS">CS-AST-08107-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08114">MTY-IPC-00038</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08114-OS">CS-AST-08114-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08116">MTY-IPC-00040</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08116-OS">CS-AST-08116-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08117">MTY-IPC-00041</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08117-OS">CS-AST-08117-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08119">MTY-IPC-00043</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08119-OS">CS-AST-08119-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08124">MTY-IPC-00048</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08124-OS">CS-AST-08124-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08127">MTY-IPC-00051</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08127-OS">CS-AST-08127-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08131">MTY-IPC-00055</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08131-OS">CS-AST-08131-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08132">MTY-IPC-00056</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08132-OS">CS-AST-08132-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08133">MTY-IPC-00057</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08133-OS">CS-AST-08133-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08134">MTY-IPC-00058</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08134-OS">CS-AST-08134-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08135">MTY-IPC-00059</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08135-OS">CS-AST-08135-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08136">MTY-IPC-00060</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08136-OS">CS-AST-08136-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08137">MTY-IPC-00061</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08137-OS">CS-AST-08137-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08138">MTY-IPC-00062</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08138-OS">CS-AST-08138-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08140">MTY-IPC-00064</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08140-OS">CS-AST-08140-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08142">MTY-IPC-00066</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08142-OS">CS-AST-08142-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08143">MTY-IPC-00067</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08143-OS">CS-AST-08143-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08146">MTY-IPC-00070</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08146-OS">CS-AST-08146-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08148">MTY-IPC-00072</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08148-OS">CS-AST-08148-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08151">MTY-IPC-00075</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08151-OS">CS-AST-08151-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08152">MTY-IPC-00076</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08152-OS">CS-AST-08152-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08157">MTY-IPC-00081</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08157-OS">CS-AST-08157-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08159">MTY-IPC-00083</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08159-OS">CS-AST-08159-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08160">MTY-IPC-00084</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08160-OS">CS-AST-08160-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08162">MTY-IPC-00086</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08162-OS">CS-AST-08162-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08164">MTY-IPC-00088</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08164-OS">CS-AST-08164-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08165">MTY-IPC-00089</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08165-OS">CS-AST-08165-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08166">MTY-IPC-00090</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08166-OS">CS-AST-08166-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08168">MTY-IPC-00092</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08168-OS">CS-AST-08168-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08169">MTY-IPC-00093</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08169-OS">CS-AST-08169-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08172">MTY-IPC-00096</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08172-OS">CS-AST-08172-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08173">MTY-IPC-00097</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08173-OS">CS-AST-08173-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08175">MTY-IPC-00099</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08175-OS">CS-AST-08175-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08180">MTY-IPC-00104</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08180-OS">CS-AST-08180-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08181">MTY-IPC-00105</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08181-OS">CS-AST-08181-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08182">MTY-IPC-00106</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08182-OS">CS-AST-08182-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08183">MTY-IPC-00107</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08183-OS">CS-AST-08183-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08190">MTY-IPC-00114</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08190-OS">CS-AST-08190-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08191">MTY-IPC-00115</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08191-OS">CS-AST-08191-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08192">MTY-IPC-00116</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08192-OS">CS-AST-08192-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08195">MTY-IPC-00119</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08195-OS">CS-AST-08195-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08196">MTY-IPC-00120</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08196-OS">CS-AST-08196-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08198">MTY-IPC-00122</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08198-OS">CS-AST-08198-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08199">MTY-IPC-00123</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08199-OS">CS-AST-08199-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08200">MTY-IPC-00124</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08200-OS">CS-AST-08200-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08201">MTY-IPC-00125</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08201-OS">CS-AST-08201-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08202">MTY-IPC-00126</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08202-OS">CS-AST-08202-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08207">MTY-IPC-00131</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08207-OS">CS-AST-08207-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08209">MTY-IPC-00133</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08209-OS">CS-AST-08209-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08216">MTY-IPC-00140</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08216-OS">CS-AST-08216-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08217">MTY-IPC-00141</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08217-OS">CS-AST-08217-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08220">MTY-IPC-00144</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08220-OS">CS-AST-08220-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08221">MTY-IPC-00145</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08221-OS">CS-AST-08221-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08222">MTY-IPC-00146</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08222-OS">CS-AST-08222-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08227">MTY-IPC-00151</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08227-OS">CS-AST-08227-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08228">MTY-IPC-00152</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08228-OS">CS-AST-08228-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08230">MTY-IPC-00154</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08230-OS">CS-AST-08230-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08233">MTY-IPC-00157</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08233-OS">CS-AST-08233-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08234">MTY-IPC-00158</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08234-OS">CS-AST-08234-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08236">MTY-IPC-00160</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08236-OS">CS-AST-08236-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08238">MTY-IPC-00162</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08238-OS">CS-AST-08238-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08240">MTY-IPC-00164</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08240-OS">CS-AST-08240-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08241">MTY-IPC-00165</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08241-OS">CS-AST-08241-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08242">MTY-IPC-00166</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08242-OS">CS-AST-08242-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08245">MTY-IPC-00169</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08245-OS">CS-AST-08245-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08248">MTY-IPC-00172</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08248-OS">CS-AST-08248-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08251">MTY-IPC-00175</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08251-OS">CS-AST-08251-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08252">MTY-IPC-00176</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08252-OS">CS-AST-08252-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08253">MTY-IPC-00177</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08253-OS">CS-AST-08253-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08255">MTY-IPC-00179</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08255-OS">CS-AST-08255-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08257">MTY-IPC-00181</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08257-OS">CS-AST-08257-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08258">MTY-IPC-00182</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08258-OS">CS-AST-08258-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08263">MTY-IPC-00187</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08263-OS">CS-AST-08263-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08269">MTY-IPC-00193</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08269-OS">CS-AST-08269-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08270">MTY-IPC-00194</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08270-OS">CS-AST-08270-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08275">MTY-IPC-00199</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08275-OS">CS-AST-08275-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08276">MTY-IPC-00200</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08276-OS">CS-AST-08276-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08278">MTY-IPC-00202</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08278-OS">CS-AST-08278-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08284">MTY-IPC-00208</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08284-OS">CS-AST-08284-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08285">MTY-IPC-00209</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08285-OS">CS-AST-08285-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08288">MTY-IPC-00212</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08288-OS">CS-AST-08288-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08290">MTY-IPC-00214</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08290-OS">CS-AST-08290-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08293">MTY-IPC-00217</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08293-OS">CS-AST-08293-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08295">MTY-IPC-00219</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08295-OS">CS-AST-08295-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08296">MTY-IPC-00220</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08296-OS">CS-AST-08296-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08307">MTY-IPC-00231</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08307-OS">CS-AST-08307-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08308">MTY-IPC-00232</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08308-OS">CS-AST-08308-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08309">MTY-IPC-00233</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08309-OS">CS-AST-08309-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08311">MTY-IPC-00235</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08311-OS">CS-AST-08311-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08313">MTY-IPC-00237</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08313-OS">CS-AST-08313-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08314">MTY-IPC-00238</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08314-OS">CS-AST-08314-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08317">MTY-IPC-00241</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08317-OS">CS-AST-08317-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08318">MTY-IPC-00242</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08318-OS">CS-AST-08318-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08320">MTY-IPC-00244</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08320-OS">CS-AST-08320-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08322">MTY-IPC-00246</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08322-OS">CS-AST-08322-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08323">MTY-IPC-00247</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08323-OS">CS-AST-08323-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08324">MTY-IPC-00248</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08324-OS">CS-AST-08324-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08328">MTY-IPC-00252</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08328-OS">CS-AST-08328-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08332">MTY-IPC-00256</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08332-OS">CS-AST-08332-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08333">MTY-IPC-00257</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08333-OS">CS-AST-08333-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08334">MTY-IPC-00258</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08334-OS">CS-AST-08334-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08335">MTY-IPC-00259</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08335-OS">CS-AST-08335-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08336">MTY-IPC-00260</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08336-OS">CS-AST-08336-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08338">MTY-IPC-00262</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08338-OS">CS-AST-08338-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08342">MTY-IPC-00266</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08342-OS">CS-AST-08342-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08343">MTY-IPC-00267</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08343-OS">CS-AST-08343-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08344">MTY-IPC-00268</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08344-OS">CS-AST-08344-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08345">MTY-IPC-00269</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08345-OS">CS-AST-08345-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08352">MTY-IPC-00276</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08352-OS">CS-AST-08352-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08353">MTY-IPC-00277</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08353-OS">CS-AST-08353-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08357">MTY-IPC-00281</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08357-OS">CS-AST-08357-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08360">MTY-IPC-00284</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08360-OS">CS-AST-08360-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08362">MTY-IPC-00286</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08362-OS">CS-AST-08362-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08366">MTY-IPC-00290</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08366-OS">CS-AST-08366-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08367">MTY-IPC-00291</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08367-OS">CS-AST-08367-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08368">MTY-IPC-00292</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08368-OS">CS-AST-08368-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08370">MTY-IPC-00294</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08370-OS">CS-AST-08370-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08373">MTY-IPC-00297</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08373-OS">CS-AST-08373-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08377">MTY-IPC-00301</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08377-OS">CS-AST-08377-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08381">MTY-IPC-00305</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08381-OS">CS-AST-08381-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08384">MTY-IPC-00308</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08384-OS">CS-AST-08384-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08386">MTY-IPC-00310</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08386-OS">CS-AST-08386-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08389">MTY-IPC-00313</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08389-OS">CS-AST-08389-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08392">MTY-IPC-00316</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08392-OS">CS-AST-08392-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08393">MTY-IPC-00317</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08393-OS">CS-AST-08393-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08395">MTY-IPC-00319</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08395-OS">CS-AST-08395-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08401">MTY-IPC-00325</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08401-OS">CS-AST-08401-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08403">MTY-IPC-00327</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08403-OS">CS-AST-08403-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08408">MTY-IPC-00332</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08408-OS">CS-AST-08408-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08413">MTY-IPC-00337</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08413-OS">CS-AST-08413-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08414">MTY-IPC-00338</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08414-OS">CS-AST-08414-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08417">MTY-IPC-00341</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08417-OS">CS-AST-08417-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08419">MTY-IPC-00343</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08419-OS">CS-AST-08419-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08421">MTY-IPC-00345</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08421-OS">CS-AST-08421-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08422">MTY-IPC-00346</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08422-OS">CS-AST-08422-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08425">MTY-IPC-00349</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08425-OS">CS-AST-08425-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08433">MTY-IPC-00357</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08433-OS">CS-AST-08433-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08435">MTY-IPC-00359</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08435-OS">CS-AST-08435-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08436">MTY-IPC-00360</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08436-OS">CS-AST-08436-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08439">MTY-IPC-00363</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08439-OS">CS-AST-08439-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08440">MTY-IPC-00364</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08440-OS">CS-AST-08440-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08441">MTY-IPC-00365</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08441-OS">CS-AST-08441-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08442">MTY-IPC-00366</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08442-OS">CS-AST-08442-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08443">MTY-IPC-00367</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08443-OS">CS-AST-08443-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08444">MTY-IPC-00368</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08444-OS">CS-AST-08444-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08447">MTY-IPC-00371</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08447-OS">CS-AST-08447-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08448">MTY-IPC-00372</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08448-OS">CS-AST-08448-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08449">MTY-IPC-00373</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08449-OS">CS-AST-08449-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08451">MTY-IPC-00375</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08451-OS">CS-AST-08451-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08452">MTY-IPC-00376</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08452-OS">CS-AST-08452-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08453">MTY-IPC-00377</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08453-OS">CS-AST-08453-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08454">MTY-IPC-00378</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08454-OS">CS-AST-08454-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08455">MTY-IPC-00379</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08455-OS">CS-AST-08455-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08456">MTY-IPC-00380</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08456-OS">CS-AST-08456-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08457">MTY-IPC-00381</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08457-OS">CS-AST-08457-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08464">MTY-IPC-00388</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08464-OS">CS-AST-08464-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08466">MTY-IPC-00390</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08466-OS">CS-AST-08466-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08467">MTY-IPC-00391</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08467-OS">CS-AST-08467-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08468">MTY-IPC-00392</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08468-OS">CS-AST-08468-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08469">MTY-IPC-00393</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08469-OS">CS-AST-08469-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08470">MTY-IPC-00394</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08470-OS">CS-AST-08470-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08472">MTY-IPC-00396</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08472-OS">CS-AST-08472-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08474">MTY-IPC-00398</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08474-OS">CS-AST-08474-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08476">MTY-IPC-00400</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08476-OS">CS-AST-08476-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08479">MTY-IPC-00403</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08479-OS">CS-AST-08479-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08480">MTY-IPC-00404</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08480-OS">CS-AST-08480-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08484">MTY-IPC-00408</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08484-OS">CS-AST-08484-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08486">MTY-IPC-00410</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08486-OS">CS-AST-08486-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08492">MTY-IPC-00416</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08492-OS">CS-AST-08492-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08494">MTY-IPC-00418</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08494-OS">CS-AST-08494-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08496">MTY-IPC-00420</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08496-OS">CS-AST-08496-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08497">MTY-IPC-00421</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08497-OS">CS-AST-08497-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08498">MTY-IPC-00422</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08498-OS">CS-AST-08498-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08499">MTY-IPC-00423</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08499-OS">CS-AST-08499-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08500">MTY-IPC-00424</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08500-OS">CS-AST-08500-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08501">MTY-IPC-00425</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08501-OS">CS-AST-08501-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08506">MTY-IPC-00430</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08506-OS">CS-AST-08506-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08507">MTY-IPC-00431</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08507-OS">CS-AST-08507-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08508">MTY-IPC-00432</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08508-OS">CS-AST-08508-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08509">MTY-IPC-00433</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08509-OS">CS-AST-08509-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08514">MTY-IPC-00438</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08514-OS">CS-AST-08514-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08516">MTY-IPC-00440</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08516-OS">CS-AST-08516-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08517">MTY-IPC-00441</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08517-OS">CS-AST-08517-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08518">MTY-IPC-00442</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08518-OS">CS-AST-08518-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08521">MTY-IPC-00445</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08521-OS">CS-AST-08521-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08523">MTY-IPC-00447</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08523-OS">CS-AST-08523-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08525">MTY-IPC-00449</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08525-OS">CS-AST-08525-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08528">MTY-IPC-00452</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08528-OS">CS-AST-08528-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08531">MTY-IPC-00455</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08531-OS">CS-AST-08531-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08532">MTY-IPC-00456</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08532-OS">CS-AST-08532-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08537">MTY-IPC-00461</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08537-OS">CS-AST-08537-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08540">MTY-IPC-00464</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08540-OS">CS-AST-08540-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08544">MTY-IPC-00468</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08544-OS">CS-AST-08544-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08545">MTY-IPC-00469</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08545-OS">CS-AST-08545-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08550">MTY-IPC-00474</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08550-OS">CS-AST-08550-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08552">MTY-IPC-00476</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08552-OS">CS-AST-08552-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08553">MTY-IPC-00477</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08553-OS">CS-AST-08553-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08556">MTY-IPC-00480</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08556-OS">CS-AST-08556-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08559">MTY-IPC-00483</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08559-OS">CS-AST-08559-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08560">MTY-IPC-00484</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08560-OS">CS-AST-08560-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08565">MTY-IPC-00489</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08565-OS">CS-AST-08565-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08566">MTY-IPC-00490</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08566-OS">CS-AST-08566-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08569">MTY-IPC-00493</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08569-OS">CS-AST-08569-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08578">MTY-IPC-00502</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08578-OS">CS-AST-08578-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08579">MTY-IPC-00503</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08579-OS">CS-AST-08579-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08582">MTY-IPC-00506</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08582-OS">CS-AST-08582-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08589">MTY-IPC-00513</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08589-OS">CS-AST-08589-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08594">MTY-IPC-00518</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08594-OS">CS-AST-08594-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08596">MTY-IPC-00520</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08596-OS">CS-AST-08596-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08597">MTY-IPC-00521</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08597-OS">CS-AST-08597-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08599">MTY-IPC-00523</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08599-OS">CS-AST-08599-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08600">MTY-IPC-00524</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08600-OS">CS-AST-08600-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08603">MTY-IPC-00527</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08603-OS">CS-AST-08603-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08605">MTY-IPC-00529</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08605-OS">CS-AST-08605-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08610">MTY-IPC-00534</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08610-OS">CS-AST-08610-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08616">MTY-IPC-00540</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08616-OS">CS-AST-08616-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08619">MTY-IPC-00543</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08619-OS">CS-AST-08619-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08620">MTY-IPC-00544</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08620-OS">CS-AST-08620-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08628">MTY-IPC-00552</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08628-OS">CS-AST-08628-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08631">MTY-IPC-00555</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08631-OS">CS-AST-08631-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08634">MTY-IPC-00558</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08634-OS">CS-AST-08634-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08635">MTY-IPC-00559</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08635-OS">CS-AST-08635-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08636">MTY-IPC-00560</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08636-OS">CS-AST-08636-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08638">MTY-IPC-00562</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08638-OS">CS-AST-08638-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08640">MTY-IPC-00564</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08640-OS">CS-AST-08640-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08641">MTY-IPC-00565</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08641-OS">CS-AST-08641-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08642">MTY-IPC-00566</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08642-OS">CS-AST-08642-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08643">MTY-IPC-00567</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08643-OS">CS-AST-08643-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08645">MTY-IPC-00569</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08645-OS">CS-AST-08645-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08646">MTY-IPC-00570</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08646-OS">CS-AST-08646-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08647">MTY-IPC-00571</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08647-OS">CS-AST-08647-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08652">MTY-IPC-00576</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08652-OS">CS-AST-08652-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08658">MTY-IPC-00582</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08658-OS">CS-AST-08658-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08659">MTY-IPC-00583</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08659-OS">CS-AST-08659-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08660">MTY-IPC-00584</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08660-OS">CS-AST-08660-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08661">MTY-IPC-00585</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08661-OS">CS-AST-08661-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08663">MTY-IPC-00587</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08663-OS">CS-AST-08663-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08664">MTY-IPC-00588</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08664-OS">CS-AST-08664-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08665">MTY-IPC-00589</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08665-OS">CS-AST-08665-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08669">MTY-IPC-00593</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08669-OS">CS-AST-08669-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08674">MTY-IPC-00598</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08674-OS">CS-AST-08674-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08676">MTY-IPC-00600</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08676-OS">CS-AST-08676-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08677">MTY-IPC-00601</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08677-OS">CS-AST-08677-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08679">MTY-IPC-00603</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08679-OS">CS-AST-08679-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08680">MTY-IPC-00604</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08680-OS">CS-AST-08680-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08681">MTY-IPC-00605</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08681-OS">CS-AST-08681-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08684">MTY-IPC-00608</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08684-OS">CS-AST-08684-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08685">MTY-IPC-00609</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08685-OS">CS-AST-08685-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08691">MTY-IPC-00615</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08691-OS">CS-AST-08691-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08694">MTY-IPC-00618</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08694-OS">CS-AST-08694-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08697">MTY-IPC-00621</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08697-OS">CS-AST-08697-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08698">MTY-IPC-00622</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08698-OS">CS-AST-08698-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08701">MTY-IPC-00625</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08701-OS">CS-AST-08701-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08702">MTY-IPC-00626</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08702-OS">CS-AST-08702-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08706">MTY-IPC-00630</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08706-OS">CS-AST-08706-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08707">MTY-IPC-00631</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08707-OS">CS-AST-08707-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08710">MTY-IPC-00634</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08710-OS">CS-AST-08710-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08713">MTY-IPC-00637</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08713-OS">CS-AST-08713-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08716">MTY-IPC-00640</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08716-OS">CS-AST-08716-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08718">MTY-IPC-00642</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08718-OS">CS-AST-08718-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08720">MTY-IPC-00644</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08720-OS">CS-AST-08720-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08721">MTY-IPC-00645</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08721-OS">CS-AST-08721-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08723">MTY-IPC-00647</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08723-OS">CS-AST-08723-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08724">MTY-IPC-00648</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08724-OS">CS-AST-08724-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08725">MTY-IPC-00649</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08725-OS">CS-AST-08725-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08729">MTY-IPC-00653</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08729-OS">CS-AST-08729-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08735">MTY-IPC-00659</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08735-OS">CS-AST-08735-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08738">MTY-IPC-00662</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08738-OS">CS-AST-08738-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08742">MTY-IPC-00666</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08742-OS">CS-AST-08742-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08744">MTY-IPC-00668</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08744-OS">CS-AST-08744-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08749">MTY-IPC-00673</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08749-OS">CS-AST-08749-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08750">MTY-IPC-00674</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08750-OS">CS-AST-08750-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08760">MTY-IPC-00684</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08760-OS">CS-AST-08760-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08765">MTY-IPC-00689</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08765-OS">CS-AST-08765-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08769">MTY-IPC-00693</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08769-OS">CS-AST-08769-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08779">MTY-IPC-00703</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08779-OS">CS-AST-08779-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08780">MTY-IPC-00704</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08780-OS">CS-AST-08780-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08782">MTY-IPC-00706</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08782-OS">CS-AST-08782-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08784">MTY-IPC-00708</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08784-OS">CS-AST-08784-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08785">MTY-IPC-00709</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08785-OS">CS-AST-08785-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08789">MTY-IPC-00713</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08789-OS">CS-AST-08789-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08790">MTY-IPC-00714</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08790-OS">CS-AST-08790-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08795">MTY-IPC-00719</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08795-OS">CS-AST-08795-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08798">MTY-IPC-00722</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08798-OS">CS-AST-08798-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08800">MTY-IPC-00724</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08800-OS">CS-AST-08800-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08801">MTY-IPC-00725</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08801-OS">CS-AST-08801-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08805">MTY-IPC-00729</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08805-OS">CS-AST-08805-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08807">MTY-IPC-00731</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08807-OS">CS-AST-08807-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08809">MTY-IPC-00733</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08809-OS">CS-AST-08809-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08810">MTY-IPC-00734</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08810-OS">CS-AST-08810-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08812">MTY-IPC-00736</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08812-OS">CS-AST-08812-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08814">MTY-IPC-00738</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08814-OS">CS-AST-08814-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08815">MTY-IPC-00739</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08815-OS">CS-AST-08815-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08816">MTY-IPC-00740</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08816-OS">CS-AST-08816-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08819">MTY-IPC-00743</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08819-OS">CS-AST-08819-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08821">MTY-IPC-00745</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08821-OS">CS-AST-08821-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08822">MTY-IPC-00746</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08822-OS">CS-AST-08822-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08825">MTY-IPC-00749</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08825-OS">CS-AST-08825-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08826">MTY-IPC-00750</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08826-OS">CS-AST-08826-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08827">MTY-IPC-00751</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08827-OS">CS-AST-08827-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08829">MTY-IPC-00753</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08829-OS">CS-AST-08829-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08831">MTY-IPC-00755</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08831-OS">CS-AST-08831-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08834">MTY-IPC-00758</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08834-OS">CS-AST-08834-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08836">MTY-IPC-00760</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08836-OS">CS-AST-08836-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08837">MTY-IPC-00761</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08837-OS">CS-AST-08837-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08840">MTY-IPC-00764</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08840-OS">CS-AST-08840-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08842">MTY-IPC-00766</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08842-OS">CS-AST-08842-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08849">MTY-IPC-00773</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08849-OS">CS-AST-08849-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08851">MTY-IPC-00775</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08851-OS">CS-AST-08851-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08853">MTY-IPC-00777</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08853-OS">CS-AST-08853-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08855">MTY-IPC-00779</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08855-OS">CS-AST-08855-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08856">MTY-IPC-00780</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08856-OS">CS-AST-08856-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08857">MTY-IPC-00781</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08857-OS">CS-AST-08857-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08858">MTY-IPC-00782</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08858-OS">CS-AST-08858-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08862">MTY-IPC-00786</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08862-OS">CS-AST-08862-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08864">MTY-IPC-00788</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08864-OS">CS-AST-08864-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08866">MTY-IPC-00790</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08866-OS">CS-AST-08866-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08868">MTY-IPC-00792</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08868-OS">CS-AST-08868-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08869">MTY-IPC-00793</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08869-OS">CS-AST-08869-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08870">MTY-IPC-00794</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08870-OS">CS-AST-08870-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08871">MTY-IPC-00795</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08871-OS">CS-AST-08871-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08873">MTY-IPC-00797</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08873-OS">CS-AST-08873-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08874">MTY-IPC-00798</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08874-OS">CS-AST-08874-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08876">MTY-IPC-00800</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08876-OS">CS-AST-08876-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08877">MTY-IPC-00801</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08877-OS">CS-AST-08877-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08878">MTY-IPC-00802</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08878-OS">CS-AST-08878-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08880">MTY-IPC-00804</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08880-OS">CS-AST-08880-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08882">MTY-IPC-00806</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08882-OS">CS-AST-08882-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08883">MTY-IPC-00807</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08883-OS">CS-AST-08883-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08888">MTY-IPC-00812</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08888-OS">CS-AST-08888-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08891">MTY-IPC-00815</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08891-OS">CS-AST-08891-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08893">MTY-IPC-00817</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08893-OS">CS-AST-08893-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08894">MTY-IPC-00818</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08894-OS">CS-AST-08894-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08895">MTY-IPC-00819</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08895-OS">CS-AST-08895-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08898">MTY-IPC-00822</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08898-OS">CS-AST-08898-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08900">MTY-IPC-00824</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08900-OS">CS-AST-08900-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08902">MTY-IPC-00826</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08902-OS">CS-AST-08902-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08906">MTY-IPC-00830</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08906-OS">CS-AST-08906-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08908">MTY-IPC-00832</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08908-OS">CS-AST-08908-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08910">MTY-IPC-00834</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08910-OS">CS-AST-08910-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08913">MTY-IPC-00837</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08913-OS">CS-AST-08913-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08914">MTY-IPC-00838</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08914-OS">CS-AST-08914-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08915">MTY-IPC-00839</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08915-OS">CS-AST-08915-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08916">MTY-IPC-00840</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08916-OS">CS-AST-08916-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08917">MTY-IPC-00841</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08917-OS">CS-AST-08917-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08918">MTY-IPC-00842</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08918-OS">CS-AST-08918-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08920">MTY-IPC-00844</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08920-OS">CS-AST-08920-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08921">MTY-IPC-00845</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08921-OS">CS-AST-08921-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08923">MTY-IPC-00847</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08923-OS">CS-AST-08923-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08926">MTY-IPC-00850</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08926-OS">CS-AST-08926-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08930">MTY-IPC-00854</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08930-OS">CS-AST-08930-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08931">MTY-IPC-00855</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08931-OS">CS-AST-08931-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08932">MTY-IPC-00856</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08932-OS">CS-AST-08932-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08935">MTY-IPC-00859</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08935-OS">CS-AST-08935-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08936">MTY-IPC-00860</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08936-OS">CS-AST-08936-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08937">MTY-IPC-00861</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08937-OS">CS-AST-08937-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08938">MTY-IPC-00862</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08938-OS">CS-AST-08938-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08940">MTY-IPC-00864</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08940-OS">CS-AST-08940-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08944">MTY-IPC-00868</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08944-OS">CS-AST-08944-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08946">MTY-IPC-00870</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08946-OS">CS-AST-08946-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08947">MTY-IPC-00871</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08947-OS">CS-AST-08947-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08948">MTY-IPC-00872</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08948-OS">CS-AST-08948-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08949">MTY-IPC-00873</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08949-OS">CS-AST-08949-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08950">MTY-IPC-00874</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08950-OS">CS-AST-08950-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08952">MTY-IPC-00876</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08952-OS">CS-AST-08952-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08955">MTY-IPC-00879</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08955-OS">CS-AST-08955-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08956">MTY-IPC-00880</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08956-OS">CS-AST-08956-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08960">MTY-IPC-00884</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08960-OS">CS-AST-08960-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08961">MTY-IPC-00885</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08961-OS">CS-AST-08961-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08963">MTY-IPC-00887</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08963-OS">CS-AST-08963-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08964">MTY-IPC-00888</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08964-OS">CS-AST-08964-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08965">MTY-IPC-00889</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08965-OS">CS-AST-08965-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08966">MTY-IPC-00890</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08966-OS">CS-AST-08966-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08967">MTY-IPC-00891</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08967-OS">CS-AST-08967-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08971">MTY-IPC-00895</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08971-OS">CS-AST-08971-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08972">MTY-IPC-00896</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08972-OS">CS-AST-08972-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08973">MTY-IPC-00897</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08973-OS">CS-AST-08973-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08979">MTY-IPC-00903</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08979-OS">CS-AST-08979-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08981">MTY-IPC-00905</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08981-OS">CS-AST-08981-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08982">MTY-IPC-00906</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08982-OS">CS-AST-08982-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08985">MTY-IPC-00909</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08985-OS">CS-AST-08985-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08990">MTY-IPC-00914</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08990-OS">CS-AST-08990-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08991">MTY-IPC-00915</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08991-OS">CS-AST-08991-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08993">MTY-IPC-00917</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08993-OS">CS-AST-08993-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08994">MTY-IPC-00918</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08994-OS">CS-AST-08994-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-08996">MTY-IPC-00920</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-08996-OS">CS-AST-08996-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09006">MTY-IPC-00930</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09006-OS">CS-AST-09006-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09007">MTY-IPC-00931</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09007-OS">CS-AST-09007-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09010">MTY-IPC-00934</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09010-OS">CS-AST-09010-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09012">MTY-IPC-00936</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09012-OS">CS-AST-09012-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09014">MTY-IPC-00938</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09014-OS">CS-AST-09014-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09016">MTY-IPC-00940</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09016-OS">CS-AST-09016-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09017">MTY-IPC-00941</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09017-OS">CS-AST-09017-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09018">MTY-IPC-00942</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09018-OS">CS-AST-09018-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09019">MTY-IPC-00943</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09019-OS">CS-AST-09019-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09020">MTY-IPC-00944</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09020-OS">CS-AST-09020-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09022">MTY-IPC-00946</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09022-OS">CS-AST-09022-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09023">MTY-IPC-00947</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09023-OS">CS-AST-09023-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09024">MTY-IPC-00948</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09024-OS">CS-AST-09024-OS</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-09025">MTY-IPC-00949</a></td>
+<td>Industrial PC</td><td>Line PC</td><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-09025-OS">CS-AST-09025-OS</a></td></tr></tbody></table>
+</section>
+</main>
+<footer>v0.4.0 · Stichtag 2027-12-31 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "software__998b4cb216.html", "route": "/software", "routeFile": "software.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

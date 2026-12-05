@@ -1,0 +1,1174 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software & EoL</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2026-12-05/concept.html">Konzept</a>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Rollen ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management-Cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../d/2026-12-05/services.html">Service-Katalog (Service Owner)</a>
+        <a href="../../d/2026-12-05/ops.html">Betrieb und Governance</a><a href="../../d/2026-12-05/org.html">Organisation und Abteilungen</a><a href="../../d/2026-12-05/me.html">Mein Arbeitsplatz</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Capability map</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Standorte</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>Alle Standorte</b></a><a href="../../d/2026-12-05/map.html"><b>Weltkarte</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Grafik</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Standorte weltweit (Karte)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Capability Map (grafisch)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Datenquellen</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Geräte</a><a href="../../d/2026-12-05/discovery/software.html">Software → Capability</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+    <select id="static-date"><option value="2026-12-05" selected>2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Software und Betriebssysteme mit End of Life</h1>
+<p class="muted">Alle Betriebssysteme (Server, Clients, Switches, Router, Firewalls, Storage) und installierten Produkte aus der CMDB,
+verknüpft mit dem Lifecycle der IT Component in der EA. Stichtag 2026-12-05, „bald" = EoL bis 2027-12-05.</p>
+<div class="kpis">
+  <div class="kpi"><b>39</b><span>Produkte / Versionen</span></div>
+  <div class="kpi"><b>18211</b><span>Installationen</span></div>
+  <div class="kpi bad"><b>2615</b><span>Installationen EoL</span></div>
+  <div class="kpi warn"><b>5262</b><span>EoL in 12 Monaten</span></div>
+</div>
+<form class="toolbar" method="get">
+  <input type="search" name="q" value="" placeholder="Produkt oder Hersteller …">
+  <select name="kind" onchange="this.form.submit()"><option value="">Art: alle</option>
+    <option value="OS" >Betriebssystem</option><option value="Product" >Installiertes Produkt</option><option value="SaaS" >SaaS</option></select>
+  <select name="platform" onchange="this.form.submit()"><option value="">Plattform: alle</option>
+    <option >Server</option><option >Client</option><option >Network</option><option >Storage</option><option >Cloud</option></select>
+  <select name="cat" onchange="this.form.submit()"><option value="">Kategorie: alle</option>
+    <option >Backup</option><option >Client Hardware</option><option >Databases</option><option >Endpoint Security</option><option >Identity &amp; Access</option><option >Network Management</option><option >Network Operating Systems</option><option >Operating Systems</option><option >Productivity &amp; Collaboration</option><option >Storage Systems</option><option >Virtualization</option></select>
+  <select name="loc" onchange="this.form.submit()"><option value="">Standort: alle</option>
+    <option value="ASH-DC" >ASH-DC · Datacenter Ashburn</option><option value="BCN-OF" >BCN-OF · Office Barcelona</option><option value="BER-OF" >BER-OF · Office Berlin</option><option value="BLR-RD" >BLR-RD · R&amp;D Center Bangalore</option><option value="CHI-OF" >CHI-OF · Office Chicago</option><option value="DET-PL" >DET-PL · Plant Detroit</option><option value="DXB-OF" >DXB-OF · Office Dubai</option><option value="FRA-DC" >FRA-DC · Datacenter Frankfurt</option><option value="FRA-OF" >FRA-OF · Office Frankfurt</option><option value="GOT-RD" >GOT-RD · R&amp;D Center Gothenburg</option><option value="HAM-OF" >HAM-OF · Office Hamburg</option><option value="ING-PL" >ING-PL · Plant Ingolstadt</option><option value="JNB-PL" >JNB-PL · Plant Johannesburg</option><option value="LON-OF" >LON-OF · Office London</option><option value="MIL-PL" >MIL-PL · Plant Milan</option><option value="MTY-PL" >MTY-PL · Plant Monterrey</option><option value="MUC-DC" >MUC-DC · Datacenter Munich</option><option value="MUC-OF" >MUC-OF · Office Munich</option><option value="MUC-RD" >MUC-RD · R&amp;D Center Munich</option><option value="PAR-OF" >PAR-OF · Office Paris</option><option value="SAO-OF" >SAO-OF · Office Sao Paulo</option><option value="SEL-OF" >SEL-OF · Office Seoul</option><option value="SHA-PL" >SHA-PL · Plant Shanghai</option><option value="SIN-DC" >SIN-DC · Datacenter Singapore</option><option value="SYD-OF" >SYD-OF · Office Sydney</option><option value="TOR-OF" >TOR-OF · Office Toronto</option><option value="TYO-OF" >TYO-OF · Office Tokyo</option><option value="VIE-OF" >VIE-OF · Office Vienna</option><option value="WAW-PL" >WAW-PL · Plant Warsaw</option><option value="ZRH-OF" >ZRH-OF · Office Zurich</option></select>
+  <select name="status" onchange="this.form.submit()"><option value="">Status: alle</option>
+    <option value="bad" >EoL</option><option value="warn" >EoL &lt; 12 Monate</option><option value="ok" >supported</option><option value="none" >kein EoL-Datum</option></select>
+  <button>Filtern</button><a class="btn ghost" href="../../d/2026-12-05/software.html">Zurücksetzen</a>
+  <span class="spacer"></span>
+  <a class="btn ghost" href="../../d/2026-12-05/software/export__11d5235e60.csv">CSV</a>
+</form>
+<div class="scroll">
+<table class="grid list">
+<thead><tr><th>Produkt / Version</th><th>Art</th><th>Kategorie</th><th>Hersteller</th><th>Plattform</th><th class="num">Installationen</th>
+<th>Standorte</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Tage</th><th>Status</th><th>Quelle</th></tr></thead>
+<tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WES7#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WES7.html">Windows Embedded Standard 7</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">172</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2015-10-13</td>
+<td><b>2020-10-13</b></td><td class="num">-2244</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WS2012R2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WS2012R2.html">Windows Server 2012 R2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">24</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2018-10-09</td>
+<td><b>2023-10-10</b></td><td class="num">-1152</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-PANOS102#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-PANOS102.html">PAN-OS 10.2</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">11</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-08-27</td>
+<td><b>2025-08-27</b></td><td class="num">-465</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-W10-22H2.html">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">592</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-OF.html">FRA-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-OF.html">MUC-OF</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-SQL2016#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-SQL2016.html">Microsoft SQL Server 2016</a></td>
+<td>Produkt</td><td>Databases</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">6</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-07-14</td>
+<td><b>2026-07-14</b></td><td class="num">-144</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-CH258#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-CH258.html">ClickHouse 25.8 LTS</a></td>
+<td>Produkt</td><td>Databases</td><td>ClickHouse</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">1</td>
+<td class="small"><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-03-26</td>
+<td><b>2026-08-29</b></td><td class="num">-98</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-VB365-8#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-VB365-8.html">Veeam Backup for Microsoft 365 8</a></td>
+<td>Produkt</td><td>Backup</td><td>Veeam</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">1</td>
+<td class="small"><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-09-01</td>
+<td><b>2026-09-03</b></td><td class="num">-93</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-IOSXE179#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-IOSXE179.html">Cisco IOS XE 17.9</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">266</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BER-OF.html">BER-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-03-30</td>
+<td><b>2026-09-30</b></td><td class="num">-66</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-OFFLTSC21#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-OFFLTSC21.html">Office LTSC 2021</a></td>
+<td>Produkt</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">318</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
+<td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-W11-23H2.html">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">1224</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BER-OF.html">BER-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-OF.html">FRA-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WS2016#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WS2016.html">Windows Server 2016</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">80</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2022-01-11</td>
+<td><b>2027-01-12</b></td><td class="num">38</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-ONTAP914#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ONTAP914.html">NetApp ONTAP 9.14.1</a></td>
+<td>OS</td><td>Storage Systems</td><td>NetApp</td>
+<td><span class="chip">Storage</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-01-31</td>
+<td><b>2027-01-31</b></td><td class="num">57</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-VBR12#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-VBR12.html">Veeam Backup &amp; Replication 12</a></td>
+<td>Produkt</td><td>Backup</td><td>Veeam</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2025-11-30</td>
+<td><b>2027-02-28</b></td><td class="num">85</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-CH263#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-CH263.html">ClickHouse 26.3 LTS</a></td>
+<td>Produkt</td><td>Databases</td><td>ClickHouse</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">3</td>
+<td class="small"><a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-09-30</td>
+<td><b>2027-03-26</b></td><td class="num">111</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-PANOS111#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-PANOS111.html">PAN-OS 11.1</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">41</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-11-03</td>
+<td><b>2027-05-03</b></td><td class="num">149</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-UBU2204#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-UBU2204.html">Ubuntu Server 22.04 LTS</a></td>
+<td>OS</td><td>Operating Systems</td><td>Canonical</td>
+<td><span class="chip">Client</span> <span class="chip">Server</span> </td>
+<td class="num">112</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/MUC-RD.html">MUC-RD</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-09-30</td>
+<td><b>2027-06-01</b></td><td class="num">178</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-IOSXE1712#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-IOSXE1712.html">Cisco IOS XE 17.12</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">258</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/FRA-OF.html">FRA-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/MUC-OF.html">MUC-OF</a>, <a href="../../d/2026-12-05/locations/MUC-RD.html">MUC-RD</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-03-30</td>
+<td><b>2027-09-30</b></td><td class="num">299</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-ESXI8#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ESXI8.html">VMware vSphere ESXi 8</a></td>
+<td>OS</td><td>Virtualization</td><td>Broadcom</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">34</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2025-10-11</td>
+<td><b>2027-10-11</b></td><td class="num">310</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-W11-24H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-W11-24H2.html">Windows 11 Enterprise 24H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">4730</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BER-OF.html">BER-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-OF.html">FRA-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-OF.html">MUC-OF</a>, <a href="../../d/2026-12-05/locations/MUC-RD.html">MUC-RD</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
+<td><b>2027-10-12</b></td><td class="num">311</td>
+<td><span class="chip warn">EoL &lt; 12 Monate</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-W10LTSC19#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-W10LTSC19.html">Windows 10 Enterprise LTSC 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">639</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">766</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WS2019#detail'" class="sel">
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WS2019.html">Windows Server 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">217</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">766</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-RHEL8#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-RHEL8.html">Red Hat Enterprise Linux 8</a></td>
+<td>OS</td><td>Operating Systems</td><td>Red Hat</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">77</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-05-31</td>
+<td><b>2029-05-31</b></td><td class="num">908</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-ORA19#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ORA19.html">Oracle Database 19c</a></td>
+<td>Produkt</td><td>Databases</td><td>Oracle</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">11</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-active">active</span></td><td>2029-12-31</td>
+<td><b>2029-12-31</b></td><td class="num">1122</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-SQL2019#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-SQL2019.html">Microsoft SQL Server 2019</a></td>
+<td>Produkt</td><td>Databases</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">18</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2025-02-28</td>
+<td><b>2030-01-08</b></td><td class="num">1130</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WS2022#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WS2022.html">Windows Server 2022</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">313</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-10-13</td>
+<td><b>2031-10-14</b></td><td class="num">1774</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-W10IOT21#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-W10IOT21.html">Windows 10 IoT Enterprise LTSC 2021</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">2576</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/ING-PL.html">ING-PL</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-01-12</td>
+<td><b>2032-01-13</b></td><td class="num">1865</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-RHEL9#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-RHEL9.html">Red Hat Enterprise Linux 9</a></td>
+<td>OS</td><td>Operating Systems</td><td>Red Hat</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">102</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-05-31</td>
+<td><b>2032-05-31</b></td><td class="num">2004</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-SQL2022#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-SQL2022.html">Microsoft SQL Server 2022</a></td>
+<td>Produkt</td><td>Databases</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">40</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip ph-active">active</span></td><td>2028-01-11</td>
+<td><b>2033-01-11</b></td><td class="num">2229</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-WS2025#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-WS2025.html">Windows Server 2025</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">108</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2029-11-13</td>
+<td><b>2034-11-14</b></td><td class="num">2901</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-EXO#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-EXO.html">Exchange Online</a></td>
+<td>SaaS</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-M365APPS#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-M365APPS.html">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+<td>Produkt</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">6232</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a>, <a href="../../d/2026-12-05/locations/BER-OF.html">BER-OF</a>, <a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a>, <a href="../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a>, <a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a>, <a href="../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a>, <a href="../../d/2026-12-05/locations/FRA-OF.html">FRA-OF</a>, <a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a>, <a href="../../d/2026-12-05/locations/HAM-OF.html">HAM-OF</a>, <a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a>, <a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a>, <a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a>, <a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a>, <a href="../../d/2026-12-05/locations/MUC-OF.html">MUC-OF</a>, <a href="../../d/2026-12-05/locations/MUC-RD.html">MUC-RD</a>, <a href="../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a>, <a href="../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a>, <a href="../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a>, <a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a>, <a href="../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a>, <a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a>, <a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a>, <a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>, <a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a>, <a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">No fixed end of life</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-MDE#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-MDE.html">Microsoft Defender for Endpoint</a></td>
+<td>SaaS</td><td>Endpoint Security</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-ENTRA#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ENTRA.html">Microsoft Entra ID</a></td>
+<td>SaaS</td><td>Identity &amp; Access</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-INTUNE#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-INTUNE.html">Microsoft Intune</a></td>
+<td>SaaS</td><td>Client Hardware</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-TEAMS#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-TEAMS.html">Microsoft Teams</a></td>
+<td>SaaS</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-ODB#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ODB.html">OneDrive for Business</a></td>
+<td>SaaS</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-OXIDIZED#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-OXIDIZED.html">Oxidized 0.30</a></td>
+<td>Produkt</td><td>Network Management</td><td>Open Source Community</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">1</td>
+<td class="small"><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">No fixed end of life</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-PAUTO#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-PAUTO.html">Power Automate</a></td>
+<td>SaaS</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?itc=ITC-SPO#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-SPO.html">SharePoint Online</a></td>
+<td>SaaS</td><td>Productivity &amp; Collaboration</td><td>Microsoft</td>
+<td><span class="chip">Cloud</span> </td>
+<td class="num">–</td>
+<td class="small"></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">kein EoL-Datum</span></td>
+<td class="muted small">Evergreen (SaaS)</td></tr>
+</tbody></table></div>
+
+<section id="detail" style="margin-top:16px">
+<h2>Windows Server 2019 <span class="count">217</span> <span class="chip ok">supported</span></h2>
+<p class="muted">Source: https://endoflife.date/windows-server (release 2019, refreshed 2026-12-05)</p>
+<table class="grid"><thead><tr><th>Asset</th><th>Gerät</th><th>Rolle</th><th>Standort</th><th>Asset-Status</th><th>CI</th></tr></thead>
+<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00152">ash-dc-vm-ws0003.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00152-OS">CS-AST-00152-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00154">ash-dc-vm-ws0005.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00154-OS">CS-AST-00154-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00159">ash-dc-vm-ws0010.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00159-OS">CS-AST-00159-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00165">ash-dc-vm-ws0016.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00165-OS">CS-AST-00165-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00167">ash-dc-vm-ws0018.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00167-OS">CS-AST-00167-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00171">ash-dc-vm-ws0022.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00171-OS">CS-AST-00171-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00172">ash-dc-vm-ws0023.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00172-OS">CS-AST-00172-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00174">ash-dc-vm-ws0025.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00174-OS">CS-AST-00174-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00179">ash-dc-vm-ws0030.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00179-OS">CS-AST-00179-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00184">ash-dc-vm-ws0035.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00184-OS">CS-AST-00184-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00188">ash-dc-vm-ws0039.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00188-OS">CS-AST-00188-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00191">ash-dc-vm-ws0042.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00191-OS">CS-AST-00191-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00196">ash-dc-vm-ws0047.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00196-OS">CS-AST-00196-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00198">ash-dc-vm-ws0049.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00198-OS">CS-AST-00198-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00205">ash-dc-vm-ws0056.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00205-OS">CS-AST-00205-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00206">ash-dc-vm-ws0057.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00206-OS">CS-AST-00206-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00213">ash-dc-vm-ws0064.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00213-OS">CS-AST-00213-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00216">ash-dc-vm-ws0067.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00216-OS">CS-AST-00216-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00217">ash-dc-vm-ws0068.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00217-OS">CS-AST-00217-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00220">ash-dc-vm-ws0071.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00220-OS">CS-AST-00220-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00223">ash-dc-vm-ws0074.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00223-OS">CS-AST-00223-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00237">ash-dc-vm-ws0088.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00237-OS">CS-AST-00237-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00249">ash-dc-vm-ws0100.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00249-OS">CS-AST-00249-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00253">ash-dc-vm-ws0104.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00253-OS">CS-AST-00253-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00258">ash-dc-vm-ws0109.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00258-OS">CS-AST-00258-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00259">ash-dc-vm-ws0110.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00259-OS">CS-AST-00259-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00268">ash-dc-vm-ws0119.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00268-OS">CS-AST-00268-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00269">ash-dc-vm-ws0120.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00269-OS">CS-AST-00269-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00276">ash-dc-vm-ws0127.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00276-OS">CS-AST-00276-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00278">ash-dc-vm-ws0129.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00278-OS">CS-AST-00278-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00284">ash-dc-vm-ws0135.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00284-OS">CS-AST-00284-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00288">ash-dc-vm-ws0139.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00288-OS">CS-AST-00288-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00293">ash-dc-vm-ws0144.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00293-OS">CS-AST-00293-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00296">ash-dc-vm-ws0147.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00296-OS">CS-AST-00296-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00299">ash-dc-vm-ws0150.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00299-OS">CS-AST-00299-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00303">ash-dc-vm-ws0154.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00303-OS">CS-AST-00303-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00310">ash-dc-vm-ws0161.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00310-OS">CS-AST-00310-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00313">ash-dc-vm-ws0164.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00313-OS">CS-AST-00313-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00317">ash-dc-vm-ws0168.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00317-OS">CS-AST-00317-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00318">ash-dc-vm-ws0169.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00318-OS">CS-AST-00318-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00324">ash-dc-vm-ws0175.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00324-OS">CS-AST-00324-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00349">ash-dc-vm-ws0200.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00349-OS">CS-AST-00349-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00351">ash-dc-vm-ws0202.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00351-OS">CS-AST-00351-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00360">ash-dc-vm-ws0211.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00360-OS">CS-AST-00360-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00362">ash-dc-vm-ws0213.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00362-OS">CS-AST-00362-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00368">ash-dc-vm-ws0219.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00368-OS">CS-AST-00368-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00371">ash-dc-vm-ws0222.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00371-OS">CS-AST-00371-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00373">ash-dc-vm-ws0224.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00373-OS">CS-AST-00373-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00382">ash-dc-vm-ws0233.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00382-OS">CS-AST-00382-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00383">ash-dc-vm-ws0234.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00383-OS">CS-AST-00383-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00384">ash-dc-vm-ws0235.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00384-OS">CS-AST-00384-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00385">ash-dc-vm-ws0236.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00385-OS">CS-AST-00385-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00390">ash-dc-vm-ws0241.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00390-OS">CS-AST-00390-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00391">ash-dc-vm-ws0242.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00391-OS">CS-AST-00391-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00399">ash-dc-vm-ws0250.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00399-OS">CS-AST-00399-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00400">ash-dc-vm-ws0251.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00400-OS">CS-AST-00400-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00401">ash-dc-vm-ws0252.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00401-OS">CS-AST-00401-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00402">ash-dc-vm-ws0253.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00402-OS">CS-AST-00402-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00415">ash-dc-vm-ws0266.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00415-OS">CS-AST-00415-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00417">ash-dc-vm-ws0268.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00417-OS">CS-AST-00417-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00424">ash-dc-vm-ws0275.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00424-OS">CS-AST-00424-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00426">ash-dc-vm-ws0277.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00426-OS">CS-AST-00426-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00434">ash-dc-vm-ws0285.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00434-OS">CS-AST-00434-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00438">ash-dc-vm-ws0289.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00438-OS">CS-AST-00438-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00442">ash-dc-vm-ws0293.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00442-OS">CS-AST-00442-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00443">ash-dc-vm-ws0294.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00443-OS">CS-AST-00443-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00446">ash-dc-vm-ws0297.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00446-OS">CS-AST-00446-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00459">ash-dc-vm-ws0310.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00459-OS">CS-AST-00459-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00461">ash-dc-vm-ws0312.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00461-OS">CS-AST-00461-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00463">ash-dc-vm-ws0314.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00463-OS">CS-AST-00463-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00467">ash-dc-vm-ws0318.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00467-OS">CS-AST-00467-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00471">ash-dc-vm-ws0322.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00471-OS">CS-AST-00471-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00476">ash-dc-vm-ws0327.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00476-OS">CS-AST-00476-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00481">ash-dc-vm-ws0332.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00481-OS">CS-AST-00481-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00485">ash-dc-vm-ws0336.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00485-OS">CS-AST-00485-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00490">ash-dc-vm-ws0341.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00490-OS">CS-AST-00490-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00493">ash-dc-vm-ws0344.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00493-OS">CS-AST-00493-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00495">ash-dc-vm-ws0346.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00495-OS">CS-AST-00495-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00498">ash-dc-vm-ws0349.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00498-OS">CS-AST-00498-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00503">ash-dc-vm-ws0354.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00503-OS">CS-AST-00503-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00510">ash-dc-vm-ws0361.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00510-OS">CS-AST-00510-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00514">ash-dc-vm-ws0365.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00514-OS">CS-AST-00514-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00515">ash-dc-vm-ws0366.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00515-OS">CS-AST-00515-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00517">ash-dc-vm-ws0368.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00517-OS">CS-AST-00517-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00518">ash-dc-vm-ws0369.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00518-OS">CS-AST-00518-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00521">ash-dc-vm-ws0372.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00521-OS">CS-AST-00521-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00529">ash-dc-vm-ws0380.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00529-OS">CS-AST-00529-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00534">ash-dc-vm-ws0385.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00534-OS">CS-AST-00534-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00537">ash-dc-vm-ws0388.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00537-OS">CS-AST-00537-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11858">blr-rd-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11858-OS">CS-AST-11858-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11859">blr-rd-srv-002.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11859-OS">CS-AST-11859-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11861">blr-rd-srv-004.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11861-OS">CS-AST-11861-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11867">blr-rd-srv-010.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11867-OS">CS-AST-11867-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11868">blr-rd-srv-011.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11868-OS">CS-AST-11868-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11870">blr-rd-srv-013.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11870-OS">CS-AST-11870-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11871">blr-rd-srv-014.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11871-OS">CS-AST-11871-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11877">blr-rd-srv-020.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11877-OS">CS-AST-11877-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07948">det-pl-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07948-OS">CS-AST-07948-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07950">det-pl-srv-003.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07950-OS">CS-AST-07950-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07953">det-pl-srv-006.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07953-OS">CS-AST-07953-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07954">det-pl-srv-007.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07954-OS">CS-AST-07954-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07957">det-pl-srv-010.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07957-OS">CS-AST-07957-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07961">det-pl-srv-014.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07961-OS">CS-AST-07961-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07963">det-pl-srv-016.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07963-OS">CS-AST-07963-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07965">det-pl-srv-018.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07965-OS">CS-AST-07965-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07966">det-pl-srv-019.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07966-OS">CS-AST-07966-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07976">det-pl-srv-029.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07976-OS">CS-AST-07976-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07977">det-pl-srv-030.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07977-OS">CS-AST-07977-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0079">fra-vm-ws09.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0079-OS">CS-AST-0079-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0080">fra-vm-ws10.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0080-OS">CS-AST-0080-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0081">fra-vm-ws11.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0081-OS">CS-AST-0081-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05722">got-rd-srv-004.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05722-OS">CS-AST-05722-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05723">got-rd-srv-005.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05723-OS">CS-AST-05723-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05725">got-rd-srv-007.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05725-OS">CS-AST-05725-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05729">got-rd-srv-011.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05729-OS">CS-AST-05729-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05733">got-rd-srv-015.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05733-OS">CS-AST-05733-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05734">got-rd-srv-016.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05734-OS">CS-AST-05734-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05229">jnb-pl-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05229-OS">CS-AST-05229-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05233">jnb-pl-srv-005.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05233-OS">CS-AST-05233-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05239">jnb-pl-srv-011.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05239-OS">CS-AST-05239-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-05242">jnb-pl-srv-014.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-05242-OS">CS-AST-05242-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03571">mil-pl-srv-002.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03571-OS">CS-AST-03571-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03579">mil-pl-srv-010.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03579-OS">CS-AST-03579-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03581">mil-pl-srv-012.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03581-OS">CS-AST-03581-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03587">mil-pl-srv-018.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03587-OS">CS-AST-03587-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03592">mil-pl-srv-023.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03592-OS">CS-AST-03592-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03594">mil-pl-srv-025.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03594-OS">CS-AST-03594-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09027">mty-pl-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09027-OS">CS-AST-09027-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09042">mty-pl-srv-016.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09042-OS">CS-AST-09042-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09044">mty-pl-srv-018.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09044-OS">CS-AST-09044-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09046">mty-pl-srv-020.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09046-OS">CS-AST-09046-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09050">mty-pl-srv-024.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09050-OS">CS-AST-09050-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0063">muc-vm-ws09.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0063-OS">CS-AST-0063-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0064">muc-vm-ws10.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0064-OS">CS-AST-0064-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0065">muc-vm-ws11.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0065-OS">CS-AST-0065-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-0066">muc-vm-ws12.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-0066-OS">CS-AST-0066-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11202">sha-pl-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11202-OS">CS-AST-11202-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11203">sha-pl-srv-002.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11203-OS">CS-AST-11203-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11211">sha-pl-srv-010.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11211-OS">CS-AST-11211-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11222">sha-pl-srv-021.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11222-OS">CS-AST-11222-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11225">sha-pl-srv-024.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11225-OS">CS-AST-11225-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11226">sha-pl-srv-025.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11226-OS">CS-AST-11226-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11228">sha-pl-srv-027.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11228-OS">CS-AST-11228-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00581">sin-dc-vm-ws0004.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00581-OS">CS-AST-00581-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00582">sin-dc-vm-ws0005.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00582-OS">CS-AST-00582-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00584">sin-dc-vm-ws0007.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00584-OS">CS-AST-00584-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00595">sin-dc-vm-ws0018.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00595-OS">CS-AST-00595-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00599">sin-dc-vm-ws0022.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00599-OS">CS-AST-00599-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00601">sin-dc-vm-ws0024.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00601-OS">CS-AST-00601-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00604">sin-dc-vm-ws0027.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00604-OS">CS-AST-00604-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00613">sin-dc-vm-ws0036.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00613-OS">CS-AST-00613-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00614">sin-dc-vm-ws0037.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00614-OS">CS-AST-00614-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00617">sin-dc-vm-ws0040.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00617-OS">CS-AST-00617-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00618">sin-dc-vm-ws0041.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00618-OS">CS-AST-00618-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00626">sin-dc-vm-ws0049.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00626-OS">CS-AST-00626-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00638">sin-dc-vm-ws0061.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00638-OS">CS-AST-00638-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00639">sin-dc-vm-ws0062.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00639-OS">CS-AST-00639-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00643">sin-dc-vm-ws0066.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00643-OS">CS-AST-00643-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00648">sin-dc-vm-ws0071.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00648-OS">CS-AST-00648-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00649">sin-dc-vm-ws0072.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00649-OS">CS-AST-00649-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00652">sin-dc-vm-ws0075.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00652-OS">CS-AST-00652-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00676">sin-dc-vm-ws0099.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00676-OS">CS-AST-00676-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00680">sin-dc-vm-ws0103.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00680-OS">CS-AST-00680-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00681">sin-dc-vm-ws0104.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00681-OS">CS-AST-00681-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00686">sin-dc-vm-ws0109.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00686-OS">CS-AST-00686-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00694">sin-dc-vm-ws0117.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00694-OS">CS-AST-00694-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00696">sin-dc-vm-ws0119.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00696-OS">CS-AST-00696-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00708">sin-dc-vm-ws0131.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00708-OS">CS-AST-00708-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00714">sin-dc-vm-ws0137.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00714-OS">CS-AST-00714-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00715">sin-dc-vm-ws0138.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00715-OS">CS-AST-00715-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00719">sin-dc-vm-ws0142.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00719-OS">CS-AST-00719-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00734">sin-dc-vm-ws0157.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00734-OS">CS-AST-00734-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00745">sin-dc-vm-ws0168.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00745-OS">CS-AST-00745-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00751">sin-dc-vm-ws0174.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00751-OS">CS-AST-00751-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00752">sin-dc-vm-ws0175.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00752-OS">CS-AST-00752-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00753">sin-dc-vm-ws0176.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00753-OS">CS-AST-00753-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00754">sin-dc-vm-ws0177.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00754-OS">CS-AST-00754-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00764">sin-dc-vm-ws0187.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00764-OS">CS-AST-00764-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00766">sin-dc-vm-ws0189.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00766-OS">CS-AST-00766-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00767">sin-dc-vm-ws0190.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00767-OS">CS-AST-00767-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00770">sin-dc-vm-ws0193.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00770-OS">CS-AST-00770-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00776">sin-dc-vm-ws0199.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00776-OS">CS-AST-00776-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00779">sin-dc-vm-ws0202.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00779-OS">CS-AST-00779-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00792">sin-dc-vm-ws0215.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00792-OS">CS-AST-00792-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00797">sin-dc-vm-ws0220.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00797-OS">CS-AST-00797-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00799">sin-dc-vm-ws0222.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00799-OS">CS-AST-00799-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00812">sin-dc-vm-ws0235.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00812-OS">CS-AST-00812-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00818">sin-dc-vm-ws0241.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00818-OS">CS-AST-00818-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00823">sin-dc-vm-ws0246.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00823-OS">CS-AST-00823-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00827">sin-dc-vm-ws0250.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00827-OS">CS-AST-00827-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00839">sin-dc-vm-ws0262.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00839-OS">CS-AST-00839-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00846">sin-dc-vm-ws0269.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00846-OS">CS-AST-00846-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00847">sin-dc-vm-ws0270.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00847-OS">CS-AST-00847-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00851">sin-dc-vm-ws0274.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00851-OS">CS-AST-00851-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00852">sin-dc-vm-ws0275.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00852-OS">CS-AST-00852-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00856">sin-dc-vm-ws0279.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00856-OS">CS-AST-00856-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00865">sin-dc-vm-ws0288.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00865-OS">CS-AST-00865-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00866">sin-dc-vm-ws0289.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00866-OS">CS-AST-00866-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00867">sin-dc-vm-ws0290.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00867-OS">CS-AST-00867-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00884">sin-dc-vm-ws0307.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00884-OS">CS-AST-00884-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00885">sin-dc-vm-ws0308.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00885-OS">CS-AST-00885-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00895">sin-dc-vm-ws0318.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00895-OS">CS-AST-00895-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00900">sin-dc-vm-ws0323.example.local</a></td>
+<td>Virtual Server</td><td>Database Server (MS SQL)</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00900-OS">CS-AST-00900-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00907">sin-dc-vm-ws0330.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00907-OS">CS-AST-00907-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00914">sin-dc-vm-ws0337.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00914-OS">CS-AST-00914-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00917">sin-dc-vm-ws0340.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00917-OS">CS-AST-00917-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00921">sin-dc-vm-ws0344.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00921-OS">CS-AST-00921-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-00922">sin-dc-vm-ws0345.example.local</a></td>
+<td>Virtual Server</td><td>Application Server</td><td><a href="../../d/2026-12-05/locations/SIN-DC.html">SIN-DC</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-00922-OS">CS-AST-00922-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04526">waw-pl-srv-001.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04526-OS">CS-AST-04526-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04528">waw-pl-srv-003.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04528-OS">CS-AST-04528-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04529">waw-pl-srv-004.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04529-OS">CS-AST-04529-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04530">waw-pl-srv-005.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04530-OS">CS-AST-04530-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04533">waw-pl-srv-008.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04533-OS">CS-AST-04533-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04534">waw-pl-srv-009.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04534-OS">CS-AST-04534-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04537">waw-pl-srv-012.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04537-OS">CS-AST-04537-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04541">waw-pl-srv-016.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04541-OS">CS-AST-04541-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-04542">waw-pl-srv-017.example.local</a></td>
+<td>Server</td><td>Site Server (file, print, line edge)</td><td><a href="../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-04542-OS">CS-AST-04542-OS</a></td></tr></tbody></table>
+</section>
+</main>
+<footer>v0.4.0 · Stichtag 2026-12-05 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "software__11d5235e60.html", "route": "/software", "routeFile": "software.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
