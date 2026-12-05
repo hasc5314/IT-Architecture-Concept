@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linux zuerst für neue Server-Workloads</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../../d/2026-12-05/concept.html">Konzept</a>
+    <div class="menu"><a href="../../../d/2026-12-05/history.html">Zeitreise ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>Zeitreise 2010 bis heute</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../../d/2026-12-05/strategy.html">Strategische Szenarien bis 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/roles.html">Rollen ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Sichten nach Rolle</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management-Cockpit</a>
+        <a href="../../../d/2026-12-05/domain/infra.html">Bereiche der IT-Leitung</a><a href="../../../d/2026-12-05/services.html">Service-Katalog (Service Owner)</a>
+        <a href="../../../d/2026-12-05/ops.html">Betrieb und Governance</a><a href="../../../d/2026-12-05/org.html">Organisation und Abteilungen</a><a href="../../../d/2026-12-05/me.html">Mein Arbeitsplatz</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model</a>
+        <a href="../../../d/2026-12-05/ea/capabilities.html">Capability map</a>
+        <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL-Quellen (endoflife.date)</a>
+        <a href="../../../d/2026-12-05/history.html">Zeitreise 2010 bis heute</a>
+        <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2026-12-05/strategy.html">Strategische Szenarien</a>
+        <hr>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Standorte</span>
+      <div class="drop"><a href="../../../d/2026-12-05/locations.html"><b>Alle Standorte</b></a><a href="../../../d/2026-12-05/map.html"><b>Weltkarte</b></a><hr>
+        <a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Grafik</span>
+      <div class="drop"><a href="../../../d/2026-12-05/map.html">Standorte weltweit (Karte)</a><a href="../../../d/2026-12-05/graph__a9ada4047c.html">Capability Map (grafisch)</a>
+        <a href="../../../d/2026-12-05/graph__a930e45c2a.html">Capabilities je Standort (Matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Datenquellen</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2026-12-05/discovery/devices.html">Geräte</a><a href="../../../d/2026-12-05/discovery/software.html">Software → Capability</a></div></div>
+    <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="Alle EoL-Auswertungen gelten für diesen Stichtag">Stichtag</label>
+    <select id="static-date"><option value="2026-12-05" selected>2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+<div class="crumbs"><a href="../../../d/2026-12-05/history.html">Zeitreise</a> / <a href="../../../d/2026-12-05/strategy.html">Strategie</a> / Linux zuerst für neue Server-Workloads</div>
+<h1>Linux zuerst für neue Server-Workloads</h1>
+<p class="lead">Neue Workloads auf Linux, wo die Anwendung es zulässt. Zeitraum 2027 bis 2036, Ausgangspunkt ist der heutige Bestand.
+Entscheidungsvorlage: <a href="../../../d/2026-12-05/adr/ADR-036.html">ADR-036 Linux zuerst für neue Server-Workloads</a>.</p>
+
+
+<div class="kpis"><div class="kpi"><b>742</b><span>Windows-Server heute</span></div><div class="kpi"><b>258</b><span>Linux und andere</span></div><div class="kpi"><b>bis 50 %</b><span>Linux-Anteil bei Neubauten</span></div>
+<div class="kpi"><b>-268 TEUR</b><span>Differenz über 10 Jahre</span></div></div>
+
+<table class="grid list yeartab"><thead><tr><th>Jahr</th><th class="num">Server</th><th class="num">Linux heute weiter</th><th class="num">Linux zuerst</th><th class="num">Lizenzen heute (TEUR)</th><th class="num">Linux zuerst (TEUR)</th></tr></thead><tbody>
+<tr><td><b>2027</b></td><td class="num">980</td><td class="num">253</td><td class="num">269</td><td class="num">743</td><td class="num">774</td></tr><tr><td><b>2028</b></td><td class="num">959</td><td class="num">247</td><td class="num">282</td><td class="num">727</td><td class="num">748</td></tr><tr><td><b>2029</b></td><td class="num">939</td><td class="num">242</td><td class="num">299</td><td class="num">712</td><td class="num">720</td></tr><tr><td><b>2030</b></td><td class="num">918</td><td class="num">237</td><td class="num">319</td><td class="num">696</td><td class="num">691</td></tr><tr><td><b>2031</b></td><td class="num">937</td><td class="num">242</td><td class="num">343</td><td class="num">710</td><td class="num">695</td></tr><tr><td><b>2032</b></td><td class="num">955</td><td class="num">246</td><td class="num">370</td><td class="num">724</td><td class="num">696</td></tr><tr><td><b>2033</b></td><td class="num">973</td><td class="num">251</td><td class="num">402</td><td class="num">738</td><td class="num">695</td></tr><tr><td><b>2034</b></td><td class="num">992</td><td class="num">256</td><td class="num">437</td><td class="num">752</td><td class="num">692</td></tr><tr><td><b>2035</b></td><td class="num">1.010</td><td class="num">261</td><td class="num">474</td><td class="num">766</td><td class="num">689</td></tr><tr><td><b>2036</b></td><td class="num">990</td><td class="num">255</td><td class="num">509</td><td class="num">751</td><td class="num">651</td></tr>
+<tr><td><b>Summe</b></td><td></td><td></td><td></td><td class="num"><b>7.318</b></td><td class="num"><b>7.050</b></td></tr>
+</tbody></table>
+<h2>Annahmen</h2><ul class="small"><li>12 % der Server werden jedes Jahr neu gebaut; der Linux-Anteil daran steigt von 15 % auf 50 %, davon 60 % wirklich umsetzbar.</li><li>Lizenz und Support je Instanz: Windows 900 EUR, Linux 350 EUR pro Jahr; Know-how und Werkzeuge 40 TEUR pro Jahr.</li></ul>
+<h2>Was das für die Architektur bedeutet</h2><ul class="small"><li>Zwei Server-Standards dauerhaft: Building Blocks Managed Windows Server und Managed Linux Server mit eigenen Regeln.</li><li>Anwendungen bekommen ein Attribut &#39;Plattform-unabhängig&#39; im EAM-Tool, damit die Entscheidung je Neubau schnell fällt.</li></ul>
+
+</main>
+<footer>v0.4.0 · Stichtag 2026-12-05 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "strategy/linux.html", "route": "/strategy/linux", "routeFile": "strategy/linux.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>

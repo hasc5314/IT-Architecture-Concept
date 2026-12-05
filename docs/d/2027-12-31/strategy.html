@@ -61,36 +61,61 @@ strategischen Alternative, Jahr für Jahr. Die Größe folgt weiter dem Wechsel 
 vorgeschlagene Architekturentscheidung festgehalten. Preise und Raten sind Annahmen des Modells und auf jeder Seite offengelegt.</p>
 
 <table class="grid"><thead><tr><th>Szenario</th><th>Worum geht es</th><th class="num">Heute weiter (TEUR, 10 Jahre)</th>
-<th class="num">Alternative (TEUR, 10 Jahre)</th><th class="num">Differenz</th><th>ADR</th></tr></thead><tbody>
+<th class="num">Alternative (TEUR, 10 Jahre)</th><th class="num">Differenz</th><th>Preis der Alternative</th><th>ADR</th></tr></thead><tbody>
 
 
 <tr><td><a href="../../d/2027-12-31/strategy/laptops.html"><b>Laptops bis zum Ausfall, spätestens nach 5 Jahren</b></a></td><td class="small">Kein fester 3-Jahres-Tausch mehr: Geräte laufen, bis sie ausfallen, spätestens 5 Jahre.</td>
 <td class="num">21.798</td><td class="num">16.142</td>
-<td class="num ok">-5.656</td>
+<td class="num ok">-5.656</td><td class="small">Mehr ungeplante Ausfälle, schwankende Kaufmengen</td>
 <td><a href="../../d/2027-12-31/adr/ADR-028.html">ADR-028</a></td></tr>
 
 <tr><td><a href="../../d/2027-12-31/strategy/production.html"><b>Produktions-Clients auf LTSC oder IoT LTSC</b></a></td><td class="small">Linien-PCs und Werks-Clients verlassen den GA-Kanal mit jährlichen Feature-Updates. Verglichen: alles im GA-Kanal gegen Hybrid.</td>
 <td class="num">3.554</td><td class="num">1.282</td>
-<td class="num ok">-2.271</td>
+<td class="num ok">-2.271</td><td class="small">Keine neuen Funktionen, Apps nur eingeschränkt unterstützt</td>
 <td><a href="../../d/2027-12-31/adr/ADR-029.html">ADR-029</a></td></tr>
 
 <tr><td><a href="../../d/2027-12-31/strategy/hypervisor.html"><b>Ausstieg aus der Virtualisierungsplattform</b></a></td><td class="small">Nach der Lizenzänderung 2024: Abo verlängern oder in drei Jahren auf eine Alternative migrieren.</td>
 <td class="num">11.033</td><td class="num">4.276</td>
-<td class="num ok">-6.757</td>
+<td class="num ok">-6.757</td><td class="small">Migrationsrisiko, neues Know-how, Abhängigkeit von Annahmen zu Preisen</td>
 <td><a href="../../d/2027-12-31/adr/ADR-030.html">ADR-030</a></td></tr>
 
 <tr><td><a href="../../d/2027-12-31/strategy/servers.html"><b>Server-Hardware 7 statt 5 Jahre</b></a></td><td class="small">Die nächste Server-Welle von 2030 auf 2032 verschieben und Wartung verlängern.</td>
 <td class="num">5.549</td><td class="num">4.235</td>
-<td class="num ok">-1.314</td>
+<td class="num ok">-1.314</td><td class="small">Ältere Hardware, Firmware-Support wird knapp</td>
 <td><a href="../../d/2027-12-31/adr/ADR-031.html">ADR-031</a></td></tr>
-</tbody></table>
-<p class="muted small">Kosten nur dort, wo sich die Varianten unterscheiden. Produktions-Clients: Migrations- und Requalifizierungsaufwand.</p>
 
-<h2>Weitere strategische Optionen</h2>
-<p class="muted small">Aus den Daten dieser Umgebung abgeleitet, noch ohne Simulation. Jede kann zu einem eigenen Szenario und ADR werden.</p>
-<table class="grid"><thead><tr><th>Option</th><th>Grund</th><th>Überlegung</th></tr></thead><tbody>
-<tr><td><b>Gestaffelte Verteilung für Sicherheits-Agenten und Updates</b></td><td class="small">security</td><td class="small">Nach dem weltweiten Ausfall durch ein fehlerhaftes EDR-Update 2024: Ringe (IT, Pilot je Standort, Rest) und Ausnahmen für Linien-PCs.</td></tr><tr><td><b>Linien-PCs vom IT-Zyklus entkoppeln</b></td><td class="small">lifetime</td><td class="small">Hardware und OS der Linien-PCs folgen dem Lebenszyklus der Produktionslinie (Retrofit) statt dem Client-Zyklus.</td></tr><tr><td><b>Virtuelle Arbeitsplätze für Werks-Clients</b></td><td class="small">operating_model</td><td class="small">Werks-Clients ohne lokale Daten als Thin Clients oder virtuelle Desktops; weniger Images, schneller Tausch.</td></tr><tr><td><b>Standortkonsolidierung bei Schrumpfung</b></td><td class="small">size</td><td class="small">In der Phase −10 % bis 2030: kleine Standorte zusammenlegen, Services regional statt lokal erbringen.</td></tr><tr><td><b>Server-Betriebssystem: Linux zuerst für neue Workloads</b></td><td class="small">cost</td><td class="small">Neue Workloads auf Linux, wo die Anwendung es erlaubt; senkt Lizenzkosten und Abhängigkeit von einem Hersteller.</td></tr><tr><td><b>Nachweisführung NIS2 aus dem Asset-Bestand</b></td><td class="small">regulation</td><td class="small">Risiko- und Lebenszyklusberichte je Service direkt aus EAM-Tool, CMDB und Asset Management Tool erzeugen.</td></tr>
+<tr><td><a href="../../d/2027-12-31/strategy/rings.html"><b>Gestaffelte Verteilung für Sicherheits-Agenten und Updates</b></a></td><td class="small">Updates in Ringen (IT, Pilot je Standort, Rest) statt an alle Geräte gleichzeitig.</td>
+<td class="num">12.264</td><td class="num">1.082</td>
+<td class="num ok">-11.183</td><td class="small">Patches erreichen Ring 2 später</td>
+<td><a href="../../d/2027-12-31/adr/ADR-032.html">ADR-032</a></td></tr>
+
+<tr><td><a href="../../d/2027-12-31/strategy/ipc_cycle.html"><b>Linien-PCs vom IT-Zyklus entkoppeln</b></a></td><td class="small">Linien-PCs werden mit dem Retrofit der Linie getauscht, alle 8 statt 4 Jahre.</td>
+<td class="num">16.485</td><td class="num">10.783</td>
+<td class="num ok">-5.702</td><td class="small">Ältere Hardware an der Linie, Ersatzteilpool nötig</td>
+<td><a href="../../d/2027-12-31/adr/ADR-033.html">ADR-033</a></td></tr>
+
+<tr><td><a href="../../d/2027-12-31/strategy/vdi.html"><b>Virtuelle Arbeitsplätze für Werks-Clients</b></a></td><td class="small">Werks-Clients ohne Maschinenanbindung als Thin Clients mit virtuellem Desktop.</td>
+<td class="num">10.443</td><td class="num">9.278</td>
+<td class="num ok">-1.165</td><td class="small">WAN wird für die Produktion kritisch</td>
+<td><a href="../../d/2027-12-31/adr/ADR-034.html">ADR-034</a></td></tr>
+
+<tr><td><a href="../../d/2027-12-31/strategy/sites.html"><b>Kleine Standorte regional versorgen</b></a></td><td class="small">In der Schrumpfphase erhalten kleine Büros Services regional statt lokal.</td>
+<td class="num">9.900</td><td class="num">5.115</td>
+<td class="num ok">-4.785</td><td class="small">Weniger Hilfe vor Ort, Abhängigkeit vom WAN</td>
+<td><a href="../../d/2027-12-31/adr/ADR-035.html">ADR-035</a></td></tr>
+
+<tr><td><a href="../../d/2027-12-31/strategy/linux.html"><b>Linux zuerst für neue Server-Workloads</b></a></td><td class="small">Neue Workloads auf Linux, wo die Anwendung es zulässt.</td>
+<td class="num">7.318</td><td class="num">7.050</td>
+<td class="num ok">-268</td><td class="small">Zwei Standards dauerhaft, nicht jede Anwendung läuft auf Linux</td>
+<td><a href="../../d/2027-12-31/adr/ADR-036.html">ADR-036</a></td></tr>
+
+<tr><td><a href="../../d/2027-12-31/strategy/nis2.html"><b>NIS2-Nachweise aus dem Asset-Bestand</b></a></td><td class="small">Risiko- und Lebenszyklusberichte je Service direkt aus EAM-Tool, CMDB und Asset Management Tool.</td>
+<td class="num">1.208</td><td class="num">411</td>
+<td class="num ok">-798</td><td class="small">Lohnt nur mit guter Datenqualität</td>
+<td><a href="../../d/2027-12-31/adr/ADR-037.html">ADR-037</a></td></tr>
 </tbody></table>
+<p class="muted small">Die Modelle zeigen Hebel und Größenordnungen, keine Angebote. Was Geld spart, kostet meist an anderer Stelle: Die Spalte "Preis der Alternative" und die Seiten nennen es. Kosten nur dort, wo sich die Varianten unterscheiden. Produktions-Clients: Migrations- und Requalifizierungsaufwand.</p>
+
 </main>
 <footer>v0.4.0 · Stichtag 2027-12-31 · Datenmodelle angelehnt an gängige EAM-, CMDB- und Asset-Management-Standards (siehe Data dictionary)</footer>
 <script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "strategy.html", "route": "/strategy", "routeFile": "strategy.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
