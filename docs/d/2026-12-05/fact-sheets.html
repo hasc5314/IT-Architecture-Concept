@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact sheet types</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2026-12-05/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a><a href="../../d/2026-12-05/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Capability map</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Capability map (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Capabilities by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → capability</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">As-of date</label>
+    <select id="static-date"><option value="2026-12-05" selected>2026-12-05</option><option value="2027-02-01" >2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Fact sheet types · Fact-Sheet-Typen</h1>
+<div class="cols" style="grid-template-columns:1fr 1fr">
+<p class="lead" lang="de">Was jedes Objekt im EAM-Modell bedeutet, was hineingehört und was nicht, welche Attribute und Beziehungen Pflicht sind und
+wer verantwortlich ist. Namensregeln und Prüfungen stehen in den <a href="../../d/2026-12-05/system-rules.html">System rules</a>, die Struktur im <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a>.</p>
+<p class="lead" lang="en">What each object of the EAM model means, what belongs in it and what does not, which attributes and relations are mandatory
+and who is accountable. Naming rules and checks are in the <a href="../../d/2026-12-05/system-rules.html">system rules</a>, the structure in the <a href="../../d/2026-12-05/ea/metamodel.html">meta model</a>.</p>
+</div>
+<p class="small"><a href="#objective">Objective</a> · <a href="#capability">Business capability</a> · <a href="#context">Business context (process)</a> · <a href="#organization">Organization</a> · <a href="#application">Application</a> · <a href="#system">System (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data object</a> · <a href="#platform">Platform</a> · <a href="#bb">Building block (IT service)</a> · <a href="#itc_sw">IT component software</a> · <a href="#itc_hw">IT component hardware</a> · <a href="#itc_saas">IT component SaaS</a> · <a href="#techcat">Tech category</a> · <a href="#provider">Provider</a> · <a href="#initiative">Initiative</a> · <a href="#location">Location</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
+
+
+<h2>Strategy</h2>
+<h3 id="objective">Objective <span class="muted">· Ziel</span></h3>
+<p class="small">ID <code>OBJ-…</code> · 4 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/OBJ-EOL.html">OBJ-EOL</a> Zero end-of-life components by 2027-12-31, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/OBJ-RESIL.html">OBJ-RESIL</a> Recover every critical service within 24 hours, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/OBJ-RISK.html">OBJ-RISK</a> Reduce technology risk</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Messbares Unternehmens- oder IT-Ziel mit Zieldatum. Es begründet, warum Initiativen gestartet und Plattformen weiterentwickelt werden.</td><td lang="en">Measurable business or IT goal with a target date. It explains why initiatives are started and platforms are developed.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Ziele mit Messgröße und Termin, z. B. „keine Komponenten nach Herstellersupport-Ende bis 31.12.2027“.</td><td lang="en">Goals with a measure and a date, e.g. &#34;no components past vendor end of support by 2027-12-31&#34;.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Maßnahmen (das sind Initiativen) und Fähigkeiten (Capabilities). Faustregel: Kann man es abhaken, ist es ein Ziel; muss man dafür etwas tun, ist das eine Initiative.</td><td lang="en">Actions (those are initiatives) and capabilities. Rule of thumb: if you can tick it off, it is an objective; the work needed to get there is an initiative.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Messgröße, Zieldatum, Status</td><td lang="en">ID, name, measure, target date, status</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Capability (worauf es wirkt), Initiative (die es erreicht), Plattform</td><td lang="en">Capability (what it affects), initiative (what achieves it), platform</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Geschäftsleitung bzw. CIO</td><td lang="en">Executive board or CIO</td></tr>
+</tbody></table>
+
+<h2>Business</h2>
+<h3 id="capability">Business capability <span class="muted">· Business Capability (Fähigkeit)</span></h3>
+<p class="small">ID <code>CAP-…</code> · 61 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/CAP-DB.html">CAP-DB</a> Database Services, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/CAP-DB-BKP.html">CAP-DB-BKP</a> Database Backup &amp; Recovery, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/CAP-DB-CH.html">CAP-DB-CH</a> ClickHouse Analytics</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Was das Unternehmen können muss, unabhängig davon, wer es tut und womit. Capabilities sind stabil, hierarchisch (Ebene 1 bis 3) und die gemeinsame Sprache zwischen Business und IT.</td><td lang="en">What the company must be able to do, regardless of who does it and with what. Capabilities are stable, hierarchical (level 1 to 3) and the common language of business and IT.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Fachliche und technische Fähigkeiten als Substantiv, z. B. „Datenbankdienste“, „Server-Virtualisierung“.</td><td lang="en">Business and technical abilities as a noun, e.g. &#34;Database Services&#34;, &#34;Server Virtualization&#34;.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Abläufe mit Anfang und Ende (Business Context / Prozess), Organisationseinheiten, Produkte. Faustregel: Ändert sich der Name, wenn man das Tool tauscht, ist es keine Capability.</td><td lang="en">Flows with a start and an end (business context / process), organizational units, products. Rule of thumb: if the name changes when the tool is replaced, it is not a capability.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Ebene, Beschreibung, übergeordnete Capability (ab Ebene 2)</td><td lang="en">ID, name, level, description, parent capability (from level 2)</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Application, Building Block bzw. IT Component (wer sie realisiert), Plattform, Business Context, Ziel</td><td lang="en">Application, building block or IT component (what realizes it), platform, business context, objective</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Fachbereichsleitung; gepflegt von Enterprise Architecture</td><td lang="en">Business unit head; maintained by Enterprise Architecture</td></tr>
+</tbody></table>
+
+
+<h3 id="context">Business context (process) <span class="muted">· Business Context (Prozess)</span></h3>
+<p class="small">ID <code>BC-…</code> · 5 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/BC-HIRE2RETIRE.html">BC-HIRE2RETIRE</a> Hire to Retire, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/BC-IDEA2PROD.html">BC-IDEA2PROD</a> Idea to Product (R&amp;D), <a href="../../d/2026-12-05/t/ea/fact_sheet/row/BC-O2C.html">BC-O2C</a> Order to Cash</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">End-to-End-Ablauf des Geschäfts mit Anfang und Ergebnis, z. B. „Order to Cash“. Er zeigt, welche Capabilities und Anwendungen in einer Wertschöpfungskette zusammenwirken.</td><td lang="en">End-to-end business flow with a start and a result, e.g. &#34;Order to Cash&#34;. It shows which capabilities and applications work together in a value chain.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Wertströme und Hauptprozesse der obersten Ebenen.</td><td lang="en">Value streams and top-level processes.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Detaillierte Prozessschritte und Arbeitsanweisungen (gehören ins Prozessmanagement), Capabilities.</td><td lang="en">Detailed process steps and work instructions (they belong to process management), capabilities.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Typ (Prozess, Wertstrom), Beschreibung</td><td lang="en">ID, name, type (process, value stream), description</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Capability, Application</td><td lang="en">Capability, application</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Prozessverantwortliche:r</td><td lang="en">Process owner</td></tr>
+</tbody></table>
+
+
+<h3 id="organization">Organization <span class="muted">· Organisation</span></h3>
+<p class="small">ID <code>ORG-…</code> · 6 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/ORG-AG.html">ORG-AG</a> Example AG, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ORG-DE.html">ORG-DE</a> Germany, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ORG-IT.html">ORG-IT</a> IT Operations</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Organisatorische Einheit, die Anwendungen nutzt oder verantwortet: Gesellschaft, Land, Geschäftsbereich, Team.</td><td lang="en">Organizational unit that uses or owns applications: legal entity, country, business unit, team.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Rechtliche Einheiten, Länder, Geschäftsbereiche, IT-Teams als Nutzer- oder Betreiberorganisation.</td><td lang="en">Legal entities, countries, business units, IT teams as user or operating organization.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Einzelne Personen (nur als Rolle) und Standorte (eigenes Objekt Location). Faustregel: Hat es eine Adresse, ist es ein Standort; hat es eine Leitung, ist es eine Organisation.</td><td lang="en">Individual people (roles only) and locations (own object). Rule of thumb: if it has an address, it is a location; if it has a head, it is an organization.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Typ (Gesellschaft, Land, Bereich, Team), übergeordnete Organisation</td><td lang="en">ID, name, type (legal entity, country, unit, team), parent organization</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Application (nutzt oder verantwortet)</td><td lang="en">Application (uses or owns)</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Leitung der Organisationseinheit</td><td lang="en">Head of the organizational unit</td></tr>
+</tbody></table>
+
+<h2>Application</h2>
+<h3 id="application">Application <span class="muted">· Application (Anwendung)</span></h3>
+<p class="small">ID <code>APP-…</code> · 11 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/APP-AD.html">APP-AD</a> Active Directory, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/APP-BKPC.html">APP-BKPC</a> Backup Console, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/APP-ERP.html">APP-ERP</a> ERP (SAP S/4HANA)</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Fachliche Sicht auf Software: das, was das Business nutzt und kennt, mit fachlichem Owner und Nutzern. Sie unterstützt Capabilities und Prozesse direkt und hat einen Lebenszyklus nach fachlicher Entscheidung.</td><td lang="en">Business view of software: what the business uses and knows, with a business owner and users. It supports capabilities and processes directly and has a lifecycle driven by business decisions.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">ERP, PLM, MES, HR, Intranet; auch Standardsoftware, sobald sie fachlich als eigenes Werkzeug verantwortet wird.</td><td lang="en">ERP, PLM, MES, HR, intranet; also standard software once it is owned as a tool of its own by the business.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Produktversionen des Herstellers (IT Component Software) und einzelne Installationen oder Umgebungen (System). Faustregel: Hat sie einen fachlichen Owner und Nutzer im Business, ist sie eine Application; ist sie nur Baustein für etwas anderes, ist sie eine IT Component. Beispiel: die Office-Programme sind eine IT Component, die Collaboration-Umgebung mit fachlichem Owner eine Application.</td><td lang="en">Vendor product versions (IT component software) and single installations or environments (system). Rule of thumb: if it has a business owner and business users, it is an application; if it is only a building block for something else, it is an IT component. Example: the office programs are an IT component, the collaboration environment with a business owner is an application.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Beschreibung, Lebenszyklus, Geschäftskritikalität, fachliche und technische Eignung, Datenklassifizierung</td><td lang="en">ID, name, description, lifecycle, business criticality, functional and technical fit, data classification</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Capability, Organisation, Business Context, IT Component bzw. Plattform (worauf sie läuft), System, Interface, Data Object</td><td lang="en">Capability, organization, business context, IT component or platform (what it runs on), system, interface, data object</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Application Owner (fachlich), technisch der Betreiber</td><td lang="en">Application owner (business), operator for the technical side</td></tr>
+</tbody></table>
+
+
+<h3 id="system">System (environment) <span class="muted">· System (Umgebung)</span></h3>
+<p class="small">ID <code>SYS-…</code> · 8 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/SYS-ERP-DEV.html">SYS-ERP-DEV</a> ERP Development (DEV), <a href="../../d/2026-12-05/t/ea/fact_sheet/row/SYS-ERP-PRD.html">SYS-ERP-PRD</a> ERP Production (PRD), <a href="../../d/2026-12-05/t/ea/fact_sheet/row/SYS-ERP-QAS.html">SYS-ERP-QAS</a> ERP Quality Assurance (QAS)</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Konkrete Ausprägung einer Application in einer Umgebung, z. B. ERP Produktion, Qualitätssicherung, Entwicklung.</td><td lang="en">Concrete instance of an application in one environment, e.g. ERP production, quality assurance, development.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Produktions-, Test- und Entwicklungssysteme, Mandanten bzw. Tenants.</td><td lang="en">Production, test and development systems, tenants.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Die Application selbst und einzelne Server (die sind CIs in der CMDB).</td><td lang="en">The application itself and single servers (those are CIs in the CMDB).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Umgebung (PRD, QAS, DEV, TST), Lebenszyklus</td><td lang="en">ID, name, environment (PRD, QAS, DEV, TST), lifecycle</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Application, IT Component (Software und Hardware), Initiative</td><td lang="en">Application, IT component (software and hardware), initiative</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Betreiber der Application</td><td lang="en">Operator of the application</td></tr>
+</tbody></table>
+
+
+<h3 id="interface">Interface <span class="muted">· Interface (Schnittstelle)</span></h3>
+<p class="small">ID <code>IF-…</code> · 4 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/IF-ERP-MES.html">IF-ERP-MES</a> ERP -&gt; MES Production Orders, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/IF-HR-AD.html">IF-HR-AD</a> HR -&gt; Active Directory Provisioning, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/IF-MES-IOT.html">IF-MES-IOT</a> MES -&gt; Machine Data Analytics</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Datenfluss zwischen zwei Applications: wer liefert, wer empfängt, welche Daten, wie oft.</td><td lang="en">Data flow between two applications: who provides, who consumes, which data, how often.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Logische Schnittstellen und APIs zwischen Anwendungen.</td><td lang="en">Logical interfaces and APIs between applications.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Netzwerkverbindungen und Ports (Infrastruktur) und die Middleware selbst (IT Component).</td><td lang="en">Network connections and ports (infrastructure) and the middleware itself (IT component).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Typ, Richtung, Frequenz</td><td lang="en">ID, name, type, direction, frequency</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">liefernde und empfangende Application, Data Object</td><td lang="en">Provider and consumer application, data object</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Owner der liefernden Application</td><td lang="en">Owner of the providing application</td></tr>
+</tbody></table>
+
+
+<h3 id="data">Data object <span class="muted">· Data Object (Datenobjekt)</span></h3>
+<p class="small">ID <code>DO-…</code> · 5 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/DO-BOM.html">DO-BOM</a> Bill of Material, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/DO-EMPLOYEE.html">DO-EMPLOYEE</a> Employee, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/DO-INVOICE.html">DO-INVOICE</a> Invoice</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Fachlicher Informationsgegenstand wie Stückliste, Auftrag, Mitarbeiter, Rechnung, unabhängig davon, wo er gespeichert ist.</td><td lang="en">Business information entity such as bill of material, order, employee, invoice, regardless of where it is stored.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Stamm- und Bewegungsdaten mit fachlicher Bedeutung und Klassifizierung.</td><td lang="en">Master and transaction data with business meaning and a classification.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Datenbanken und Tabellen (technisch, IT Component bzw. CMDB).</td><td lang="en">Databases and tables (technical, IT component or CMDB).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Datenklassifizierung, Beschreibung</td><td lang="en">ID, name, data classification, description</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Application (führt oder nutzt), Interface (transportiert)</td><td lang="en">Application (masters or uses), interface (transports)</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Data Owner im Fachbereich</td><td lang="en">Data owner in the business</td></tr>
+</tbody></table>
+
+<h2>Technology</h2>
+<h3 id="platform">Platform <span class="muted">· Plattform</span></h3>
+<p class="small">ID <code>PLT-…</code> · 5 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/PLT-DATA.html">PLT-DATA</a> Data Platform, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/PLT-DWP.html">PLT-DWP</a> Digital Workplace Platform, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/PLT-HDC.html">PLT-HDC</a> Hybrid Datacenter Platform</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Bündel von Building Blocks, das als Ganzes geplant, finanziert und weiterentwickelt wird, z. B. Hybrid-Rechenzentrum, Netz, Digitaler Arbeitsplatz.</td><td lang="en">Bundle of building blocks that is planned, funded and developed as a whole, e.g. hybrid datacenter, network, digital workplace.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Strategische technische Domänen mit eigenem Owner und eigener Roadmap.</td><td lang="en">Strategic technical domains with their own owner and roadmap.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Einzelne Services (Building Block) und Produkte (IT Component). Faustregel: Eine Plattform hat eine Roadmap, ein Building Block einen Servicekatalog-Eintrag.</td><td lang="en">Single services (building block) and products (IT component). Rule of thumb: a platform has a roadmap, a building block has a service catalog entry.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Beschreibung, Reifegrad (Ist und Ziel), strategische Bedeutung</td><td lang="en">ID, name, description, maturity (current and target), strategic importance</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Building Blocks bzw. IT Components, Capability, Ziel, Application, Initiative</td><td lang="en">Building blocks or IT components, capability, objective, application, initiative</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Platform Owner (Leitung der IT-Domäne)</td><td lang="en">Platform owner (head of the IT domain)</td></tr>
+</tbody></table>
+
+
+<h3 id="bb">Building block (IT service) <span class="muted">· Building Block (IT-Service)</span></h3>
+<p class="small">ID <code>BB-…</code> · 33 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/BB-ADBKP.html">BB-ADBKP</a> AD Forest Recovery, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/BB-BKP.html">BB-BKP</a> Backup Service, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/BB-CH.html">BB-CH</a> ClickHouse Analytics Cluster</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">IT-Service, den IT für Standorte erbringt, z. B. „Managed Windows Server“ oder „WAN Routing“. Er besteht aus IT Components (Software, Hardware) und ist die Klammer zwischen EAM-Tool und CMDB: Seine Hardware je Standort ist ein Virtual CI.</td><td lang="en">IT service that IT provides for locations, e.g. &#34;Managed Windows Server&#34; or &#34;WAN Routing&#34;. It consists of IT components (software, hardware) and links the EAM tool and the CMDB: its hardware per location is a Virtual CI.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Betriebene, katalogisierte Services mit Service Owner und Scope (global, regional, lokal).</td><td lang="en">Operated, cataloged services with a service owner and a scope (global, regional, local).</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Einzelne Produktversionen (IT Component) und fachliche Anwendungen (Application). Ein Service hat keinen Standort, er wird für Standorte erbracht; nur Hardware steht an einem Standort.</td><td lang="en">Single product versions (IT component) and business applications (application). A service has no location, it is provided for locations; only hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID (BB-…), Name, Service Scope, Lebenszyklus, Service Owner, Standorte, für die er erbracht wird</td><td lang="en">ID (BB-…), name, service scope, lifecycle, service owner, locations it is provided for</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">IT Components (benötigt), Capability, Plattform, Virtual CIs je Standort (CMDB), Regel-Template</td><td lang="en">IT components (requires), capability, platform, Virtual CIs per location (CMDB), rule template</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Service Owner</td><td lang="en">Service owner</td></tr>
+</tbody></table>
+
+
+<h3 id="itc_sw">IT component software <span class="muted">· IT Component Software</span></h3>
+<p class="small">ID <code>ITC-…</code> · 31 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-CH258.html">ITC-CH258</a> ClickHouse, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-CH263.html">ITC-CH263</a> ClickHouse, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ESXI8.html">ITC-ESXI8</a> VMware vSphere ESXi</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Technische Sicht auf Software: ein Herstellerprodukt in einer Version, auf dem Anwendungen oder Services laufen. Es trägt Hersteller, Release, Support-Ende und Lizenz und bringt damit das Lebenszyklus-Risiko in die Architektur.</td><td lang="en">Technical view of software: a vendor product in one version on which applications or services run. It carries vendor, release, end of support and license and so brings lifecycle risk into the architecture.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Betriebssysteme, Datenbanken, Middleware, Netzwerk-Betriebssysteme, Client-Software, je Haupt- oder LTS-Version.</td><td lang="en">Operating systems, databases, middleware, network operating systems, client software, per major or LTS version.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Patches und Builds (Detail in der CMDB) und das, was ein fachlicher Owner als Werkzeug verantwortet (Application). Faustregel: eine IT Component je Version mit eigenem Support-Ende.</td><td lang="en">Patches and builds (detail in the CMDB) and anything a business owner owns as a tool (application). Rule of thumb: one IT component per version with its own end of support.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Release, Hersteller (Provider), Herstellersupport-Ende, End of Life, Lebenszyklusphasen</td><td lang="en">ID, name, release, vendor (provider), vendor end of support, end of life, lifecycle phases</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Provider, Tech Category, Building Block bzw. Application (nutzt), Initiative; CMDB: Betriebssystem- und Produkt-CIs</td><td lang="en">Provider, tech category, building block or application (uses), initiative; CMDB: operating system and product CIs</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Leitung der IT-Domäne; Lebenszyklusdaten pflegt Enterprise Architecture</td><td lang="en">Head of the IT domain; Enterprise Architecture maintains the lifecycle data</td></tr>
+</tbody></table>
+
+
+<h3 id="itc_hw">IT component hardware <span class="muted">· IT Component Hardware</span></h3>
+<p class="small">ID <code>ITC-…</code> · 11 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-AFFA400.html">ITC-AFFA400</a> NetApp AFF A400, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-C8300.html">ITC-C8300</a> Cisco Catalyst 8300, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-C9136.html">ITC-C9136</a> Cisco Catalyst 9136 Access Point</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Hardware-Modell eines Herstellers, z. B. ein Server-, Switch- oder Notebook-Modell, mit Verkaufs- und Support-Ende.</td><td lang="en">Vendor hardware model, e.g. a server, switch or notebook model, with end of sale and end of support.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Modelle bzw. Modellreihen, die als Standard eingesetzt werden.</td><td lang="en">Models or model series used as a standard.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Das einzelne Gerät mit Seriennummer (das ist ein Asset bzw. CI). Faustregel: Modell im EAM-Tool, Exemplar im Asset Management.</td><td lang="en">The single device with a serial number (that is an asset or CI). Rule of thumb: model in the EAM tool, unit in asset management.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Modell, Hersteller, Verkaufs- und Support-Ende</td><td lang="en">ID, name, model, vendor, end of sale and end of support</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Provider, Tech Category, Building Block; Assets über das Produkt</td><td lang="en">Provider, tech category, building block; assets via the product</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Leitung der IT-Domäne</td><td lang="en">Head of the IT domain</td></tr>
+</tbody></table>
+
+
+<h3 id="itc_saas">IT component SaaS <span class="muted">· IT Component SaaS</span></h3>
+<p class="small">ID <code>ITC-…</code> · 8 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-ENTRA.html">ITC-ENTRA</a> Microsoft Entra ID, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-EXO.html">ITC-EXO</a> Exchange Online, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/ITC-INTUNE.html">ITC-INTUNE</a> Microsoft Intune</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Vom Anbieter betriebener Cloud-Dienst ohne eigene Hardware im Unternehmen. Der Lebenszyklus folgt dem Anbieter, es gibt keine Versionen im klassischen Sinn.</td><td lang="en">Cloud service operated by the vendor with no own hardware in the company. The lifecycle follows the vendor; there are no versions in the classic sense.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Mail, Identität, Endpoint-Management, Kollaboration als Dienst.</td><td lang="en">Mail, identity, endpoint management, collaboration as a service.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Selbst betriebene Software (IT Component Software). SaaS hat keine Virtual CIs, weil keine Hardware am Standort steht.</td><td lang="en">Self-operated software (IT component software). SaaS has no Virtual CIs because no hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Anbieter, Vertrag, Datenstandort, Lebenszyklus</td><td lang="en">ID, name, vendor, contract, data location, lifecycle</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Provider, Building Block, Capability</td><td lang="en">Provider, building block, capability</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Service Owner des nutzenden Building Blocks</td><td lang="en">Service owner of the building block that uses it</td></tr>
+</tbody></table>
+
+
+<h3 id="techcat">Tech category <span class="muted">· Tech Category (Technologiekategorie)</span></h3>
+<p class="small">ID <code>TC-…</code> · 22 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/TC-BACKUP.html">TC-BACKUP</a> Backup, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/TC-CLIENTHW.html">TC-CLIENTHW</a> Client Hardware, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/TC-COMPUTE.html">TC-COMPUTE</a> Compute</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Ordnungsschema für IT Components, z. B. Betriebssysteme, Datenbanken, Firewalls. Grundlage für Standards und Technologie-Radar.</td><td lang="en">Classification scheme for IT components, e.g. operating systems, databases, firewalls. Basis for standards and the technology radar.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Hierarchische Kategorien mit Standard pro Kategorie.</td><td lang="en">Hierarchical categories with a standard per category.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Services und Capabilities.</td><td lang="en">Services and capabilities.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, übergeordnete Kategorie</td><td lang="en">ID, name, parent category</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">IT Component</td><td lang="en">IT component</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Enterprise Architecture</td><td lang="en">Enterprise Architecture</td></tr>
+</tbody></table>
+
+
+<h3 id="provider">Provider <span class="muted">· Provider (Anbieter)</span></h3>
+<p class="small">ID <code>PRV-…</code> · 13 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/PRV-BRCM.html">PRV-BRCM</a> Broadcom, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/PRV-CANON.html">PRV-CANON</a> Canonical, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/PRV-CH.html">PRV-CH</a> ClickHouse</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Hersteller oder Lieferant von IT Components und Services.</td><td lang="en">Vendor or supplier of IT components and services.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Hersteller, Open-Source-Communities, Cloud-Anbieter.</td><td lang="en">Vendors, open source communities, cloud providers.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Händler ohne eigene Produkte (gehören in den Einkauf bzw. Vertrag).</td><td lang="en">Resellers without own products (they belong to procurement or the contract).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Kategorie</td><td lang="en">ID, name, category</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">IT Component, Vertrag (Asset Management)</td><td lang="en">IT component, contract (asset management)</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Einkauf mit Enterprise Architecture</td><td lang="en">Procurement with Enterprise Architecture</td></tr>
+</tbody></table>
+
+<h2>Change</h2>
+<h3 id="initiative">Initiative <span class="muted">· Initiative</span></h3>
+<p class="small">ID <code>INI-…</code> · 6 in the model · e.g.
+<a href="../../d/2026-12-05/t/ea/fact_sheet/row/INI-CH263.html">INI-CH263</a> Upgrade ClickHouse to 26.3 LTS, <a href="../../d/2026-12-05/t/ea/fact_sheet/row/INI-NETOS.html">INI-NETOS</a> Network OS refresh (IOS XE 17.12, PAN-OS 11.1), <a href="../../d/2026-12-05/t/ea/fact_sheet/row/INI-ONTAP.html">INI-ONTAP</a> ONTAP upgrade before 2027-01-31</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Vorhaben, das die Architektur verändert: Projekt, Programm oder Maßnahme mit Termin, Budget und Ziel.</td><td lang="en">Undertaking that changes the architecture: project, program or measure with a date, budget and goal.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Upgrades, Ablösungen, Migrationen, Einführungen.</td><td lang="en">Upgrades, replacements, migrations, roll-outs.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Laufender Betrieb und Tickets (ITSM). Faustregel: Hat es ein Ende und ein Budget, ist es eine Initiative.</td><td lang="en">Day-to-day operations and tickets (ITSM). Rule of thumb: if it has an end and a budget, it is an initiative.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Name, Zeitraum, Status, Budget</td><td lang="en">ID, name, period, status, budget</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Ziel, Application, System, IT Component, Plattform</td><td lang="en">Objective, application, system, IT component, platform</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Projektleitung bzw. Sponsor</td><td lang="en">Project lead or sponsor</td></tr>
+</tbody></table>
+
+<h2>Location</h2>
+<h3 id="location">Location <span class="muted">· Standort</span></h3>
+<p class="small">ID <code>&lt;CITY&gt;-&lt;TYPE&gt;</code> · 30 in the model · e.g.
+<a href="../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> Datacenter Ashburn, <a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a> Office Barcelona, <a href="../../d/2026-12-05/locations/BER-OF.html">BER-OF</a> Office Berlin</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Physischer Ort: Rechenzentrum, Büro, Werk oder Forschungszentrum. Nur Hardware steht an einem Standort; Services werden für Standorte erbracht.</td><td lang="en">Physical place: datacenter, office, plant or R&amp;D center. Only hardware stands at a location; services are provided for locations.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Standorte mit Adresse und Koordinaten; Stammdaten im EAM-Tool, gespiegelt als Physical Location CI in der CMDB.</td><td lang="en">Sites with address and coordinates; master data in the EAM tool, mirrored as a physical location CI in the CMDB.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Räume, Racks (Detail im Asset Management) und Organisationen.</td><td lang="en">Rooms, racks (detail in asset management) and organizations.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">Code, Name, Typ, Stadt, Land, Koordinaten</td><td lang="en">Code, name, type, city, country, coordinates</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Building Block (wird erbracht für), Virtual CI, Asset, Physical Location CI</td><td lang="en">Building block (provided for), Virtual CI, asset, physical location CI</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Enterprise Architecture mit der Leitung der Standort-IT</td><td lang="en">Enterprise Architecture with the site IT lead</td></tr>
+</tbody></table>
+
+<h2>Decision</h2>
+<h3 id="adr">Architecture decision record (ADR) <span class="muted">· Architecture Decision Record (ADR)</span></h3>
+<p class="small">ID <code>ADR-&lt;NNN&gt;</code> · 37 in the model · e.g.
+<a href="../../d/2026-12-05/adr/ADR-001.html">ADR-001</a> New client operating system generation as the standard, <a href="../../d/2026-12-05/adr/ADR-002.html">ADR-002</a> Virtualization first for new servers, <a href="../../d/2026-12-05/adr/ADR-003.html">ADR-003</a> Server operating system: new generation as the standard</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Dokumentierte Architekturentscheidung mit Kontext, Alternativen, Entscheidung und Folgen.</td><td lang="en">Documented architecture decision with context, alternatives, decision and consequences.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Entscheidungen, die schwer umkehrbar sind oder mehrere Bereiche betreffen.</td><td lang="en">Decisions that are hard to reverse or affect several areas.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Betriebliche Einzelentscheidungen und Changes (ITSM).</td><td lang="en">Single operational decisions and changes (ITSM).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID, Datum, Titel, Status (vorgeschlagen, akzeptiert, abgelöst), Kontext, Entscheidung, Folgen</td><td lang="en">ID, date, title, status (proposed, accepted, superseded), context, decision, consequences</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Betroffene Building Blocks und IT Components</td><td lang="en">Affected building blocks and IT components</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Architecture Board</td><td lang="en">Architecture board</td></tr>
+</tbody></table>
+
+</main>
+<footer>v0.4.0 · as of 2026-12-05 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "fact-sheets.html", "route": "/fact-sheets", "routeFile": "fact-sheets.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
