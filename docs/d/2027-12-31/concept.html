@@ -63,7 +63,8 @@
 what they consist of, and which locations they are delivered to. Operations knows what is actually running. This app connects
 the two: The hardware of an IT service is created in the CMDB as a Virtual CI for each location where it stands, and data from
 the IT operations tools fills it automatically with the real devices and the software on them.</p>
-<p class="muted small">Each box links to the page that shows that layer. Counts are live from the databases, as of 2027-12-31.</p>
+<p class="muted small">Each box links to the page that shows that layer. Counts are live from the databases, as of 2027-12-31.
+<span class="rtag-legend">ID or name rule</span> tags show the <a href="../../d/2027-12-31/system-rules.html">system rules</a> where they apply; click one for the full rule.</p>
 
 <div class="concept">
 <svg viewBox="0 0 1100 760" class="conceptmap" role="img" aria-label="Concept from capability to asset">
@@ -194,6 +195,19 @@ the IT operations tools fills it automatically with the real devices and the sof
     <text x="728" y="722" text-anchor="end" class="ncount">7</text>
     
   </g></a>
+  <a href="../../d/2027-12-31/fact-sheets.html#capability"><g class="rtag"><title>System rule</title><rect x="463" y="27" width="164" height="16" rx="8"/>
+    <text x="545.0" y="38.5" text-anchor="middle">CAP-&lt;CODE&gt; · level 1 to 3</text></g></a><a href="../../d/2027-12-31/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="408" y="132" width="274" height="16" rx="8"/>
+    <text x="545.0" y="143.5" text-anchor="middle">BB-&lt;CODE&gt; · scope global / regional / local</text></g></a><a href="../../d/2027-12-31/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="898" y="132" width="164" height="16" rx="8"/>
+    <text x="980.0" y="143.5" text-anchor="middle">&lt;CITY&gt;-&lt;TYPE&gt; e.g. MUC-DC</text></g></a><a href="../../d/2027-12-31/system-rules.html#vci"><g class="rtag"><title>System rule</title><rect x="346" y="247" width="158" height="16" rx="8"/>
+    <text x="425.0" y="258.5" text-anchor="middle">PLT-&lt;CODE&gt; · &lt;LOC&gt;-&lt;PLT&gt;</text></g></a><a href="../../d/2027-12-31/fact-sheets.html#application"><g class="rtag"><title>System rule</title><rect x="199" y="247" width="122" height="16" rx="8"/>
+    <text x="260.0" y="258.5" text-anchor="middle">APP-&lt;CODE&gt; · owner</text></g></a><a href="../../d/2027-12-31/fact-sheets.html#itc_sw"><g class="rtag"><title>System rule</title><rect x="34" y="247" width="122" height="16" rx="8"/>
+    <text x="95.0" y="258.5" text-anchor="middle">ITC-&lt;CODE&gt;/version</text></g></a><a href="../../d/2027-12-31/fact-sheets.html#itc_hw"><g class="rtag"><title>System rule</title><rect x="539" y="247" width="122" height="16" rx="8"/>
+    <text x="600.0" y="258.5" text-anchor="middle">ITC-&lt;CODE&gt; = model</text></g></a><a href="../../d/2027-12-31/system-rules.html#vci"><g class="rtag"><title>System rule</title><rect x="282" y="362" width="335" height="16" rx="8"/>
+    <text x="449.5" y="373.5" text-anchor="middle">&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;] · 1 per service × location</text></g></a><a href="../../d/2027-12-31/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="700" y="362" width="91" height="16" rx="8"/>
+    <text x="745.5" y="373.5" text-anchor="middle">CS-&lt;asset ID&gt;</text></g></a><a href="../../d/2027-12-31/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="952" y="362" width="67" height="16" rx="8"/>
+    <text x="985.5" y="373.5" text-anchor="middle">LOC-&lt;LOC&gt;</text></g></a><a href="../../d/2027-12-31/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="896" y="532" width="177" height="16" rx="8"/>
+    <text x="984.5" y="543.5" text-anchor="middle">AST-&lt;5 digits&gt; · 1 location</text></g></a><a href="../../d/2027-12-31/rules.html"><g class="rtag"><title>System rule</title><rect x="468" y="612" width="195" height="16" rx="8"/>
+    <text x="565.5" y="623.5" text-anchor="middle">mapping rules per device class</text></g></a>
 </svg>
 </div>
 
@@ -302,6 +316,7 @@ but nothing in the EAM tool stands at a location.</p>
     <rect x="570" y="310" width="170" height="50" rx="7"/>
     <text x="655.0" y="340.0" text-anchor="middle" class="ntitle small">Tech category</text>
   </g></a>
+  
 </svg>
 
 <h2>Target structure: configuration management and assets</h2>
@@ -379,6 +394,7 @@ hardware CI, with contract, cost and owner, and it stands at the same location. 
     <rect x="290" y="465" width="520" height="40" rx="7"/>
     <text x="550.0" y="490.0" text-anchor="middle" class="ntitle small">Discovery sources: match, classify, normalize</text>
   </g></a>
+  
 </svg>
 <table class="grid"><thead><tr><th>Link</th><th>EAM tool</th><th>CMDB / Asset Management tool</th><th>Key</th></tr></thead><tbody>
 <tr><td>Service</td><td>IT service (building block)</td><td>Virtual CI realizes it, one per location</td><td>building block ID on the Virtual CI</td></tr>
