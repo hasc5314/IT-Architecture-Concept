@@ -70,6 +70,162 @@ architecture state Target 2027-12-31.</p>
 <section class="example" id="saas-office">
 <h2>1. Office suite as a cloud service on standard endpoints</h2>
 <p>Mail, chat, documents and the office apps come from a SaaS provider. The company runs no server for it, but every user needs a managed client, a cloud identity with MFA and a way out to the internet. The SaaS part has no location; the clients and the network that carry it stand at every site.</p>
+<svg viewBox="0 0 1300 674" class="conceptmap exmap" role="img" aria-label="Office suite as a cloud service on standard endpoints: layers from motivation to the measured AS-IS view">
+  <defs><marker id="exarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="132" y="10" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="25.0" width="112" height="30" rx="6"/><text x="64" y="44.0" text-anchor="middle">Motivation</text></g>
+  <line class="edge" x1="22" y1="55.0" x2="22" y2="95.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="79.0">guides</text><rect class="lane" x="132" y="80" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="95.0" width="112" height="30" rx="6"/><text x="64" y="114.0" text-anchor="middle">Business</text></g>
+  <line class="edge" x1="22" y1="125.0" x2="22" y2="181.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="157.0">supported by</text><rect class="lane" x="132" y="150" width="956" height="92" rx="6"/>
+  <g class="exlbl"><rect x="8" y="181.0" width="112" height="30" rx="6"/><text x="64" y="200.0" text-anchor="middle">Application</text></g>
+  <line class="edge" x1="22" y1="211.0" x2="22" y2="269.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="244.0">uses</text><rect class="lane" x="132" y="252" width="956" height="64" rx="6"/>
+  <g class="exlbl"><rect x="8" y="269.0" width="112" height="30" rx="6"/><text x="64" y="288.0" text-anchor="middle">Technology service</text></g>
+  <line class="edge" x1="22" y1="299.0" x2="22" y2="342.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="324.5">realized by</text><rect class="lane" x="132" y="326" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="342.0" width="112" height="30" rx="6"/><text x="64" y="361.0" text-anchor="middle">ABB</text></g>
+  <line class="edge" x1="22" y1="372.0" x2="22" y2="409.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="394.5">implemented by</text><rect class="lane" x="132" y="398" width="956" height="52" rx="6"/>
+  <g class="exlbl"><rect x="8" y="409.0" width="112" height="30" rx="6"/><text x="64" y="428.0" text-anchor="middle">SBB</text></g>
+  <line class="edge" x1="22" y1="439.0" x2="22" y2="475.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="461.0">deployed as</text><rect class="lane" x="132" y="460" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="475.0" width="112" height="30" rx="6"/><text x="64" y="494.0" text-anchor="middle">Configuration</text></g>
+  <line class="edge" x1="22" y1="505.0" x2="22" y2="546.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="529.5">backed by</text><rect class="lane" x="132" y="530" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="546.0" width="112" height="30" rx="6"/><text x="64" y="565.0" text-anchor="middle">Assets, contracts</text></g>
+  <line class="edge" x1="22" y1="576.0" x2="22" y2="618.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="601.0">kept current by</text><rect class="lane" x="132" y="602" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="618.0" width="112" height="30" rx="6"/><text x="64" y="637.0" text-anchor="middle">AS-IS</text></g>
+  
+  <rect class="lane" x="1092" y="252" width="200" height="412" rx="6"/>
+  <text class="lanelabel" x="1100" y="267">CHANGE</text>
+  <polyline class="edge" fill="none" points="545.0,134 610.0,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="675.0,134 610.0,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,236 187.0,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="187.0,310 187.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="187.0,382 187.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="187.0,444 187.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,236 281.0,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="281.0,310 281.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="281.0,382 281.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="281.0,444 281.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,236 375.0,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="375.0,310 375.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="375.0,382 375.0,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="375.0,444 375.0,466 "/><polyline class="edge" fill="none" points="469.0,310 469.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="469.0,382 469.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="469.0,444 469.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="563.0,310 563.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="563.0,382 563.0,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="563.0,444 563.0,466 "/><polyline class="edge" fill="none" points="657.0,310 657.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="657.0,382 657.0,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="657.0,444 657.0,466 "/><polyline class="edge" fill="none" points="751.0,310 751.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="751.0,382 751.0,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="751.0,444 751.0,466 "/><polyline class="edge" fill="none" points="845.0,310 845.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="845.0,382 845.0,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="845.0,444 845.0,466 "/><polyline class="edge" fill="none" points="939.0,310 939.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="939.0,382 939.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="939.0,444 939.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1033.0,310 1033.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1033.0,382 1033.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1033.0,444 1033.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="187.0,514 187.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="281.0,514 281.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="469.0,514 469.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="939.0,514 939.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1033.0,514 1033.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="218.35,608 218.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="375.04999999999995,608 375.04999999999995,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="531.65,608 531.65,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="688.35,608 688.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="845.0500000000001,608 845.0500000000001,586 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="1001.65,608 1001.65,586 " marker-end="url(#exarr)"/>
+  
+  <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-COST"><g class="node fsn-Driver"><rect x="145.0" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="218.35" y="30.0" text-anchor="middle">Cost pressure</text>
+  <text class="nsub" x="218.35" y="58" text-anchor="middle">Driver</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-02"><g class="node fsn-Principle"><rect x="301.7" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="375.04999999999995" y="30.0" text-anchor="middle">SaaS first for</text><text class="ntitle small" x="375.04999999999995" y="42.5" text-anchor="middle">commodity services</text>
+  <text class="nsub" x="375.04999999999995" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-09"><g class="node fsn-Principle"><rect x="458.3" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="531.65" y="30.0" text-anchor="middle">Identity is the</text><text class="ntitle small" x="531.65" y="42.5" text-anchor="middle">perimeter</text>
+  <text class="nsub" x="531.65" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-11"><g class="node fsn-Principle"><rect x="615.0" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="688.35" y="30.0" text-anchor="middle">Standardize and</text><text class="ntitle small" x="688.35" y="42.5" text-anchor="middle">consolidate</text>
+  <text class="nsub" x="688.35" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-MFA"><g class="node fsn-Requirement"><rect x="771.7" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="845.0500000000001" y="30.0" text-anchor="middle">Multi-factor</text><text class="ntitle small" x="845.0500000000001" y="42.5" text-anchor="middle">authentication for…</text>
+  <text class="nsub" x="845.0500000000001" y="58" text-anchor="middle">Requirement</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID"><g class="node fsn-Requirement"><rect x="928.3" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="1001.65" y="30.0" text-anchor="middle">Personal data stays in</text><text class="ntitle small" x="1001.65" y="42.5" text-anchor="middle">the EU</text>
+  <text class="nsub" x="1001.65" y="58" text-anchor="middle">Requirement</text></g></a><a href="../../d/2027-12-31/deps/APP-M365.html"><g class="node fsn-Application"><rect x="505.0" y="186" width="210" height="50" rx="5"/>
+  <text class="ntitle small" x="610.0" y="200.0" text-anchor="middle">Microsoft 365</text>
+  <text class="nsub" x="610.0" y="230" text-anchor="middle">core</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-COL-COM"><g class="node fsn-BusinessCapability"><rect x="484.0" y="86" width="122.0" height="48" rx="5"/>
+  <text class="ntitle small" x="545.0" y="100.0" text-anchor="middle">Communication</text>
+  <text class="nsub" x="545.0" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-COL-DOC"><g class="node fsn-BusinessCapability"><rect x="614.0" y="86" width="122.0" height="48" rx="5"/>
+  <text class="ntitle small" x="675.0" y="100.0" text-anchor="middle">Document &amp;</text><text class="ntitle small" x="675.0" y="112.5" text-anchor="middle">Knowledge…</text>
+  <text class="nsub" x="675.0" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/service/BB-M365A.html"><g class="node fsn-ITComponent"><rect x="144.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="187.0" y="272.0" text-anchor="middle">Microsoft 365</text><text class="ntitle small" x="187.0" y="284.5" text-anchor="middle">Apps (Office)</text>
+  <text class="nsub" x="187.0" y="304" text-anchor="middle">local</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365A"><g class="node fsn-ABB"><rect x="144.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="187.0" y="346.0" text-anchor="middle">Office apps</text><text class="ntitle small" x="187.0" y="358.5" text-anchor="middle">on managed…</text>
+  <text class="nsub" x="187.0" y="376" text-anchor="middle">Productivity &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-M365A.html"><g class="node fsn-ITComponent"><rect x="144.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="187.0" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="187.0" y="438" text-anchor="middle">1 standard</text></g></a><a href="../../d/2027-12-31/service/BB-M365A.html"><g class="node cmdb"><rect x="144.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="187.0" y="480.0" text-anchor="middle">25 Virtual</text><text class="ntitle small" x="187.0" y="492.5" text-anchor="middle">CIs</text>
+  <text class="nsub" x="187.0" y="508" text-anchor="middle">6232 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-M365BKP.html"><g class="node fsn-ITComponent"><rect x="238.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="281.0" y="272.0" text-anchor="middle">M365 Backup</text><text class="ntitle small" x="281.0" y="284.5" text-anchor="middle">(Veeam)</text>
+  <text class="nsub" x="281.0" y="304" text-anchor="middle">global</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365BKP"><g class="node fsn-ABB"><rect x="238.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="281.0" y="346.0" text-anchor="middle">SaaS</text><text class="ntitle small" x="281.0" y="358.5" text-anchor="middle">collaboratio…</text>
+  <text class="nsub" x="281.0" y="376" text-anchor="middle">Backup &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-M365BKP.html"><g class="node fsn-ITComponent warn"><rect x="238.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="281.0" y="418.0" text-anchor="middle">2 SBBs</text>
+  <text class="nsub" x="281.0" y="438" text-anchor="middle">1 deprecated, …</text></g></a><a href="../../d/2027-12-31/vci/VCI-32E0C912F9.html"><g class="node cmdb"><rect x="238.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="281.0" y="480.0" text-anchor="middle">1 Virtual CIs</text>
+  <text class="nsub" x="281.0" y="508" text-anchor="middle">1 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-M365C.html"><g class="node fsn-ITComponent"><rect x="332.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="375.0" y="272.0" text-anchor="middle">M365</text><text class="ntitle small" x="375.0" y="284.5" text-anchor="middle">Collaboratio…</text>
+  <text class="nsub" x="375.0" y="304" text-anchor="middle">global</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365C"><g class="node fsn-ABB"><rect x="332.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="375.0" y="346.0" text-anchor="middle">Cloud</text><text class="ntitle small" x="375.0" y="358.5" text-anchor="middle">collaboratio…</text>
+  <text class="nsub" x="375.0" y="376" text-anchor="middle">Productivity &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-M365C.html"><g class="node fsn-ITComponent"><rect x="332.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="375.0" y="418.0" text-anchor="middle">4 SBBs</text>
+  <text class="nsub" x="375.0" y="438" text-anchor="middle">4 standard</text></g></a><a href="../../d/2027-12-31/service/BB-M365C.html"><g class="node ref"><rect x="332.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="375.0" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="375.0" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-MWC.html"><g class="node fsn-ITComponent"><rect x="426.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="469.0" y="272.0" text-anchor="middle">Managed</text><text class="ntitle small" x="469.0" y="284.5" text-anchor="middle">Windows…</text>
+  <text class="nsub" x="469.0" y="304" text-anchor="middle">local, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MWC"><g class="node fsn-ABB"><rect x="426.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="469.0" y="346.0" text-anchor="middle">Managed</text><text class="ntitle small" x="469.0" y="358.5" text-anchor="middle">office client</text>
+  <text class="nsub" x="469.0" y="376" text-anchor="middle">Client…</text></g></a><a href="../../d/2027-12-31/service/BB-MWC.html"><g class="node fsn-ITComponent warn"><rect x="426.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="469.0" y="418.0" text-anchor="middle">4 SBBs</text>
+  <text class="nsub" x="469.0" y="438" text-anchor="middle">2 retired, 2…</text></g></a><a href="../../d/2027-12-31/service/BB-MWC.html"><g class="node cmdb"><rect x="426.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="469.0" y="480.0" text-anchor="middle">24 Virtual</text><text class="ntitle small" x="469.0" y="492.5" text-anchor="middle">CIs</text>
+  <text class="nsub" x="469.0" y="508" text-anchor="middle">3918 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-ENTRA.html"><g class="node fsn-ITComponent"><rect x="520.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="563.0" y="272.0" text-anchor="middle">Entra ID &amp;</text><text class="ntitle small" x="563.0" y="284.5" text-anchor="middle">Conditional…</text>
+  <text class="nsub" x="563.0" y="304" text-anchor="middle">global, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-ENTRA"><g class="node fsn-ABB"><rect x="520.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="563.0" y="346.0" text-anchor="middle">Cloud</text><text class="ntitle small" x="563.0" y="358.5" text-anchor="middle">identity wit…</text>
+  <text class="nsub" x="563.0" y="376" text-anchor="middle">Identity &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-ENTRA.html"><g class="node fsn-ITComponent"><rect x="520.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="563.0" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="563.0" y="438" text-anchor="middle">1 standard</text></g></a><a href="../../d/2027-12-31/service/BB-ENTRA.html"><g class="node ref"><rect x="520.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="563.0" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="563.0" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-MDM.html"><g class="node fsn-ITComponent"><rect x="614.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="657.0" y="272.0" text-anchor="middle">Endpoint</text><text class="ntitle small" x="657.0" y="284.5" text-anchor="middle">Management…</text>
+  <text class="nsub" x="657.0" y="304" text-anchor="middle">global, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MDM"><g class="node fsn-ABB"><rect x="614.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="657.0" y="346.0" text-anchor="middle">Cloud</text><text class="ntitle small" x="657.0" y="358.5" text-anchor="middle">endpoint…</text>
+  <text class="nsub" x="657.0" y="376" text-anchor="middle">Endpoint…</text></g></a><a href="../../d/2027-12-31/service/BB-MDM.html"><g class="node fsn-ITComponent"><rect x="614.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="657.0" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="657.0" y="438" text-anchor="middle">1 standard</text></g></a><a href="../../d/2027-12-31/service/BB-MDM.html"><g class="node ref"><rect x="614.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="657.0" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="657.0" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-EDR.html"><g class="node fsn-ITComponent"><rect x="708.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="751.0" y="272.0" text-anchor="middle">Endpoint</text><text class="ntitle small" x="751.0" y="284.5" text-anchor="middle">Protection…</text>
+  <text class="nsub" x="751.0" y="304" text-anchor="middle">global, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-EDR"><g class="node fsn-ABB"><rect x="708.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="751.0" y="346.0" text-anchor="middle">Endpoint</text><text class="ntitle small" x="751.0" y="358.5" text-anchor="middle">detection an…</text>
+  <text class="nsub" x="751.0" y="376" text-anchor="middle">Endpoint…</text></g></a><a href="../../d/2027-12-31/service/BB-EDR.html"><g class="node fsn-ITComponent"><rect x="708.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="751.0" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="751.0" y="438" text-anchor="middle">1 standard</text></g></a><a href="../../d/2027-12-31/service/BB-EDR.html"><g class="node ref"><rect x="708.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="751.0" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="751.0" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-CLBKP.html"><g class="node fsn-ITComponent"><rect x="802.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="845.0" y="272.0" text-anchor="middle">Client Backup</text><text class="ntitle small" x="845.0" y="284.5" text-anchor="middle">(OneDrive…</text>
+  <text class="nsub" x="845.0" y="304" text-anchor="middle">global, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-CLBKP"><g class="node fsn-ABB"><rect x="802.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="845.0" y="346.0" text-anchor="middle">Client data</text><text class="ntitle small" x="845.0" y="358.5" text-anchor="middle">sync to…</text>
+  <text class="nsub" x="845.0" y="376" text-anchor="middle">Backup &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-CLBKP.html"><g class="node fsn-ITComponent"><rect x="802.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="845.0" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="845.0" y="438" text-anchor="middle">1 standard</text></g></a><a href="../../d/2027-12-31/service/BB-CLBKP.html"><g class="node ref"><rect x="802.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="845.0" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="845.0" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node fsn-ITComponent"><rect x="896.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="939.0" y="272.0" text-anchor="middle">Internet</text><text class="ntitle small" x="939.0" y="284.5" text-anchor="middle">Firewall</text>
+  <text class="nsub" x="939.0" y="304" text-anchor="middle">regional,…</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-IFW"><g class="node fsn-ABB"><rect x="896.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="939.0" y="346.0" text-anchor="middle">Central</text><text class="ntitle small" x="939.0" y="358.5" text-anchor="middle">internet…</text>
+  <text class="nsub" x="939.0" y="376" text-anchor="middle">Firewalls &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node fsn-ITComponent warn"><rect x="896.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="939.0" y="418.0" text-anchor="middle">3 SBBs</text>
+  <text class="nsub" x="939.0" y="438" text-anchor="middle">1 deprecated, …</text></g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node cmdb"><rect x="896.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="939.0" y="480.0" text-anchor="middle">4 Virtual CIs</text>
+  <text class="nsub" x="939.0" y="508" text-anchor="middle">12 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node fsn-ITComponent"><rect x="990.0" y="258" width="86.0" height="52" rx="5"/>
+  <text class="ntitle small" x="1033.0" y="272.0" text-anchor="middle">WAN Routing</text>
+  <text class="nsub" x="1033.0" y="304" text-anchor="middle">local, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-WAN"><g class="node fsn-ABB"><rect x="990.0" y="332" width="86.0" height="50" rx="5"/>
+  <text class="ntitle small" x="1033.0" y="346.0" text-anchor="middle">WAN edge</text><text class="ntitle small" x="1033.0" y="358.5" text-anchor="middle">router per…</text>
+  <text class="nsub" x="1033.0" y="376" text-anchor="middle">Routing &amp; WAN</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node fsn-ITComponent warn"><rect x="990.0" y="404" width="86.0" height="40" rx="5"/>
+  <text class="ntitle small" x="1033.0" y="418.0" text-anchor="middle">3 SBBs</text>
+  <text class="nsub" x="1033.0" y="438" text-anchor="middle">1 deprecated, …</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node cmdb"><rect x="990.0" y="466" width="86.0" height="48" rx="5"/>
+  <text class="ntitle small" x="1033.0" y="480.0" text-anchor="middle">30 Virtual</text><text class="ntitle small" x="1033.0" y="492.5" text-anchor="middle">CIs</text>
+  <text class="nsub" x="1033.0" y="508" text-anchor="middle">52 CIs</text></g></a><a href="../../d/2027-12-31/t/asset/asset.html"><g class="node am"><rect x="140" y="536" width="582.8" height="50" rx="5"/>
+  <text class="ntitle small" x="431.4" y="550.0" text-anchor="middle">6497 assets behind the CIs</text>
+  <text class="nsub" x="431.4" y="580" text-anchor="middle">Laptop 6041, Workstation 391, Router 52, Firewall 12, Virtual Server 1</text></g></a><a href="../../d/2027-12-31/t/asset/contract.html"><g class="node am"><rect x="741.6" y="536" width="338.4" height="50" rx="5"/>
+  <text class="ntitle small" x="910.8" y="550.0" text-anchor="middle">5 provider contracts</text>
+  <text class="nsub" x="910.8" y="580" text-anchor="middle">Cisco, Dell, Microsoft, Palo Alto Networks, Veeam</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="145.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="218.35" y="622.0" text-anchor="middle">Microsoft Intune</text>
+  <text class="nsub" x="218.35" y="652" text-anchor="middle">sees 5389 · hourly</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="301.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="375.04999999999995" y="622.0" text-anchor="middle">Microsoft Entra ID</text>
+  <text class="nsub" x="375.04999999999995" y="652" text-anchor="middle">sees 6432 · hourly</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="458.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="531.65" y="622.0" text-anchor="middle">Microsoft Defender for</text><text class="ntitle small" x="531.65" y="634.5" text-anchor="middle">Endpoint</text>
+  <text class="nsub" x="531.65" y="652" text-anchor="middle">sees 5958 · hourly</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="615.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="688.35" y="622.0" text-anchor="middle">Configuration Manager</text><text class="ntitle small" x="688.35" y="634.5" text-anchor="middle">(software distribution)</text>
+  <text class="nsub" x="688.35" y="652" text-anchor="middle">sees 980 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="771.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="845.0500000000001" y="622.0" text-anchor="middle">Network (switch MAC</text><text class="ntitle small" x="845.0500000000001" y="634.5" text-anchor="middle">tables, DHCP leases)</text>
+  <text class="nsub" x="845.0500000000001" y="652" text-anchor="middle">sees 5760 · every 4 hours</text></g></a><a href="../../d/2027-12-31/discovery.html"><g class="node ops warn"><rect x="928.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="1001.65" y="622.0" text-anchor="middle">Seen without an asset</text>
+  <text class="nsub" x="1001.65" y="652" text-anchor="middle">411 → site error report</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-HWSUP"><g class="node fsn-Initiative"><rect x="1100" y="274" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="288.0" text-anchor="middle">Add a second server hardware…</text>
+  <text class="nsub" x="1195.0" y="308" text-anchor="middle">strategic · due 2027-12-31</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-NETOS"><g class="node fsn-Initiative"><rect x="1100" y="320" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="334.0" text-anchor="middle">Network OS refresh (IOS XE…</text>
+  <text class="nsub" x="1195.0" y="354" text-anchor="middle">tactical · due 2027-03-31</text></g></a><a href="../../d/2027-12-31/work-packages.html#operational"><g class="node cmdb"><rect x="1100" y="466" width="190" height="46" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="480.0" text-anchor="middle">18 operational changes</text>
+  <text class="nsub" x="1195.0" y="506" text-anchor="middle">on these CIs (ITSM)</text></g></a>
+</svg>
+<p class="small muted">Read top to bottom. Boxes link to the element; solid lines are relations in the data, dashed ones mean "no hardware of its own". Applications marked neighbour are only connected through interfaces; the label on an interface is the data it carries (hover for its name).</p>
 <div class="exchain">
   <a href="#saas-office-mot"><b>6</b>motivation</a>
   <a href="#saas-office-biz"><b>2</b>capabilities</a>
@@ -215,6 +371,112 @@ database service list all their CIs here, also those of other applications.</p>
 <section class="example" id="time-attendance">
 <h2>2. Time tracking with identity, local servers and a central database</h2>
 <p>A time and attendance application records working times for all employees. It runs on managed Windows servers in the datacenters, keeps its data in the central SQL database service, takes the users from the directory and hands the times to payroll every night.</p>
+<svg viewBox="0 0 1300 674" class="conceptmap exmap" role="img" aria-label="Time tracking with identity, local servers and a central database: layers from motivation to the measured AS-IS view">
+  <defs><marker id="exarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="132" y="10" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="25.0" width="112" height="30" rx="6"/><text x="64" y="44.0" text-anchor="middle">Motivation</text></g>
+  <line class="edge" x1="22" y1="55.0" x2="22" y2="95.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="79.0">guides</text><rect class="lane" x="132" y="80" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="95.0" width="112" height="30" rx="6"/><text x="64" y="114.0" text-anchor="middle">Business</text></g>
+  <line class="edge" x1="22" y1="125.0" x2="22" y2="181.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="157.0">supported by</text><rect class="lane" x="132" y="150" width="956" height="92" rx="6"/>
+  <g class="exlbl"><rect x="8" y="181.0" width="112" height="30" rx="6"/><text x="64" y="200.0" text-anchor="middle">Application</text></g>
+  <line class="edge" x1="22" y1="211.0" x2="22" y2="269.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="244.0">uses</text><rect class="lane" x="132" y="252" width="956" height="64" rx="6"/>
+  <g class="exlbl"><rect x="8" y="269.0" width="112" height="30" rx="6"/><text x="64" y="288.0" text-anchor="middle">Technology service</text></g>
+  <line class="edge" x1="22" y1="299.0" x2="22" y2="342.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="324.5">realized by</text><rect class="lane" x="132" y="326" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="342.0" width="112" height="30" rx="6"/><text x="64" y="361.0" text-anchor="middle">ABB</text></g>
+  <line class="edge" x1="22" y1="372.0" x2="22" y2="409.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="394.5">implemented by</text><rect class="lane" x="132" y="398" width="956" height="52" rx="6"/>
+  <g class="exlbl"><rect x="8" y="409.0" width="112" height="30" rx="6"/><text x="64" y="428.0" text-anchor="middle">SBB</text></g>
+  <line class="edge" x1="22" y1="439.0" x2="22" y2="475.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="461.0">deployed as</text><rect class="lane" x="132" y="460" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="475.0" width="112" height="30" rx="6"/><text x="64" y="494.0" text-anchor="middle">Configuration</text></g>
+  <line class="edge" x1="22" y1="505.0" x2="22" y2="546.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="529.5">backed by</text><rect class="lane" x="132" y="530" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="546.0" width="112" height="30" rx="6"/><text x="64" y="565.0" text-anchor="middle">Assets, contracts</text></g>
+  <line class="edge" x1="22" y1="576.0" x2="22" y2="618.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="601.0">kept current by</text><rect class="lane" x="132" y="602" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="618.0" width="112" height="30" rx="6"/><text x="64" y="637.0" text-anchor="middle">AS-IS</text></g>
+  
+  <rect class="lane" x="1092" y="252" width="200" height="412" rx="6"/>
+  <text class="lanelabel" x="1100" y="267">CHANGE</text>
+  <polyline class="edge" fill="none" points="858.3,134 923.3,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="988.3,134 923.3,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="370.2,186 382.2,160 837.8,160 849.8,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="401.7,211.0 505.0,211.0 " marker-start="url(#exarr)"/><polyline class="edge" fill="none" points="715.0,211.0 818.3,211.0 " marker-start="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,236 296.7,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="296.7,310 296.7,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="296.7,382 296.7,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="296.7,444 296.7,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,236 610.0,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,310 610.0,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,382 610.0,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,444 610.0,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,236 923.3,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,310 923.3,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,382 923.3,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,444 923.3,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="296.7,514 296.7,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="610.0,514 610.0,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="923.3,514 923.3,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="218.35,608 218.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="375.04999999999995,608 375.04999999999995,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="531.65,608 531.65,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="688.35,608 688.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="845.0500000000001,608 845.0500000000001,586 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="1001.65,608 1001.65,586 " marker-end="url(#exarr)"/>
+  <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-AD-TIME"><text class="elabel exif" x="610.0" y="158" text-anchor="middle"><title>Active Directory -&gt; Time &amp; Attendance identities</title>Employee</text></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-HR-AD"><text class="elabel exif" x="453.35" y="205.0" text-anchor="middle"><title>HR -&gt; Active Directory Provisioning</title>Employee</text></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-TIME-HR"><text class="elabel exif" x="766.65" y="205.0" text-anchor="middle"><title>Time &amp; Attendance -&gt; Payroll working times</title>Working Time Record</text></a>
+  <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-OBSOL"><g class="node fsn-Driver"><rect x="145.0" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="207.15" y="30.0" text-anchor="middle">Vendor end of</text><text class="ntitle small" x="207.15" y="42.5" text-anchor="middle">support</text>
+  <text class="nsub" x="207.15" y="58" text-anchor="middle">Driver</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-REG"><g class="node fsn-Driver"><rect x="279.3" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="341.45" y="30.0" text-anchor="middle">Regulation</text>
+  <text class="nsub" x="341.45" y="58" text-anchor="middle">Driver</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-03"><g class="node fsn-Principle"><rect x="413.6" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="475.75" y="30.0" text-anchor="middle">No end-of-life</text><text class="ntitle small" x="475.75" y="42.5" text-anchor="middle">technology in…</text>
+  <text class="nsub" x="475.75" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-09"><g class="node fsn-Principle"><rect x="547.9" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="610.05" y="30.0" text-anchor="middle">Identity is the</text><text class="ntitle small" x="610.05" y="42.5" text-anchor="middle">perimeter</text>
+  <text class="nsub" x="610.05" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-13"><g class="node fsn-Principle"><rect x="682.1" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="744.25" y="30.0" text-anchor="middle">Central services,</text><text class="ntitle small" x="744.25" y="42.5" text-anchor="middle">local only where…</text>
+  <text class="nsub" x="744.25" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-SUP"><g class="node fsn-Requirement"><rect x="816.4" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="878.55" y="30.0" text-anchor="middle">Production runs</text><text class="ntitle small" x="878.55" y="42.5" text-anchor="middle">only on…</text>
+  <text class="nsub" x="878.55" y="58" text-anchor="middle">Requirement</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID"><g class="node fsn-Requirement"><rect x="950.7" y="16" width="124.3" height="48" rx="5"/>
+  <text class="ntitle small" x="1012.85" y="30.0" text-anchor="middle">Personal data stays</text><text class="ntitle small" x="1012.85" y="42.5" text-anchor="middle">in the EU</text>
+  <text class="nsub" x="1012.85" y="58" text-anchor="middle">Requirement</text></g></a><a href="../../d/2027-12-31/deps/APP-AD.html"><g class="node fsn-Application ref"><rect x="191.7" y="186" width="210" height="50" rx="5"/>
+  <text class="ntitle small" x="296.7" y="200.0" text-anchor="middle">Active Directory</text>
+  <text class="nsub" x="296.7" y="230" text-anchor="middle">neighbour</text></g></a><a href="../../d/2027-12-31/deps/APP-HR.html"><g class="node fsn-Application ref"><rect x="505.0" y="186" width="210" height="50" rx="5"/>
+  <text class="ntitle small" x="610.0" y="200.0" text-anchor="middle">HR &amp; Payroll</text>
+  <text class="nsub" x="610.0" y="230" text-anchor="middle">neighbour</text></g></a><a href="../../d/2027-12-31/deps/APP-TIME.html"><g class="node fsn-Application"><rect x="818.3" y="186" width="210" height="50" rx="5"/>
+  <text class="ntitle small" x="923.3" y="200.0" text-anchor="middle">Time &amp; Attendance</text>
+  <text class="nsub" x="923.3" y="230" text-anchor="middle">core</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-HR-PAY"><g class="node fsn-BusinessCapability"><rect x="797.3" y="86" width="122.0" height="48" rx="5"/>
+  <text class="ntitle small" x="858.3" y="100.0" text-anchor="middle">Payroll</text>
+  <text class="nsub" x="858.3" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-HR-TIME"><g class="node fsn-BusinessCapability"><rect x="927.3" y="86" width="122.0" height="48" rx="5"/>
+  <text class="ntitle small" x="988.3" y="100.0" text-anchor="middle">Time &amp; Attendance</text>
+  <text class="nsub" x="988.3" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/service/BB-DIR.html"><g class="node fsn-ITComponent"><rect x="231.7" y="258" width="130" height="52" rx="5"/>
+  <text class="ntitle small" x="296.7" y="272.0" text-anchor="middle">Directory Service</text>
+  <text class="nsub" x="296.7" y="304" text-anchor="middle">global</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-DIR"><g class="node fsn-ABB"><rect x="231.7" y="332" width="130" height="50" rx="5"/>
+  <text class="ntitle small" x="296.7" y="346.0" text-anchor="middle">On-premises</text><text class="ntitle small" x="296.7" y="358.5" text-anchor="middle">directory</text>
+  <text class="nsub" x="296.7" y="376" text-anchor="middle">Identity &amp; Access</text></g></a><a href="../../d/2027-12-31/service/BB-DIR.html"><g class="node fsn-ITComponent"><rect x="231.7" y="404" width="130" height="40" rx="5"/>
+  <text class="ntitle small" x="296.7" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="296.7" y="438" text-anchor="middle">1 deprecated</text></g></a><a href="../../d/2027-12-31/service/BB-DIR.html"><g class="node cmdb"><rect x="231.7" y="466" width="130" height="48" rx="5"/>
+  <text class="ntitle small" x="296.7" y="480.0" text-anchor="middle">2 Virtual CIs</text>
+  <text class="nsub" x="296.7" y="508" text-anchor="middle">4 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-MSSQL.html"><g class="node fsn-ITComponent"><rect x="545.0" y="258" width="130" height="52" rx="5"/>
+  <text class="ntitle small" x="610.0" y="272.0" text-anchor="middle">Managed MS SQL</text><text class="ntitle small" x="610.0" y="284.5" text-anchor="middle">Server</text>
+  <text class="nsub" x="610.0" y="304" text-anchor="middle">regional</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MSSQL"><g class="node fsn-ABB"><rect x="545.0" y="332" width="130" height="50" rx="5"/>
+  <text class="ntitle small" x="610.0" y="346.0" text-anchor="middle">Managed relational</text><text class="ntitle small" x="610.0" y="358.5" text-anchor="middle">database (Windows)</text>
+  <text class="nsub" x="610.0" y="376" text-anchor="middle">Relational Databases</text></g></a><a href="../../d/2027-12-31/service/BB-MSSQL.html"><g class="node fsn-ITComponent warn"><rect x="545.0" y="404" width="130" height="40" rx="5"/>
+  <text class="ntitle small" x="610.0" y="418.0" text-anchor="middle">5 SBBs</text>
+  <text class="nsub" x="610.0" y="438" text-anchor="middle">3 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-MSSQL.html"><g class="node cmdb"><rect x="545.0" y="466" width="130" height="48" rx="5"/>
+  <text class="ntitle small" x="610.0" y="480.0" text-anchor="middle">4 Virtual CIs</text>
+  <text class="nsub" x="610.0" y="508" text-anchor="middle">58 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-MWS.html"><g class="node fsn-ITComponent"><rect x="858.3" y="258" width="130" height="52" rx="5"/>
+  <text class="ntitle small" x="923.3" y="272.0" text-anchor="middle">Managed Windows</text><text class="ntitle small" x="923.3" y="284.5" text-anchor="middle">Server (VM)</text>
+  <text class="nsub" x="923.3" y="304" text-anchor="middle">regional</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MWS"><g class="node fsn-ABB"><rect x="858.3" y="332" width="130" height="50" rx="5"/>
+  <text class="ntitle small" x="923.3" y="346.0" text-anchor="middle">Virtual Windows</text><text class="ntitle small" x="923.3" y="358.5" text-anchor="middle">server</text>
+  <text class="nsub" x="923.3" y="376" text-anchor="middle">Operating Systems</text></g></a><a href="../../d/2027-12-31/service/BB-MWS.html"><g class="node fsn-ITComponent"><rect x="858.3" y="404" width="130" height="40" rx="5"/>
+  <text class="ntitle small" x="923.3" y="418.0" text-anchor="middle">5 SBBs</text>
+  <text class="nsub" x="923.3" y="438" text-anchor="middle">4 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-MWS.html"><g class="node cmdb"><rect x="858.3" y="466" width="130" height="48" rx="5"/>
+  <text class="ntitle small" x="923.3" y="480.0" text-anchor="middle">4 Virtual CIs</text>
+  <text class="nsub" x="923.3" y="508" text-anchor="middle">534 CIs</text></g></a><a href="../../d/2027-12-31/t/asset/asset.html"><g class="node am"><rect x="140" y="536" width="582.8" height="50" rx="5"/>
+  <text class="ntitle small" x="431.4" y="550.0" text-anchor="middle">535 assets behind the CIs</text>
+  <text class="nsub" x="431.4" y="580" text-anchor="middle">Virtual Server 535</text></g></a><a href="../../d/2027-12-31/t/asset/contract.html"><g class="node am"><rect x="741.6" y="536" width="338.4" height="50" rx="5"/>
+  <text class="ntitle small" x="910.8" y="550.0" text-anchor="middle">3 provider contracts</text>
+  <text class="nsub" x="910.8" y="580" text-anchor="middle">Broadcom, Microsoft</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="145.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="218.35" y="622.0" text-anchor="middle">Virtualization manager</text><text class="ntitle small" x="218.35" y="634.5" text-anchor="middle">(VM and host inventory)</text>
+  <text class="nsub" x="218.35" y="652" text-anchor="middle">sees 535 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="301.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="375.04999999999995" y="622.0" text-anchor="middle">Configuration Manager</text><text class="ntitle small" x="375.04999999999995" y="634.5" text-anchor="middle">(software distribution)</text>
+  <text class="nsub" x="375.04999999999995" y="652" text-anchor="middle">sees 535 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="458.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="531.65" y="622.0" text-anchor="middle">Active Directory</text>
+  <text class="nsub" x="531.65" y="652" text-anchor="middle">sees 535 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="615.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="688.35" y="622.0" text-anchor="middle">Microsoft Defender for</text><text class="ntitle small" x="688.35" y="634.5" text-anchor="middle">Endpoint</text>
+  <text class="nsub" x="688.35" y="652" text-anchor="middle">sees 509 · hourly</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="771.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="845.0500000000001" y="622.0" text-anchor="middle">Network (switch MAC</text><text class="ntitle small" x="845.0500000000001" y="634.5" text-anchor="middle">tables, DHCP leases)</text>
+  <text class="nsub" x="845.0500000000001" y="652" text-anchor="middle">sees 535 · every 4 hours</text></g></a><a href="../../d/2027-12-31/discovery.html"><g class="node ops warn"><rect x="928.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="1001.65" y="622.0" text-anchor="middle">Seen without an asset</text>
+  <text class="nsub" x="1001.65" y="652" text-anchor="middle">0 → site error report</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SQL2016"><g class="node fsn-Initiative"><rect x="1100" y="274" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="288.0" text-anchor="middle">Migrate SQL Server 2016…</text>
+  <text class="nsub" x="1195.0" y="308" text-anchor="middle">tactical · due 2027-03-31</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-WS2016"><g class="node fsn-Initiative"><rect x="1100" y="320" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="334.0" text-anchor="middle">Replace Windows Server 2012 R…</text>
+  <text class="nsub" x="1195.0" y="354" text-anchor="middle">tactical · due 2027-01-12</text></g></a><a href="../../d/2027-12-31/work-packages.html#operational"><g class="node cmdb"><rect x="1100" y="466" width="190" height="46" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="480.0" text-anchor="middle">72 operational changes</text>
+  <text class="nsub" x="1195.0" y="506" text-anchor="middle">on these CIs (ITSM)</text></g></a>
+</svg>
+<p class="small muted">Read top to bottom. Boxes link to the element; solid lines are relations in the data, dashed ones mean "no hardware of its own". Applications marked neighbour are only connected through interfaces; the label on an interface is the data it carries (hover for its name).</p>
 <div class="exchain">
   <a href="#time-attendance-mot"><b>7</b>motivation</a>
   <a href="#time-attendance-biz"><b>2</b>capabilities</a>
@@ -239,9 +501,9 @@ database service list all their CIs here, also those of other applications.</p>
 
 <tr id="time-attendance-app"><th>Application</th><td>
 <table class="grid inner"><thead><tr><th>Application</th><th>Criticality</th><th>Hosting</th><th>Lifecycle</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-12-31/deps/APP-TIME.html">Time &amp; Attendance</a></td><td>businessCritical</td><td>onPremise</td>
-<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-AD.html">Active Directory</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
+<tr><td><a href="../../d/2027-12-31/deps/APP-AD.html">Active Directory</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
 <td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-HR.html">HR &amp; Payroll</a> <span class="muted small">neighbour</span></td><td>businessCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-TIME.html">Time &amp; Attendance</a></td><td>businessCritical</td><td>onPremise</td>
 <td><span class="chip ok">active</span></td></tr>
 </tbody></table>
 <b>Interfaces</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-AD-TIME">Active Directory -&gt; Time &amp; Attendance identities</a> <span class="muted small">onDemand</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-HR-AD">HR -&gt; Active Directory Provisioning</a> <span class="muted small">onDemand</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-TIME-HR">Time &amp; Attendance -&gt; Payroll working times</a> <span class="muted small">daily</span><br>
@@ -315,6 +577,162 @@ database service list all their CIs here, also those of other applications.</p>
 <section class="example" id="mes-dwh">
 <h2>3. Manufacturing execution at the plants with a cloud data warehouse</h2>
 <p>The manufacturing execution system runs the orders on the lines. Its database sits in the datacenter, the line PCs and the OT network stand in every plant. Production results go to a cloud data warehouse that is being introduced as a strategic work package; in the baseline it is still in the phase-in.</p>
+<svg viewBox="0 0 1300 674" class="conceptmap exmap" role="img" aria-label="Manufacturing execution at the plants with a cloud data warehouse: layers from motivation to the measured AS-IS view">
+  <defs><marker id="exarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="132" y="10" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="25.0" width="112" height="30" rx="6"/><text x="64" y="44.0" text-anchor="middle">Motivation</text></g>
+  <line class="edge" x1="22" y1="55.0" x2="22" y2="95.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="79.0">guides</text><rect class="lane" x="132" y="80" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="95.0" width="112" height="30" rx="6"/><text x="64" y="114.0" text-anchor="middle">Business</text></g>
+  <line class="edge" x1="22" y1="125.0" x2="22" y2="181.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="157.0">supported by</text><rect class="lane" x="132" y="150" width="956" height="92" rx="6"/>
+  <g class="exlbl"><rect x="8" y="181.0" width="112" height="30" rx="6"/><text x="64" y="200.0" text-anchor="middle">Application</text></g>
+  <line class="edge" x1="22" y1="211.0" x2="22" y2="269.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="244.0">uses</text><rect class="lane" x="132" y="252" width="956" height="64" rx="6"/>
+  <g class="exlbl"><rect x="8" y="269.0" width="112" height="30" rx="6"/><text x="64" y="288.0" text-anchor="middle">Technology service</text></g>
+  <line class="edge" x1="22" y1="299.0" x2="22" y2="342.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="324.5">realized by</text><rect class="lane" x="132" y="326" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="342.0" width="112" height="30" rx="6"/><text x="64" y="361.0" text-anchor="middle">ABB</text></g>
+  <line class="edge" x1="22" y1="372.0" x2="22" y2="409.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="394.5">implemented by</text><rect class="lane" x="132" y="398" width="956" height="52" rx="6"/>
+  <g class="exlbl"><rect x="8" y="409.0" width="112" height="30" rx="6"/><text x="64" y="428.0" text-anchor="middle">SBB</text></g>
+  <line class="edge" x1="22" y1="439.0" x2="22" y2="475.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="461.0">deployed as</text><rect class="lane" x="132" y="460" width="956" height="60" rx="6"/>
+  <g class="exlbl"><rect x="8" y="475.0" width="112" height="30" rx="6"/><text x="64" y="494.0" text-anchor="middle">Configuration</text></g>
+  <line class="edge" x1="22" y1="505.0" x2="22" y2="546.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="529.5">backed by</text><rect class="lane" x="132" y="530" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="546.0" width="112" height="30" rx="6"/><text x="64" y="565.0" text-anchor="middle">Assets, contracts</text></g>
+  <line class="edge" x1="22" y1="576.0" x2="22" y2="618.0" marker-end="url(#exarr)"/>
+  <text class="elabel" x="28" y="601.0">kept current by</text><rect class="lane" x="132" y="602" width="956" height="62" rx="6"/>
+  <g class="exlbl"><rect x="8" y="618.0" width="112" height="30" rx="6"/><text x="64" y="637.0" text-anchor="middle">AS-IS</text></g>
+  
+  <rect class="lane" x="1092" y="252" width="200" height="412" rx="6"/>
+  <text class="lanelabel" x="1100" y="267">CHANGE</text>
+  <polyline class="edge" fill="none" points="916.25,134 962.5,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1008.75,134 962.5,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="446.25,134 492.5,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="538.75,134 492.5,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="325.0,211.0 425.0,211.0 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="795.0,211.0 895.0,211.0 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="539.75,186 551.75,160 903.25,160 915.25,186 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="560.0,211.0 660.0,211.0 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="492.5,236 198.75,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="198.75,310 198.75,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="198.75,382 198.75,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="198.75,444 198.75,466 "/><polyline class="edge" fill="none" points="492.5,236 316.25,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="316.25,310 316.25,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="316.25,382 316.25,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="316.25,444 316.25,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="492.5,236 433.75,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="433.75,310 433.75,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="433.75,382 433.75,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="433.75,444 433.75,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="962.5,236 551.25,258 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="551.25,310 551.25,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="551.25,382 551.25,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="551.25,444 551.25,466 "/><polyline class="edge" fill="none" points="668.75,310 668.75,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="668.75,382 668.75,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="668.75,444 668.75,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="786.25,310 786.25,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="786.25,382 786.25,404 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="786.25,444 786.25,466 "/><polyline class="edge" fill="none" points="903.75,310 903.75,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="903.75,382 903.75,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="903.75,444 903.75,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1021.25,310 1021.25,332 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1021.25,382 1021.25,404 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1021.25,444 1021.25,466 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="316.25,514 316.25,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="433.75,514 433.75,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="668.75,514 668.75,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="903.75,514 903.75,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="1021.25,514 1021.25,536 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="218.35,608 218.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="375.04999999999995,608 375.04999999999995,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="531.65,608 531.65,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="688.35,608 688.35,586 " marker-end="url(#exarr)"/><polyline class="edge" fill="none" points="845.0500000000001,608 845.0500000000001,586 " marker-end="url(#exarr)"/><polyline class="edge dashed" fill="none" points="1001.65,608 1001.65,586 " marker-end="url(#exarr)"/>
+  <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-ERP-MES"><text class="elabel exif" x="375.0" y="205.0" text-anchor="middle"><title>ERP -&gt; MES Production Orders</title>Production Order</text></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-IOT-DWH"><text class="elabel exif" x="845.0" y="205.0" text-anchor="middle"><title>Machine Data Analytics -&gt; Data Warehouse aggregates</title>Machine Data</text></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-DWH"><text class="elabel exif" x="727.5" y="158" text-anchor="middle"><title>MES -&gt; Data Warehouse production results</title>Production Order</text></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-IOT"><text class="elabel exif" x="610.0" y="205.0" text-anchor="middle"><title>MES -&gt; Machine Data Analytics</title>Machine Data</text></a>
+  <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-DIGI"><g class="node fsn-Driver"><rect x="145.0" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="218.35" y="30.0" text-anchor="middle">Digital manufacturing</text>
+  <text class="nsub" x="218.35" y="58" text-anchor="middle">Driver</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=GOAL-DIGI"><g class="node fsn-Goal"><rect x="301.7" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="375.04999999999995" y="30.0" text-anchor="middle">Connected, data-driven</text><text class="ntitle small" x="375.04999999999995" y="42.5" text-anchor="middle">production</text>
+  <text class="nsub" x="375.04999999999995" y="58" text-anchor="middle">Goal</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=OBJ-SHOP"><g class="node fsn-Objective"><rect x="458.3" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="531.65" y="30.0" text-anchor="middle">Digitize the shopfloor</text>
+  <text class="nsub" x="531.65" y="58" text-anchor="middle">Objective</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-06"><g class="node fsn-Principle"><rect x="615.0" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="688.35" y="30.0" text-anchor="middle">Segment and contain</text>
+  <text class="nsub" x="688.35" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-02"><g class="node fsn-Principle"><rect x="771.7" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="845.0500000000001" y="30.0" text-anchor="middle">SaaS first for</text><text class="ntitle small" x="845.0500000000001" y="42.5" text-anchor="middle">commodity services</text>
+  <text class="nsub" x="845.0500000000001" y="58" text-anchor="middle">Principle</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG"><g class="node fsn-Requirement"><rect x="928.3" y="16" width="146.7" height="48" rx="5"/>
+  <text class="ntitle small" x="1001.65" y="30.0" text-anchor="middle">OT separated from</text><text class="ntitle small" x="1001.65" y="42.5" text-anchor="middle">office networks</text>
+  <text class="nsub" x="1001.65" y="58" text-anchor="middle">Requirement</text></g></a><a href="../../d/2027-12-31/deps/APP-ERP.html"><g class="node fsn-Application ref"><rect x="190.0" y="186" width="135.0" height="50" rx="5"/>
+  <text class="ntitle small" x="257.5" y="200.0" text-anchor="middle">ERP (SAP S/4HANA)</text>
+  <text class="nsub" x="257.5" y="230" text-anchor="middle">neighbour</text></g></a><a href="../../d/2027-12-31/deps/APP-MES.html"><g class="node fsn-Application"><rect x="425.0" y="186" width="135.0" height="50" rx="5"/>
+  <text class="ntitle small" x="492.5" y="200.0" text-anchor="middle">MES (Manufacturing</text><text class="ntitle small" x="492.5" y="212.5" text-anchor="middle">Execution)</text>
+  <text class="nsub" x="492.5" y="230" text-anchor="middle">core</text></g></a><a href="../../d/2027-12-31/deps/APP-IOT.html"><g class="node fsn-Application ref"><rect x="660.0" y="186" width="135.0" height="50" rx="5"/>
+  <text class="ntitle small" x="727.5" y="200.0" text-anchor="middle">Machine Data</text><text class="ntitle small" x="727.5" y="212.5" text-anchor="middle">Analytics</text>
+  <text class="nsub" x="727.5" y="230" text-anchor="middle">neighbour</text></g></a><a href="../../d/2027-12-31/deps/APP-DWH.html"><g class="node fsn-Application"><rect x="895.0" y="186" width="135.0" height="50" rx="5"/>
+  <text class="ntitle small" x="962.5" y="200.0" text-anchor="middle">Enterprise Data</text><text class="ntitle small" x="962.5" y="212.5" text-anchor="middle">Warehouse</text>
+  <text class="nsub" x="962.5" y="230" text-anchor="middle">core</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-FIN-CTL"><g class="node fsn-BusinessCapability"><rect x="874.0" y="86" width="84.5" height="48" rx="5"/>
+  <text class="ntitle small" x="916.25" y="100.0" text-anchor="middle">Controlling</text>
+  <text class="nsub" x="916.25" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-MDA"><g class="node fsn-BusinessCapability"><rect x="966.5" y="86" width="84.5" height="48" rx="5"/>
+  <text class="ntitle small" x="1008.75" y="100.0" text-anchor="middle">Machine Data</text><text class="ntitle small" x="1008.75" y="112.5" text-anchor="middle">Analytics</text>
+  <text class="nsub" x="1008.75" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-EXE"><g class="node fsn-BusinessCapability"><rect x="404.0" y="86" width="84.5" height="48" rx="5"/>
+  <text class="ntitle small" x="446.25" y="100.0" text-anchor="middle">Production</text><text class="ntitle small" x="446.25" y="112.5" text-anchor="middle">Execution</text>
+  <text class="nsub" x="446.25" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-QM"><g class="node fsn-BusinessCapability"><rect x="496.5" y="86" width="84.5" height="48" rx="5"/>
+  <text class="ntitle small" x="538.75" y="100.0" text-anchor="middle">Quality</text><text class="ntitle small" x="538.75" y="112.5" text-anchor="middle">Management</text>
+  <text class="nsub" x="538.75" y="128" text-anchor="middle">capability</text></g></a><a href="../../d/2027-12-31/service/BB-DBBKP.html"><g class="node fsn-ITComponent"><rect x="144.0" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="198.75" y="272.0" text-anchor="middle">Database Backup</text>
+  <text class="nsub" x="198.75" y="304" text-anchor="middle">regional</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-DBBKP"><g class="node fsn-ABB"><rect x="144.0" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="198.75" y="346.0" text-anchor="middle">Database backup</text><text class="ntitle small" x="198.75" y="358.5" text-anchor="middle">with log backup</text>
+  <text class="nsub" x="198.75" y="376" text-anchor="middle">Backup &amp; Recovery</text></g></a><a href="../../d/2027-12-31/service/BB-DBBKP.html"><g class="node fsn-ITComponent"><rect x="144.0" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="198.75" y="418.0" text-anchor="middle">2 SBBs</text>
+  <text class="nsub" x="198.75" y="438" text-anchor="middle">1 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-DBBKP.html"><g class="node ref"><rect x="144.0" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="198.75" y="480.0" text-anchor="middle">no Virtual CI</text>
+  </g></a><a href="../../d/2027-12-31/service/BB-ORA.html"><g class="node fsn-ITComponent"><rect x="261.5" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="316.25" y="272.0" text-anchor="middle">Managed Oracle</text><text class="ntitle small" x="316.25" y="284.5" text-anchor="middle">Database</text>
+  <text class="nsub" x="316.25" y="304" text-anchor="middle">regional</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-ORA"><g class="node fsn-ABB"><rect x="261.5" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="316.25" y="346.0" text-anchor="middle">Managed</text><text class="ntitle small" x="316.25" y="358.5" text-anchor="middle">relational…</text>
+  <text class="nsub" x="316.25" y="376" text-anchor="middle">Relational…</text></g></a><a href="../../d/2027-12-31/service/BB-ORA.html"><g class="node fsn-ITComponent"><rect x="261.5" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="316.25" y="418.0" text-anchor="middle">2 SBBs</text>
+  <text class="nsub" x="316.25" y="438" text-anchor="middle">1 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-ORA.html"><g class="node cmdb"><rect x="261.5" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="316.25" y="480.0" text-anchor="middle">4 Virtual CIs</text>
+  <text class="nsub" x="316.25" y="508" text-anchor="middle">11 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-SHOP.html"><g class="node fsn-ITComponent"><rect x="379.0" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="433.75" y="272.0" text-anchor="middle">Shopfloor Client</text><text class="ntitle small" x="433.75" y="284.5" text-anchor="middle">(LTSC)</text>
+  <text class="nsub" x="433.75" y="304" text-anchor="middle">local</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-SHOP"><g class="node fsn-ABB"><rect x="379.0" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="433.75" y="346.0" text-anchor="middle">Shop floor client</text><text class="ntitle small" x="433.75" y="358.5" text-anchor="middle">on a long-term…</text>
+  <text class="nsub" x="433.75" y="376" text-anchor="middle">Client Platforms</text></g></a><a href="../../d/2027-12-31/service/BB-SHOP.html"><g class="node fsn-ITComponent warn"><rect x="379.0" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="433.75" y="418.0" text-anchor="middle">4 SBBs</text>
+  <text class="nsub" x="433.75" y="438" text-anchor="middle">1 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-SHOP.html"><g class="node cmdb"><rect x="379.0" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="433.75" y="480.0" text-anchor="middle">7 Virtual CIs</text>
+  <text class="nsub" x="433.75" y="508" text-anchor="middle">2924 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-CDWH.html"><g class="node fsn-ITComponent"><rect x="496.5" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="551.25" y="272.0" text-anchor="middle">Cloud Data</text><text class="ntitle small" x="551.25" y="284.5" text-anchor="middle">Warehouse</text>
+  <text class="nsub" x="551.25" y="304" text-anchor="middle">global</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-CDWH"><g class="node fsn-ABB"><rect x="496.5" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="551.25" y="346.0" text-anchor="middle">Analytical data</text><text class="ntitle small" x="551.25" y="358.5" text-anchor="middle">warehouse as a…</text>
+  <text class="nsub" x="551.25" y="376" text-anchor="middle">Analytics Databases</text></g></a><a href="../../d/2027-12-31/service/BB-CDWH.html"><g class="node fsn-ITComponent"><rect x="496.5" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="551.25" y="418.0" text-anchor="middle">1 SBBs</text>
+  <text class="nsub" x="551.25" y="438" text-anchor="middle">1 trial</text></g></a><a href="../../d/2027-12-31/service/BB-CDWH.html"><g class="node ref"><rect x="496.5" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="551.25" y="480.0" text-anchor="middle">no hardware</text>
+  <text class="nsub" x="551.25" y="508" text-anchor="middle">SaaS</text></g></a><a href="../../d/2027-12-31/service/BB-OT.html"><g class="node fsn-ITComponent"><rect x="614.0" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="668.75" y="272.0" text-anchor="middle">OT Network</text><text class="ntitle small" x="668.75" y="284.5" text-anchor="middle">(Shopfloor)</text>
+  <text class="nsub" x="668.75" y="304" text-anchor="middle">local, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-OT"><g class="node fsn-ABB"><rect x="614.0" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="668.75" y="346.0" text-anchor="middle">Industrial</text><text class="ntitle small" x="668.75" y="358.5" text-anchor="middle">network per plant</text>
+  <text class="nsub" x="668.75" y="376" text-anchor="middle">Industrial…</text></g></a><a href="../../d/2027-12-31/service/BB-OT.html"><g class="node fsn-ITComponent warn"><rect x="614.0" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="668.75" y="418.0" text-anchor="middle">2 SBBs</text>
+  <text class="nsub" x="668.75" y="438" text-anchor="middle">1 retired, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-OT.html"><g class="node cmdb"><rect x="614.0" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="668.75" y="480.0" text-anchor="middle">7 Virtual CIs</text>
+  <text class="nsub" x="668.75" y="508" text-anchor="middle">140 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-SEG.html"><g class="node fsn-ITComponent"><rect x="731.5" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="786.25" y="272.0" text-anchor="middle">Network</text><text class="ntitle small" x="786.25" y="284.5" text-anchor="middle">Segmentation</text>
+  <text class="nsub" x="786.25" y="304" text-anchor="middle">global, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-SEG"><g class="node fsn-ABB"><rect x="731.5" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="786.25" y="346.0" text-anchor="middle">Zone-based</text><text class="ntitle small" x="786.25" y="358.5" text-anchor="middle">network…</text>
+  <text class="nsub" x="786.25" y="376" text-anchor="middle">Network…</text></g></a><a href="../../d/2027-12-31/service/BB-SEG.html"><g class="node fsn-ITComponent"><rect x="731.5" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="786.25" y="418.0" text-anchor="middle">3 SBBs</text>
+  <text class="nsub" x="786.25" y="438" text-anchor="middle">1 deprecated, 2…</text></g></a><a href="../../d/2027-12-31/service/BB-SEG.html"><g class="node ref"><rect x="731.5" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="786.25" y="480.0" text-anchor="middle">no Virtual CI</text>
+  </g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node fsn-ITComponent"><rect x="849.0" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="903.75" y="272.0" text-anchor="middle">Internet Firewall</text>
+  <text class="nsub" x="903.75" y="304" text-anchor="middle">regional, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-IFW"><g class="node fsn-ABB"><rect x="849.0" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="903.75" y="346.0" text-anchor="middle">Central internet</text><text class="ntitle small" x="903.75" y="358.5" text-anchor="middle">breakout with…</text>
+  <text class="nsub" x="903.75" y="376" text-anchor="middle">Firewalls &amp;…</text></g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node fsn-ITComponent warn"><rect x="849.0" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="903.75" y="418.0" text-anchor="middle">3 SBBs</text>
+  <text class="nsub" x="903.75" y="438" text-anchor="middle">1 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-IFW.html"><g class="node cmdb"><rect x="849.0" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="903.75" y="480.0" text-anchor="middle">4 Virtual CIs</text>
+  <text class="nsub" x="903.75" y="508" text-anchor="middle">12 CIs</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node fsn-ITComponent"><rect x="966.5" y="258" width="109.5" height="52" rx="5"/>
+  <text class="ntitle small" x="1021.25" y="272.0" text-anchor="middle">WAN Routing</text>
+  <text class="nsub" x="1021.25" y="304" text-anchor="middle">local, direct</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-WAN"><g class="node fsn-ABB"><rect x="966.5" y="332" width="109.5" height="50" rx="5"/>
+  <text class="ntitle small" x="1021.25" y="346.0" text-anchor="middle">WAN edge router</text><text class="ntitle small" x="1021.25" y="358.5" text-anchor="middle">per site</text>
+  <text class="nsub" x="1021.25" y="376" text-anchor="middle">Routing &amp; WAN</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node fsn-ITComponent warn"><rect x="966.5" y="404" width="109.5" height="40" rx="5"/>
+  <text class="ntitle small" x="1021.25" y="418.0" text-anchor="middle">3 SBBs</text>
+  <text class="nsub" x="1021.25" y="438" text-anchor="middle">1 deprecated, 1…</text></g></a><a href="../../d/2027-12-31/service/BB-WAN.html"><g class="node cmdb"><rect x="966.5" y="466" width="109.5" height="48" rx="5"/>
+  <text class="ntitle small" x="1021.25" y="480.0" text-anchor="middle">30 Virtual CIs</text>
+  <text class="nsub" x="1021.25" y="508" text-anchor="middle">52 CIs</text></g></a><a href="../../d/2027-12-31/t/asset/asset.html"><g class="node am"><rect x="140" y="536" width="582.8" height="50" rx="5"/>
+  <text class="ntitle small" x="431.4" y="550.0" text-anchor="middle">3139 assets behind the CIs</text>
+  <text class="nsub" x="431.4" y="580" text-anchor="middle">Industrial PC 2924, Industrial Switch 140, Router 52, Firewall 12, Virtual Server 11</text></g></a><a href="../../d/2027-12-31/t/asset/contract.html"><g class="node am"><rect x="741.6" y="536" width="338.4" height="50" rx="5"/>
+  <text class="ntitle small" x="910.8" y="550.0" text-anchor="middle">9 provider contracts</text>
+  <text class="nsub" x="910.8" y="580" text-anchor="middle">Cisco, Dell, Microsoft, NetApp, Oracle</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="145.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="218.35" y="622.0" text-anchor="middle">Configuration Manager</text><text class="ntitle small" x="218.35" y="634.5" text-anchor="middle">(software distribution)</text>
+  <text class="nsub" x="218.35" y="652" text-anchor="middle">sees 2924 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="301.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="375.04999999999995" y="622.0" text-anchor="middle">Microsoft Defender for</text><text class="ntitle small" x="375.04999999999995" y="634.5" text-anchor="middle">Endpoint</text>
+  <text class="nsub" x="375.04999999999995" y="652" text-anchor="middle">sees 2935 · hourly</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="458.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="531.65" y="622.0" text-anchor="middle">Network (switch MAC</text><text class="ntitle small" x="531.65" y="634.5" text-anchor="middle">tables, DHCP leases)</text>
+  <text class="nsub" x="531.65" y="652" text-anchor="middle">sees 3112 · every 4 hours</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="615.0" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="688.35" y="622.0" text-anchor="middle">Active Directory</text>
+  <text class="nsub" x="688.35" y="652" text-anchor="middle">sees 2924 · daily</text></g></a><a href="../../d/2027-12-31/discovery/sources.html"><g class="node ops"><rect x="771.7" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="845.0500000000001" y="622.0" text-anchor="middle">Virtualization manager</text><text class="ntitle small" x="845.0500000000001" y="634.5" text-anchor="middle">(VM and host inventory)</text>
+  <text class="nsub" x="845.0500000000001" y="652" text-anchor="middle">sees 11 · daily</text></g></a><a href="../../d/2027-12-31/discovery.html"><g class="node ops warn"><rect x="928.3" y="608" width="146.7" height="50" rx="5"/>
+  <text class="ntitle small" x="1001.65" y="622.0" text-anchor="middle">Seen without an asset</text>
+  <text class="nsub" x="1001.65" y="652" text-anchor="middle">411 → site error report</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-DWH"><g class="node fsn-Initiative"><rect x="1100" y="274" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="288.0" text-anchor="middle">Introduce a cloud data…</text>
+  <text class="nsub" x="1195.0" y="308" text-anchor="middle">strategic · due 2027-09-30</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-HWSUP"><g class="node fsn-Initiative"><rect x="1100" y="320" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="334.0" text-anchor="middle">Add a second server hardware…</text>
+  <text class="nsub" x="1195.0" y="354" text-anchor="middle">strategic · due 2027-12-31</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-NETOS"><g class="node fsn-Initiative"><rect x="1100" y="366" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="380.0" text-anchor="middle">Network OS refresh (IOS XE…</text>
+  <text class="nsub" x="1195.0" y="400" text-anchor="middle">tactical · due 2027-03-31</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-ONTAP"><g class="node fsn-Initiative"><rect x="1100" y="412" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="426.0" text-anchor="middle">ONTAP upgrade before…</text>
+  <text class="nsub" x="1195.0" y="446" text-anchor="middle">tactical · due 2027-01-31</text></g></a><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SHOP"><g class="node fsn-Initiative"><rect x="1100" y="458" width="190" height="40" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="472.0" text-anchor="middle">Replace Windows Embedded 7…</text>
+  <text class="nsub" x="1195.0" y="492" text-anchor="middle">tactical · due 2027-06-30</text></g></a><a href="../../d/2027-12-31/work-packages.html#operational"><g class="node cmdb"><rect x="1100" y="504" width="190" height="46" rx="5"/>
+  <text class="ntitle small" x="1195.0" y="518.0" text-anchor="middle">158 operational changes</text>
+  <text class="nsub" x="1195.0" y="544" text-anchor="middle">on these CIs (ITSM)</text></g></a>
+</svg>
+<p class="small muted">Read top to bottom. Boxes link to the element; solid lines are relations in the data, dashed ones mean "no hardware of its own". Applications marked neighbour are only connected through interfaces; the label on an interface is the data it carries (hover for its name).</p>
 <div class="exchain">
   <a href="#mes-dwh-mot"><b>6</b>motivation</a>
   <a href="#mes-dwh-biz"><b>4</b>capabilities</a>
@@ -339,10 +757,10 @@ database service list all their CIs here, also those of other applications.</p>
 
 <tr id="mes-dwh-app"><th>Application</th><td>
 <table class="grid inner"><thead><tr><th>Application</th><th>Criticality</th><th>Hosting</th><th>Lifecycle</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-12-31/deps/APP-MES.html">MES (Manufacturing Execution)</a></td><td>missionCritical</td><td>onPremise</td>
+<tr><td><a href="../../d/2027-12-31/deps/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-MES.html">MES (Manufacturing Execution)</a></td><td>missionCritical</td><td>onPremise</td>
 <td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-IOT.html">Machine Data Analytics</a> <span class="muted small">neighbour</span></td><td>businessOperational</td><td>onPremise</td>
 <td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-DWH.html">Enterprise Data Warehouse</a></td><td>businessOperational</td><td>SaaS</td>
-<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
 <td><span class="chip ok">active</span></td></tr>
 </tbody></table>
 <b>Interfaces</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-ERP-MES">ERP -&gt; MES Production Orders</a> <span class="muted small">realTime</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-IOT-DWH">Machine Data Analytics -&gt; Data Warehouse aggregates</a> <span class="muted small">daily</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-DWH">MES -&gt; Data Warehouse production results</a> <span class="muted small">hourly</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-IOT">MES -&gt; Machine Data Analytics</a> <span class="muted small">realTime</span><br>
