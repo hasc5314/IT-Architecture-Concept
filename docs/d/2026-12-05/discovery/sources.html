@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -29,7 +29,7 @@
         <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2026-12-05/strategy.html">Strategic scenarios</a>
         <hr>
-        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -70,7 +70,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <thead><tr><th>Source</th><th>Category</th><th>Owner</th><th>Retrieval</th><th>Frequency</th><th>Delivers</th><th>Key</th>
 <th class="num">Records</th><th class="num">Match rate</th><th>Matched by</th><th class="num">Software</th><th>Last import</th></tr></thead>
 <tbody><tr>
-<td><b>Active Directory</b><br><span class="muted small">SRC-AD · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-IAM.html">Identity &amp; Access</a></span></td>
+<td><b>Active Directory</b><br><span class="muted small">SRC-AD · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-IAM">Identity &amp; Access</a></span></td>
 <td>Directory</td><td class="small">Identity &amp; Directory team</td><td class="small">LDAP export of computer objects</td><td class="small">daily</td>
 <td class="small">Hostname, OU (organizational unit), operating system, last logon</td><td class="small"><code>dNSHostName, distinguishedName, objectGUID</code></td>
 <td class="num">10725</td>
@@ -79,7 +79,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Microsoft Entra ID</b><br><span class="muted small">SRC-ENTRA · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-IAM.html">Identity &amp; Access</a></span></td>
+<td><b>Microsoft Entra ID</b><br><span class="muted small">SRC-ENTRA · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-IAM">Identity &amp; Access</a></span></td>
 <td>Cloud identity</td><td class="small">Identity &amp; Directory team</td><td class="small">Microsoft Graph API /devices</td><td class="small">hourly</td>
 <td class="small">Hostname, join type, operating system, last sign-in</td><td class="small"><code>deviceId, displayName</code></td>
 <td class="num">6546</td>
@@ -88,7 +88,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Microsoft Intune</b><br><span class="muted small">SRC-INTUNE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-EPMGMT.html">Endpoint Management</a></span></td>
+<td><b>Microsoft Intune</b><br><span class="muted small">SRC-INTUNE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPMGMT">Endpoint Management</a></span></td>
 <td>Endpoint management</td><td class="small">Central Client Service</td><td class="small">Microsoft Graph API /deviceManagement/managedDevices</td><td class="small">hourly</td>
 <td class="small">Serial number, hostname, OS version, management owner, last sync</td><td class="small"><code>serialNumber, deviceName</code></td>
 <td class="num">5475</td>
@@ -97,7 +97,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Microsoft Defender for Endpoint</b><br><span class="muted small">SRC-MDE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-EPSEC.html">Endpoint Security</a></span></td>
+<td><b>Microsoft Defender for Endpoint</b><br><span class="muted small">SRC-MDE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPSEC">Endpoint Security</a></span></td>
 <td>Endpoint security</td><td class="small">Security Operations</td><td class="small">Defender API /api/machines and software inventory export</td><td class="small">hourly</td>
 <td class="small">Onboarding status, OS, MAC/IP, installed software, discovered unmanaged devices</td><td class="small"><code>machineId, computerDnsName, MAC</code></td>
 <td class="num">10043</td>
@@ -106,7 +106,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num">66386</td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Configuration Manager (software distribution)</b><br><span class="muted small">SRC-MECM · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-EPMGMT.html">Endpoint Management</a></span></td>
+<td><b>Configuration Manager (software distribution)</b><br><span class="muted small">SRC-MECM · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPMGMT">Endpoint Management</a></span></td>
 <td>Software distribution</td><td class="small">Central Client Service and site IT</td><td class="small">SQL views v_R_System, v_GS_PC_BIOS, v_GS_INSTALLED_SOFTWARE</td><td class="small">daily</td>
 <td class="small">Serial number, collection (who operates the device), OS, installed software, last heartbeat</td><td class="small"><code>serial number, netbios name</code></td>
 <td class="num">5090</td>
@@ -115,7 +115,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num">1292</td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Network (switch MAC tables, DHCP leases)</b><br><span class="muted small">SRC-NET · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-SWITCH.html">Switching</a></span></td>
+<td><b>Network (switch MAC tables, DHCP leases)</b><br><span class="muted small">SRC-NET · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-SWITCH">Switching</a></span></td>
 <td>Network</td><td class="small">Network team</td><td class="small">SNMP polling and DHCP lease export</td><td class="small">every 4 hours</td>
 <td class="small">MAC, IP, switch site, DHCP hostname</td><td class="small"><code>MAC address, IP address</code></td>
 <td class="num">11302</td>
@@ -124,7 +124,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
-<td><b>Virtualization manager (VM and host inventory)</b><br><span class="muted small">SRC-VMM · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row/TRM-VIRT.html">Virtualization</a></span></td>
+<td><b>Virtualization manager (VM and host inventory)</b><br><span class="muted small">SRC-VMM · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-VIRT">Virtualization</a></span></td>
 <td>Virtualization</td><td class="small">Datacenter team</td><td class="small">Hypervisor management API export of virtual machines and hosts</td><td class="small">daily</td>
 <td class="small">VM name, guest OS, cluster, power state; hosts with serial number and hypervisor version</td><td class="small"><code>VM UUID, VM name, host serial number</code></td>
 <td class="num">808</td>
@@ -137,7 +137,7 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 ip_address, last_seen, and seen_by_sources, with source and date, to <code>asset_enrichment</code> and sets <code>last_scan_date</code>.</p>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "discovery/sources.html", "route": "/discovery/sources", "routeFile": "discovery/sources.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "discovery/sources.html", "route": "/discovery/sources", "routeFile": "discovery/sources.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
 
 </body>
 </html>

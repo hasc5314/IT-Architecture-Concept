@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -29,7 +29,7 @@
         <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
         <hr>
-        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -118,9 +118,9 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <tr><td><b>Application</b></td><td>ID, name, lifecycle, business criticality, functional and technical fit</td><td>capability, organization, IT components or platform</td></tr>
 <tr><td><b>Platform</b></td><td>ID, name, owner role</td><td>technology services it consists of, capability</td></tr>
 <tr><td><b>Technology service</b></td><td>ID, name, service scope (global, regional, local), lifecycle, owner role</td><td>locations it is provided for (not for global), IT components it requires, capability</td></tr>
-<tr><td><b>IT component (product version)</b></td><td>ID, name, release, vendor end of support and end of life, lifecycle phases</td><td>provider, tech category</td></tr>
+<tr><td><b>IT component (product version)</b></td><td>ID, name, release, vendor end of support and end of life, lifecycle phases</td><td>provider, technology reference model (TRM) category, standard status (SIB)</td></tr>
 <tr><td><b>Virtual CI</b></td><td>name by rule, technology service, location, rule, accountable group</td><td>members (computer system CIs)</td></tr>
-<tr><td><b>Computer system CI</b></td><td>reconciliation ID, class, name, location, lifecycle status, last scan</td><td>asset, operating system CI, IT component (EAM ID)</td></tr>
+<tr><td><b>Computer system CI</b></td><td>reconciliation ID, class, name, location, lifecycle status, last scan</td><td>asset, operating system CI, IT component (architecture repository ID)</td></tr>
 <tr><td><b>Asset</b></td><td>asset ID, name, status, type and tiers, location, serial number, cost center</td><td>CI, support group (Supported by), owner for non-compliant clients (Owned by)</td></tr>
 </tbody></table>
 
@@ -145,7 +145,7 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Location hierarchy complete</b></td><td class="small"><code>region → country → location (city) → type; the asset tool uses the same region</code></td><td class="num">30</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Architecture element IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by element type</code></td><td class="num">286</td>
+<td class="small"></td></tr><tr><td><b>Architecture element IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by element type</code></td><td class="num">301</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Virtual CI names</b></td><td class="small"><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code></td><td class="num">186</td>
 <td class="num"><span class="ok">0</span></td>
@@ -175,29 +175,29 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Physical location CI IDs</b></td><td class="small"><code>LOC-&lt;LOC&gt;</code></td><td class="num">30</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Technology services with a service scope</b></td><td class="small"><code>global, regional or local</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Technology services with a service scope</b></td><td class="small"><code>global, regional or local</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Regional and local technology services provided for locations</b></td><td class="small"><code>at least one location assigned</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Regional and local technology services provided for locations</b></td><td class="small"><code>at least one location assigned</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Technology service realized by exactly one architecture building block (ABB)</b></td><td class="small"><code>realized by: exactly 1 architecture building block</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Technology service realized by exactly one architecture building block (ABB)</b></td><td class="small"><code>realized by: exactly 1 architecture building block</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Technology service has a service type</b></td><td class="small"><code>business, application or technology</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Technology service has a service type</b></td><td class="small"><code>business, application or technology</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Architecture building block (ABB) implemented by IT components and classified in the technology reference model (TRM)</b></td><td class="small"><code>at least 1 IT component (solution building block, SBB), exactly 1 leading TRM category</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Architecture building block (ABB) implemented by IT components and classified in the technology reference model (TRM)</b></td><td class="small"><code>at least 1 IT component (solution building block, SBB), exactly 1 leading TRM category</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Architecture building block (ABB) in exactly one platform</b></td><td class="small"><code>platform groups ABB: exactly 1</code></td><td class="num">33</td>
+<td class="small"></td></tr><tr><td><b>Architecture building block (ABB) in exactly one platform</b></td><td class="small"><code>platform groups ABB: exactly 1</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Application supports a business capability</b></td><td class="small"><code>at least 1 business capability</code></td><td class="num">11</td>
+<td class="small"></td></tr><tr><td><b>Application supports a business capability</b></td><td class="small"><code>at least 1 business capability</code></td><td class="num">13</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Direct capability link only where no application sits between</b></td><td class="small"><code>service supports a capability directly: none of the applications on the service supports that capability</code></td><td class="num">0</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Application uses a technology service</b></td><td class="small"><code>at least 1 technology service, never a product version directly</code></td><td class="num">11</td>
+<td class="small"></td></tr><tr><td><b>Application uses a technology service</b></td><td class="small"><code>at least 1 technology service, never a product version directly</code></td><td class="num">13</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>IT component with provider, TRM category and standard status</b></td><td class="small"><code>exactly 1 provider, exactly 1 TRM category, status from the Standards Information Base (SIB) set</code></td><td class="num">50</td>
+<td class="small"></td></tr><tr><td><b>IT component with provider, TRM category and standard status</b></td><td class="small"><code>exactly 1 provider, exactly 1 TRM category, status from the Standards Information Base (SIB) set</code></td><td class="num">51</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Interface with one providing application</b></td><td class="small"><code>exactly 1 provider application</code></td><td class="num">4</td>
+<td class="small"></td></tr><tr><td><b>Interface with one providing application</b></td><td class="small"><code>exactly 1 provider application</code></td><td class="num">8</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Work package contributes to an objective</b></td><td class="small"><code>at least 1 objective</code></td><td class="num">9</td>
+<td class="small"></td></tr><tr><td><b>Work package contributes to an objective</b></td><td class="small"><code>at least 1 objective</code></td><td class="num">10</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Requirement derived from a driver</b></td><td class="small"><code>at least 1 driver</code></td><td class="num">8</td>
 <td class="num"><span class="ok">0</span></td>
@@ -209,7 +209,7 @@ IT component in the architecture repository, so a lifecycle change in the archit
 </tbody></table>
 </main>
 <footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "system-rules.html", "route": "/system-rules", "routeFile": "system-rules.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "system-rules.html", "route": "/system-rules", "routeFile": "system-rules.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

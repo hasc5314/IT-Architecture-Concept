@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worked examples: from architecture to asset</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2027-12-31/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/roles.html"><b>Views by role</b></a><hr><a href="../../d/2027-12-31/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-12-31/domain/infra.html">IT leadership domains</a><a href="../../d/2027-12-31/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
+        <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
+        <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <hr>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../d/2027-12-31/t/asset/person.html">People</a><a href="../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-12-31/locations.html"><b>All locations</b></a><a href="../../d/2027-12-31/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-12-31/map.html">Locations worldwide (map)</a><a href="../../d/2027-12-31/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2027-12-31/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-12-31/discovery/sources.html">Data sources</a><a href="../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-12-31/discovery/devices.html">Devices</a><a href="../../d/2027-12-31/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-12-31/vci.html">Virtual CIs</a>
+    <a href="../../d/2027-12-31/rules.html">Mapping rules</a>
+    <a href="../../d/2027-12-31/system-rules.html">System rules</a>
+    <a href="../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Worked examples: from architecture to asset</h1>
+<p class="lead">Three business needs, each followed through every layer of the <a href="../../d/2027-12-31/concept.html">concept</a>: why it exists
+(motivation), what the business does with it (capabilities, applications), which services carry it (technology services, their
+architecture building block, ABB, and the solution building blocks, SBB), where it stands (Virtual CIs and CIs per location), what
+was bought (assets, contracts), what the systems measure (AS-IS) and what changes it (work packages, operational changes).
+The left column says how the layer connects to the one above; the right column is read live from the data for the
+architecture state Target 2027-12-31.</p>
+<ol class="small"><li><a href="#saas-office"><b>Office suite as a cloud service on standard endpoints</b></a>: Cloud collaboration suite (SaaS) used on managed clients</li><li><a href="#time-attendance"><b>Time tracking with identity, local servers and a central database</b></a>: On-premises application with directory, server and database dependencies</li><li><a href="#mes-dwh"><b>Manufacturing execution at the plants with a cloud data warehouse</b></a>: Plant-local clients and OT network, central database, analytics as a cloud service</li></ol>
+
+
+<section class="example" id="saas-office">
+<h2>1. Office suite as a cloud service on standard endpoints</h2>
+<p>Mail, chat, documents and the office apps come from a SaaS provider. The company runs no server for it, but every user needs a managed client, a cloud identity with MFA and a way out to the internet. The SaaS part has no location; the clients and the network that carry it stand at every site.</p>
+<div class="exchain">
+  <a href="#saas-office-mot"><b>6</b>motivation</a>
+  <a href="#saas-office-biz"><b>2</b>capabilities</a>
+  <a href="#saas-office-app"><b>1</b>applications</a>
+  <a href="#saas-office-tech"><b>10</b>services (ABB, SBB)</a>
+  <a href="#saas-office-cfg"><b>6497</b>CIs at 30 sites</a>
+  <a href="#saas-office-ast"><b>6497</b>assets</a>
+  <a href="#saas-office-asis"><b>5</b>AS-IS sources</a>
+  <a href="#saas-office-chg"><b>2</b>work packages</a>
+</div>
+<table class="grid exlayers"><tbody>
+
+<tr id="saas-office-mot"><th>Motivation<p>Principle SaaS first for commodity services decides the provider portfolio; identity is the perimeter makes the cloud identity a hard prerequisite.</p></th><td>
+<span class="chip">Driver</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-COST">Cost pressure</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-02">SaaS first for commodity services</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-02)</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-09">Identity is the perimeter</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-09)</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-11">Standardize and consolidate</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-11)</a><br><span class="chip">Requirement</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br><span class="chip">Requirement</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br>
+</td></tr>
+
+<tr id="saas-office-biz"><th>Business<p>One application supports communication and document management for office, R&amp;D and IT users. Its systems record is the tenant, not a server.</p></th><td>
+<b>Business capabilities</b> (<a href="../../d/2027-12-31/ea/capabilities.html">map</a>): <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-COL-COM">Communication</a> <span class="muted small">in Collaboration &amp; Communication</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-COL-DOC">Document &amp; Knowledge Management</a> <span class="muted small">in Collaboration &amp; Communication</span><br>
+<b>Processes</b>: <span class="muted">none, a supporting service</span><br>
+<b>Users</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-IT">IT Operations</a> <span class="muted small">Approx. 14 users</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a> <span class="muted small">Approx. 50 users</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a> <span class="muted small">Approx. 6 users</span>
+</td></tr>
+
+<tr id="saas-office-app"><th>Application</th><td>
+<table class="grid inner"><thead><tr><th>Application</th><th>Criticality</th><th>Hosting</th><th>Lifecycle</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/deps/APP-M365.html">Microsoft 365</a></td><td>businessCritical</td><td>SaaS</td>
+<td><span class="chip ok">active</span></td></tr>
+</tbody></table>
+
+<b>Systems (instances)</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-M365-PRD">Microsoft 365 Tenant</a> <span class="muted small">publicCloud</span>
+</td></tr>
+
+<tr id="saas-office-tech"><th>Technology<p>The application is realized by application services (collaboration, office apps) and relies on technology services: managed client, cloud identity, endpoint management and protection, internet breakout. Each service has one ABB and is implemented by SBBs with a standard status.</p></th><td>
+<table class="grid inner"><thead><tr><th>Service</th><th>Type, scope</th><th>ABB, TRM category</th><th>SBBs (standard status)</th><th>Used by</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td>
+<td class="small">Application service<br>local, provided for 26 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365A">Office apps on managed clients</a><br><a href="../../d/2027-12-31/ea/trm.html">Productivity &amp; Collaboration Suites</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</span> </td>
+<td class="small">APP-M365</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365BKP">SaaS collaboration backup</a><br><a href="../../d/2027-12-31/ea/trm.html">Backup &amp; Recovery</a></td>
+<td class="small"><span class="chip sib-retired" title="Retired">Veeam Backup for Microsoft 365 8</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2022</span> </td>
+<td class="small">APP-M365</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td>
+<td class="small">Application service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-M365C">Cloud collaboration suite (mail, chat, documents)</a><br><a href="../../d/2027-12-31/ea/trm.html">Productivity &amp; Collaboration Suites</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Exchange Online</span> <span class="chip sib-standard" title="Standard">Microsoft Teams</span> <span class="chip sib-standard" title="Standard">OneDrive for Business</span> <span class="chip sib-standard" title="Standard">SharePoint Online</span> </td>
+<td class="small">APP-M365</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="small">Business service<br>local, provided for 16 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MWC">Managed office client</a><br><a href="../../d/2027-12-31/ea/trm.html">Client Platforms</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Dell Latitude 5450</span> <span class="chip sib-retired" title="Retired">Windows 10 22H2</span> <span class="chip sib-retired" title="Retired">Windows 11 Enterprise 23H2</span> <span class="chip sib-standard" title="Standard">Windows 11 Enterprise 24H2</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-ENTRA">Cloud identity with MFA and conditional access</a><br><a href="../../d/2027-12-31/ea/trm.html">Identity &amp; Access</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Microsoft Entra ID</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MDM.html">Endpoint Management (Intune)</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MDM">Cloud endpoint management</a><br><a href="../../d/2027-12-31/ea/trm.html">Endpoint Management</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Microsoft Intune</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-EDR">Endpoint detection and response</a><br><a href="../../d/2027-12-31/ea/trm.html">Endpoint Security</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Microsoft Defender for Endpoint</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td>
+<td class="small">Business service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-CLBKP">Client data sync to personal cloud storage</a><br><a href="../../d/2027-12-31/ea/trm.html">Backup &amp; Recovery</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">OneDrive for Business</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-IFW">Central internet breakout with perimeter firewall</a><br><a href="../../d/2027-12-31/ea/trm.html">Firewalls &amp; Internet Access</a></td>
+<td class="small"><span class="chip sib-retired" title="Retired">PAN-OS 10.2</span> <span class="chip sib-deprecated" title="Deprecated">PAN-OS 11.1</span> <span class="chip sib-standard" title="Standard">Palo Alto PA-3410</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td>
+<td class="small">Technology service<br>local, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-WAN">WAN edge router per site</a><br><a href="../../d/2027-12-31/ea/trm.html">Routing &amp; WAN</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Cisco Catalyst 8300</span> <span class="chip sib-deprecated" title="Deprecated">Cisco IOS XE 17.12</span> <span class="chip sib-retired" title="Retired">Cisco IOS XE 17.9</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr>
+</tbody></table>
+</td></tr>
+
+<tr id="saas-office-cfg"><th>Configuration<p>SaaS services have no Virtual CI. The office apps and the managed client do: one per site, with the clients as members. Clients outside the standard are grouped in a non-conformant Virtual CI with a dispensation, run by site IT.</p></th><td>
+<b><a href="../../d/2027-12-31/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></b>:
+25 Virtual CIs, 6232 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-866EA045F8.html">BCN-OF-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-25C5C6DCBD.html">BER-OF-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-237721F10D.html">BLR-RD-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-A0506A6333.html">CHI-OF-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-46022DD71E.html">DET-PL-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-53CDA81435.html">DXB-OF-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-1ECC2D4618.html">FRA-OF-M365A</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-E41445B73D.html">GOT-RD-M365A</a> <span class="chip cl-conformant">Conformant</span> <span class="muted">and 17 more</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></b>:
+1 Virtual CIs, 1 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-32E0C912F9.html">FRA-DC-M365BKP</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></b>:
+24 Virtual CIs, 3918 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-870F13A12C.html">BCN-OF-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-4CE4BFB84C.html">BER-OF-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-C86E49CD1A.html">BLR-RD-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-614C4D1CA5.html">CHI-OF-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-6394A14626.html">DET-PL-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-9B9D3B3DE9.html">DXB-OF-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-D6CD461228.html">FRA-OF-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-DA1463DAAF.html">GOT-RD-MWC-OFFICE</a> <span class="chip cl-conformant">Conformant</span> <span class="muted">and 16 more</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-MDM.html">Endpoint Management (Intune)</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></b>:
+4 Virtual CIs, 12 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-282AA87037.html">ASH-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-DFA639EC5A.html">FRA-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-36D5972299.html">MUC-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-AF0D8053FA.html">SIN-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></b>:
+30 Virtual CIs, 52 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-C178DF84D0.html">ASH-DC-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-0A564E5FBF.html">BCN-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-EE8615B6BB.html">BER-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-6454084681.html">BLR-RD-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-CDF3736042.html">CHI-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-CB9D119F3B.html">DET-PL-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-72C0B7D3AB.html">DXB-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-9C71BB59A0.html">FRA-DC-WAN</a> <span class="chip cl-conformant">Conformant</span> <span class="muted">and 22 more</span>
+<br>
+
+<p class="small muted">A Virtual CI belongs to the service, not to one application: shared services such as the server or
+database service list all their CIs here, also those of other applications.</p>
+<b>CIs by compliance level</b>: <span class="chip cl-fully_conformant">Fully conformant 4693</span> <span class="chip cl-non_conformant">Non-conformant 1757</span> <span class="chip cl-compliant">Compliant 47</span> 
+<br><b>Dispensations</b> (24, clients outside the standard, run by site IT):
+<a href="../../d/2027-12-31/governance.html#dispensations">BCN-OF-CLIENT-NC</a> <span class="muted small">93 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">BER-OF-CLIENT-NC</a> <span class="muted small">6 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">BLR-RD-CLIENT-NC</a> <span class="muted small">123 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">CHI-OF-CLIENT-NC</a> <span class="muted small">169 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">DET-PL-CLIENT-NC</a> <span class="muted small">235 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">DXB-OF-CLIENT-NC</a> <span class="muted small">18 CIs, until 2027-06-03</span> <span class="muted">and 18 more</span>
+</td></tr>
+
+<tr id="saas-office-ast"><th>Assets and contracts<p>Each CI is backed by an asset; licences and support are provider contracts, costs come from the ERP.</p></th><td>
+<b>Assets behind the CIs</b>: Laptop 6041, Workstation 391, Router 52, Firewall 12, Virtual Server 1<br>
+<b>Providers of the SBBs</b>: Cisco, Dell, Microsoft, Palo Alto Networks, Veeam<br>
+<b>Contracts</b>: <a href="../../d/2027-12-31/t/asset/contract/row/CON-CSCO-SN.html">Cisco Smart Net Total Care</a> <span class="muted small">Maintenance, 38,000.0 per year, until 2027-12-31, 860 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-DELL-PS.html">Dell ProSupport Plus</a> <span class="muted small">Warranty, 52,000.0 per year, until 2027-12-31, 10226 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-EA.html">Microsoft Enterprise Agreement (Windows Server DC)</a> <span class="muted small">Software License, 96,000.0 per year, until 2027-12-31, 595 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-M365.html">Microsoft 365 E5</a> <span class="muted small">Software License, 210,000.0 per year, until 2027-12-31</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-PAN-SUP.html">Palo Alto Premium Support</a> <span class="muted small">Maintenance, 21,000.0 per year, until 2027-12-31, 52 assets</span>
+</td></tr>
+
+<tr id="saas-office-asis"><th>AS-IS<p>Endpoint management, cloud identity, endpoint protection and the network see the clients and keep the assets current. A client the network sees without an asset lands on the error report of its site.</p></th><td>
+<table class="grid inner"><thead><tr><th>Source</th><th>Frequency</th><th class="num">Assets of this example it sees</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/discovery/sources.html">Microsoft Intune</a></td><td>hourly</td><td class="num">5389</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Microsoft Entra ID</a></td><td>hourly</td><td class="num">6432</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Microsoft Defender for Endpoint</a></td><td>hourly</td><td class="num">5958</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Configuration Manager (software distribution)</a></td><td>daily</td><td class="num">980</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Network (switch MAC tables, DHCP leases)</a></td><td>every 4 hours</td><td class="num">5760</td></tr>
+</tbody></table>
+<b>Seen without an asset at the same sites</b> (error report per site): <a href="../../d/2027-12-31/locations/SHA-PL.html">SHA-PL</a> 58, <a href="../../d/2027-12-31/locations/DET-PL.html">DET-PL</a> 53, <a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a> 45, <a href="../../d/2027-12-31/locations/MIL-PL.html">MIL-PL</a> 43, <a href="../../d/2027-12-31/locations/WAW-PL.html">WAW-PL</a> 39, <a href="../../d/2027-12-31/locations/JNB-PL.html">JNB-PL</a> 27, <a href="../../d/2027-12-31/locations/LON-OF.html">LON-OF</a> 17, <a href="../../d/2027-12-31/locations/BLR-RD.html">BLR-RD</a> 17, <a href="../../d/2027-12-31/locations/CHI-OF.html">CHI-OF</a> 15, <a href="../../d/2027-12-31/locations/PAR-OF.html">PAR-OF</a> 14 <span class="muted">and 16 more sites</span>
+</td></tr>
+
+<tr id="saas-office-chg"><th>Change<p>Licences are a provider contract in configuration. Office versions that leave support become operational changes on the clients.</p></th><td>
+<table class="grid inner"><thead><tr><th>Work package</th><th>Level</th><th>Due</th><th>Touches</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-HWSUP">Add a second server hardware provider</a></td><td><span class="chip lvl-strategic">strategic</span> <span class="small muted">initiative</span></td><td>2027-12-31</td><td class="small">Dell</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-03-31</td><td class="small">Cisco IOS XE 17.9,PAN-OS 10.2</td></tr>
+
+</tbody></table>
+<b>Gaps</b>: <a href="../../d/2027-12-31/governance.html#gaps">GAP-02</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-03</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-13</a> → target<br>
+<b>Operational changes on these CIs</b>: 18: CHG-00009 <span class="small muted">BER-OF 2026-12-08 scheduled</span>, CHG-00019 <span class="small muted">CHI-OF 2026-12-12 scheduled</span>, CHG-00061 <span class="small muted">DET-PL 2026-12-30 scheduled</span>, CHG-00063 <span class="small muted">DXB-OF 2026-12-30 scheduled</span>, CHG-00064 <span class="small muted">DXB-OF 2026-12-31 scheduled</span> …
+(<a href="../../d/2027-12-31/work-packages.html#operational">all</a>)
+</td></tr>
+</tbody></table>
+</section>
+
+<section class="example" id="time-attendance">
+<h2>2. Time tracking with identity, local servers and a central database</h2>
+<p>A time and attendance application records working times for all employees. It runs on managed Windows servers in the datacenters, keeps its data in the central SQL database service, takes the users from the directory and hands the times to payroll every night.</p>
+<div class="exchain">
+  <a href="#time-attendance-mot"><b>7</b>motivation</a>
+  <a href="#time-attendance-biz"><b>2</b>capabilities</a>
+  <a href="#time-attendance-app"><b>3</b>applications</a>
+  <a href="#time-attendance-tech"><b>3</b>services (ABB, SBB)</a>
+  <a href="#time-attendance-cfg"><b>535</b>CIs at 4 sites</a>
+  <a href="#time-attendance-ast"><b>535</b>assets</a>
+  <a href="#time-attendance-asis"><b>5</b>AS-IS sources</a>
+  <a href="#time-attendance-chg"><b>2</b>work packages</a>
+</div>
+<table class="grid exlayers"><tbody>
+
+<tr id="time-attendance-mot"><th>Motivation<p>Personal data stays in the EU and production runs only on supported technology: both are requirements the application inherits.</p></th><td>
+<span class="chip">Driver</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-OBSOL">Vendor end of support</a><br><span class="chip">Driver</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-REG">Regulation</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-03">No end-of-life technology in production</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-03)</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-09">Identity is the perimeter</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-09)</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-13">Central services, local only where needed</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-13)</a><br><span class="chip">Requirement</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-SUP">Production runs only on vendor-supported technology</a><br><span class="chip">Requirement</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br>
+</td></tr>
+
+<tr id="time-attendance-biz"><th>Business<p>The application supports the capability time and attendance and the payroll. Interfaces: identities from the directory, working times to payroll.</p></th><td>
+<b>Business capabilities</b> (<a href="../../d/2027-12-31/ea/capabilities.html">map</a>): <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-HR-PAY">Payroll</a> <span class="muted small">in Human Resources</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-HR-TIME">Time &amp; Attendance</a> <span class="muted small">in Human Resources</span><br>
+<b>Processes</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE">Hire to Retire</a><br>
+<b>Users</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a> <span class="muted small">Approx. 50 users</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a> <span class="muted small">Approx. 6 users</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-SHOP">Production (Shopfloor Workers)</a> <span class="muted small">Approx. 180 users</span>
+</td></tr>
+
+<tr id="time-attendance-app"><th>Application</th><td>
+<table class="grid inner"><thead><tr><th>Application</th><th>Criticality</th><th>Hosting</th><th>Lifecycle</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/deps/APP-TIME.html">Time &amp; Attendance</a></td><td>businessCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-AD.html">Active Directory</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-HR.html">HR &amp; Payroll</a> <span class="muted small">neighbour</span></td><td>businessCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr>
+</tbody></table>
+<b>Interfaces</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-AD-TIME">Active Directory -&gt; Time &amp; Attendance identities</a> <span class="muted small">onDemand</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-HR-AD">HR -&gt; Active Directory Provisioning</a> <span class="muted small">onDemand</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-TIME-HR">Time &amp; Attendance -&gt; Payroll working times</a> <span class="muted small">daily</span><br>
+<b>Systems (instances)</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-TIME-PRD">Time &amp; Attendance Production</a> <span class="muted small">onPremise</span>
+</td></tr>
+
+<tr id="time-attendance-tech"><th>Technology<p>Three technology services carry it: managed Windows server, managed SQL server and the directory. Their ABBs are vendor-neutral; the SBBs say which versions are standard, deprecated or retired.</p></th><td>
+<table class="grid inner"><thead><tr><th>Service</th><th>Type, scope</th><th>ABB, TRM category</th><th>SBBs (standard status)</th><th>Used by</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-DIR">On-premises directory</a><br><a href="../../d/2027-12-31/ea/trm.html">Identity &amp; Access</a></td>
+<td class="small"><span class="chip sib-deprecated" title="Deprecated">Windows Server 2022</span> </td>
+<td class="small">APP-TIME</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MSSQL">Managed relational database (Windows)</a><br><a href="../../d/2027-12-31/ea/trm.html">Relational Databases</a></td>
+<td class="small"><span class="chip sib-retired" title="Retired">Microsoft SQL Server 2016</span> <span class="chip sib-deprecated" title="Deprecated">Microsoft SQL Server 2019</span> <span class="chip sib-standard" title="Standard">Microsoft SQL Server 2022</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2019</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2022</span> </td>
+<td class="small">APP-TIME</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-MWS">Virtual Windows server</a><br><a href="../../d/2027-12-31/ea/trm.html">Operating Systems</a></td>
+<td class="small"><span class="chip sib-deprecated" title="Deprecated">VMware vSphere ESXi 8</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2016</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2019</span> <span class="chip sib-deprecated" title="Deprecated">Windows Server 2022</span> <span class="chip sib-standard" title="Standard">Windows Server 2025</span> </td>
+<td class="small">APP-TIME</td></tr>
+</tbody></table>
+</td></tr>
+
+<tr id="time-attendance-cfg"><th>Configuration<p>Each service has one Virtual CI per datacenter; the application&#39;s servers, database instances and domain controllers are members. A server that still runs a retired version drops out of the Virtual CI.</p></th><td>
+<b><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></b>:
+2 Virtual CIs, 4 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-DC5E028DFB.html">FRA-DC-DIR</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-776868B595.html">MUC-DC-DIR</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></b>:
+4 Virtual CIs, 58 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-A11B55B441.html">ASH-DC-MSSQL</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-66D7C4948E.html">FRA-DC-MSSQL</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-75A2A2EE00.html">MUC-DC-MSSQL</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-5943347034.html">SIN-DC-MSSQL</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></b>:
+4 Virtual CIs, 534 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-BC63573692.html">ASH-DC-MWS</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-30EEBC1C8B.html">FRA-DC-MWS</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-91DB9A868F.html">MUC-DC-MWS</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-2D850B497E.html">SIN-DC-MWS</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+
+<p class="small muted">A Virtual CI belongs to the service, not to one application: shared services such as the server or
+database service list all their CIs here, also those of other applications.</p>
+<b>CIs by compliance level</b>: <span class="chip cl-compliant">Compliant 456</span> <span class="chip cl-fully_conformant">Fully conformant 78</span> <span class="chip cl-non_conformant">Non-conformant 1</span> 
+
+</td></tr>
+
+<tr id="time-attendance-ast"><th>Assets and contracts<p>Each CI is backed by an asset; licences and support are provider contracts, costs come from the ERP.</p></th><td>
+<b>Assets behind the CIs</b>: Virtual Server 535<br>
+<b>Providers of the SBBs</b>: Broadcom, Microsoft<br>
+<b>Contracts</b>: <a href="../../d/2027-12-31/t/asset/contract/row/CON-BRCM-VCF.html">VMware vSphere Subscription</a> <span class="muted small">Software License, 44,000.0 per year, until 2027-12-31, 4 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-EA.html">Microsoft Enterprise Agreement (Windows Server DC)</a> <span class="muted small">Software License, 96,000.0 per year, until 2027-12-31, 595 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-M365.html">Microsoft 365 E5</a> <span class="muted small">Software License, 210,000.0 per year, until 2027-12-31</span>
+</td></tr>
+
+<tr id="time-attendance-asis"><th>AS-IS<p>The virtualization manager, software distribution and the directory see the servers; the database instances come from the software inventory.</p></th><td>
+<table class="grid inner"><thead><tr><th>Source</th><th>Frequency</th><th class="num">Assets of this example it sees</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/discovery/sources.html">Virtualization manager (VM and host inventory)</a></td><td>daily</td><td class="num">535</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Configuration Manager (software distribution)</a></td><td>daily</td><td class="num">535</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Active Directory</a></td><td>daily</td><td class="num">535</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Microsoft Defender for Endpoint</a></td><td>hourly</td><td class="num">509</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Network (switch MAC tables, DHCP leases)</a></td><td>every 4 hours</td><td class="num">535</td></tr>
+</tbody></table>
+<b>Seen without an asset at the same sites</b> (error report per site): <span class="muted">none</span>
+</td></tr>
+
+<tr id="time-attendance-chg"><th>Change<p>The tactical project that migrates SQL Server 2016 lists this application; it creates one operational change per database server that still runs the old version.</p></th><td>
+<table class="grid inner"><thead><tr><th>Work package</th><th>Level</th><th>Due</th><th>Touches</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-03-31</td><td class="small">Time &amp; Attendance,Microsoft SQL Server 2016</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-01-12</td><td class="small">Windows Server 2016</td></tr>
+
+</tbody></table>
+<b>Gaps</b>: <a href="../../d/2027-12-31/governance.html#gaps">GAP-06</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-08</a> → transition<br>
+<b>Operational changes on these CIs</b>: 72: CHG-00459 <span class="small muted">ASH-DC 2026-12-05 scheduled</span>, CHG-00460 <span class="small muted">ASH-DC 2026-12-05 scheduled</span>, CHG-00461 <span class="small muted">ASH-DC 2026-12-06 scheduled</span>, CHG-00462 <span class="small muted">ASH-DC 2026-12-06 scheduled</span>, CHG-00463 <span class="small muted">ASH-DC 2026-12-06 scheduled</span> …
+(<a href="../../d/2027-12-31/work-packages.html#operational">all</a>)
+</td></tr>
+</tbody></table>
+</section>
+
+<section class="example" id="mes-dwh">
+<h2>3. Manufacturing execution at the plants with a cloud data warehouse</h2>
+<p>The manufacturing execution system runs the orders on the lines. Its database sits in the datacenter, the line PCs and the OT network stand in every plant. Production results go to a cloud data warehouse that is being introduced as a strategic work package; in the baseline it is still in the phase-in.</p>
+<div class="exchain">
+  <a href="#mes-dwh-mot"><b>6</b>motivation</a>
+  <a href="#mes-dwh-biz"><b>4</b>capabilities</a>
+  <a href="#mes-dwh-app"><b>4</b>applications</a>
+  <a href="#mes-dwh-tech"><b>8</b>services (ABB, SBB)</a>
+  <a href="#mes-dwh-cfg"><b>3139</b>CIs at 30 sites</a>
+  <a href="#mes-dwh-ast"><b>3139</b>assets</a>
+  <a href="#mes-dwh-asis"><b>5</b>AS-IS sources</a>
+  <a href="#mes-dwh-chg"><b>5</b>work packages</a>
+</div>
+<table class="grid exlayers"><tbody>
+
+<tr id="mes-dwh-mot"><th>Motivation<p>The driver digital manufacturing leads to the goal connected production and the objective digitize the shopfloor; segment and contain keeps the OT network apart.</p></th><td>
+<span class="chip">Driver</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-DIGI">Digital manufacturing</a><br><span class="chip">Goal</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=GOAL-DIGI">Connected, data-driven production</a><br><span class="chip">Objective</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=OBJ-SHOP">Digitize the shopfloor</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-06">Segment and contain</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-06)</a><br><span class="chip">Principle</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PRN-02">SaaS first for commodity services</a> <a class="small" href="../../d/2027-12-31/governance.html#principles">(PRN-02)</a><br><span class="chip">Requirement</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br>
+</td></tr>
+
+<tr id="mes-dwh-biz"><th>Business<p>Orders come from the ERP, machine data goes to analytics, production results and aggregates go to the data warehouse.</p></th><td>
+<b>Business capabilities</b> (<a href="../../d/2027-12-31/ea/capabilities.html">map</a>): <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-FIN-CTL">Controlling</a> <span class="muted small">in Finance</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-EXE">Production Execution</a> <span class="muted small">in Manufacturing</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-MDA">Machine Data Analytics</a> <span class="muted small">in Manufacturing</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-QM">Quality Management</a> <span class="muted small">in Manufacturing</span><br>
+<b>Processes</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD">Plan to Produce</a><br>
+<b>Users</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a> <span class="muted small">Approx. 50 users</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-SHOP">Production (Shopfloor Workers)</a> <span class="muted small">Approx. 180 users</span>
+</td></tr>
+
+<tr id="mes-dwh-app"><th>Application</th><td>
+<table class="grid inner"><thead><tr><th>Application</th><th>Criticality</th><th>Hosting</th><th>Lifecycle</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/deps/APP-MES.html">MES (Manufacturing Execution)</a></td><td>missionCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-IOT.html">Machine Data Analytics</a> <span class="muted small">neighbour</span></td><td>businessOperational</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-DWH.html">Enterprise Data Warehouse</a></td><td>businessOperational</td><td>SaaS</td>
+<td><span class="chip ok">active</span></td></tr><tr><td><a href="../../d/2027-12-31/deps/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="muted small">neighbour</span></td><td>missionCritical</td><td>onPremise</td>
+<td><span class="chip ok">active</span></td></tr>
+</tbody></table>
+<b>Interfaces</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-ERP-MES">ERP -&gt; MES Production Orders</a> <span class="muted small">realTime</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-IOT-DWH">Machine Data Analytics -&gt; Data Warehouse aggregates</a> <span class="muted small">daily</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-DWH">MES -&gt; Data Warehouse production results</a> <span class="muted small">hourly</span>; <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-IOT">MES -&gt; Machine Data Analytics</a> <span class="muted small">realTime</span><br>
+<b>Systems (instances)</b>: <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-DWH-PRD">Data Warehouse Account</a> <span class="muted small">publicCloud</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-ERP-DEV">ERP Development (DEV)</a> <span class="muted small">onPremise</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-ERP-PRD">ERP Production (PRD)</a> <span class="muted small">onPremise</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-ERP-QAS">ERP Quality Assurance (QAS)</a> <span class="muted small">onPremise</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-IOT-PRD">Machine Data Analytics Production</a> <span class="muted small">onPremise</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-MES-PRD">MES Production</a> <span class="muted small">onPremise</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-MES-TST">MES Test</a> <span class="muted small">onPremise</span>
+</td></tr>
+
+<tr id="mes-dwh-tech"><th>Technology<p>Plant-local services (shopfloor client, OT network) are provided for the plants; the database and the data warehouse are regional or global. The warehouse is a SaaS technology service with its own ABB in the analytics category.</p></th><td>
+<table class="grid inner"><thead><tr><th>Service</th><th>Type, scope</th><th>ABB, TRM category</th><th>SBBs (standard status)</th><th>Used by</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-DBBKP">Database backup with log backup</a><br><a href="../../d/2027-12-31/ea/trm.html">Backup &amp; Recovery</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">NetApp ONTAP 9.14.1</span> <span class="chip sib-deprecated" title="Deprecated">Veeam Backup &amp; Replication 12</span> </td>
+<td class="small">APP-MES</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-ORA">Managed relational database (Linux, standby)</a><br><a href="../../d/2027-12-31/ea/trm.html">Relational Databases</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Oracle Database 19c</span> <span class="chip sib-deprecated" title="Deprecated">Red Hat Enterprise Linux 8</span> </td>
+<td class="small">APP-MES</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="small">Business service<br>local, provided for 7 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-SHOP">Shop floor client on a long-term channel</a><br><a href="../../d/2027-12-31/ea/trm.html">Client Platforms</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Dell OptiPlex XE4</span> <span class="chip sib-retired" title="Retired">Office LTSC 2021</span> <span class="chip sib-deprecated" title="Deprecated">Windows 10 Enterprise LTSC 2019</span> <span class="chip sib-standard" title="Standard">Windows 10 IoT Enterprise LTSC 2021</span> </td>
+<td class="small">APP-MES</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CDWH.html">Cloud Data Warehouse</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-CDWH">Analytical data warehouse as a cloud service</a><br><a href="../../d/2027-12-31/ea/trm.html">Analytics Databases</a></td>
+<td class="small"><span class="chip sib-trial" title="Trial">Snowflake Data Cloud</span> </td>
+<td class="small">APP-DWH</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-OT.html">OT Network (Shopfloor)</a></td>
+<td class="small">Technology service<br>local, provided for 7 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-OT">Industrial network per plant</a><br><a href="../../d/2027-12-31/ea/trm.html">Industrial Networking</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Cisco Catalyst IE3400</span> <span class="chip sib-retired" title="Retired">Cisco IOS XE 17.9</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></td>
+<td class="small">Technology service<br>global, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-SEG">Zone-based network segmentation</a><br><a href="../../d/2027-12-31/ea/trm.html">Network Segmentation</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Cisco Catalyst 9500</span> <span class="chip sib-deprecated" title="Deprecated">PAN-OS 11.1</span> <span class="chip sib-standard" title="Standard">Palo Alto PA-3410</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td>
+<td class="small">Technology service<br>regional, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-IFW">Central internet breakout with perimeter firewall</a><br><a href="../../d/2027-12-31/ea/trm.html">Firewalls &amp; Internet Access</a></td>
+<td class="small"><span class="chip sib-retired" title="Retired">PAN-OS 10.2</span> <span class="chip sib-deprecated" title="Deprecated">PAN-OS 11.1</span> <span class="chip sib-standard" title="Standard">Palo Alto PA-3410</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td>
+<td class="small">Technology service<br>local, provided for 30 locations</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ABB-WAN">WAN edge router per site</a><br><a href="../../d/2027-12-31/ea/trm.html">Routing &amp; WAN</a></td>
+<td class="small"><span class="chip sib-standard" title="Standard">Cisco Catalyst 8300</span> <span class="chip sib-deprecated" title="Deprecated">Cisco IOS XE 17.12</span> <span class="chip sib-retired" title="Retired">Cisco IOS XE 17.9</span> </td>
+<td class="small"><span class="muted">directly</span></td></tr>
+</tbody></table>
+</td></tr>
+
+<tr id="mes-dwh-cfg"><th>Configuration<p>Each plant has its own Virtual CIs for the line PCs and the OT switches. The data warehouse has none: no hardware of its own, only a contract with the provider.</p></th><td>
+<b><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></b>:
+<span class="muted">no Virtual CI</span><br>
+<b><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></b>:
+4 Virtual CIs, 11 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-4032D38578.html">ASH-DC-ORA</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-99ED47E4C3.html">FRA-DC-ORA</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-9AC90FA6B2.html">MUC-DC-ORA</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-7A96BECF81.html">SIN-DC-ORA</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></b>:
+7 Virtual CIs, 2924 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-F9B52C7B46.html">DET-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-5E429DF3F6.html">ING-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-DB90092C87.html">JNB-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-82B42AE9B1.html">MIL-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-61B35B760F.html">MTY-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-E87B7F2882.html">SHA-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-6151CF28F9.html">WAW-PL-SHOP-PROD</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-CDWH.html">Cloud Data Warehouse</a></b>:
+<span class="muted">SaaS, no hardware of its own</span><br>
+<b><a href="../../d/2027-12-31/service/BB-OT.html">OT Network (Shopfloor)</a></b>:
+7 Virtual CIs, 140 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-18DBBF3B78.html">DET-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-70FCD1B5D2.html">ING-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-5252EB2BE4.html">JNB-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-4C312FE761.html">MIL-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-CC37D86459.html">MTY-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-8DCFDA8F83.html">SHA-PL-OT</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-E58B2FE5D4.html">WAW-PL-OT</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></b>:
+<span class="muted">no Virtual CI</span><br>
+<b><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></b>:
+4 Virtual CIs, 12 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-282AA87037.html">ASH-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-DFA639EC5A.html">FRA-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-36D5972299.html">MUC-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-AF0D8053FA.html">SIN-DC-IFW</a> <span class="chip cl-conformant">Conformant</span>
+<br>
+<b><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></b>:
+30 Virtual CIs, 52 CIs.
+  <a href="../../d/2027-12-31/vci/VCI-C178DF84D0.html">ASH-DC-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-0A564E5FBF.html">BCN-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-EE8615B6BB.html">BER-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-6454084681.html">BLR-RD-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-CDF3736042.html">CHI-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-CB9D119F3B.html">DET-PL-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-72C0B7D3AB.html">DXB-OF-WAN</a> <span class="chip cl-conformant">Conformant</span>, <a href="../../d/2027-12-31/vci/VCI-9C71BB59A0.html">FRA-DC-WAN</a> <span class="chip cl-conformant">Conformant</span> <span class="muted">and 22 more</span>
+<br>
+
+<p class="small muted">A Virtual CI belongs to the service, not to one application: shared services such as the server or
+database service list all their CIs here, also those of other applications.</p>
+<b>CIs by compliance level</b>: <span class="chip cl-fully_conformant">Fully conformant 2332</span> <span class="chip cl-compliant">Compliant 649</span> <span class="chip cl-non_conformant">Non-conformant 158</span> 
+<br><b>Dispensations</b> (7, clients outside the standard, run by site IT):
+<a href="../../d/2027-12-31/governance.html#dispensations">DET-PL-CLIENT-NC</a> <span class="muted small">235 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">ING-PL-CLIENT-NC</a> <span class="muted small">1 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">JNB-PL-CLIENT-NC</a> <span class="muted small">147 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">MIL-PL-CLIENT-NC</a> <span class="muted small">201 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">MTY-PL-CLIENT-NC</a> <span class="muted small">227 CIs, until 2027-06-03</span>, <a href="../../d/2027-12-31/governance.html#dispensations">SHA-PL-CLIENT-NC</a> <span class="muted small">274 CIs, until 2027-06-03</span> <span class="muted">and 1 more</span>
+</td></tr>
+
+<tr id="mes-dwh-ast"><th>Assets and contracts<p>Each CI is backed by an asset; licences and support are provider contracts, costs come from the ERP.</p></th><td>
+<b>Assets behind the CIs</b>: Industrial PC 2924, Industrial Switch 140, Router 52, Firewall 12, Virtual Server 11<br>
+<b>Providers of the SBBs</b>: Cisco, Dell, Microsoft, NetApp, Oracle, Palo Alto Networks, Red Hat, Snowflake, Veeam<br>
+<b>Contracts</b>: <a href="../../d/2027-12-31/t/asset/contract/row/CON-CSCO-SN.html">Cisco Smart Net Total Care</a> <span class="muted small">Maintenance, 38,000.0 per year, until 2027-12-31, 860 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-DELL-PS.html">Dell ProSupport Plus</a> <span class="muted small">Warranty, 52,000.0 per year, until 2027-12-31, 10226 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-EA.html">Microsoft Enterprise Agreement (Windows Server DC)</a> <span class="muted small">Software License, 96,000.0 per year, until 2027-12-31, 595 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-MS-M365.html">Microsoft 365 E5</a> <span class="muted small">Software License, 210,000.0 per year, until 2027-12-31</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-NTAP-SE.html">NetApp SupportEdge Premium</a> <span class="muted small">Maintenance, 34,000.0 per year, until 2027-12-31, 2 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-ORCL-SUP.html">Oracle Database Support</a> <span class="muted small">Maintenance, 41,000.0 per year, until 2027-12-31</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-PAN-SUP.html">Palo Alto Premium Support</a> <span class="muted small">Maintenance, 21,000.0 per year, until 2027-12-31, 52 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-RH-SUB.html">Red Hat Enterprise Linux Subscription</a> <span class="muted small">Software License, 18,000.0 per year, until 2027-12-31, 179 assets</span>; <a href="../../d/2027-12-31/t/asset/contract/row/CON-SNOW-CAP.html">Snowflake capacity commitment</a> <span class="muted small">Software License, 36,000.0 per year, until 2027-12-31</span>
+</td></tr>
+
+<tr id="mes-dwh-asis"><th>AS-IS<p>Software distribution and endpoint protection see the line PCs, the network sees the OT switches. Devices on the OT network without an asset go to the plant&#39;s error report.</p></th><td>
+<table class="grid inner"><thead><tr><th>Source</th><th>Frequency</th><th class="num">Assets of this example it sees</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/discovery/sources.html">Configuration Manager (software distribution)</a></td><td>daily</td><td class="num">2924</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Microsoft Defender for Endpoint</a></td><td>hourly</td><td class="num">2935</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Network (switch MAC tables, DHCP leases)</a></td><td>every 4 hours</td><td class="num">3112</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Active Directory</a></td><td>daily</td><td class="num">2924</td></tr><tr><td><a href="../../d/2027-12-31/discovery/sources.html">Virtualization manager (VM and host inventory)</a></td><td>daily</td><td class="num">11</td></tr>
+</tbody></table>
+<b>Seen without an asset at the same sites</b> (error report per site): <a href="../../d/2027-12-31/locations/SHA-PL.html">SHA-PL</a> 58, <a href="../../d/2027-12-31/locations/DET-PL.html">DET-PL</a> 53, <a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a> 45, <a href="../../d/2027-12-31/locations/MIL-PL.html">MIL-PL</a> 43, <a href="../../d/2027-12-31/locations/WAW-PL.html">WAW-PL</a> 39, <a href="../../d/2027-12-31/locations/JNB-PL.html">JNB-PL</a> 27, <a href="../../d/2027-12-31/locations/LON-OF.html">LON-OF</a> 17, <a href="../../d/2027-12-31/locations/BLR-RD.html">BLR-RD</a> 17, <a href="../../d/2027-12-31/locations/CHI-OF.html">CHI-OF</a> 15, <a href="../../d/2027-12-31/locations/PAR-OF.html">PAR-OF</a> 14 <span class="muted">and 16 more sites</span>
+</td></tr>
+
+<tr id="mes-dwh-chg"><th>Change<p>Strategic: the cloud data warehouse closes a gap to the target. Tactical: replacing the old line PCs and the network OS refresh create operational changes per plant.</p></th><td>
+<table class="grid inner"><thead><tr><th>Work package</th><th>Level</th><th>Due</th><th>Touches</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a></td><td><span class="chip lvl-strategic">strategic</span> <span class="small muted">project</span></td><td>2027-09-30</td><td class="small">Enterprise Data Warehouse,Snowflake</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-HWSUP">Add a second server hardware provider</a></td><td><span class="chip lvl-strategic">strategic</span> <span class="small muted">initiative</span></td><td>2027-12-31</td><td class="small">Dell</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-03-31</td><td class="small">Cisco IOS XE 17.9,PAN-OS 10.2</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-01-31</td><td class="small">NetApp ONTAP 9.14.1</td></tr>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a></td><td><span class="chip lvl-tactical">tactical</span> <span class="small muted">project</span></td><td>2027-06-30</td><td class="small">MES (Manufacturing Execution)</td></tr>
+
+</tbody></table>
+<b>Gaps</b>: <a href="../../d/2027-12-31/governance.html#gaps">GAP-02</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-03</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-04</a> → transition, <a href="../../d/2027-12-31/governance.html#gaps">GAP-09</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-10</a> → target, <a href="../../d/2027-12-31/governance.html#gaps">GAP-13</a> → target<br>
+<b>Operational changes on these CIs</b>: 158: CHG-00009 <span class="small muted">BER-OF 2026-12-08 scheduled</span>, CHG-00019 <span class="small muted">CHI-OF 2026-12-12 scheduled</span>, CHG-00033 <span class="small muted">DET-PL 2026-12-18 scheduled</span>, CHG-00034 <span class="small muted">DET-PL 2026-12-18 scheduled</span>, CHG-00035 <span class="small muted">DET-PL 2026-12-19 scheduled</span> …
+(<a href="../../d/2027-12-31/work-packages.html#operational">all</a>)
+</td></tr>
+</tbody></table>
+</section>
+
+</main>
+<footer>v0.4.0 · as of Target 2027-12-31 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "examples.html", "route": "/examples", "routeFile": "examples.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

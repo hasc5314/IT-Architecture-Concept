@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -29,7 +29,7 @@
         <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
         <hr>
-        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -58,7 +58,7 @@
 </header>
 <main>
 <div class="crumbs"><a href="../../d/2027-02-01/roles.html">Views by role</a> / Service Owner</div>
-<h1>Service catalog <span class="count">33</span></h1>
+<h1>Service catalog <span class="count">34</span></h1>
 <p class="lead">All technology services with scope, the number of sites they are delivered to, where their hardware is and how
 healthy they are. A click opens the service owner's view.</p>
 <table class="grid"><thead><tr><th>technology service</th><th>Scope</th><th>Status</th><th class="num">Sites served</th><th>Hardware in</th><th class="num">Virtual CIs</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
@@ -75,6 +75,10 @@ healthy they are. A click opens the service owner's view.</p>
 <td class="num">30</td><td class="small">FRA-DC, MUC-DC</td>
 <td class="num">2</td><td class="num">3</td><td class="num bad">1</td>
 <td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a><br><span class="muted small">Backup &amp; Recovery, Client Platforms</span></td>
+<td><span class="chip" title="Global (all locations)">global</span></td><td><span class="chip none">no EoL date</span></td>
+<td class="num">30</td><td class="small">SaaS</td>
+<td class="num">0</td><td class="num">0</td><td class="num "></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a><br><span class="muted small">Analytics Databases</span></td>
 <td><span class="chip" title="Global (all locations)">global</span></td><td><span class="chip none">no EoL date</span></td>
 <td class="num">30</td><td class="small">SaaS</td>
 <td class="num">0</td><td class="num">0</td><td class="num "></td>
@@ -197,7 +201,7 @@ healthy they are. A click opens the service owner's view.</p>
 <td class="small"></td></tr></tbody></table>
 </main>
 <footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "services.html", "route": "/services", "routeFile": "services.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "services.html", "route": "/services", "routeFile": "services.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

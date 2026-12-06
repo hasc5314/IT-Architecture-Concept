@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -29,7 +29,7 @@
         <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
         <hr>
-        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -59,9 +59,9 @@
 <main>
 <h1>Element types · Fact-Sheet-Typen</h1>
 <div class="cols" style="grid-template-columns:1fr 1fr">
-<p class="lead" lang="de">Was jedes Objekt im EAM-Modell bedeutet, was hineingehört und was nicht, welche Attribute und Beziehungen Pflicht sind und
+<p class="lead" lang="de">Was jedes Architekturelement im Architecture Repository bedeutet, was hineingehört und was nicht, welche Attribute und Beziehungen Pflicht sind und
 wer verantwortlich ist. Namensregeln und Prüfungen stehen in den <a href="../../d/2027-02-01/system-rules.html">System rules</a>, die Struktur im <a href="../../d/2027-02-01/ea/metamodel.html">Meta model</a>.</p>
-<p class="lead" lang="en">What each object of the EAM model means, what belongs in it and what does not, which attributes and relations are mandatory
+<p class="lead" lang="en">What each architecture element in the architecture repository means, what belongs in it and what does not, which attributes and relations are mandatory
 and who is accountable. Naming rules and checks are in the <a href="../../d/2027-02-01/system-rules.html">system rules</a>, the structure in the <a href="../../d/2027-02-01/ea/metamodel.html">meta model</a>.</p>
 </div>
 <p class="small"><a href="#driver">Driver</a> · <a href="#goal">Goal</a> · <a href="#objective">Objective</a> · <a href="#requirement">Requirement</a> · <a href="#principle">Architecture principle</a> · <a href="#capability">Business capability</a> · <a href="#context">Business process</a> · <a href="#organization">Organization</a> · <a href="#application">Application component</a> · <a href="#system">Application instance (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data entity</a> · <a href="#platform">Platform (group of architecture building blocks, ABBs)</a> · <a href="#bb">Technology service</a> · <a href="#abb">Architecture building block (ABB)</a> · <a href="#itc_sw">IT component software (solution building block, SBB)</a> · <a href="#itc_hw">IT component hardware (solution building block, SBB)</a> · <a href="#itc_saas">IT component SaaS (solution building block, SBB)</a> · <a href="#techcat">TRM category (technology reference model)</a> · <a href="#provider">Provider</a> · <a href="#initiative">Work package</a> · <a href="#location">Location</a> · <a href="#dispensation">Dispensation</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
@@ -70,7 +70,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <h2>Motivation</h2>
 <h3 id="driver"><span class="fsicon fs-Driver">D</span> Driver <span class="muted">· Treiber (Driver)</span></h3>
 <p class="small">ID <code>DRV-…</code> · 5 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/DRV-COST.html">DRV-COST</a> Cost pressure, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/DRV-DIGI.html">DRV-DIGI</a> Digital manufacturing, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/DRV-OBSOL.html">DRV-OBSOL</a> Vendor end of support</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DRV-COST">DRV-COST</a> Cost pressure, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DRV-DIGI">DRV-DIGI</a> Digital manufacturing, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DRV-OBSOL">DRV-OBSOL</a> Vendor end of support</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -85,7 +85,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="goal"><span class="fsicon fs-Goal">G</span> Goal <span class="muted">· Ziel (Goal)</span></h3>
 <p class="small">ID <code>GOAL-…</code> · 3 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/GOAL-COST.html">GOAL-COST</a> Lower cost to operate, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/GOAL-DIGI.html">GOAL-DIGI</a> Connected, data-driven production, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/GOAL-RISK.html">GOAL-RISK</a> IT without unmanaged technology risk</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=GOAL-COST">GOAL-COST</a> Lower cost to operate, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=GOAL-DIGI">GOAL-DIGI</a> Connected, data-driven production, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=GOAL-RISK">GOAL-RISK</a> IT without unmanaged technology risk</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -100,7 +100,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="objective"><span class="fsicon fs-Objective">O</span> Objective <span class="muted">· Objective (messbares Ziel)</span></h3>
 <p class="small">ID <code>OBJ-…</code> · 4 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/OBJ-EOL.html">OBJ-EOL</a> Zero end-of-life components by 2027-12-31, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/OBJ-RESIL.html">OBJ-RESIL</a> Recover every critical service within 24 hours, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/OBJ-RISK.html">OBJ-RISK</a> Reduce technology risk</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=OBJ-EOL">OBJ-EOL</a> Zero end-of-life components by 2027-12-31, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=OBJ-RESIL">OBJ-RESIL</a> Recover every critical service within 24 hours, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=OBJ-RISK">OBJ-RISK</a> Reduce technology risk</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -115,7 +115,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="requirement"><span class="fsicon fs-Requirement">R</span> Requirement <span class="muted">· Anforderung (Requirement)</span></h3>
 <p class="small">ID <code>REQ-…</code> · 8 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/REQ-IMMUT.html">REQ-IMMUT</a> An immutable, off-site backup copy, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/REQ-INV.html">REQ-INV</a> Every device and installation is inventoried with an owner, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/REQ-MFA.html">REQ-MFA</a> Multi-factor authentication for every user</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-IMMUT">REQ-IMMUT</a> An immutable, off-site backup copy, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-INV">REQ-INV</a> Every device and installation is inventoried with an owner, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-MFA">REQ-MFA</a> Multi-factor authentication for every user</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -130,7 +130,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="principle"><span class="fsicon fs-Principle">P</span> Architecture principle <span class="muted">· Architekturprinzip</span></h3>
 <p class="small">ID <code>PRN-…</code> · 13 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRN-01.html">PRN-01</a> Virtualization first, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRN-02.html">PRN-02</a> SaaS first for commodity services, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRN-03.html">PRN-03</a> No end-of-life technology in production</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRN-01">PRN-01</a> Virtualization first, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRN-02">PRN-02</a> SaaS first for commodity services, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRN-03">PRN-03</a> No end-of-life technology in production</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -144,8 +144,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h2>Business</h2>
 <h3 id="capability"><span class="fsicon fs-BusinessCapability">B</span> Business capability <span class="muted">· Business Capability (Fähigkeit)</span></h3>
-<p class="small">ID <code>CAP-…</code> · 26 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/CAP-COL.html">CAP-COL</a> Collaboration &amp; Communication, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/CAP-COL-COM.html">CAP-COL-COM</a> Communication, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/CAP-COL-DOC.html">CAP-COL-DOC</a> Document &amp; Knowledge Management</p>
+<p class="small">ID <code>CAP-…</code> · 27 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-COL">CAP-COL</a> Collaboration &amp; Communication, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-COL-COM">CAP-COL-COM</a> Communication, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-COL-DOC">CAP-COL-DOC</a> Document &amp; Knowledge Management</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -160,7 +160,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="context"><span class="fsicon fs-BusinessContext">B</span> Business process <span class="muted">· Business Process (Prozess)</span></h3>
 <p class="small">ID <code>BC-…</code> · 5 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/BC-HIRE2RETIRE.html">BC-HIRE2RETIRE</a> Hire to Retire, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/BC-IDEA2PROD.html">BC-IDEA2PROD</a> Idea to Product (R&amp;D), <a href="../../d/2027-02-01/t/ea/fact_sheet/row/BC-O2C.html">BC-O2C</a> Order to Cash</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE">BC-HIRE2RETIRE</a> Hire to Retire, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD">BC-IDEA2PROD</a> Idea to Product (R&amp;D), <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-O2C">BC-O2C</a> Order to Cash</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -175,7 +175,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="organization"><span class="fsicon fs-Organization">O</span> Organization <span class="muted">· Organisation</span></h3>
 <p class="small">ID <code>ORG-…</code> · 6 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/ORG-AG.html">ORG-AG</a> Example AG, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ORG-DE.html">ORG-DE</a> Germany, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ORG-IT.html">ORG-IT</a> IT Operations</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-AG">ORG-AG</a> Example AG, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-DE">ORG-DE</a> Germany, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-IT">ORG-IT</a> IT Operations</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -189,8 +189,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h2>Application</h2>
 <h3 id="application"><span class="fsicon fs-Application">A</span> Application component <span class="muted">· Application Component (Anwendung)</span></h3>
-<p class="small">ID <code>APP-…</code> · 11 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/APP-AD.html">APP-AD</a> Active Directory, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/APP-BKPC.html">APP-BKPC</a> Backup Console, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/APP-ERP.html">APP-ERP</a> ERP (SAP S/4HANA)</p>
+<p class="small">ID <code>APP-…</code> · 13 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-AD">APP-AD</a> Active Directory, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-BKPC">APP-BKPC</a> Backup Console, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-DWH">APP-DWH</a> Enterprise Data Warehouse</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -204,8 +204,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="system"><span class="fsicon fs-System">S</span> Application instance (environment) <span class="muted">· Application Instance (Umgebung)</span></h3>
-<p class="small">ID <code>SYS-…</code> · 8 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/SYS-ERP-DEV.html">SYS-ERP-DEV</a> ERP Development (DEV), <a href="../../d/2027-02-01/t/ea/fact_sheet/row/SYS-ERP-PRD.html">SYS-ERP-PRD</a> ERP Production (PRD), <a href="../../d/2027-02-01/t/ea/fact_sheet/row/SYS-ERP-QAS.html">SYS-ERP-QAS</a> ERP Quality Assurance (QAS)</p>
+<p class="small">ID <code>SYS-…</code> · 10 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=SYS-DWH-PRD">SYS-DWH-PRD</a> Data Warehouse Account, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=SYS-ERP-DEV">SYS-ERP-DEV</a> ERP Development (DEV), <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=SYS-ERP-PRD">SYS-ERP-PRD</a> ERP Production (PRD)</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -219,8 +219,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="interface"><span class="fsicon fs-Interface">I</span> Interface <span class="muted">· Interface (Schnittstelle)</span></h3>
-<p class="small">ID <code>IF-…</code> · 4 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/IF-ERP-MES.html">IF-ERP-MES</a> ERP -&gt; MES Production Orders, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/IF-HR-AD.html">IF-HR-AD</a> HR -&gt; Active Directory Provisioning, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/IF-MES-IOT.html">IF-MES-IOT</a> MES -&gt; Machine Data Analytics</p>
+<p class="small">ID <code>IF-…</code> · 8 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=IF-AD-TIME">IF-AD-TIME</a> Active Directory -&gt; Time &amp; Attendance identities, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=IF-ERP-MES">IF-ERP-MES</a> ERP -&gt; MES Production Orders, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=IF-HR-AD">IF-HR-AD</a> HR -&gt; Active Directory Provisioning</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -234,8 +234,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="data"><span class="fsicon fs-DataObject">D</span> Data entity <span class="muted">· Data Entity (Datenobjekt)</span></h3>
-<p class="small">ID <code>DO-…</code> · 5 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/DO-BOM.html">DO-BOM</a> Bill of Material, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/DO-EMPLOYEE.html">DO-EMPLOYEE</a> Employee, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/DO-INVOICE.html">DO-INVOICE</a> Invoice</p>
+<p class="small">ID <code>DO-…</code> · 6 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DO-BOM">DO-BOM</a> Bill of Material, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DO-EMPLOYEE">DO-EMPLOYEE</a> Employee, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=DO-INVOICE">DO-INVOICE</a> Invoice</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -250,7 +250,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <h2>Technology</h2>
 <h3 id="platform"><span class="fsicon fs-Platform">P</span> Platform (group of architecture building blocks, ABBs) <span class="muted">· Plattform (Gruppe von Architecture Building Blocks, ABBs)</span></h3>
 <p class="small">ID <code>PLT-…</code> · 5 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-DATA.html">PLT-DATA</a> Data Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-DWP.html">PLT-DWP</a> Digital Workplace Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-HDC.html">PLT-HDC</a> Hybrid Datacenter Platform</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-DATA">PLT-DATA</a> Data Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-DWP">PLT-DWP</a> Digital Workplace Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-HDC">PLT-HDC</a> Hybrid Datacenter Platform</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -264,8 +264,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="bb"><span class="fsicon fs-ITComponent">I</span> Technology service <span class="muted">· Technology Service (IT-Service)</span></h3>
-<p class="small">ID <code>BB-…</code> · 33 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/BB-ADBKP.html">BB-ADBKP</a> AD Forest Recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/BB-BKP.html">BB-BKP</a> Backup Service, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/BB-CH.html">BB-CH</a> ClickHouse Analytics Cluster</p>
+<p class="small">ID <code>BB-…</code> · 34 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-ADBKP">BB-ADBKP</a> AD Forest Recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-BKP">BB-BKP</a> Backup Service, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-CDWH">BB-CDWH</a> Cloud Data Warehouse</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -279,8 +279,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="abb"><span class="fsicon fs-ABB">A</span> Architecture building block (ABB) <span class="muted">· Architecture Building Block (ABB)</span></h3>
-<p class="small">ID <code>ABB-…</code> · 33 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/ABB-ADBKP.html">ABB-ADBKP</a> Directory forest recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ABB-BKP.html">ABB-BKP</a> Server backup with immutable copy, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ABB-CH.html">ABB-CH</a> Analytics database cluster</p>
+<p class="small">ID <code>ABB-…</code> · 34 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ABB-ADBKP">ABB-ADBKP</a> Directory forest recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ABB-BKP">ABB-BKP</a> Server backup with immutable copy, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ABB-CDWH">ABB-CDWH</a> Analytical data warehouse as a cloud service</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -295,7 +295,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="itc_sw"><span class="fsicon fs-ITComponent">I</span> IT component software (solution building block, SBB) <span class="muted">· IT Component Software (Solution Building Block, SBB)</span></h3>
 <p class="small">ID <code>ITC-…</code> · 31 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-CH258.html">ITC-CH258</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-CH263.html">ITC-CH263</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-ESXI8.html">ITC-ESXI8</a> VMware vSphere ESXi</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-CH258">ITC-CH258</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-CH263">ITC-CH263</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ESXI8">ITC-ESXI8</a> VMware vSphere ESXi</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -310,13 +310,13 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="itc_hw"><span class="fsicon fs-ITComponent">I</span> IT component hardware (solution building block, SBB) <span class="muted">· IT Component Hardware (Solution Building Block, SBB)</span></h3>
 <p class="small">ID <code>ITC-…</code> · 11 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-AFFA400.html">ITC-AFFA400</a> NetApp AFF A400, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-C8300.html">ITC-C8300</a> Cisco Catalyst 8300, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-C9136.html">ITC-C9136</a> Cisco Catalyst 9136 Access Point</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-AFFA400">ITC-AFFA400</a> NetApp AFF A400, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C8300">ITC-C8300</a> Cisco Catalyst 8300, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C9136">ITC-C9136</a> Cisco Catalyst 9136 Access Point</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
 <td lang="de">Hardware-Modell eines Herstellers, z. B. ein Server-, Switch- oder Notebook-Modell, mit Verkaufs- und Support-Ende.</td><td lang="en">Vendor hardware model, e.g. a server, switch or notebook model, with end of sale and end of support.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Modelle bzw. Modellreihen, die als Standard eingesetzt werden.</td><td lang="en">Models or model series used as a standard.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
-<td lang="de">Das einzelne Gerät mit Seriennummer (das ist ein Asset bzw. CI). Faustregel: Modell im EAM-Tool, Exemplar im Asset Management.</td><td lang="en">The single device with a serial number (that is an asset or CI). Rule of thumb: model in the architecture repository, unit in asset management.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">Das einzelne Gerät mit Seriennummer (das ist ein Asset bzw. CI). Faustregel: Modell im Architecture Repository, Exemplar im Asset Management.</td><td lang="en">The single device with a serial number (that is an asset or CI). Rule of thumb: model in the architecture repository, unit in asset management.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID, Name, Modell, Hersteller, Verkaufs- und Support-Ende</td><td lang="en">ID, name, model, vendor, end of sale and end of support</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">Provider, TRM-Kategorie, Technology service; Assets über das Produkt</td><td lang="en">Provider, TRM category, technology service; assets via the product</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Leitung der IT-Domäne</td><td lang="en">Head of the IT domain</td></tr>
@@ -324,8 +324,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="itc_saas"><span class="fsicon fs-ITComponent">I</span> IT component SaaS (solution building block, SBB) <span class="muted">· IT Component SaaS (Solution Building Block, SBB)</span></h3>
-<p class="small">ID <code>ITC-…</code> · 8 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-ENTRA.html">ITC-ENTRA</a> Microsoft Entra ID, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-EXO.html">ITC-EXO</a> Exchange Online, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-INTUNE.html">ITC-INTUNE</a> Microsoft Intune</p>
+<p class="small">ID <code>ITC-…</code> · 9 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ENTRA">ITC-ENTRA</a> Microsoft Entra ID, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-EXO">ITC-EXO</a> Exchange Online, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-INTUNE">ITC-INTUNE</a> Microsoft Intune</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -340,7 +340,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h3 id="techcat"><span class="fsicon fs-TechCategory">T</span> TRM category (technology reference model) <span class="muted">· TRM-Kategorie (Technologie-Referenzmodell)</span></h3>
 <p class="small">ID <code>TRM-…</code> · 45 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/TRM-ANALYTICS.html">TRM-ANALYTICS</a> Analytics Databases, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/TRM-BACKUP.html">TRM-BACKUP</a> Backup &amp; Recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/TRM-CLIENT.html">TRM-CLIENT</a> Client Platforms</p>
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-ANALYTICS">TRM-ANALYTICS</a> Analytics Databases, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-BACKUP">TRM-BACKUP</a> Backup &amp; Recovery, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-CLIENT">TRM-CLIENT</a> Client Platforms</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -354,8 +354,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="provider"><span class="fsicon fs-Provider">P</span> Provider <span class="muted">· Provider (Anbieter)</span></h3>
-<p class="small">ID <code>PRV-…</code> · 13 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRV-BRCM.html">PRV-BRCM</a> Broadcom, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRV-CANON.html">PRV-CANON</a> Canonical, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PRV-CH.html">PRV-CH</a> ClickHouse</p>
+<p class="small">ID <code>PRV-…</code> · 14 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRV-BRCM">PRV-BRCM</a> Broadcom, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRV-CANON">PRV-CANON</a> Canonical, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PRV-CH">PRV-CH</a> ClickHouse</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -369,8 +369,8 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 <h2>Implementation and migration</h2>
 <h3 id="initiative"><span class="fsicon fs-Initiative">I</span> Work package <span class="muted">· Arbeitspaket (Work Package)</span></h3>
-<p class="small">ID <code>INI-…</code> · 9 in the model · e.g.
-<a href="../../d/2027-02-01/t/ea/fact_sheet/row/INI-CH263.html">INI-CH263</a> Upgrade ClickHouse to 26.3 LTS, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/INI-ERP.html">INI-ERP</a> Move to a new ERP platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/INI-HWSUP.html">INI-HWSUP</a> Add a second server hardware provider</p>
+<p class="small">ID <code>INI-…</code> · 10 in the model · e.g.
+<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-CH263">INI-CH263</a> Upgrade ClickHouse to 26.3 LTS, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-DWH">INI-DWH</a> Introduce a cloud data warehouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-ERP">INI-ERP</a> Move to a new ERP platform</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -429,7 +429,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 </main>
 <footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "fact-sheets.html", "route": "/fact-sheets", "routeFile": "fact-sheets.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "fact-sheets.html", "route": "/fact-sheets", "routeFile": "fact-sheets.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

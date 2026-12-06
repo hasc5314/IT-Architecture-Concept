@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -29,7 +29,7 @@
         <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
         <hr>
-        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -62,13 +62,13 @@
 <p class="lead">For CEO, CFO, CIO and business unit heads: Does IT deliver the capabilities, where is the risk, what does it cost, and what is
 being done about it? As of 2027-12-31. Every number links to the details.</p>
 <div class="kpis">
-  <a class="kpi bad" href="../../d/2027-12-31/ea/obsolescence.html"><b>6 / 7</b><span>business-critical applications with EoL risk</span></a>
+  <a class="kpi bad" href="../../d/2027-12-31/ea/obsolescence.html"><b>7 / 8</b><span>business-critical applications with EoL risk</span></a>
   <a class="kpi bad" href="../../d/2027-12-31/software__2afb71a842.html"><b>7,546</b><span>Assets with unsupported operating system</span></a>
   <a class="kpi warn" href="../../d/2027-12-31/discovery/devices.html?win=1&amp;nc=1"><b>100 %</b><span>non-compliant clients (9,044)</span></a>
-  <a class="kpi " href="../../d/2027-12-31/ea/capabilities.html"><b>0 / 18</b><span>Capabilities without a technology service</span></a>
+  <a class="kpi " href="../../d/2027-12-31/ea/capabilities.html"><b>0 / 19</b><span>Capabilities without a technology service</span></a>
   <a class="kpi" href="#kosten"><b>28,888,500</b><span>Hardware purchase value (EUR)</span></a>
-  <a class="kpi" href="#kosten"><b>554,000</b><span>Contracts p.a. (EUR), earliest end 2027-12-31</span></a>
-  <a class="kpi" href="#apps"><b>837,000</b><span>Applications p.a. (EUR)</span></a>
+  <a class="kpi" href="#kosten"><b>590,000</b><span>Contracts p.a. (EUR), earliest end 2027-12-31</span></a>
+  <a class="kpi" href="#apps"><b>909,000</b><span>Applications p.a. (EUR)</span></a>
 </div>
 
 <h2>Capabilities (L1): state of the technology services</h2>
@@ -78,85 +78,91 @@ being done about it? As of 2027-12-31. Every number links to the details.</p>
 <tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-COL">Collaboration &amp; Communication</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">6</td><td class="num">6,706</td>
 <td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-M365.html">Microsoft 365</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-FS.html">File Services</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-INTRA.html">Intranet Portal</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a> <span class="chip bad">EoL</span></td>
 <td class="small">1</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-FIN">Finance</a></td>
-<td><span class="chip bad">EoL</span></td><td class="num">2</td><td class="num">473</td>
+<td><span class="chip bad">EoL</span></td><td class="num">3</td><td class="num">473</td>
 <td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td>
 <td class="small">1</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-GRC">Governance, Risk &amp; Compliance</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">6</td><td class="num">477</td>
 <td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-MON.html">Monitoring</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-BKPC.html">Backup Console</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-AD.html">Active Directory</a></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td>
 <td class="small">2</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-HR">Human Resources</a></td>
-<td><span class="chip bad">EoL</span></td><td class="num">1</td><td class="num">469</td>
-<td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-HR.html">HR &amp; Payroll</a> <span class="chip bad">EoL</span></td>
-<td class="small">1</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-MFG">Manufacturing</a></td>
-<td><span class="chip bad">EoL</span></td><td class="num">5</td><td class="num">151</td>
+<td><span class="chip bad">EoL</span></td><td class="num">3</td><td class="num">531</td>
+<td class="num bad">89</td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a> <span class="chip bad">EoL</span></td>
+<td class="small">2</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-MFG">Manufacturing</a></td>
+<td><span class="chip bad">EoL</span></td><td class="num">6</td><td class="num">151</td>
 <td class="num bad">4</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-MES.html">MES (Manufacturing Execution)</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-IOT.html">Machine Data Analytics</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a> <span class="chip bad">EoL</span>, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td>
 <td class="small">3</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-PD">Product Development</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">2</td><td class="num">58</td>
 <td class="num bad">6</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-PLM.html">PLM (Product Lifecycle Management)</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a> <span class="chip bad">EoL</span></td>
 <td class="small">1</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-SAL">Sales &amp; Order Management</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">2</td><td class="num">473</td>
 <td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span></td>
 <td class="small">1</td></tr><tr><td><a href="../../d/2027-12-31/graph__a9ada4047c.html#CAP-SC">Supply Chain Management</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">2</td><td class="num">473</td>
 <td class="num bad">83</td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-ERP.html">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a> <span class="chip bad">EoL</span></td>
 <td class="small">1</td></tr></tbody></table>
 <p class="small">IT leadership domains: <a href="../../d/2027-12-31/domain/infra.html">Infrastructure</a> · <a href="../../d/2027-12-31/domain/cloud.html">Cloud &amp; Collaboration</a> · <a href="../../d/2027-12-31/domain/data.html">Data</a> · <a href="../../d/2027-12-31/domain/eng.html">Engineering Applications</a> · <a href="../../d/2027-12-31/domain/mfg.html">Manufacturing Applications</a> · <a href="../../d/2027-12-31/domain/wp.html">Digital Workplace</a> · <a href="../../d/2027-12-31/domain/sec.html">Security &amp; Identity</a></p>
 
 <h2>Objectives and work packages</h2>
 <table class="grid"><thead><tr><th>Work package</th><th>Objectives</th><th>Due</th><th>Components (architecture state)</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-WS2016.html">Replace Windows Server 2012 R2 and 2016</a><br><span class="muted small">Migrate the remaining VMs before Windows Server 2016 reaches end of life.</span></td>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a><br><span class="muted small">Migrate the remaining VMs before Windows Server 2016 reaches end of life.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="bad">2027-01-12 overdue</td>
-<td class="small">Windows Server 2016 <span class="chip bad">EoL</span><br>Windows Server 2012 R2 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-CH263.html">Upgrade ClickHouse to 26.3 LTS</a><br><span class="muted small">Last legacy node in Frankfurt still runs 25.8 LTS (out of support).</span></td>
+<td class="small">Windows Server 2012 R2 <span class="chip bad">EoL</span><br>Windows Server 2016 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a><br><span class="muted small">Last legacy node in Frankfurt still runs 25.8 LTS (out of support).</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="bad">2027-01-31 overdue</td>
-<td class="small">ClickHouse 25.8 LTS <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-ONTAP.html">ONTAP upgrade before 2027-01-31</a><br><span class="muted small">ONTAP 9.14.1 leaves full support, upgrade both arrays.</span></td>
+<td class="small">ClickHouse 25.8 LTS <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a><br><span class="muted small">ONTAP 9.14.1 leaves full support, upgrade both arrays.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="bad">2027-01-31 overdue</td>
-<td class="small">NetApp ONTAP 9.14.1 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-SQL2016.html">Migrate SQL Server 2016 instances</a><br><span class="muted small">SQL Server 2016 is out of support since 2026-07-14; move databases to SQL Server 2022.</span></td>
+<td class="small">NetApp ONTAP 9.14.1 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a><br><span class="muted small">SQL Server 2016 is out of support since 2026-07-14; move databases to SQL Server 2022.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="bad">2027-03-31 overdue</td>
-<td class="small">Microsoft SQL Server 2016 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-NETOS.html">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a><br><span class="muted small">Upgrade switches and routers from IOS XE 17.9, firewalls in Frankfurt from PAN-OS 10.2.</span></td>
+<td class="small">Microsoft SQL Server 2016 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a><br><span class="muted small">Upgrade switches and routers from IOS XE 17.9, firewalls in Frankfurt from PAN-OS 10.2.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="bad">2027-03-31 overdue</td>
-<td class="small">PAN-OS 10.2 <span class="chip bad">EoL</span><br>Cisco IOS XE 17.9 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-SHOP.html">Replace Windows Embedded 7 line PCs</a><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
+<td class="small">PAN-OS 10.2 <span class="chip bad">EoL</span><br>Cisco IOS XE 17.9 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31, Digitize the shopfloor</td><td class="bad">2027-06-30 overdue</td>
-<td class="small">Windows Embedded Standard 7 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-HWSUP.html">Add a second server hardware provider</a><br><span class="muted small">Reduce the dependency on one server vendor: select and qualify a second provider for data center hardware.</span></td>
+<td class="small">Windows Embedded Standard 7 <span class="chip bad">EoL</span><br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a><br><span class="muted small">Bring production, machine and finance data together in one analytical store as a cloud service; first source is MES.</span></td>
+<td class="small">Digitize the shopfloor</td><td class="bad">2027-09-30 overdue</td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-HWSUP">Add a second server hardware provider</a><br><span class="muted small">Reduce the dependency on one server vendor: select and qualify a second provider for data center hardware.</span></td>
 <td class="small">Recover every critical service within 24 hours</td><td class="">2027-12-31</td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-LCP.html">Lifecycle programme 2026-2027</a><br><span class="muted small">Keeps the landscape free of end-of-life components; bundles the replacement projects.</span></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-LCP">Lifecycle programme 2026-2027</a><br><span class="muted small">Keeps the landscape free of end-of-life components; bundles the replacement projects.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-12-31</td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/INI-ERP.html">Move to a new ERP platform</a><br><span class="muted small">Replace the current ERP release with a cloud ERP before its mainstream maintenance ends; executed as projects per business unit.</span></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a><br><span class="muted small">Replace the current ERP release with a cloud ERP before its mainstream maintenance ends; executed as projects per business unit.</span></td>
 <td class="small">Reduce technology risk, Digitize the shopfloor</td><td class="">2029-12-31</td>
 <td class="small"></td></tr></tbody></table>
 
 <h2 id="apps">Application portfolio</h2>
 <table class="grid"><thead><tr><th>Application</th><th>Criticality</th><th>Lifecycle</th><th>Functional</th><th>Technical</th><th>Hosting</th><th class="num">Cost p.a.</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-BKPC.html">Backup Console</a></td><td class="small">Business operational</td>
+<tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a></td><td class="small">Business operational</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-ERP.html">ERP (SAP S/4HANA)</a></td><td class="small">Mission critical</td>
+<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a></td><td class="small">Mission critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">perfect</td><td class="small">fullyAppropriate</td>
-<td class="small">onPremise</td><td class="num">285,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-FS.html">File Services</a></td><td class="small">Business operational</td>
+<td class="small">onPremise</td><td class="num">285,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a></td><td class="small">Business operational</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-HR.html">HR &amp; Payroll</a></td><td class="small">Business critical</td>
+<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a></td><td class="small">Business critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num">58,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-INTRA.html">Intranet Portal</a></td><td class="small">Administrative</td>
+<td class="small">onPremise</td><td class="num">58,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a></td><td class="small">Administrative</td>
 <td><span class="chip bad">EoL</span></td><td class="small">insufficient</td><td class="small">unreasonable</td>
-<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-MES.html">MES (Manufacturing Execution)</a></td><td class="small">Mission critical</td>
+<td class="small">onPremise</td><td class="num"></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a></td><td class="small">Mission critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">unreasonable</td>
-<td class="small">onPremise</td><td class="num">102,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-IOT.html">Machine Data Analytics</a></td><td class="small">Business operational</td>
+<td class="small">onPremise</td><td class="num">102,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td><td class="small">Business operational</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num">20,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-M365.html">Microsoft 365</a></td><td class="small">Business critical</td>
+<td class="small">onPremise</td><td class="num">20,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a></td><td class="small">Business critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">perfect</td><td class="small">fullyAppropriate</td>
-<td class="small">SaaS</td><td class="num">225,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-MON.html">Monitoring</a></td><td class="small">Business critical</td>
+<td class="small">SaaS</td><td class="num">225,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a></td><td class="small">Business critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num">21,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-PLM.html">PLM (Product Lifecycle Management)</a></td><td class="small">Business critical</td>
+<td class="small">onPremise</td><td class="num">21,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a></td><td class="small">Business critical</td>
 <td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num">110,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row/APP-AD.html">Active Directory</a></td><td class="small">Mission critical</td>
+<td class="small">onPremise</td><td class="num">110,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td><td class="small">Business critical</td>
+<td><span class="chip bad">EoL</span></td><td class="small">appropriate</td><td class="small">adequate</td>
+<td class="small">onPremise</td><td class="num">27,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td><td class="small">Mission critical</td>
 <td><span class="chip ok">supported</span></td><td class="small">appropriate</td><td class="small">adequate</td>
-<td class="small">onPremise</td><td class="num">16,000</td></tr></tbody></table>
+<td class="small">onPremise</td><td class="num">16,000</td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td><td class="small">Business operational</td>
+<td><span class="chip none">no EoL date</span></td><td class="small">appropriate</td><td class="small">fullyAppropriate</td>
+<td class="small">SaaS</td><td class="num">45,000</td></tr></tbody></table>
 
 <h2 id="kosten">Costs and contracts</h2>
 <div class="cols">
@@ -201,14 +207,15 @@ being done about it? As of 2027-12-31. Every number links to the details.</p>
 <td>2027-12-31</td><td class="num">52,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-BRCM-VCF.html">VMware vSphere Subscription</a></td><td class="small">Software License</td>
 <td>2027-12-31</td><td class="num">44,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-ORCL-SUP.html">Oracle Database Support</a></td><td class="small">Maintenance</td>
 <td>2027-12-31</td><td class="num">41,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-CSCO-SN.html">Cisco Smart Net Total Care</a></td><td class="small">Maintenance</td>
-<td>2027-12-31</td><td class="num">38,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-NTAP-SE.html">NetApp SupportEdge Premium</a></td><td class="small">Maintenance</td>
+<td>2027-12-31</td><td class="num">38,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-SNOW-CAP.html">Snowflake capacity commitment</a></td><td class="small">Software License</td>
+<td>2027-12-31</td><td class="num">36,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-NTAP-SE.html">NetApp SupportEdge Premium</a></td><td class="small">Maintenance</td>
 <td>2027-12-31</td><td class="num">34,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-PAN-SUP.html">Palo Alto Premium Support</a></td><td class="small">Maintenance</td>
 <td>2027-12-31</td><td class="num">21,000</td></tr><tr><td><a href="../../d/2027-12-31/t/asset/contract/row/CON-RH-SUB.html">Red Hat Enterprise Linux Subscription</a></td><td class="small">Software License</td>
 <td>2027-12-31</td><td class="num">18,000</td></tr></tbody></table></section>
 </div>
 </main>
 <footer>v0.4.0 · as of Target 2027-12-31 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "cockpit.html", "route": "/cockpit", "routeFile": "cockpit.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "cockpit.html", "route": "/cockpit", "routeFile": "cockpit.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>
