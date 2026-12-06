@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2027-02-01/history.html">History 2010 to today</a>
         <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -62,82 +63,146 @@
 <p class="lead">Why standards, vendors and operating models have changed since 2010. Each decision states the context, the decision,
 the consequences and the rejected alternatives.</p>
 <div class="kpis"><div class="kpi"><b>12</b><span>Lifetime / end of life</span></div><div class="kpi"><b>5</b><span>Vendor change</span></div><div class="kpi"><b>5</b><span>Security</span></div><div class="kpi"><b>3</b><span>Growth / shrinkage</span></div><div class="kpi"><b>5</b><span>Cost</span></div><div class="kpi"><b>5</b><span>Operating model</span></div><div class="kpi"><b>2</b><span>Regulation</span></div></div>
-<table class="grid"><thead><tr><th>ADR</th><th>Date</th><th>Decision</th><th>Reason</th><th>Status</th><th>Supersedes</th></tr></thead><tbody>
+<table class="grid"><thead><tr><th>ADR</th><th>Date</th><th>Decision</th><th>Reason</th><th>Status</th><th>Supersedes</th><th>Review</th></tr></thead><tbody>
 <tr><td><a href="../../d/2027-02-01/adr/ADR-001.html">ADR-001</a></td><td class="small">2010-02-15</td><td>New client operating system generation as the standard</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip none">superseded</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-002.html">ADR-002</a></td><td class="small">2010-06-01</td><td>Virtualization first for new servers</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-002.html">ADR-002</a></td><td class="small">2010-06-01</td><td>Virtualization first for new servers</td>
 <td class="small">Operating model</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-003.html">ADR-003</a></td><td class="small">2011-03-01</td><td>Server operating system: new generation as the standard</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Virtualization Platform, Managed Windows Server (VM)">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-003.html">ADR-003</a></td><td class="small">2011-03-01</td><td>Server operating system: new generation as the standard</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip none">superseded</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a></td><td class="small">2014-05-01</td><td>Complete software inventory as a prerequisite for patch management</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a></td><td class="small">2014-05-01</td><td>Complete software inventory as a prerequisite for patch management</td>
 <td class="small">Security</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a></td><td class="small">2015-01-15</td><td>Refresh server hardware on a 5-year cycle</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="security or regulation decision">medium</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a></td><td class="small">2015-01-15</td><td>Refresh server hardware on a 5-year cycle</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-006.html">ADR-006</a></td><td class="small">2015-09-01</td><td>Vendor change for firewalls (next-generation firewall)</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-04-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-006.html">ADR-006</a></td><td class="small">2015-09-01</td><td>Vendor change for firewalls (next-generation firewall)</td>
 <td class="small">Vendor change</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-007.html">ADR-007</a></td><td class="small">2016-03-01</td><td>Client operating system: new generation with feature updates</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Internet Firewall, PAN-OS 11.1">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-007.html">ADR-007</a></td><td class="small">2016-03-01</td><td>Client operating system: new generation with feature updates</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip none">superseded</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-001.html">ADR-001</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-008.html">ADR-008</a></td><td class="small">2016-11-01</td><td>Vendor change for backup: from tape to disk</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-001.html">ADR-001</a></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-008.html">ADR-008</a></td><td class="small">2016-11-01</td><td>Vendor change for backup: from tape to disk</td>
 <td class="small">Vendor change</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-009.html">ADR-009</a></td><td class="small">2017-01-15</td><td>Laptops on a 3-year cycle, desktops phased out</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Backup Service, Veeam Backup &amp; Replication 12">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-009.html">ADR-009</a></td><td class="small">2017-01-15</td><td>Laptops on a 3-year cycle, desktops phased out</td>
 <td class="small">Cost</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-010.html">ADR-010</a></td><td class="small">2017-07-01</td><td>Network segmentation and isolation of unsupported systems</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-07-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-010.html">ADR-010</a></td><td class="small">2017-07-01</td><td>Network segmentation and isolation of unsupported systems</td>
 <td class="small">Security</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-011.html">ADR-011</a></td><td class="small">2018-05-01</td><td>Hybrid identity with a cloud directory</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Network Segmentation, OT Network (Shopfloor)">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-011.html">ADR-011</a></td><td class="small">2018-05-01</td><td>Hybrid identity with a cloud directory</td>
 <td class="small">Operating model</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-012.html">ADR-012</a></td><td class="small">2018-10-01</td><td>Mail and collaboration as SaaS</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-10-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-012.html">ADR-012</a></td><td class="small">2018-10-01</td><td>Mail and collaboration as SaaS</td>
 <td class="small">Operating model</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-013.html">ADR-013</a></td><td class="small">2019-03-01</td><td>Server operating system: migration program before end of support in 2020</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-013.html">ADR-013</a></td><td class="small">2019-03-01</td><td>Server operating system: migration program before end of support in 2020</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip none">superseded</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-003.html">ADR-003</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-014.html">ADR-014</a></td><td class="small">2020-03-20</td><td>Remote access for the whole workforce</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-003.html">ADR-003</a></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-014.html">ADR-014</a></td><td class="small">2020-03-20</td><td>Remote access for the whole workforce</td>
 <td class="small">Growth / shrinkage</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-015.html">ADR-015</a></td><td class="small">2020-06-01</td><td>Vendor change for endpoint protection: EDR instead of antivirus</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Remote Access VPN (GlobalProtect)">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-015.html">ADR-015</a></td><td class="small">2020-06-01</td><td>Vendor change for endpoint protection: EDR instead of antivirus</td>
 <td class="small">Vendor change</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-016.html">ADR-016</a></td><td class="small">2020-09-01</td><td>Consolidate sites (shrinkage of 10 %)</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-04-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-016.html">ADR-016</a></td><td class="small">2020-09-01</td><td>Consolidate sites (shrinkage of 10 %)</td>
 <td class="small">Growth / shrinkage</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-017.html">ADR-017</a></td><td class="small">2021-06-15</td><td>Stretch the hardware refresh because of supply shortage</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: WAN Routing, Distribution Switching">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-017.html">ADR-017</a></td><td class="small">2021-06-15</td><td>Stretch the hardware refresh because of supply shortage</td>
 <td class="small">Cost</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-018.html">ADR-018</a></td><td class="small">2021-12-20</td><td>Software bill of materials and normalization for every installation</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="decided more than 5 years ago">medium</span> 2027-07-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-018.html">ADR-018</a></td><td class="small">2021-12-20</td><td>Software bill of materials and normalization for every installation</td>
 <td class="small">Security</td><td><span class="chip ok">accepted</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-019.html">ADR-019</a></td><td class="small">2022-01-15</td><td>Immutable backup copy</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a></td>
+<td class="small"><span class="chip warn" title="security or regulation decision">medium</span> 2027-10-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-019.html">ADR-019</a></td><td class="small">2022-01-15</td><td>Immutable backup copy</td>
 <td class="small">Security</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-020.html">ADR-020</a></td><td class="small">2023-03-01</td><td>Client operating system: next generation, migration before end of support in 2025</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: S3 Object Storage (immutable)">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-020.html">ADR-020</a></td><td class="small">2023-03-01</td><td>Client operating system: next generation, migration before end of support in 2025</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip ok">accepted</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-007.html">ADR-007</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-021.html">ADR-021</a></td><td class="small">2023-10-01</td><td>Remaining systems with a discontinued server operating system</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-007.html">ADR-007</a></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Windows 11 Enterprise 24H2, Managed Windows Client">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-021.html">ADR-021</a></td><td class="small">2023-10-01</td><td>Remaining systems with a discontinued server operating system</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip ok">accepted</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-013.html">ADR-013</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-022.html">ADR-022</a></td><td class="small">2024-03-01</td><td>Virtualization: stay, with an exit option</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-013.html">ADR-013</a></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Windows Server 2012 R2, Windows Server 2016, Replace Windows Server 2012 R2 and 2016">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-022.html">ADR-022</a></td><td class="small">2024-03-01</td><td>Virtualization: stay, with an exit option</td>
 <td class="small">Vendor change</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-023.html">ADR-023</a></td><td class="small">2024-08-01</td><td>Staggered update rings for security software as well</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Virtualization Platform, VMware vSphere ESXi 8">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-023.html">ADR-023</a></td><td class="small">2024-08-01</td><td>Staggered update rings for security software as well</td>
 <td class="small">Operating model</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-024.html">ADR-024</a></td><td class="small">2024-11-01</td><td>Complete inventory and clear ownership per asset</td>
+<td class="small"></td>
+<td class="small"><span class="chip none" title="regular review">low</span> 2028-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-024.html">ADR-024</a></td><td class="small">2024-11-01</td><td>Complete inventory and clear ownership per asset</td>
 <td class="small">Regulation</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-025.html">ADR-025</a></td><td class="small">2025-01-15</td><td>2025 hardware wave with a new virtualization version</td>
+<td class="small"></td>
+<td class="small"><span class="chip warn" title="security or regulation decision">medium</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-025.html">ADR-025</a></td><td class="small">2025-01-15</td><td>2025 hardware wave with a new virtualization version</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip ok">accepted</span></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-026.html">ADR-026</a></td><td class="small">2026-01-15</td><td>Relational database: replace the version before end of support in 2026</td>
+<td class="small"><a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: VMware vSphere ESXi 8">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-026.html">ADR-026</a></td><td class="small">2026-01-15</td><td>Relational database: replace the version before end of support in 2026</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip ok">accepted</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-027.html">ADR-027</a></td><td class="small">2026-11-01</td><td>Storage renewal 2026/2027</td>
+<td class="small"></td>
+<td class="small"><span class="chip bad" title="component end of life within 12 months: Microsoft SQL Server 2016, Migrate SQL Server 2016 instances">high</span> 2027-01-15</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-027.html">ADR-027</a></td><td class="small">2026-11-01</td><td>Storage renewal 2026/2027</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-028.html">ADR-028</a></td><td class="small">2026-12-05</td><td>Run laptops until failure, 5 years at most</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-028.html">ADR-028</a></td><td class="small">2026-12-05</td><td>Run laptops until failure, 5 years at most</td>
 <td class="small">Cost</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-029.html">ADR-029</a></td><td class="small">2026-12-05</td><td>Production clients on a long-term channel</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-029.html">ADR-029</a></td><td class="small">2026-12-05</td><td>Production clients on a long-term channel</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-030.html">ADR-030</a></td><td class="small">2026-12-05</td><td>Virtualization platform: renew the subscription or switch</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-030.html">ADR-030</a></td><td class="small">2026-12-05</td><td>Virtualization platform: renew the subscription or switch</td>
 <td class="small">Vendor change</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-031.html">ADR-031</a></td><td class="small">2026-12-05</td><td>Server hardware 7 instead of 5 years</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-031.html">ADR-031</a></td><td class="small">2026-12-05</td><td>Server hardware 7 instead of 5 years</td>
 <td class="small">Cost</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-032.html">ADR-032</a></td><td class="small">2026-12-05</td><td>Updates for security agents and operating systems in rings</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-032.html">ADR-032</a></td><td class="small">2026-12-05</td><td>Updates for security agents and operating systems in rings</td>
 <td class="small">Security</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-033.html">ADR-033</a></td><td class="small">2026-12-05</td><td>Line PCs follow the lifecycle of the production line</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-033.html">ADR-033</a></td><td class="small">2026-12-05</td><td>Line PCs follow the lifecycle of the production line</td>
 <td class="small">Lifetime / end of life</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-034.html">ADR-034</a></td><td class="small">2026-12-05</td><td>Virtual workplaces for plant clients</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-034.html">ADR-034</a></td><td class="small">2026-12-05</td><td>Virtual workplaces for plant clients</td>
 <td class="small">Operating model</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-035.html">ADR-035</a></td><td class="small">2026-12-05</td><td>Serve small sites regionally instead of locally</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-035.html">ADR-035</a></td><td class="small">2026-12-05</td><td>Serve small sites regionally instead of locally</td>
 <td class="small">Growth / shrinkage</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-036.html">ADR-036</a></td><td class="small">2026-12-05</td><td>Linux first for new server workloads</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-036.html">ADR-036</a></td><td class="small">2026-12-05</td><td>Linux first for new server workloads</td>
 <td class="small">Cost</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-037.html">ADR-037</a></td><td class="small">2026-12-05</td><td>NIS2 evidence directly from the asset inventory</td>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-037.html">ADR-037</a></td><td class="small">2026-12-05</td><td>NIS2 evidence directly from the asset inventory</td>
 <td class="small">Regulation</td><td><span class="chip warn">proposed</span></td>
-<td class="small"></td></tr></tbody></table>
+<td class="small"></td>
+<td class="small"><span class="muted">archived</span></td></tr></tbody></table>
+<h2 id="review">Review rhythm and priority</h2>
+<p>The Architecture Board meets quarterly (2027-01-15, 2027-04-15, 2027-07-15, 2027-10-15) and reviews the accepted decisions by priority. Superseded and rejected
+decisions are archived and not reviewed. Each review ends with: confirm, amend, or supersede by a new ADR.</p>
+<table class="grid"><thead><tr><th>Priority</th><th>Reviewed</th><th>When an ADR gets it</th><th class="num">ADRs</th></tr></thead><tbody>
+<tr><td><span class="chip bad">high</span></td><td>next quarterly Architecture Board</td><td class="small">a component it decides on reaches end of life within 12 months, or a dispensation rests on it</td>
+<td class="num">12</td></tr><tr><td><span class="chip warn">medium</span></td><td>within 12 months</td><td class="small">security or regulation decision, or decided more than 5 years ago</td>
+<td class="num">9</td></tr><tr><td><span class="chip none">low</span></td><td>within 24 months</td><td class="small">all other accepted decisions</td>
+<td class="num">1</td></tr>
+</tbody></table>
+<p class="small">Out of turn, an ADR is reviewed when: vendor announces end of support or a licence change; new regulation or audit finding; major incident that touches the decision; a dispensation based on it expires; a strategic scenario changes the target architecture. Medium and low reviews are spread over the board dates so that
+each meeting gets a similar load.</p>
+<table class="grid"><thead><tr><th>ADR</th><th>Decision</th><th>Priority</th><th>Next review</th><th>Why</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/adr/ADR-002.html">ADR-002</a></td><td>Virtualization first for new servers</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Virtualization Platform, Managed Windows Server (VM)</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-006.html">ADR-006</a></td><td>Vendor change for firewalls (next-generation firewall)</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Internet Firewall, PAN-OS 11.1</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-008.html">ADR-008</a></td><td>Vendor change for backup: from tape to disk</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Backup Service, Veeam Backup &amp; Replication 12</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-010.html">ADR-010</a></td><td>Network segmentation and isolation of unsupported systems</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Network Segmentation, OT Network (Shopfloor)</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-014.html">ADR-014</a></td><td>Remote access for the whole workforce</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Remote Access VPN (GlobalProtect)</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-016.html">ADR-016</a></td><td>Consolidate sites (shrinkage of 10 %)</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: WAN Routing, Distribution Switching</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-019.html">ADR-019</a></td><td>Immutable backup copy</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: S3 Object Storage (immutable)</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-020.html">ADR-020</a></td><td>Client operating system: next generation, migration before end of support in 2025</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Windows 11 Enterprise 24H2, Managed Windows Client</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-021.html">ADR-021</a></td><td>Remaining systems with a discontinued server operating system</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Windows Server 2012 R2, Windows Server 2016, Replace Windows Server 2012 R2 and 2016</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-022.html">ADR-022</a></td><td>Virtualization: stay, with an exit option</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Virtualization Platform, VMware vSphere ESXi 8</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-025.html">ADR-025</a></td><td>2025 hardware wave with a new virtualization version</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: VMware vSphere ESXi 8</td></tr><tr><td><a href="../../d/2027-02-01/adr/ADR-026.html">ADR-026</a></td><td>Relational database: replace the version before end of support in 2026</td>
+<td><span class="chip bad">high</span></td><td>2027-01-15</td><td class="small">component end of life within 12 months: Microsoft SQL Server 2016, Migrate SQL Server 2016 instances</td></tr>
+</tbody></table>
+
 </main>
 <footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
 <script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "adr.html", "route": "/adr", "routeFile": "adr.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>

@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../../d/2027-12-31/history.html">History 2010 to today</a>
         <a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2027-12-31/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,50 +65,135 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-12-31/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2027-12-31.
 <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-ENTRA">Architecture element details</a> · <a href="../../../d/2027-12-31/service/BB-ENTRA.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 198" class="conceptmap depmap" role="img" aria-label="Dependencies of Entra ID &amp; Conditional Access">
+<div class="concept"><svg viewBox="0 0 1100 928" class="conceptmap depmap" role="img" aria-label="Dependencies of Entra ID &amp; Conditional Access">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
   <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Business</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="118">Technology</text>
-  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="408" y1="124" x2="216" y2="76" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">supports directly</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-GRC-ISM"><g class="node fsn-BusinessCapability">
-    <title>Information Security Management · CAP-GRC-ISM</title>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="194" width="1092" height="722" rx="8"/>
+  <text class="lanelabel" x="14" y="210">Technology</text>
+  <line class="edge" x1="492" y1="238" x2="515" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="390" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="300" y1="238" x2="324" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="622" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="796" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="854" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="274" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="564" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="680" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="738" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="448" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="506" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="332" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="572" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="707" y2="238" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="898" y2="238" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="235" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="322" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="189" text-anchor="middle"><tspan class="halo">supports directly</tspan></text><text class="elabel" x="312" y="235" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="401" y="143" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="235" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="235" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR-44"><g class="node fsn-Regulation">
+    <title>GDPR Art. 44 ff.: transfers to third countries · REG-GDPR-44</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Information Securit…</text>
-    <text x="158" y="66" class="ncount">CAP-GRC-ISM</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">GDPR Art. 44 ff.: t…</text>
+    <text x="158" y="66" class="ncount">REG-GDPR-44</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-NIS2-D"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(d): supply chain security · REG-NIS2-D</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(d):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-D</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-NIS2-J"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(j): multi-factor authentication · REG-NIS2-J</title>
+    <rect x="488" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="494" y="38" width="14" height="14" rx="3"/>
+    <text x="514" y="50" class="ntitle small">NIS2 Art. 21(2)(j):…</text>
+    <text x="514" y="66" class="ncount">REG-NIS2-J</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-GRC-ISM"><g class="node fsn-BusinessCapability">
+    <title>Information Security Management · CAP-GRC-ISM</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Information Securit…</text>
+    <text x="158" y="158" class="ncount">CAP-GRC-ISM</text>
   </g></a><a href="../../../d/2027-12-31/deps/PLT-M365.html"><g class="node fsn-Platform">
     <title>Microsoft 365 Platform · PLT-M365</title>
-    <rect x="132" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
-    <text x="158" y="142" class="ntitle small">Microsoft 365 Platform</text>
-    <text x="158" y="158" class="ncount">PLT-M365</text>
+    <rect x="132" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="222" width="14" height="14" rx="3"/>
+    <text x="158" y="234" class="ntitle small">Microsoft 365 Platform</text>
+    <text x="158" y="250" class="ncount">PLT-M365</text>
   </g></a><a href="../../../d/2027-12-31/deps/BB-ENTRA.html"><g class="node fsn-ITComponent focus">
     <title>Entra ID &amp; Conditional Access · BB-ENTRA</title>
-    <rect x="324" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
-    <text x="350" y="142" class="ntitle small">Entra ID &amp; Conditio…</text>
-    <text x="350" y="158" class="ncount">BB-ENTRA</text>
+    <rect x="324" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="222" width="14" height="14" rx="3"/>
+    <text x="350" y="234" class="ntitle small">Entra ID &amp; Conditio…</text>
+    <text x="350" y="250" class="ncount">BB-ENTRA</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-CLBKP.html"><g class="node fsn-ITComponent">
+    <title>Client Backup (OneDrive KFM) · BB-CLBKP</title>
+    <rect x="324" y="274" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="280" width="14" height="14" rx="3"/>
+    <text x="350" y="292" class="ntitle small">Client Backup (OneD…</text>
+    <text x="350" y="308" class="ncount">BB-CLBKP</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-CDWH.html"><g class="node fsn-ITComponent">
+    <title>Cloud Data Warehouse · BB-CDWH</title>
+    <rect x="324" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="338" width="14" height="14" rx="3"/>
+    <text x="350" y="350" class="ntitle small">Cloud Data Warehouse</text>
+    <text x="350" y="366" class="ncount">BB-CDWH</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-DIR.html"><g class="node fsn-ITComponent">
+    <title>Directory Service · BB-DIR</title>
+    <rect x="324" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="396" width="14" height="14" rx="3"/>
+    <text x="350" y="408" class="ntitle small">Directory Service</text>
+    <text x="350" y="424" class="ncount">BB-DIR</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-MDM.html"><g class="node fsn-ITComponent">
+    <title>Endpoint Management (Intune) · BB-MDM</title>
+    <rect x="324" y="448" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="454" width="14" height="14" rx="3"/>
+    <text x="350" y="466" class="ntitle small">Endpoint Management…</text>
+    <text x="350" y="482" class="ncount">BB-MDM</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-EDR.html"><g class="node fsn-ITComponent">
+    <title>Endpoint Protection (Defender) · BB-EDR</title>
+    <rect x="324" y="506" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="512" width="14" height="14" rx="3"/>
+    <text x="350" y="524" class="ntitle small">Endpoint Protection…</text>
+    <text x="350" y="540" class="ncount">BB-EDR</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-M365C.html"><g class="node fsn-ITComponent">
+    <title>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive) · BB-M365C</title>
+    <rect x="324" y="564" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="570" width="14" height="14" rx="3"/>
+    <text x="350" y="582" class="ntitle small">M365 Collaboration …</text>
+    <text x="350" y="598" class="ncount">BB-M365C</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-MWC.html"><g class="node fsn-ITComponent">
+    <title>Managed Windows Client · BB-MWC</title>
+    <rect x="324" y="622" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="628" width="14" height="14" rx="3"/>
+    <text x="350" y="640" class="ntitle small">Managed Windows Client</text>
+    <text x="350" y="656" class="ncount">BB-MWC</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-M365A.html"><g class="node fsn-ITComponent">
+    <title>Microsoft 365 Apps (Office) · BB-M365A</title>
+    <rect x="324" y="680" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="686" width="14" height="14" rx="3"/>
+    <text x="350" y="698" class="ntitle small">Microsoft 365 Apps …</text>
+    <text x="350" y="714" class="ncount">BB-M365A</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-PP.html"><g class="node fsn-ITComponent">
+    <title>Power Platform · BB-PP</title>
+    <rect x="324" y="738" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="744" width="14" height="14" rx="3"/>
+    <text x="350" y="756" class="ntitle small">Power Platform</text>
+    <text x="350" y="772" class="ncount">BB-PP</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-RDW.html"><g class="node fsn-ITComponent">
+    <title>R&amp;D Workstation · BB-RDW</title>
+    <rect x="324" y="796" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="802" width="14" height="14" rx="3"/>
+    <text x="350" y="814" class="ntitle small">R&amp;D Workstation</text>
+    <text x="350" y="830" class="ncount">BB-RDW</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-RA.html"><g class="node fsn-ITComponent">
+    <title>Remote Access VPN (GlobalProtect) · BB-RA</title>
+    <rect x="324" y="854" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="860" width="14" height="14" rx="3"/>
+    <text x="350" y="872" class="ntitle small">Remote Access VPN (…</text>
+    <text x="350" y="888" class="ncount">BB-RA</text>
   </g></a><a href="../../../d/2027-12-31/deps/ABB-ENTRA.html"><g class="node fsn-ABB">
     <title>Cloud identity with MFA and conditional access · ABB-ENTRA</title>
-    <rect x="515" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
-    <text x="541" y="142" class="ntitle small">Cloud identity with…</text>
-    <text x="541" y="158" class="ncount">ABB-ENTRA</text>
+    <rect x="515" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="222" width="14" height="14" rx="3"/>
+    <text x="541" y="234" class="ntitle small">Cloud identity with…</text>
+    <text x="541" y="250" class="ncount">ABB-ENTRA</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-ENTRA"><g class="node fsn-ITComponent">
     <title>Microsoft Entra ID · ITC-ENTRA</title>
-    <rect x="707" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
-    <text x="733" y="142" class="ntitle small">Microsoft Entra ID</text>
-    <text x="733" y="158" class="ncount">ITC-ENTRA</text>
+    <rect x="707" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="222" width="14" height="14" rx="3"/>
+    <text x="733" y="234" class="ntitle small">Microsoft Entra ID</text>
+    <text x="733" y="250" class="ncount">ITC-ENTRA</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=TRM-IAM"><g class="node fsn-TechCategory">
     <title>Identity &amp; Access · TRM-IAM</title>
-    <rect x="898" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
-    <text x="924" y="142" class="ntitle small">Identity &amp; Access</text>
-    <text x="924" y="158" class="ncount">TRM-IAM</text>
+    <rect x="898" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="222" width="14" height="14" rx="3"/>
+    <text x="924" y="234" class="ntitle small">Identity &amp; Access</text>
+    <text x="924" y="250" class="ncount">TRM-IAM</text>
   </g></a>
 </svg></div>
 

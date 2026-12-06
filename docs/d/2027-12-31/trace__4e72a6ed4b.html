@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
         <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-12-31/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -76,14 +77,14 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-BKP">Backup Service</a>
   <span class="count">4</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-DC6001DE5F.html">FRA-DC-BKP</a> <span class="count">2</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-C617C09E65.html">FRA-DC-BKP</a> <span class="count">2</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00076">fra-vm-ws06.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00076">AST-00076</a></td><td>Deployed</td><td>Windows Server 2022</td><td><span class="chip ok">2031-10-14</span></td></tr><tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00110">fra-bkp-repo01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00110">AST-00110</a></td><td>Deployed</td><td>Ubuntu Server 22.04 LTS</td><td><span class="chip ok">2027-06-01</span></td></tr>
     
     </tbody></table>
   </details>
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-18A1F4F736.html">MUC-DC-BKP</a> <span class="count">2</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-B46238683E.html">MUC-DC-BKP</a> <span class="count">2</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00060">muc-vm-ws06.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00060">AST-00060</a></td><td>Deployed</td><td>Windows Server 2022</td><td><span class="chip ok">2031-10-14</span></td></tr><tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00109">muc-bkp-repo01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00109">AST-00109</a></td><td>Deployed</td><td>Ubuntu Server 22.04 LTS</td><td><span class="chip ok">2027-06-01</span></td></tr>
@@ -102,7 +103,7 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-M365BKP">M365 Backup (Veeam)</a>
   <span class="count">1</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-32E0C912F9.html">FRA-DC-M365BKP</a> <span class="count">1</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-A5FB265BFB.html">FRA-DC-M365BKP</a> <span class="count">1</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00076">fra-vm-ws06.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00076">AST-00076</a></td><td>Deployed</td><td>Windows Server 2022</td><td><span class="chip ok">2031-10-14</span></td></tr>
@@ -113,7 +114,7 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-NCB">Network Config Backup</a>
   <span class="count">1</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-73BB8B5B7A.html">FRA-DC-NCB</a> <span class="count">1</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-2F2195E24B.html">FRA-DC-NCB</a> <span class="count">1</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00117">fra-vm-netbkp01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00117">AST-00117</a></td><td>Deployed</td><td>Ubuntu Server 22.04 LTS</td><td><span class="chip ok">2027-06-01</span></td></tr>
@@ -150,14 +151,14 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-STO">Enterprise Storage (NetApp AFF)</a>
   <span class="count">2</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-07AF49AF01.html">FRA-DC-STO</a> <span class="count">1</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-0C02BFDE5A.html">FRA-DC-STO</a> <span class="count">1</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00108">fra-sto-01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00108">AST-00108</a></td><td>Deployed</td><td>NetApp ONTAP 9.14.1</td><td><span class="chip ok">2027-01-31</span></td></tr>
     
     </tbody></table>
   </details>
-  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-ECDFC1563F.html">MUC-DC-STO</a> <span class="count">1</span>
+  <details class="tr vci" ><summary><span class="tag vci">Virtual CI</span> <a href="../../d/2027-12-31/vci/VCI-B28EA6AC27.html">MUC-DC-STO</a> <span class="count">1</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     <tr><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00107">muc-sto-01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00107">AST-00107</a></td><td>Deployed</td><td>NetApp ONTAP 9.14.1</td><td><span class="chip ok">2027-01-31</span></td></tr>

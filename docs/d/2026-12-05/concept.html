@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
         <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
         <a href="../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -111,7 +112,7 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   <a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz fsn-Driver">
     <rect x="20" y="40" width="150" height="64" rx="7"/>
     <text x="30" y="60" class="ntitle">Motivation</text>
-    <text x="160" y="60" text-anchor="end" class="ncount">20</text>
+    <text x="160" y="60" text-anchor="end" class="ncount">21</text>
     <text x="30" y="76" class="nsub">drivers, goals, requirements</text>
   </g></a>
   <a href="../../d/2026-12-05/governance.html#principles"><g class="node ea fsn-Principle">
@@ -312,8 +313,14 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   The ABB is implemented by solution building blocks (SBBs): <a href="../../d/2026-12-05/software.html">software</a> and
   <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ITComponent&amp;subtype=hardware">hardware models</a>. The architecture decides the portfolio: which
   software we use and what for, and which <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Provider">providers</a> we choose.</li>
+<li><b>Service layer (a view, not a fourth layer).</b> Business and application services are <i>composed of</i> technology services,
+  with eight checked rules: never upwards, no cycles, no service level above its weakest part, every business service with customers and
+  value streams. Architecture decides what may exist, service management runs it for the customer: portfolio stage, owner, service level.
+  <a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a>, <a href="../../d/2026-12-05/service-kpis.html">cost and KPIs per service and CI</a>.</li>
 <li><b>Governance.</b> Drivers, goals and requirements explain why; <a href="../../d/2026-12-05/governance.html#principles">principles</a> and standards
-  guide the decisions, and every <a href="../../d/2026-12-05/adr.html">ADR</a> applies one. Baseline (2026-12-05), Transition (2027-02-01) and Target
+  guide the decisions, and every <a href="../../d/2026-12-05/adr.html">ADR</a> applies one (reviewed by the Architecture Board quarterly, by <a href="../../d/2026-12-05/adr.html#review">priority</a>).
+  Regulations such as NIS2 and GDPR are elements too: each obligation demands requirements and applies to services and applications, down to
+  CIs, assets and locations (<a href="../../d/2026-12-05/compliance.html">compliance obligations</a>). Baseline (2026-12-05), Transition (2027-02-01) and Target
   (2027-12-31) differ by <a href="../../d/2026-12-05/governance.html#gaps">gaps</a> that work packages close.</li>
 <li><b>Change: strategic, tactical, operational.</b> Projects and initiatives are TOGAF work packages; in ITIL a project is a
   large change. <i>Strategic</i> work packages (3 to 5 years, for example a new ERP or another provider) change the target
@@ -333,7 +340,9 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   virtualization see everything on the network (<a href="../../d/2026-12-05/discovery/sources.html">data sources</a>). The data is matched to CIs and assets
   by serial number, hostname and MAC, devices are <a href="../../d/2026-12-05/discovery.html">classified by rules</a> and software is
   <a href="../../d/2026-12-05/discovery/software.html">normalized</a> to IT components. Matched data keeps the assets current. A device on the network
-  without a CI goes to the <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">error report</a> of the site where it shows up. This feedback is
+  without a CI goes to the <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">error report</a> of the site where it shows up: the site IT registers the
+  asset (it then becomes a CI), removes the device, or marks it as foreign equipment with a reason, within ten working days. Targets and
+  accountability per site: <a href="../../d/2026-12-05/governance.html#mapping-rate">mapping rate</a>. This feedback is
   phase G and H of the ADM: implementation governance and architecture change management.</li>
 </ol>
 <p><b>Worked examples.</b> How the layers interlock end to end is shown on three cases: an office suite as a cloud service on standard endpoints, time tracking with identity, local servers and a central database, and manufacturing execution at the plants with a cloud data warehouse. <a href="../../d/2026-12-05/examples.html">Worked examples</a>.</p>
@@ -540,7 +549,7 @@ hardware CI, with contract, cost and owner, and it stands at the same location. 
 <h3>Servers: what runs in the technology service?</h3>
 <p>A technology service such as "Managed Server (VM)" is a Virtual CI at a location. Its members have operating systems in
 different versions, and the software running on them hangs off them. The detail page shows this as a distribution with lifecycle.</p>
-<ul><li><a href="../../d/2026-12-05/vci/VCI-91DB9A868F.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-75A2A2EE00.html">Database service in a data center</a> · 3 CIs</li></ul>
+<ul><li><a href="../../d/2026-12-05/vci/VCI-0B54C6015A.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-4612B27938.html">Database service in a data center</a> · 3 CIs</li></ul>
 </section>
 <section>
 <h3>Clients: classes per location</h3>
@@ -549,7 +558,7 @@ Each location has one Virtual CI per class on the matching technology service, w
 <p>Non-compliant clients do not belong to any technology service yet. The <b>site IT of the location</b> is accountable for them at first:
 Each location has a "Non-compliant clients" Virtual CI with the site IT as accountable, and the assets
 carry the role "Owned by" for this group. Once the devices become compliant, they move to the Virtual CI of their technology service.</p>
-<ul><li><a href="../../d/2026-12-05/vci/VCI-7A4C90196A.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-82B42AE9B1.html">Production clients at a plant</a> · 464 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-B3FA41E4EA.html">Non-compliant clients at a plant</a> · 201 CIs</li></ul>
+<ul><li><a href="../../d/2026-12-05/vci/VCI-251ACA6E79.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-3538FB8894.html">Production clients at a plant</a> · 464 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-6362E7EC24.html">Non-compliant clients at a plant</a> · 201 CIs</li></ul>
 <table class="grid"><tbody>
 <tr><td>Office Clients</td><td class="num">24 locations</td><td class="num">3918 CIs</td></tr>
 <tr><td>Production Clients</td><td class="num">7 locations</td><td class="num">2924 CIs</td></tr>
@@ -576,8 +585,11 @@ carry the role "Owned by" for this group. Once the devices become compliant, the
 <li>All data is fictional and the sources are simulated. The app only displays data. Maintenance happens separately.</li>
 <li>Software on clients comes from the discovery sources and is not written to the CMDB as individual product CIs. On servers,
   the functionally relevant products (databases, backup) exist as product CIs. The Virtual CI page shows both views.</li>
-<li>Devices that only appear on the network and have no asset cannot be CMDB members. They appear in the
-  <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">client funnel</a>.</li>
+<li>Devices that only appear on the network and have no asset are not CMDB members yet. Discovery sees them (DHCP, network, endpoint
+  protection, directory), they stand on the <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">error report</a> of their site until the asset is
+  registered or the device is removed.</li>
+<li>Costs come from the ERP via the asset management tool; the cost per service adds up its CIs. Allocation of shared services is a defined rule, not computed.</li>
+<li>The same terms mean different things in TOGAF, ArchiMate, IT4IT, ITIL and asset management: <a href="../../d/2026-12-05/glossary.html">terms across the standards</a>.</li>
 </ul>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

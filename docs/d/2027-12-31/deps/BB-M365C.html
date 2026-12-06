@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../../d/2027-12-31/history.html">History 2010 to today</a>
         <a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2027-12-31/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,74 +65,166 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-12-31/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2027-12-31.
 <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-M365C">Architecture element details</a> · <a href="../../../d/2027-12-31/service/BB-M365C.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 372" class="conceptmap depmap" role="img" aria-label="Dependencies of M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)">
+<div class="concept"><svg viewBox="0 0 1100 788" class="conceptmap depmap" role="img" aria-label="Dependencies of M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
   <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Application and data</text><rect class="lane" x="4" y="102" width="1092" height="258" rx="8"/>
-  <text class="lanelabel" x="14" y="118">Technology</text>
-  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="695" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="240" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="298" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="182" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="552" y="97" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2027-12-31/deps/APP-M365.html"><g class="node fsn-Application">
-    <title>Microsoft 365 · APP-M365</title>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="310" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="326">Application and data</text><rect class="lane" x="4" y="402" width="1092" height="374" rx="8"/>
+  <text class="lanelabel" x="14" y="418">Technology</text>
+  <line class="edge" x1="492" y1="446" x2="515" y2="446" marker-end="url(#darr)"/><line class="edge" x1="408" y1="468" x2="408" y2="540" marker-end="url(#darr)"/><line class="edge" x1="408" y1="468" x2="408" y2="598" marker-end="url(#darr)"/><line class="edge" x1="408" y1="468" x2="408" y2="656" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="695" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="873" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="695" y2="226" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="695" y2="284" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="873" y2="226" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="216" y2="226" marker-end="url(#darr)"/><line class="edge" x1="408" y1="424" x2="394" y2="168" marker-end="url(#darr)"/><line class="edge" x1="300" y1="446" x2="324" y2="446" marker-end="url(#darr)"/><line class="edge" x1="216" y1="376" x2="408" y2="424" marker-end="url(#darr)"/><line class="edge" x1="695" y1="376" x2="408" y2="424" marker-end="url(#darr)"/><line class="edge" x1="408" y1="482" x2="408" y2="468" marker-end="url(#darr)"/><line class="edge" x1="408" y1="714" x2="408" y2="468" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="424" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="424" marker-end="url(#darr)"/><line class="edge" x1="683" y1="446" x2="707" y2="446" marker-end="url(#darr)"/><line class="edge" x1="599" y1="468" x2="791" y2="540" marker-end="url(#darr)"/><line class="edge" x1="599" y1="468" x2="791" y2="598" marker-end="url(#darr)"/><line class="edge" x1="599" y1="468" x2="791" y2="482" marker-end="url(#darr)"/><line class="edge" x1="683" y1="446" x2="898" y2="446" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="443" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="501" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="552" y="293" text-anchor="middle"><tspan class="halo">serves value stream</tspan></text><text class="elabel" x="312" y="293" text-anchor="middle"><tspan class="halo">serves customer</tspan></text><text class="elabel" x="312" y="443" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="397" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="552" y="397" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="401" y="247" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="443" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="443" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR-44"><g class="node fsn-Regulation">
+    <title>GDPR Art. 44 ff.: transfers to third countries · REG-GDPR-44</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Microsoft 365</text>
-    <text x="158" y="66" class="ncount">APP-M365</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">GDPR Art. 44 ff.: t…</text>
+    <text x="158" y="66" class="ncount">REG-GDPR-44</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-NIS2-D"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(d): supply chain security · REG-NIS2-D</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(d):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-D</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
+    <title>Administration (Office Users) · ORG-OFFICE</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Administration (Off…</text>
+    <text x="158" y="158" class="ncount">ORG-OFFICE</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-SHOP"><g class="node fsn-Organization">
+    <title>Production (Shopfloor Workers) · ORG-SHOP</title>
+    <rect x="310" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="316" y="130" width="14" height="14" rx="3"/>
+    <text x="336" y="142" class="ntitle small">Production (Shopflo…</text>
+    <text x="336" y="158" class="ncount">ORG-SHOP</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-RD"><g class="node fsn-Organization">
+    <title>Research &amp; Development · ORG-RD</title>
+    <rect x="132" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="188" width="14" height="14" rx="3"/>
+    <text x="158" y="200" class="ntitle small">Research &amp; Development</text>
+    <text x="158" y="216" class="ncount">ORG-RD</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE"><g class="node fsn-BusinessContext">
+    <title>Hire to Retire · BC-HIRE2RETIRE</title>
+    <rect x="611" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="617" y="130" width="14" height="14" rx="3"/>
+    <text x="637" y="142" class="ntitle small">Hire to Retire</text>
+    <text x="637" y="158" class="ncount">BC-HIRE2RETIRE</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD"><g class="node fsn-BusinessContext">
+    <title>Idea to Product (R&amp;D) · BC-IDEA2PROD</title>
+    <rect x="789" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="795" y="130" width="14" height="14" rx="3"/>
+    <text x="815" y="142" class="ntitle small">Idea to Product (R&amp;D)</text>
+    <text x="815" y="158" class="ncount">BC-IDEA2PROD</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-O2C"><g class="node fsn-BusinessContext">
+    <title>Order to Cash · BC-O2C</title>
+    <rect x="611" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="617" y="188" width="14" height="14" rx="3"/>
+    <text x="637" y="200" class="ntitle small">Order to Cash</text>
+    <text x="637" y="216" class="ncount">BC-O2C</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD"><g class="node fsn-BusinessContext">
+    <title>Plan to Produce · BC-PLAN2PROD</title>
+    <rect x="789" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="795" y="188" width="14" height="14" rx="3"/>
+    <text x="815" y="200" class="ntitle small">Plan to Produce</text>
+    <text x="815" y="216" class="ncount">BC-PLAN2PROD</text>
+  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-P2P"><g class="node fsn-BusinessContext">
+    <title>Procure to Pay · BC-P2P</title>
+    <rect x="611" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="617" y="246" width="14" height="14" rx="3"/>
+    <text x="637" y="258" class="ntitle small">Procure to Pay</text>
+    <text x="637" y="274" class="ncount">BC-P2P</text>
+  </g></a><a href="../../../d/2027-12-31/deps/APP-M365.html"><g class="node fsn-Application">
+    <title>Microsoft 365 · APP-M365</title>
+    <rect x="132" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="338" width="14" height="14" rx="3"/>
+    <text x="158" y="350" class="ntitle small">Microsoft 365</text>
+    <text x="158" y="366" class="ncount">APP-M365</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-M365-PRD"><g class="node fsn-System">
     <title>Microsoft 365 Tenant · SYS-M365-PRD</title>
-    <rect x="611" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="38" width="14" height="14" rx="3"/>
-    <text x="637" y="50" class="ntitle small">Microsoft 365 Tenant</text>
-    <text x="637" y="66" class="ncount">SYS-M365-PRD</text>
+    <rect x="611" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="338" width="14" height="14" rx="3"/>
+    <text x="637" y="350" class="ntitle small">Microsoft 365 Tenant</text>
+    <text x="637" y="366" class="ncount">SYS-M365-PRD</text>
   </g></a><a href="../../../d/2027-12-31/deps/PLT-M365.html"><g class="node fsn-Platform">
     <title>Microsoft 365 Platform · PLT-M365</title>
-    <rect x="132" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
-    <text x="158" y="142" class="ntitle small">Microsoft 365 Platform</text>
-    <text x="158" y="158" class="ncount">PLT-M365</text>
+    <rect x="132" y="424" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="430" width="14" height="14" rx="3"/>
+    <text x="158" y="442" class="ntitle small">Microsoft 365 Platform</text>
+    <text x="158" y="458" class="ncount">PLT-M365</text>
   </g></a><a href="../../../d/2027-12-31/deps/BB-M365C.html"><g class="node fsn-ITComponent focus">
     <title>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive) · BB-M365C</title>
-    <rect x="324" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
-    <text x="350" y="142" class="ntitle small">M365 Collaboration …</text>
-    <text x="350" y="158" class="ncount">BB-M365C</text>
+    <rect x="324" y="424" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="430" width="14" height="14" rx="3"/>
+    <text x="350" y="442" class="ntitle small">M365 Collaboration …</text>
+    <text x="350" y="458" class="ncount">BB-M365C</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-CLBKP.html"><g class="node fsn-ITComponent">
+    <title>Client Backup (OneDrive KFM) · BB-CLBKP</title>
+    <rect x="324" y="482" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="488" width="14" height="14" rx="3"/>
+    <text x="350" y="500" class="ntitle small">Client Backup (OneD…</text>
+    <text x="350" y="516" class="ncount">BB-CLBKP</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-ENTRA.html"><g class="node fsn-ITComponent">
+    <title>Entra ID &amp; Conditional Access · BB-ENTRA</title>
+    <rect x="324" y="540" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="546" width="14" height="14" rx="3"/>
+    <text x="350" y="558" class="ntitle small">Entra ID &amp; Conditio…</text>
+    <text x="350" y="574" class="ncount">BB-ENTRA</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-IFW.html"><g class="node fsn-ITComponent">
+    <title>Internet Firewall · BB-IFW</title>
+    <rect x="324" y="598" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="604" width="14" height="14" rx="3"/>
+    <text x="350" y="616" class="ntitle small">Internet Firewall</text>
+    <text x="350" y="632" class="ncount">BB-IFW</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-M365BKP.html"><g class="node fsn-ITComponent">
+    <title>M365 Backup (Veeam) · BB-M365BKP</title>
+    <rect x="324" y="656" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="662" width="14" height="14" rx="3"/>
+    <text x="350" y="674" class="ntitle small">M365 Backup (Veeam)</text>
+    <text x="350" y="690" class="ncount">BB-M365BKP</text>
+  </g></a><a href="../../../d/2027-12-31/deps/BB-PP.html"><g class="node fsn-ITComponent">
+    <title>Power Platform · BB-PP</title>
+    <rect x="324" y="714" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="720" width="14" height="14" rx="3"/>
+    <text x="350" y="732" class="ntitle small">Power Platform</text>
+    <text x="350" y="748" class="ncount">BB-PP</text>
   </g></a><a href="../../../d/2027-12-31/deps/ABB-M365C.html"><g class="node fsn-ABB">
     <title>Cloud collaboration suite (mail, chat, documents) · ABB-M365C</title>
-    <rect x="515" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
-    <text x="541" y="142" class="ntitle small">Cloud collaboration…</text>
-    <text x="541" y="158" class="ncount">ABB-M365C</text>
+    <rect x="515" y="424" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="430" width="14" height="14" rx="3"/>
+    <text x="541" y="442" class="ntitle small">Cloud collaboration…</text>
+    <text x="541" y="458" class="ncount">ABB-M365C</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-EXO"><g class="node fsn-ITComponent">
     <title>Exchange Online · ITC-EXO</title>
-    <rect x="707" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
-    <text x="733" y="142" class="ntitle small">Exchange Online</text>
-    <text x="733" y="158" class="ncount">ITC-EXO</text>
+    <rect x="707" y="424" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="430" width="14" height="14" rx="3"/>
+    <text x="733" y="442" class="ntitle small">Exchange Online</text>
+    <text x="733" y="458" class="ncount">ITC-EXO</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-TEAMS"><g class="node fsn-ITComponent">
     <title>Microsoft Teams · ITC-TEAMS</title>
-    <rect x="707" y="182" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="188" width="14" height="14" rx="3"/>
-    <text x="733" y="200" class="ntitle small">Microsoft Teams</text>
-    <text x="733" y="216" class="ncount">ITC-TEAMS</text>
+    <rect x="707" y="482" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="488" width="14" height="14" rx="3"/>
+    <text x="733" y="500" class="ntitle small">Microsoft Teams</text>
+    <text x="733" y="516" class="ncount">ITC-TEAMS</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-ODB"><g class="node fsn-ITComponent">
     <title>OneDrive for Business · ITC-ODB</title>
-    <rect x="707" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="246" width="14" height="14" rx="3"/>
-    <text x="733" y="258" class="ntitle small">OneDrive for Business</text>
-    <text x="733" y="274" class="ncount">ITC-ODB</text>
+    <rect x="707" y="540" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="546" width="14" height="14" rx="3"/>
+    <text x="733" y="558" class="ntitle small">OneDrive for Business</text>
+    <text x="733" y="574" class="ncount">ITC-ODB</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SPO"><g class="node fsn-ITComponent">
     <title>SharePoint Online · ITC-SPO</title>
-    <rect x="707" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="304" width="14" height="14" rx="3"/>
-    <text x="733" y="316" class="ntitle small">SharePoint Online</text>
-    <text x="733" y="332" class="ncount">ITC-SPO</text>
+    <rect x="707" y="598" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="604" width="14" height="14" rx="3"/>
+    <text x="733" y="616" class="ntitle small">SharePoint Online</text>
+    <text x="733" y="632" class="ncount">ITC-SPO</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=TRM-PROD"><g class="node fsn-TechCategory">
     <title>Productivity &amp; Collaboration Suites · TRM-PROD</title>
-    <rect x="898" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
-    <text x="924" y="142" class="ntitle small">Productivity &amp; Coll…</text>
-    <text x="924" y="158" class="ncount">TRM-PROD</text>
+    <rect x="898" y="424" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="430" width="14" height="14" rx="3"/>
+    <text x="924" y="442" class="ntitle small">Productivity &amp; Coll…</text>
+    <text x="924" y="458" class="ncount">TRM-PROD</text>
   </g></a>
 </svg></div>
 

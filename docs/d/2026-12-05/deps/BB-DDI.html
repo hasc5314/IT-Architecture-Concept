@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../../d/2026-12-05/history.html">History 2010 to today</a>
         <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2026-12-05/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,43 +65,80 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
 <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-DDI">Architecture element details</a> · <a href="../../../d/2026-12-05/service/BB-DDI.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 106" class="conceptmap depmap" role="img" aria-label="Dependencies of DNS, DHCP &amp; IPAM">
+<div class="concept"><svg viewBox="0 0 1100 372" class="conceptmap depmap" role="img" aria-label="Dependencies of DNS, DHCP &amp; IPAM">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
   <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Technology</text>
-  <line class="edge" x1="492" y1="54" x2="515" y2="54" marker-end="url(#darr)"/><line class="edge" x1="300" y1="54" x2="324" y2="54" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="707" y2="54" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="898" y2="54" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="51" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="51" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="695" y="51" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="51" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2026-12-05/deps/PLT-NET.html"><g class="node fsn-Platform">
-    <title>Enterprise Network Platform · PLT-NET</title>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="258" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Technology</text>
+  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="408" y1="182" x2="408" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="298" x2="408" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="240" x2="408" y2="168" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="572" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="408" y="172" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-A"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(a): risk analysis and security policies · REG-NIS2-A</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Enterprise Network …</text>
-    <text x="158" y="66" class="ncount">PLT-NET</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(a):…</text>
+    <text x="158" y="66" class="ncount">REG-NIS2-A</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-E"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(e): vulnerability handling · REG-NIS2-E</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(e):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-E</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-I"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(i): access control and asset management · REG-NIS2-I</title>
+    <rect x="488" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="494" y="38" width="14" height="14" rx="3"/>
+    <text x="514" y="50" class="ntitle small">NIS2 Art. 21(2)(i):…</text>
+    <text x="514" y="66" class="ncount">REG-NIS2-I</text>
+  </g></a><a href="../../../d/2026-12-05/deps/PLT-NET.html"><g class="node fsn-Platform">
+    <title>Enterprise Network Platform · PLT-NET</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Enterprise Network …</text>
+    <text x="158" y="158" class="ncount">PLT-NET</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-DDI.html"><g class="node fsn-ITComponent focus">
     <title>DNS, DHCP &amp; IPAM · BB-DDI</title>
-    <rect x="324" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="38" width="14" height="14" rx="3"/>
-    <text x="350" y="50" class="ntitle small">DNS, DHCP &amp; IPAM</text>
-    <text x="350" y="66" class="ncount">BB-DDI</text>
+    <rect x="324" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
+    <text x="350" y="142" class="ntitle small">DNS, DHCP &amp; IPAM</text>
+    <text x="350" y="158" class="ncount">BB-DDI</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-MWC.html"><g class="node fsn-ITComponent">
+    <title>Managed Windows Client · BB-MWC</title>
+    <rect x="324" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="188" width="14" height="14" rx="3"/>
+    <text x="350" y="200" class="ntitle small">Managed Windows Client</text>
+    <text x="350" y="216" class="ncount">BB-MWC</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-RDW.html"><g class="node fsn-ITComponent">
+    <title>R&amp;D Workstation · BB-RDW</title>
+    <rect x="324" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="246" width="14" height="14" rx="3"/>
+    <text x="350" y="258" class="ntitle small">R&amp;D Workstation</text>
+    <text x="350" y="274" class="ncount">BB-RDW</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-SHOP.html"><g class="node fsn-ITComponent">
+    <title>Shopfloor Client (LTSC) · BB-SHOP</title>
+    <rect x="324" y="298" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="304" width="14" height="14" rx="3"/>
+    <text x="350" y="316" class="ntitle small">Shopfloor Client (LTSC)</text>
+    <text x="350" y="332" class="ncount">BB-SHOP</text>
   </g></a><a href="../../../d/2026-12-05/deps/ABB-DDI.html"><g class="node fsn-ABB">
     <title>DNS, DHCP and IP address management · ABB-DDI</title>
-    <rect x="515" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="38" width="14" height="14" rx="3"/>
-    <text x="541" y="50" class="ntitle small">DNS, DHCP and IP ad…</text>
-    <text x="541" y="66" class="ncount">ABB-DDI</text>
+    <rect x="515" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
+    <text x="541" y="142" class="ntitle small">DNS, DHCP and IP ad…</text>
+    <text x="541" y="158" class="ncount">ABB-DDI</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022"><g class="node fsn-ITComponent">
     <title>Windows Server 2022 · ITC-WS2022</title>
-    <rect x="707" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="38" width="14" height="14" rx="3"/>
-    <text x="733" y="50" class="ntitle small">Windows Server 2022</text>
-    <text x="733" y="66" class="ncount">ITC-WS2022</text>
+    <rect x="707" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
+    <text x="733" y="142" class="ntitle small">Windows Server 2022</text>
+    <text x="733" y="158" class="ncount">ITC-WS2022</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-DDI"><g class="node fsn-TechCategory">
     <title>DNS, DHCP &amp; IPAM · TRM-DDI</title>
-    <rect x="898" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="38" width="14" height="14" rx="3"/>
-    <text x="924" y="50" class="ntitle small">DNS, DHCP &amp; IPAM</text>
-    <text x="924" y="66" class="ncount">TRM-DDI</text>
+    <rect x="898" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
+    <text x="924" y="142" class="ntitle small">DNS, DHCP &amp; IPAM</text>
+    <text x="924" y="158" class="ncount">TRM-DDI</text>
   </g></a>
 </svg></div>
 

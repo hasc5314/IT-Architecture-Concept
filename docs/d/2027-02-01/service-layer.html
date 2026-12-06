@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service layer and service management</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../d/2027-02-01/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-02-01/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-02-01/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/roles.html"><b>Views by role</b></a><hr><a href="../../d/2027-02-01/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-02-01/domain/infra.html">IT leadership domains</a><a href="../../d/2027-02-01/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../d/2027-02-01/org.html">Organization and departments</a><a href="../../d/2027-02-01/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
+        <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-02-01/history.html">History 2010 to today</a>
+        <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../d/2027-02-01/t/asset/person.html">People</a><a href="../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-02-01/locations.html"><b>All locations</b></a><a href="../../d/2027-02-01/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-02-01/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-02-01/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-02-01/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-02-01/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-02-01/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-02-01/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-02-01/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-02-01/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-02-01/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-02-01/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-02-01/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-02-01/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-02-01/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-02-01/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-02-01/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-02-01/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-02-01/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-02-01/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-02-01/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-02-01/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-02-01/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-02-01/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-02-01/map.html">Locations worldwide (map)</a><a href="../../d/2027-02-01/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2027-02-01/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../d/2027-02-01/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../d/2027-02-01/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2027-02-01/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-02-01/vci.html">Virtual CIs</a>
+    <a href="../../d/2027-02-01/rules.html">Mapping rules</a>
+    <a href="../../d/2027-02-01/system-rules.html">System rules</a>
+    <a href="../../d/2027-02-01/trace.html">Traceability</a>
+    <a href="../../d/2027-02-01/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" selected>Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
+  
+</header>
+<main>
+<h1>Service layer and service management</h1>
+<p class="lead">Services are elements in the TOGAF layers: business service, application service, technology service. The service layer is a
+<b>view across those layers</b>: business and application services are <i>composed of</i> technology services, and technology services may
+build on other technology services. The composition is a relation of its own with rules, so a target picture with a separate service level
+can be shown without a fourth layer. The second half of the page splits the work between architecture and service management.</p>
+
+<h2 id="view">The service layer as a view</h2>
+<p class="muted small">Rows: technology services. Columns: business and application services. <b>●</b> composed of directly,
+<b>○</b> needed through another service. Each service links to its page; service level, owner and customers are in the table below.</p>
+<div style="overflow-x:auto"><table class="grid svcmatrix"><thead><tr><th>Technology service</th>
+<th class="vh"><a href="../../d/2027-02-01/service/BB-CLBKP.html" title="Business service">Client Backup (OneDrive KFM)</a><br><span class="chip bb">business</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-MWC.html" title="Business service">Managed Windows Client</a><br><span class="chip bb">business</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-RDW.html" title="Business service">R&amp;D Workstation</a><br><span class="chip bb">business</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-RA.html" title="Business service">Remote Access VPN (GlobalProtect)</a><br><span class="chip bb">business</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-SHOP.html" title="Business service">Shopfloor Client (LTSC)</a><br><span class="chip bb">business</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-M365C.html" title="Application service">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a><br><span class="chip app">application</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-M365A.html" title="Application service">Microsoft 365 Apps (Office)</a><br><span class="chip app">application</span></th><th class="vh"><a href="../../d/2027-02-01/service/BB-PP.html" title="Application service">Power Platform</a><br><span class="chip app">application</span></th><th>Also used by</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Directory Service</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Managed Windows Server (VM), Managed Linux Server (VM); <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Enterprise Storage (NetApp AFF)</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small">Managed MS SQL Server, Managed Oracle Database, ClickHouse Analytics Cluster; <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Entra ID &amp; Conditional Access; <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Virtualization Platform, Wireless LAN, Network Segmentation</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a></td>
+<td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
+<td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Virtualization Platform</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td>
+<td class="small">Endpoint Management (Intune), Endpoint Protection (Defender), Cloud Data Warehouse</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Network Segmentation</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small">Managed Oracle Database, ClickHouse Analytics Cluster</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Managed MS SQL Server, M365 Backup (Veeam); <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Distribution Switching, WAN Routing, Internet Firewall</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small">OT Network (Shopfloor)</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td>
+<td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Backup Service, Database Backup, M365 Backup (Veeam)</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td><td class="c"></td><td class="c"><span class="muted" title="through another service">○</span></td>
+<td class="small">Managed Windows Server (VM), Managed Linux Server (VM)</td></tr><tr><td><a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a></td>
+<td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></td>
+<td class="c"></td><td class="c"><b title="composed of">●</b></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td><td class="c"></td>
+<td class="small"></td></tr>
+</tbody></table></div>
+
+<h2 id="rules">Rules of the service layer</h2>
+<p class="muted small">Checked live against the data. A finding means the data breaks the rule.</p>
+<table class="grid"><thead><tr><th>Rule</th><th>Statement</th><th>Why</th><th>Check</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><b>SL-1</b></td><td>Every service has exactly one service type: business, application or technology.</td><td class="small">The type says who orders it: a business user, an application owner, or IT itself.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-2</b></td><td>Composition runs downwards or sideways: business → application → technology, never upwards.</td><td class="small">A technology service must not depend on a business service; otherwise the layers mix.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-3</b></td><td>Every business service is composed of at least one technology service, directly or through an application service.</td><td class="small">Otherwise there is nothing in the CMDB behind the service.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-4</b></td><td>Every technology service is used by a business or application service, another technology service or an application.</td><td class="small">A technology service nobody uses is a retirement candidate.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-5</b></td><td>The composition has no cycles.</td><td class="small">Impact analysis and cost allocation must terminate.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-6</b></td><td>Every business and application service names its customers (organization units) and the value streams it serves.</td><td class="small">This is the customer value side; without it the portfolio decision has no business reason.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-7</b></td><td>A service promises no more availability than any service it is composed of.</td><td class="small">A Gold service on a Bronze part breaks its service level the first time the part fails.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SL-8</b></td><td>Every service has an owner (operations team, its lead is the service owner).</td><td class="small">Accountability for service level, cost and improvement.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr>
+</tbody></table>
+
+<h2 id="portfolio">Service portfolio: the ITSM side per service</h2>
+<p class="muted small">Portfolio stage follows the service lifecycle as of Transition 2027-02-01: pipeline (not yet live), service catalogue (live), retired.
+Customers and value streams say why a service exists; the capabilities follow from the value streams.</p>
+<table class="grid"><thead><tr><th>Service</th><th>Type</th><th>Stage</th><th>Owner (operations team)</th><th>Service level</th><th>Customers</th><th>Value streams</th><th>Capabilities</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td><td class="small">Business service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Bronze · 99.0 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD">Idea to Product (R&amp;D)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-P2P">Procure to Pay</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-PDM">Product Data Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-ENG">Product Engineering</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-FIN-ACC">Accounting</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PRO">Procurement</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a></td><td class="small">Business service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE">Hire to Retire</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-O2C">Order to Cash</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-P2P">Procure to Pay</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-PAY">Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-ADM">Personnel Administration</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-BIL">Billing</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-ORD">Order Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-FIN-ACC">Accounting</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PRO">Procurement</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td><td class="small">Business service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD">Idea to Product (R&amp;D)</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-PDM">Product Data Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-ENG">Product Engineering</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></td><td class="small">Business service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD">Idea to Product (R&amp;D)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-O2C">Order to Cash</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-PDM">Product Data Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-ENG">Product Engineering</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-BIL">Billing</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-ORD">Order Management</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td><td class="small">Business service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">OT Support Plant</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-SHOP">Production (Shopfloor Workers)</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD">Plan to Produce</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-MFG-EXE">Production Execution</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PLN">Production Planning</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td><td class="small">Application service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-SHOP">Production (Shopfloor Workers)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE">Hire to Retire</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD">Idea to Product (R&amp;D)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-O2C">Order to Cash</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD">Plan to Produce</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-P2P">Procure to Pay</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-PAY">Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-ADM">Personnel Administration</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-PDM">Product Data Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-PD-ENG">Product Engineering</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-BIL">Billing</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-ORD">Order Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-MFG-EXE">Production Execution</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PLN">Production Planning</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-FIN-ACC">Accounting</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PRO">Procurement</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td><td class="small">Application service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-RD">Research &amp; Development</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE">Hire to Retire</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-O2C">Order to Cash</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-P2P">Procure to Pay</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-PAY">Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-HR-ADM">Personnel Administration</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-BIL">Billing</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SAL-ORD">Order Management</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-FIN-ACC">Accounting</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PRO">Procurement</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-PP.html">Power Platform</a></td><td class="small">Application service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Bronze · 99.0 %</td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ORG-OFFICE">Administration (Office Users)</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BC-P2P">Procure to Pay</a></td>
+<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-FIN-ACC">Accounting</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-SC-PRO">Procurement</a></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Windows Server Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Datacenter Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Linux &amp; Database Ops</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a></td><td class="small">Technology service</td>
+<td><span class="chip warn">Pipeline</span></td>
+<td class="small">Linux &amp; Database Ops</td>
+<td class="small">Bronze · 99.0 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Datacenter Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Linux &amp; Database Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Windows Server Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Workplace Services</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Security Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Datacenter Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Security Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Windows Server Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Linux &amp; Database Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Windows Server Ops</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Linux &amp; Database Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Windows Server Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">OT Support Plant</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Datacenter Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Datacenter Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Gold · 99.9 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></td><td class="small">Technology service</td>
+<td><span class="chip ok">Service catalogue</span></td>
+<td class="small">Network Ops</td>
+<td class="small">Silver · 99.5 %</td>
+<td class="small"></td>
+<td class="small"></td>
+<td class="small"></td></tr>
+</tbody></table>
+<p class="small muted">Service levels: <b>Gold</b> 99.9 % availability, 24/7, restore 1 h; <b>Silver</b> 99.5 % availability, Mon to Fri 06:00 to 22:00 local, restore 4 h; <b>Bronze</b> 99.0 % availability, Mon to Fri 08:00 to 18:00 local, restore 1 business day.</p>
+
+<h3>Applications as application services</h3>
+<p class="muted small">Every application is offered to its users as an application service and uses technology services. Its customers and processes come from the architecture repository.</p>
+<table class="grid"><thead><tr><th>Application</th><th>Criticality</th><th>Used by</th><th>Processes</th><th>Technology services</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td><td class="small">missionCritical</td><td class="small"></td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a></td><td class="small">businessOperational</td><td class="small"></td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a></td><td class="small">missionCritical</td><td class="small">Administration (Office Users)</td><td class="small">Order to Cash, Procure to Pay, Plan to Produce</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td><td class="small">businessOperational</td><td class="small">Administration (Office Users), Production (Shopfloor Workers)</td><td class="small">Plan to Produce</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a></td><td class="small">businessOperational</td><td class="small"></td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a></td><td class="small">businessCritical</td><td class="small">Administration (Office Users)</td><td class="small">Hire to Retire</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a></td><td class="small">administrativeService</td><td class="small"></td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a></td><td class="small">missionCritical</td><td class="small">Production (Shopfloor Workers)</td><td class="small">Plan to Produce</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a>, <a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a>, <a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td><td class="small">businessOperational</td><td class="small">Research &amp; Development, Production (Shopfloor Workers)</td><td class="small">Plan to Produce</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a>, <a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a></td><td class="small">businessCritical</td><td class="small">IT Operations, Administration (Office Users), Research &amp; Development</td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a>, <a href="../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a>, <a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a></td><td class="small">businessCritical</td><td class="small">IT Operations</td><td class="small"></td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a></td><td class="small">businessCritical</td><td class="small">Research &amp; Development</td><td class="small">Idea to Product (R&amp;D)</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a>, <a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td><td class="small">businessCritical</td><td class="small">Administration (Office Users), Research &amp; Development, Production (Shopfloor Workers)</td><td class="small">Hire to Retire</td>
+<td class="small"><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a>, <a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td></tr>
+</tbody></table>
+
+<h2 id="split">Who does what: architecture and service management</h2>
+<p>The architecture decides <i>what may exist and why</i>; service management decides <i>how it is run and for whom</i>. Both work on the same records,
+so nothing is maintained twice.</p>
+<table class="grid"><thead><tr><th>Topic</th><th>Architecture (Enterprise Architecture, Architecture Board)</th><th>Service management (ITSM, service owner)</th><th>Shared record</th></tr></thead><tbody>
+<tr><td><b>Service portfolio</b></td><td class="small">Decides the target portfolio: which services and standards may exist, which are phased out (ADR, Architecture Board).</td><td class="small">Runs portfolio management: demand, business case, moves a service from pipeline to catalogue to retired.</td><td class="small">Service with service type and portfolio stage</td></tr><tr><td><b>Service owner</b></td><td class="small">Names the accountable owner on the element; checks that every service has one (system rules).</td><td class="small">The owner runs the service end to end: service level, cost, improvement, service reviews with the customer.</td><td class="small">Owner role on the service</td></tr><tr><td><b>Customer value and value streams</b></td><td class="small">Maps services to capabilities, organizations and value streams (why the service exists).</td><td class="small">Agrees service levels with the customer, measures satisfaction and reports against the service level.</td><td class="small">Customers and value streams on the business service</td></tr><tr><td><b>Service design</b></td><td class="small">Architecture building block (logical design), solution building blocks, standards, principles.</td><td class="small">Service level and operational level agreements, support model, request and incident processes.</td><td class="small">Composition (business service composed of technology services)</td></tr><tr><td><b>Lifecycle</b></td><td class="small">Technology lifecycle: vendor end of life, standard status, gaps and work packages.</td><td class="small">Service lifecycle: introduce, operate, retire; operational changes on CIs.</td><td class="small">Lifecycle dates on the service and its components</td></tr><tr><td><b>Cost and performance</b></td><td class="small">Uses total cost of ownership in decisions (ADR, scenarios).</td><td class="small">Reports cost and KPIs per service and CI, with Finance (costs come from the ERP).</td><td class="small">Cost and KPI view per service</td></tr><tr><td><b>Configuration</b></td><td class="small">Defines CI types, Virtual CIs and their member rules from the building blocks.</td><td class="small">Maintains the CIs, reconciles discovery data, works the error report.</td><td class="small">Virtual CI with rule and accountable group</td></tr><tr><td><b>Compliance</b></td><td class="small">Maps regulations to requirements, principles and the services in scope.</td><td class="small">Runs the controls and collects the evidence per CI and asset.</td><td class="small">Obligation linked to services and CIs</td></tr>
+</tbody></table>
+<p class="small">Related: <a href="../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a> · <a href="../../d/2027-02-01/compliance.html">Compliance obligations</a> ·
+<a href="../../d/2027-02-01/services.html">Service catalog</a> · <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a></p>
+</main>
+<footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "service-layer.html", "route": "/service-layer", "routeFile": "service-layer.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
