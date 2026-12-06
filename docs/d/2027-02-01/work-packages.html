@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2027-02-01/history.html">History 2010 to today</a>
         <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -66,6 +67,34 @@ large change. The level says how far a change reaches:</p>
 <td>architecture: target state, decisions (<a href="../../d/2027-02-01/adr.html">ADR</a>)</td></tr><tr><td><span class="chip lvl-tactical">Tactical</span></td><td>6 to 24 months</td><td>closes gaps to the transition: replaces building blocks and versions</td>
 <td>architecture: transition state, building blocks</td></tr><tr><td><span class="chip lvl-operational">Operational</span></td><td>days to weeks</td><td>changes single CIs in operations (ITSM), part of a work package or not</td>
 <td>configuration: changes on CIs (ITSM)</td></tr>
+</tbody></table>
+
+
+<h2 id="schedule">Schedule check: are the work packages cut for their state?</h2>
+<p>Between Baseline (2026-12-05) and Transition (2027-02-01) lie about two months. Only <b>tactical</b> work packages
+are meant to close gaps by the transition; <b>strategic</b> ones change the target architecture and are measured against the target state
+(2027-12-31) or later. The check counts the operational changes still open at the baseline, the working weeks left (without the
+change freeze 2026-12-21 to 2027-01-06) and the sites involved. A site IT team can take about 2.0 changes a week next to operations.</p>
+<table class="grid"><thead><tr><th>Work package</th><th>Level</th><th>Due</th><th>Measured against</th><th class="num">Open changes</th><th class="num">Sites</th><th class="num">Working weeks</th><th>Verdict</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-01-12</td><td>Transition</td>
+<td class="num">104</td><td class="num">12</td><td class="num">3.1</td>
+<td class="small"><span class="chip warn">tight</span> 2.8 changes per site and week, more than 2</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-03-31</td><td>Target</td>
+<td class="num">6</td><td class="num">3</td><td class="num">14.3</td>
+<td class="small"><span class="chip ok">realistic</span> 0.1 changes per site and week</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-01-31</td><td>Transition</td>
+<td class="num">1</td><td class="num">1</td><td class="num">5.9</td>
+<td class="small"><span class="chip ok">realistic</span> 0.2 changes per site and week</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a></td><td><span class="chip lvl-strategic">strategic</span></td><td>2027-09-30</td><td>Target</td>
+<td class="num"></td><td class="num"></td><td class="num">40.4</td>
+<td class="small"><span class="chip ok">realistic</span> decided in an ADR, closes its gaps by the target state, not by the transition</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-06-30</td><td>Target</td>
+<td class="num">172</td><td class="num">7</td><td class="num">27.3</td>
+<td class="small"><span class="chip ok">realistic</span> 0.9 changes per site and week</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-03-31</td><td>Target</td>
+<td class="num">277</td><td class="num">26</td><td class="num">14.3</td>
+<td class="small"><span class="chip ok">realistic</span> 0.7 changes per site and week</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a></td><td><span class="chip lvl-tactical">tactical</span></td><td>2027-01-31</td><td>Transition</td>
+<td class="num">2</td><td class="num">2</td><td class="num">5.9</td>
+<td class="small"><span class="chip ok">realistic</span> 0.2 changes per site and week</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-HWSUP">Add a second server hardware provider</a></td><td><span class="chip lvl-strategic">strategic</span></td><td>2027-12-31</td><td>Target</td>
+<td class="num"></td><td class="num"></td><td class="num">51.3</td>
+<td class="small"><span class="chip ok">realistic</span> decided in an ADR, closes its gaps by the target state, not by the transition</td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a></td><td><span class="chip lvl-strategic">strategic</span></td><td>2029-12-31</td><td>after Target</td>
+<td class="num"></td><td class="num"></td><td class="num">143.6</td>
+<td class="small"><span class="chip warn">split</span> runs until 2029-12-31: the target state holds only its first phase; plan a further transition</td></tr>
 </tbody></table>
 
 

@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../../d/2027-02-01/history.html">History 2010 to today</a>
         <a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2027-02-01/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,50 +65,87 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-02-01/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2027-02-01.
 <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-EDR">Architecture element details</a> · <a href="../../../d/2027-02-01/service/BB-EDR.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 198" class="conceptmap depmap" role="img" aria-label="Dependencies of Endpoint Protection (Defender)">
+<div class="concept"><svg viewBox="0 0 1100 522" class="conceptmap depmap" role="img" aria-label="Dependencies of Endpoint Protection (Defender)">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
   <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Business</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="118">Technology</text>
-  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="408" y1="124" x2="216" y2="76" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">supports directly</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-GRC-ISM"><g class="node fsn-BusinessCapability">
-    <title>Information Security Management · CAP-GRC-ISM</title>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="194" width="1092" height="316" rx="8"/>
+  <text class="lanelabel" x="14" y="210">Technology</text>
+  <line class="edge" x1="492" y1="238" x2="515" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="274" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="300" y1="238" x2="324" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="332" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="448" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="390" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="707" y2="238" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="898" y2="238" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="235" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="264" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="189" text-anchor="middle"><tspan class="halo">supports directly</tspan></text><text class="elabel" x="312" y="235" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="235" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="235" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-B"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(b): incident handling · REG-NIS2-B</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Information Securit…</text>
-    <text x="158" y="66" class="ncount">CAP-GRC-ISM</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(b):…</text>
+    <text x="158" y="66" class="ncount">REG-NIS2-B</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-D"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(d): supply chain security · REG-NIS2-D</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(d):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-D</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=CAP-GRC-ISM"><g class="node fsn-BusinessCapability">
+    <title>Information Security Management · CAP-GRC-ISM</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Information Securit…</text>
+    <text x="158" y="158" class="ncount">CAP-GRC-ISM</text>
   </g></a><a href="../../../d/2027-02-01/deps/PLT-DWP.html"><g class="node fsn-Platform">
     <title>Digital Workplace Platform · PLT-DWP</title>
-    <rect x="132" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
-    <text x="158" y="142" class="ntitle small">Digital Workplace P…</text>
-    <text x="158" y="158" class="ncount">PLT-DWP</text>
+    <rect x="132" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="222" width="14" height="14" rx="3"/>
+    <text x="158" y="234" class="ntitle small">Digital Workplace P…</text>
+    <text x="158" y="250" class="ncount">PLT-DWP</text>
   </g></a><a href="../../../d/2027-02-01/deps/BB-EDR.html"><g class="node fsn-ITComponent focus">
     <title>Endpoint Protection (Defender) · BB-EDR</title>
-    <rect x="324" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
-    <text x="350" y="142" class="ntitle small">Endpoint Protection…</text>
-    <text x="350" y="158" class="ncount">BB-EDR</text>
+    <rect x="324" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="222" width="14" height="14" rx="3"/>
+    <text x="350" y="234" class="ntitle small">Endpoint Protection…</text>
+    <text x="350" y="250" class="ncount">BB-EDR</text>
+  </g></a><a href="../../../d/2027-02-01/deps/BB-ENTRA.html"><g class="node fsn-ITComponent">
+    <title>Entra ID &amp; Conditional Access · BB-ENTRA</title>
+    <rect x="324" y="274" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="280" width="14" height="14" rx="3"/>
+    <text x="350" y="292" class="ntitle small">Entra ID &amp; Conditio…</text>
+    <text x="350" y="308" class="ncount">BB-ENTRA</text>
+  </g></a><a href="../../../d/2027-02-01/deps/BB-MWC.html"><g class="node fsn-ITComponent">
+    <title>Managed Windows Client · BB-MWC</title>
+    <rect x="324" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="338" width="14" height="14" rx="3"/>
+    <text x="350" y="350" class="ntitle small">Managed Windows Client</text>
+    <text x="350" y="366" class="ncount">BB-MWC</text>
+  </g></a><a href="../../../d/2027-02-01/deps/BB-RDW.html"><g class="node fsn-ITComponent">
+    <title>R&amp;D Workstation · BB-RDW</title>
+    <rect x="324" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="396" width="14" height="14" rx="3"/>
+    <text x="350" y="408" class="ntitle small">R&amp;D Workstation</text>
+    <text x="350" y="424" class="ncount">BB-RDW</text>
+  </g></a><a href="../../../d/2027-02-01/deps/BB-SHOP.html"><g class="node fsn-ITComponent">
+    <title>Shopfloor Client (LTSC) · BB-SHOP</title>
+    <rect x="324" y="448" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="454" width="14" height="14" rx="3"/>
+    <text x="350" y="466" class="ntitle small">Shopfloor Client (LTSC)</text>
+    <text x="350" y="482" class="ncount">BB-SHOP</text>
   </g></a><a href="../../../d/2027-02-01/deps/ABB-EDR.html"><g class="node fsn-ABB">
     <title>Endpoint detection and response · ABB-EDR</title>
-    <rect x="515" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
-    <text x="541" y="142" class="ntitle small">Endpoint detection …</text>
-    <text x="541" y="158" class="ncount">ABB-EDR</text>
+    <rect x="515" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="222" width="14" height="14" rx="3"/>
+    <text x="541" y="234" class="ntitle small">Endpoint detection …</text>
+    <text x="541" y="250" class="ncount">ABB-EDR</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-MDE"><g class="node fsn-ITComponent">
     <title>Microsoft Defender for Endpoint · ITC-MDE</title>
-    <rect x="707" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
-    <text x="733" y="142" class="ntitle small">Microsoft Defender …</text>
-    <text x="733" y="158" class="ncount">ITC-MDE</text>
+    <rect x="707" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="222" width="14" height="14" rx="3"/>
+    <text x="733" y="234" class="ntitle small">Microsoft Defender …</text>
+    <text x="733" y="250" class="ncount">ITC-MDE</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-EPSEC"><g class="node fsn-TechCategory">
     <title>Endpoint Security · TRM-EPSEC</title>
-    <rect x="898" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
-    <text x="924" y="142" class="ntitle small">Endpoint Security</text>
-    <text x="924" y="158" class="ncount">TRM-EPSEC</text>
+    <rect x="898" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="222" width="14" height="14" rx="3"/>
+    <text x="924" y="234" class="ntitle small">Endpoint Security</text>
+    <text x="924" y="250" class="ncount">TRM-EPSEC</text>
   </g></a>
 </svg></div>
 

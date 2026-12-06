@@ -31,6 +31,16 @@ under **Roles**.
 | Site IT lead | Location page with own responsibility |
 | Department head, user | Organization and departments, my workplace |
 
+## Service layer, cost and compliance
+
+- **Service layer and service management:** business and application services are composed of technology services, with checked
+  rules, and a table that splits the work between architecture and service management (portfolio, owner, customers, value streams,
+  service level).
+- **Cost and KPIs per service and CI:** depreciation and contract share per CI, added up per service, with conformance and open changes.
+- **Compliance obligations:** NIS2 and GDPR articles as elements, linked to requirements, services and applications, down to CIs,
+  assets and locations.
+- **Terms across the standards:** TOGAF, ArchiMate, IT4IT, ITIL/CMDB and asset management side by side.
+
 ## History and strategy
 
 - **History 2010 to today:** simulation of the environment with growth and shrinkage (±10 % per five years), hardware

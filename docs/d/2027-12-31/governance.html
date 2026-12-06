@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
         <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-12-31/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -76,10 +77,10 @@ How this fits the Architecture Development Method (ADM) is on the <a href="../..
 <td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-SUP">Production runs only on vendor-supported technology</a><br></td>
 <td class="small"><a href="#PRN-02">PRN-02</a> SaaS first for commodity services<br><a href="#PRN-03">PRN-03</a> No end-of-life technology in production<br><a href="#PRN-04">PRN-04</a> Lifecycle follows the business asset<br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-REG"><b>Regulation</b></a><br><span class="small muted">NIS2 and GDPR require risk management, evidence and data protection.</span></td>
 <td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=GOAL-RISK">IT without unmanaged technology risk</a> ← <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a><br></td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-SUPPLY">Every provider of a critical service is assessed and bound by security clauses</a><br></td>
 <td class="small"><a href="#PRN-05">PRN-05</a> Know what runs<br><a href="#PRN-07">PRN-07</a> Recoverability before availability<br></td></tr><tr><td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DRV-THREAT"><b>Cyber threat level</b></a><br><span class="small muted">Ransomware and supply chain attacks hit industry (WannaCry, NotPetya, Log4Shell).</span></td>
 <td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=GOAL-RISK">IT without unmanaged technology risk</a> ← <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a><br></td>
-<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-IMMUT">An immutable, off-site backup copy</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br></td>
+<td class="small"><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-IMMUT">An immutable, off-site backup copy</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-SUPPLY">Every provider of a critical service is assessed and bound by security clauses</a><br></td>
 <td class="small"><a href="#PRN-03">PRN-03</a> No end-of-life technology in production<br><a href="#PRN-05">PRN-05</a> Know what runs<br><a href="#PRN-06">PRN-06</a> Segment and contain<br><a href="#PRN-07">PRN-07</a> Recoverability before availability<br><a href="#PRN-08">PRN-08</a> Staged change<br><a href="#PRN-09">PRN-09</a> Identity is the perimeter<br></td></tr>
 </tbody></table>
 
@@ -171,61 +172,155 @@ standard status of their operating system (worst wins).</p>
 <p class="muted">Every <code>-CLIENT-NC</code> Virtual CI is a non-conformant scope. Instead of a parking lot it gets a time-limited dispensation:
 owner is the site IT, approver the Architecture Board, expiry after 180 days.</p>
 <table class="grid"><thead><tr><th>Dispensation</th><th>Scope</th><th class="num">Clients</th><th>Owner</th><th>Principle</th><th>Granted</th><th>Expires</th><th>Status</th></tr></thead><tbody>
-<tr><td>DSP-BCN-OF</td><td><a href="../../d/2027-12-31/vci/VCI-36D8D59D74.html">BCN-OF-CLIENT-NC</a></td><td class="num">93</td>
+<tr><td>DSP-BCN-OF</td><td><a href="../../d/2027-12-31/vci/VCI-D0FA808F5A.html">BCN-OF-CLIENT-NC</a></td><td class="num">93</td>
 <td>Site IT Barcelona</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-BER-OF</td><td><a href="../../d/2027-12-31/vci/VCI-680B72918E.html">BER-OF-CLIENT-NC</a></td><td class="num">6</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-BER-OF</td><td><a href="../../d/2027-12-31/vci/VCI-EF7DC03393.html">BER-OF-CLIENT-NC</a></td><td class="num">6</td>
 <td>Site IT Berlin</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-BLR-RD</td><td><a href="../../d/2027-12-31/vci/VCI-3B7C02D7EB.html">BLR-RD-CLIENT-NC</a></td><td class="num">123</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-BLR-RD</td><td><a href="../../d/2027-12-31/vci/VCI-9A603FA4B0.html">BLR-RD-CLIENT-NC</a></td><td class="num">123</td>
 <td>Site IT Bangalore</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-CHI-OF</td><td><a href="../../d/2027-12-31/vci/VCI-AC2E0B976F.html">CHI-OF-CLIENT-NC</a></td><td class="num">169</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-CHI-OF</td><td><a href="../../d/2027-12-31/vci/VCI-74038341C3.html">CHI-OF-CLIENT-NC</a></td><td class="num">169</td>
 <td>Site IT Chicago</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-DET-PL</td><td><a href="../../d/2027-12-31/vci/VCI-3AA610F9D4.html">DET-PL-CLIENT-NC</a></td><td class="num">235</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-DET-PL</td><td><a href="../../d/2027-12-31/vci/VCI-9B130942D0.html">DET-PL-CLIENT-NC</a></td><td class="num">235</td>
 <td>Site IT Detroit</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-DXB-OF</td><td><a href="../../d/2027-12-31/vci/VCI-5522C717ED.html">DXB-OF-CLIENT-NC</a></td><td class="num">18</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-DXB-OF</td><td><a href="../../d/2027-12-31/vci/VCI-3142F0660A.html">DXB-OF-CLIENT-NC</a></td><td class="num">18</td>
 <td>Site IT Dubai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-FRA-OF</td><td><a href="../../d/2027-12-31/vci/VCI-89BCFDB025.html">FRA-OF-CLIENT-NC</a></td><td class="num">8</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-FRA-OF</td><td><a href="../../d/2027-12-31/vci/VCI-A7D66B89A4.html">FRA-OF-CLIENT-NC</a></td><td class="num">8</td>
 <td>Site IT Frankfurt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-GOT-RD</td><td><a href="../../d/2027-12-31/vci/VCI-ECCDD44E06.html">GOT-RD-CLIENT-NC</a></td><td class="num">96</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-GOT-RD</td><td><a href="../../d/2027-12-31/vci/VCI-3EE7129986.html">GOT-RD-CLIENT-NC</a></td><td class="num">96</td>
 <td>Site IT Gothenburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-HAM-OF</td><td><a href="../../d/2027-12-31/vci/VCI-5CACAC1BD6.html">HAM-OF-CLIENT-NC</a></td><td class="num">7</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-HAM-OF</td><td><a href="../../d/2027-12-31/vci/VCI-611829D57A.html">HAM-OF-CLIENT-NC</a></td><td class="num">7</td>
 <td>Site IT Hamburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-ING-PL</td><td><a href="../../d/2027-12-31/vci/VCI-E7D7A0EC12.html">ING-PL-CLIENT-NC</a></td><td class="num">1</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-ING-PL</td><td><a href="../../d/2027-12-31/vci/VCI-C19288B4C4.html">ING-PL-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Ingolstadt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-JNB-PL</td><td><a href="../../d/2027-12-31/vci/VCI-5C60015688.html">JNB-PL-CLIENT-NC</a></td><td class="num">147</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-JNB-PL</td><td><a href="../../d/2027-12-31/vci/VCI-0B158E3A19.html">JNB-PL-CLIENT-NC</a></td><td class="num">147</td>
 <td>Site IT Johannesburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-LON-OF</td><td><a href="../../d/2027-12-31/vci/VCI-DB8A8F9826.html">LON-OF-CLIENT-NC</a></td><td class="num">188</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-LON-OF</td><td><a href="../../d/2027-12-31/vci/VCI-593DEFA167.html">LON-OF-CLIENT-NC</a></td><td class="num">188</td>
 <td>Site IT London</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MIL-PL</td><td><a href="../../d/2027-12-31/vci/VCI-B3FA41E4EA.html">MIL-PL-CLIENT-NC</a></td><td class="num">201</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MIL-PL</td><td><a href="../../d/2027-12-31/vci/VCI-6362E7EC24.html">MIL-PL-CLIENT-NC</a></td><td class="num">201</td>
 <td>Site IT Milan</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MTY-PL</td><td><a href="../../d/2027-12-31/vci/VCI-3C96F1487B.html">MTY-PL-CLIENT-NC</a></td><td class="num">227</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MTY-PL</td><td><a href="../../d/2027-12-31/vci/VCI-2EE5912E4F.html">MTY-PL-CLIENT-NC</a></td><td class="num">227</td>
 <td>Site IT Monterrey</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-OF</td><td><a href="../../d/2027-12-31/vci/VCI-DD0C60BE2E.html">MUC-OF-CLIENT-NC</a></td><td class="num">1</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-OF</td><td><a href="../../d/2027-12-31/vci/VCI-D495C92092.html">MUC-OF-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-RD</td><td><a href="../../d/2027-12-31/vci/VCI-927356BF0E.html">MUC-RD-CLIENT-NC</a></td><td class="num">1</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-RD</td><td><a href="../../d/2027-12-31/vci/VCI-D2DB26B459.html">MUC-RD-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-PAR-OF</td><td><a href="../../d/2027-12-31/vci/VCI-ECF72C78AF.html">PAR-OF-CLIENT-NC</a></td><td class="num">144</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-PAR-OF</td><td><a href="../../d/2027-12-31/vci/VCI-CA8597B853.html">PAR-OF-CLIENT-NC</a></td><td class="num">144</td>
 <td>Site IT Paris</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SAO-OF</td><td><a href="../../d/2027-12-31/vci/VCI-30AD6B80AE.html">SAO-OF-CLIENT-NC</a></td><td class="num">119</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SAO-OF</td><td><a href="../../d/2027-12-31/vci/VCI-3A5CA8FCCD.html">SAO-OF-CLIENT-NC</a></td><td class="num">119</td>
 <td>Site IT Sao Paulo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SEL-OF</td><td><a href="../../d/2027-12-31/vci/VCI-F393AA73E2.html">SEL-OF-CLIENT-NC</a></td><td class="num">82</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SEL-OF</td><td><a href="../../d/2027-12-31/vci/VCI-0BFA291B35.html">SEL-OF-CLIENT-NC</a></td><td class="num">82</td>
 <td>Site IT Seoul</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SHA-PL</td><td><a href="../../d/2027-12-31/vci/VCI-396DF3EAA8.html">SHA-PL-CLIENT-NC</a></td><td class="num">274</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SHA-PL</td><td><a href="../../d/2027-12-31/vci/VCI-A4401D08E0.html">SHA-PL-CLIENT-NC</a></td><td class="num">274</td>
 <td>Site IT Shanghai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SYD-OF</td><td><a href="../../d/2027-12-31/vci/VCI-5244BAF1EA.html">SYD-OF-CLIENT-NC</a></td><td class="num">73</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-SYD-OF</td><td><a href="../../d/2027-12-31/vci/VCI-1559194FDF.html">SYD-OF-CLIENT-NC</a></td><td class="num">73</td>
 <td>Site IT Sydney</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-TOR-OF</td><td><a href="../../d/2027-12-31/vci/VCI-337E25C95A.html">TOR-OF-CLIENT-NC</a></td><td class="num">83</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-TOR-OF</td><td><a href="../../d/2027-12-31/vci/VCI-C50A31C81A.html">TOR-OF-CLIENT-NC</a></td><td class="num">83</td>
 <td>Site IT Toronto</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-TYO-OF</td><td><a href="../../d/2027-12-31/vci/VCI-A6696A2A8C.html">TYO-OF-CLIENT-NC</a></td><td class="num">127</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-TYO-OF</td><td><a href="../../d/2027-12-31/vci/VCI-A983BE1D62.html">TYO-OF-CLIENT-NC</a></td><td class="num">127</td>
 <td>Site IT Tokyo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-VIE-OF</td><td><a href="../../d/2027-12-31/vci/VCI-16443C2F87.html">VIE-OF-CLIENT-NC</a></td><td class="num">67</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-VIE-OF</td><td><a href="../../d/2027-12-31/vci/VCI-C520030D6C.html">VIE-OF-CLIENT-NC</a></td><td class="num">67</td>
 <td>Site IT Vienna</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-WAW-PL</td><td><a href="../../d/2027-12-31/vci/VCI-376AFA73FB.html">WAW-PL-CLIENT-NC</a></td><td class="num">171</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-WAW-PL</td><td><a href="../../d/2027-12-31/vci/VCI-86785E49BB.html">WAW-PL-CLIENT-NC</a></td><td class="num">171</td>
 <td>Site IT Warsaw</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-ZRH-OF</td><td><a href="../../d/2027-12-31/vci/VCI-FE7E5D02FF.html">ZRH-OF-CLIENT-NC</a></td><td class="num">56</td>
+<td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr><tr><td>DSP-ZRH-OF</td><td><a href="../../d/2027-12-31/vci/VCI-6F486E1D2D.html">ZRH-OF-CLIENT-NC</a></td><td class="num">56</td>
 <td>Site IT Zurich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
 <td><span class="chip bad">2027-06-03 expired</span></td><td>granted · Architecture Board</td></tr>
 </tbody></table>
 <p class="small muted">Reason (same for all): Clients fail a compliance rule (operating system past end of life, no EDR, unmanaged or stale). Site IT fixes or replaces them; until then they stay isolated in their zone.</p>
+
+<h2 id="mapping-rate">Mapping rate: target, date and accountability per site</h2>
+<p>Two numbers per site show how well the measured reality is mapped to the architecture: the share of <b>non-compliant clients</b> (in the
+-CLIENT-NC Virtual CI, not yet in a technology service) and the share of devices <b>seen on the network without an asset</b> (error report).
+The <b>site IT lead</b> is accountable for both at the site: works the error report and owns the dispensation. The service owner of the client
+services supports with the standard, the Architecture Board approves any extension.</p>
+<table class="grid"><thead><tr><th>Target by</th><th class="num">Non-compliant clients per site, at most</th><th class="num">Seen without an asset, at most</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>2027-06-03</td><td class="num">5.0 %</td><td class="num">1.0 %</td><td class="small">Dispensations expire: every site at most 5 % non-compliant clients.</td></tr><tr><td>Target 2027-12-31</td><td class="num">2.0 %</td><td class="num">0.5 %</td><td class="small">Target architecture: at most 2 % per site, the rest only with a new dispensation.</td></tr>
+</tbody></table>
+<p class="small muted">Every entry on the error report is resolved within 10 working days: register the asset (it then becomes a CI by
+reconciliation), remove the device from the network, or mark it as foreign equipment with a reason (guest, supplier, machine controller).
+Status below as of Target 2027-12-31, against the first target.</p>
+<div class="scroll short"><table class="grid"><thead><tr><th>Site</th><th>Accountable</th><th class="num">Clients</th><th class="num">Non-compliant</th><th class="num">Share</th>
+<th class="num">Devices seen</th><th class="num">Without asset</th><th class="num">Share</th><th>Status</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/locations/BCN-OF.html">BCN-OF</a> <span class="small muted">Office Barcelona</span></td><td class="small">Site IT Barcelona</td>
+<td class="num">260</td><td class="num">93</td><td class="num">35.8 %</td>
+<td class="num">256</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=BCN-OF&amp;net=1">6</a></td><td class="num">2.3 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/BER-OF.html">BER-OF</a> <span class="small muted">Office Berlin</span></td><td class="small">Site IT Berlin</td>
+<td class="num">12</td><td class="num">6</td><td class="num">50.0 %</td>
+<td class="num">14</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=BER-OF&amp;net=1">1</a></td><td class="num">7.1 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/BLR-RD.html">BLR-RD</a> <span class="small muted">R&amp;D Center Bangalore</span></td><td class="small">Site IT Bangalore</td>
+<td class="num">480</td><td class="num">123</td><td class="num">25.6 %</td>
+<td class="num">544</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=BLR-RD&amp;net=1">12</a></td><td class="num">2.2 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/CHI-OF.html">CHI-OF</a> <span class="small muted">Office Chicago</span></td><td class="small">Site IT Chicago</td>
+<td class="num">480</td><td class="num">169</td><td class="num">35.2 %</td>
+<td class="num">467</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=CHI-OF&amp;net=1">11</a></td><td class="num">2.4 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/DET-PL.html">DET-PL</a> <span class="small muted">Plant Detroit</span></td><td class="small">Site IT Detroit</td>
+<td class="num">1,100</td><td class="num">235</td><td class="num">21.4 %</td>
+<td class="num">1,185</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=DET-PL&amp;net=1">43</a></td><td class="num">3.6 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/DXB-OF.html">DXB-OF</a> <span class="small muted">Office Dubai</span></td><td class="small">Site IT Dubai</td>
+<td class="num">54</td><td class="num">18</td><td class="num">33.3 %</td>
+<td class="num">58</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=DXB-OF&amp;net=1">1</a></td><td class="num">1.7 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/FRA-OF.html">FRA-OF</a> <span class="small muted">Office Frankfurt</span></td><td class="small">Site IT Frankfurt</td>
+<td class="num">12</td><td class="num">8</td><td class="num">66.7 %</td>
+<td class="num">11</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=FRA-OF&amp;net=1">1</a></td><td class="num">9.1 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a> <span class="small muted">R&amp;D Center Gothenburg</span></td><td class="small">Site IT Gothenburg</td>
+<td class="num">395</td><td class="num">96</td><td class="num">24.3 %</td>
+<td class="num">436</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=GOT-RD&amp;net=1">10</a></td><td class="num">2.3 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/HAM-OF.html">HAM-OF</a> <span class="small muted">Office Hamburg</span></td><td class="small">Site IT Hamburg</td>
+<td class="num">12</td><td class="num">7</td><td class="num">58.3 %</td>
+<td class="num">12</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=HAM-OF&amp;net=1">1</a></td><td class="num">8.3 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/ING-PL.html">ING-PL</a> <span class="small muted">Plant Ingolstadt</span></td><td class="small">Site IT Ingolstadt</td>
+<td class="num">10</td><td class="num">1</td><td class="num">10.0 %</td>
+<td class="num">15</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=ING-PL&amp;net=1">1</a></td><td class="num">6.7 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/JNB-PL.html">JNB-PL</a> <span class="small muted">Plant Johannesburg</span></td><td class="small">Site IT Johannesburg</td>
+<td class="num">600</td><td class="num">147</td><td class="num">24.5 %</td>
+<td class="num">645</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=JNB-PL&amp;net=1">22</a></td><td class="num">3.4 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/LON-OF.html">LON-OF</a> <span class="small muted">Office London</span></td><td class="small">Site IT London</td>
+<td class="num">520</td><td class="num">188</td><td class="num">36.2 %</td>
+<td class="num">504</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=LON-OF&amp;net=1">12</a></td><td class="num">2.4 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/MIL-PL.html">MIL-PL</a> <span class="small muted">Plant Milan</span></td><td class="small">Site IT Milan</td>
+<td class="num">900</td><td class="num">201</td><td class="num">22.3 %</td>
+<td class="num">974</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=MIL-PL&amp;net=1">35</a></td><td class="num">3.6 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a> <span class="small muted">Plant Monterrey</span></td><td class="small">Site IT Monterrey</td>
+<td class="num">950</td><td class="num">227</td><td class="num">23.9 %</td>
+<td class="num">1,021</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=MTY-PL&amp;net=1">36</a></td><td class="num">3.5 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/MUC-OF.html">MUC-OF</a> <span class="small muted">Office Munich</span></td><td class="small">Site IT Munich</td>
+<td class="num">14</td><td class="num">1</td><td class="num">7.1 %</td>
+<td class="num">17</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=MUC-OF&amp;net=1">1</a></td><td class="num">5.9 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/MUC-RD.html">MUC-RD</a> <span class="small muted">R&amp;D Center Munich</span></td><td class="small">Site IT Munich</td>
+<td class="num">4</td><td class="num">1</td><td class="num">25.0 %</td>
+<td class="num">9</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=MUC-RD&amp;net=1">1</a></td><td class="num">11.1 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/PAR-OF.html">PAR-OF</a> <span class="small muted">Office Paris</span></td><td class="small">Site IT Paris</td>
+<td class="num">420</td><td class="num">144</td><td class="num">34.3 %</td>
+<td class="num">418</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=PAR-OF&amp;net=1">10</a></td><td class="num">2.4 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/SAO-OF.html">SAO-OF</a> <span class="small muted">Office Sao Paulo</span></td><td class="small">Site IT Sao Paulo</td>
+<td class="num">300</td><td class="num">119</td><td class="num">39.7 %</td>
+<td class="num">284</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=SAO-OF&amp;net=1">7</a></td><td class="num">2.5 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/SEL-OF.html">SEL-OF</a> <span class="small muted">Office Seoul</span></td><td class="small">Site IT Seoul</td>
+<td class="num">240</td><td class="num">82</td><td class="num">34.2 %</td>
+<td class="num">235</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=SEL-OF&amp;net=1">5</a></td><td class="num">2.1 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/SHA-PL.html">SHA-PL</a> <span class="small muted">Plant Shanghai</span></td><td class="small">Site IT Shanghai</td>
+<td class="num">1,200</td><td class="num">274</td><td class="num">22.8 %</td>
+<td class="num">1,295</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=SHA-PL&amp;net=1">47</a></td><td class="num">3.6 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/SYD-OF.html">SYD-OF</a> <span class="small muted">Office Sydney</span></td><td class="small">Site IT Sydney</td>
+<td class="num">200</td><td class="num">73</td><td class="num">36.5 %</td>
+<td class="num">199</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=SYD-OF&amp;net=1">5</a></td><td class="num">2.5 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/TOR-OF.html">TOR-OF</a> <span class="small muted">Office Toronto</span></td><td class="small">Site IT Toronto</td>
+<td class="num">220</td><td class="num">83</td><td class="num">37.7 %</td>
+<td class="num">213</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=TOR-OF&amp;net=1">5</a></td><td class="num">2.3 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/TYO-OF.html">TYO-OF</a> <span class="small muted">Office Tokyo</span></td><td class="small">Site IT Tokyo</td>
+<td class="num">360</td><td class="num">127</td><td class="num">35.3 %</td>
+<td class="num">358</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=TYO-OF&amp;net=1">8</a></td><td class="num">2.2 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/VIE-OF.html">VIE-OF</a> <span class="small muted">Office Vienna</span></td><td class="small">Site IT Vienna</td>
+<td class="num">180</td><td class="num">67</td><td class="num">37.2 %</td>
+<td class="num">183</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=VIE-OF&amp;net=1">4</a></td><td class="num">2.2 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/WAW-PL.html">WAW-PL</a> <span class="small muted">Plant Warsaw</span></td><td class="small">Site IT Warsaw</td>
+<td class="num">850</td><td class="num">171</td><td class="num">20.1 %</td>
+<td class="num">923</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=WAW-PL&amp;net=1">32</a></td><td class="num">3.5 %</td>
+<td><span class="chip warn">above target</span></td></tr><tr><td><a href="../../d/2027-12-31/locations/ZRH-OF.html">ZRH-OF</a> <span class="small muted">Office Zurich</span></td><td class="small">Site IT Zurich</td>
+<td class="num">160</td><td class="num">56</td><td class="num">35.0 %</td>
+<td class="num">164</td><td class="num"><a href="../../d/2027-12-31/discovery/devices.html?am=0&amp;loc=ZRH-OF&amp;net=1">4</a></td><td class="num">2.4 %</td>
+<td><span class="chip warn">above target</span></td></tr>
+</tbody></table></div>
 
 <h2 id="gaps">Gaps between the states</h2>
 <p class="muted">What is still in the baseline and which work package closes it, by the transition or by the target state.</p>
