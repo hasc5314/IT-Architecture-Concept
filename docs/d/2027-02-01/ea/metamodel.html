@@ -19,7 +19,7 @@
         <a href="../../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../../d/2027-02-01/org.html">Organization and departments</a><a href="../../../d/2027-02-01/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
-        <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model</a><a href="../../../d/2027-02-01/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model</a><a href="../../../d/2027-02-01/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Capability map</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
@@ -57,6 +57,150 @@
 </header>
 <main>
 <h1>EA meta model</h1>
+<h2>Our meta model: what the concept really needs</h2>
+<p class="lead">The standard model offers many relations. We keep the ones the chain <b>capability → IT service → IT components → Virtual CI
+per location</b> needs, plus the business, application and strategy context that explains it. Everything else is left out on purpose.
+The same picture is drawn for every <a href="../../../d/2027-02-01/deps.html">platform, IT service and application</a>.</p>
+<div class="concept"><svg viewBox="0 0 1100 474" class="conceptmap depmap" role="img" aria-label="Reworked meta model">
+  <defs><marker id="marr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Strategy and transformation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="194" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="210">Application and data</text><rect class="lane" x="4" y="286" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="302">Technology</text><rect class="lane" x="4" y="378" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="394">Operations</text>
+  <line class="edge" x1="446" y1="308" x2="527" y2="168" marker-end="url(#marr)"/><line class="edge" x1="527" y1="76" x2="446" y2="308" marker-end="url(#marr)"/><line class="edge" x1="530" y1="330" x2="605" y2="330" marker-end="url(#marr)"/><line class="edge" x1="446" y1="260" x2="446" y2="308" marker-end="url(#marr)"/><line class="edge" x1="932" y1="260" x2="446" y2="308" marker-end="url(#marr)"/><line class="edge" x1="605" y1="330" x2="288" y2="330" marker-end="url(#marr)"/><line class="edge" x1="773" y1="330" x2="848" y2="330" marker-end="url(#marr)"/><line class="edge" x1="446" y1="216" x2="527" y2="168" marker-end="url(#marr)"/><line class="edge" x1="767" y1="146" x2="611" y2="146" marker-end="url(#marr)"/><line class="edge" x1="446" y1="216" x2="851" y2="168" marker-end="url(#marr)"/><line class="edge" x1="446" y1="216" x2="204" y2="168" marker-end="url(#marr)"/><line class="edge" x1="530" y1="238" x2="848" y2="238" marker-end="url(#marr)"/><line class="edge" x1="605" y1="238" x2="530" y2="238" marker-end="url(#marr)"/><line class="edge" x1="605" y1="238" x2="288" y2="238" marker-end="url(#marr)"/><line class="edge" x1="362" y1="238" x2="288" y2="238" marker-end="url(#marr)"/><line class="edge" x1="446" y1="216" x2="527" y2="76" marker-end="url(#marr)"/><line class="edge" x1="204" y1="76" x2="527" y2="124" marker-end="url(#marr)"/><line class="edge" x1="443" y1="54" x2="288" y2="54" marker-end="url(#marr)"/><line class="edge" x1="767" y1="54" x2="288" y2="54" marker-end="url(#marr)"/><line class="edge" x1="767" y1="54" x2="611" y2="54" marker-end="url(#marr)"/><line class="edge" x1="851" y1="76" x2="446" y2="216" marker-end="url(#marr)"/><line class="edge" x1="851" y1="76" x2="689" y2="308" marker-end="url(#marr)"/><line class="edge" x1="851" y1="76" x2="932" y2="216" marker-end="url(#marr)"/><line class="edge" x1="446" y1="352" x2="204" y2="400" marker-end="url(#marr)"/>
+  <text class="elabel" x="486" y="235" text-anchor="middle"><tspan class="halo">fulfills</tspan></text><text class="elabel" x="486" y="189" text-anchor="middle"><tspan class="halo">bundles</tspan></text><text class="elabel" x="568" y="327" text-anchor="middle"><tspan class="halo">consists of</tspan></text><text class="elabel" x="446" y="281" text-anchor="middle"><tspan class="halo">runs on</tspan></text><text class="elabel" x="689" y="281" text-anchor="middle"><tspan class="halo">runs on</tspan></text><text class="elabel" x="446" y="327" text-anchor="middle"><tspan class="halo">from</tspan></text><text class="elabel" x="810" y="327" text-anchor="middle"><tspan class="halo">belongs to</tspan></text><text class="elabel" x="486" y="189" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="689" y="143" text-anchor="middle"><tspan class="halo">needs</tspan></text><text class="elabel" x="648" y="189" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="325" y="189" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="689" y="235" text-anchor="middle"><tspan class="halo">has environment</tspan></text><text class="elabel" x="568" y="235" text-anchor="middle"><tspan class="halo">provided by</tspan></text><text class="elabel" x="446" y="235" text-anchor="middle"><tspan class="halo">transfers</tspan></text><text class="elabel" x="325" y="235" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="486" y="143" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="366" y="97" text-anchor="middle"><tspan class="halo">improves</tspan></text><text class="elabel" x="366" y="51" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="528" y="51" text-anchor="middle"><tspan class="halo">contributes to</tspan></text><text class="elabel" x="689" y="51" text-anchor="middle"><tspan class="halo">affects</tspan></text><text class="elabel" x="648" y="143" text-anchor="middle"><tspan class="halo">affects</tspan></text><text class="elabel" x="770" y="189" text-anchor="middle"><tspan class="halo">affects</tspan></text><text class="elabel" x="892" y="143" text-anchor="middle"><tspan class="halo">affects</tspan></text><text class="elabel" x="325" y="373" text-anchor="middle"><tspan class="halo">per location</tspan></text>
+  <a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Objective">
+    <title>Objective</title>
+    <rect x="120" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Objective)" x="126" y="38" width="14" height="14" rx="3"/>
+    <text x="146" y="50" class="ntitle small">Objective</text>
+    <text x="146" y="66" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Platform">
+    <title>Platform</title>
+    <rect x="443" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="449" y="38" width="14" height="14" rx="3"/>
+    <text x="469" y="50" class="ntitle small">Platform</text>
+    <text x="469" y="66" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Initiative">
+    <title>Initiative</title>
+    <rect x="767" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Initiative)" x="773" y="38" width="14" height="14" rx="3"/>
+    <text x="793" y="50" class="ntitle small">Initiative</text>
+    <text x="793" y="66" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Organization">
+    <title>Organization</title>
+    <rect x="120" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="126" y="130" width="14" height="14" rx="3"/>
+    <text x="146" y="142" class="ntitle small">Organization</text>
+    <text x="146" y="158" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-BusinessCapability">
+    <title>Business capability</title>
+    <rect x="443" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="449" y="130" width="14" height="14" rx="3"/>
+    <text x="469" y="142" class="ntitle small">Business capability</text>
+    <text x="469" y="158" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-BusinessContext">
+    <title>Business context</title>
+    <rect x="767" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="773" y="130" width="14" height="14" rx="3"/>
+    <text x="793" y="142" class="ntitle small">Business context</text>
+    <text x="793" y="158" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-DataObject">
+    <title>Data object</title>
+    <rect x="120" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="126" y="222" width="14" height="14" rx="3"/>
+    <text x="146" y="234" class="ntitle small">Data object</text>
+    <text x="146" y="250" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Application">
+    <title>Application</title>
+    <rect x="362" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="368" y="222" width="14" height="14" rx="3"/>
+    <text x="388" y="234" class="ntitle small">Application</text>
+    <text x="388" y="250" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Interface">
+    <title>Interface</title>
+    <rect x="605" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="611" y="222" width="14" height="14" rx="3"/>
+    <text x="631" y="234" class="ntitle small">Interface</text>
+    <text x="631" y="250" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-System">
+    <title>System (environment)</title>
+    <rect x="848" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="854" y="222" width="14" height="14" rx="3"/>
+    <text x="874" y="234" class="ntitle small">System (environment)</text>
+    <text x="874" y="250" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-Provider">
+    <title>Provider</title>
+    <rect x="120" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Provider)" x="126" y="314" width="14" height="14" rx="3"/>
+    <text x="146" y="326" class="ntitle small">Provider</text>
+    <text x="146" y="342" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-ITComponent">
+    <title>IT service (building block)</title>
+    <rect x="362" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="368" y="314" width="14" height="14" rx="3"/>
+    <text x="388" y="326" class="ntitle small">IT service (buildin…</text>
+    <text x="388" y="342" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-ITComponent">
+    <title>IT component</title>
+    <rect x="605" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="611" y="314" width="14" height="14" rx="3"/>
+    <text x="631" y="326" class="ntitle small">IT component</text>
+    <text x="631" y="342" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/fact-sheets.html"><g class="node fsn-TechCategory">
+    <title>Tech category</title>
+    <rect x="848" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="854" y="314" width="14" height="14" rx="3"/>
+    <text x="874" y="326" class="ntitle small">Tech category</text>
+    <text x="874" y="342" class="ncount"></text>
+  </g></a><a href="../../../d/2027-02-01/vci.html"><g class="node cmdb">
+    <title>Virtual CI per location · CMDB</title>
+    <rect x="120" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="130" y="418" class="ntitle small">Virtual CI per location</text>
+    <text x="130" y="434" class="ncount">CMDB</text>
+  </g></a>
+</svg></div>
+<h3>Core chain</h3>
+<table class="grid"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>Rule</th><th class="num">In the data</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>runs on</b><br><code class="small">relApplicationToITComponent</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT service (building block)</td><td class="small">An application runs on IT services, not on single product versions; versions come via the service.</td><td class="num">19</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT component</td><td><b>belongs to</b><br><code class="small">relITComponentToTechCategory</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-TechCategory"></span>Tech category</td><td class="small">Every IT component belongs to one tech category; IT services do not.</td><td class="num">50</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT component</td><td><b>from</b><br><code class="small">relITComponentToProvider</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Provider"></span>Provider</td><td class="small">Every IT component has its provider (vendor).</td><td class="num">50</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT service (building block)</td><td><b>consists of</b><br><code class="small">relITComponentRequires</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT component</td><td class="small">An IT service consists of IT components (software, hardware, SaaS). Lifecycle risk comes from here.</td><td class="num">83</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT service (building block)</td><td><b>fulfills</b><br><code class="small">relITComponentToBusinessCapability</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessCapability"></span>Business capability</td><td class="small">An IT service fulfills one or more capabilities; this is how IT shows up in the capability map.</td><td class="num">39</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Platform"></span>Platform</td><td><b>bundles</b><br><code class="small">relPlatformToITComponent</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT service (building block)</td><td class="small">A platform bundles IT services; each IT service belongs to exactly one platform.</td><td class="num">33</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-System"></span>System (environment)</td><td><b>runs on</b><br><code class="small">relSystemToITComponent</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT service (building block)</td><td class="small">An environment of an application runs on IT services.</td><td class="num">15</td></tr></tbody></table><h3>Business and application context</h3>
+<table class="grid"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>Rule</th><th class="num">In the data</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>supports</b><br><code class="small">relApplicationToBusinessCapability</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessCapability"></span>Business capability</td><td class="small">An application supports the capabilities its business owner names.</td><td class="num">6</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>part of</b><br><code class="small">relApplicationToPlatform</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Platform"></span>Platform</td><td class="small">Only for applications that are part of a platform&#39;s offering.</td><td class="num">11</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>supports</b><br><code class="small">relApplicationToBusinessContext</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessContext"></span>Business context</td><td class="small">An application supports a process.</td><td class="num">7</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>used by</b><br><code class="small">relApplicationToOrganization</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Organization"></span>Organization</td><td class="small">An organization uses an application (user group).</td><td class="num">10</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>creates, uses</b><br><code class="small">relApplicationToDataObject</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-DataObject"></span>Data object</td><td class="small">An application creates, reads, updates or deletes data objects.</td><td class="num">8</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Interface"></span>Interface</td><td><b>provided by</b><br><code class="small">relInterfaceToProviderApplication</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td class="small">Every interface has exactly one providing application.</td><td class="num">4</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Interface"></span>Interface</td><td><b>consumed by</b><br><code class="small">relInterfaceToConsumerApplication</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td class="small">An interface has one or more consuming applications.</td><td class="num">4</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Interface"></span>Interface</td><td><b>transfers</b><br><code class="small">relInterfaceToDataObject</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-DataObject"></span>Data object</td><td class="small">An interface transfers data objects.</td><td class="num">4</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-BusinessContext"></span>Business context</td><td><b>needs</b><br><code class="small">relBusinessContextToBusinessCapability</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessCapability"></span>Business capability</td><td class="small">A business context (process) needs capabilities.</td><td class="num">3</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td><b>has environment</b><br><code class="small">relApplicationToSystem</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-System"></span>System (environment)</td><td class="small">An application has its environments (production, test, development).</td><td class="num">8</td></tr></tbody></table><h3>Strategy and change</h3>
+<table class="grid"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>Rule</th><th class="num">In the data</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><span class="fsdot fs-Initiative"></span>Initiative</td><td><b>affects</b><br><code class="small">relInitiativeToApplication</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Application"></span>Application</td><td class="small">An initiative affects an application.</td><td class="num">3</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Initiative"></span>Initiative</td><td><b>affects</b><br><code class="small">relInitiativeToITComponent</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-ITComponent"></span>IT component</td><td class="small">An initiative affects an IT component or IT service.</td><td class="num">8</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Initiative"></span>Initiative</td><td><b>affects</b><br><code class="small">relInitiativeToSystem</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-System"></span>System (environment)</td><td class="small">An initiative affects an environment.</td><td class="num">4</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Platform"></span>Platform</td><td><b>supports</b><br><code class="small">relPlatformToObjective</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Objective"></span>Objective</td><td class="small">A platform supports objectives; this is where the roadmap is justified.</td><td class="num">8</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Initiative"></span>Initiative</td><td><b>affects</b><br><code class="small">relInitiativeToPlatform</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Platform"></span>Platform</td><td class="small">An initiative affects a platform.</td><td class="num">6</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Initiative"></span>Initiative</td><td><b>contributes to</b><br><code class="small">relInitiativeToObjective</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-Objective"></span>Objective</td><td class="small">Every initiative contributes to at least one objective.</td><td class="num">7</td></tr><tr><td style="white-space:nowrap"><span class="fsdot fs-Objective"></span>Objective</td><td><b>improves</b><br><code class="small">relObjectiveToBusinessCapability</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessCapability"></span>Business capability</td><td class="small">An objective improves capabilities.</td><td class="num">10</td></tr></tbody></table><h3>Derived</h3>
+<table class="grid"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>Rule</th><th class="num">In the data</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><span class="fsdot fs-Platform"></span>Platform</td><td><b>supports</b><br><code class="small">relPlatformToBusinessCapability</code></td>
+<td style="white-space:nowrap"><span class="fsdot fs-BusinessCapability"></span>Business capability</td><td class="small">Follows from the platform&#39;s IT services; kept for reporting, not maintained separately.</td><td class="num">5</td></tr></tbody></table>
+<h3>Deliberately not modeled</h3>
+<table class="grid"><tbody><tr><td><b>Organization owns objective, platform, initiative, application, IT component</b></td><td class="small">Accountability is a role on the object (owner), not a relation; see the system rules.</td></tr><tr><td><b>Interface uses IT component</b></td><td class="small">Middleware is an IT service the providing application runs on.</td></tr><tr><td><b>Application runs on a product version directly</b></td><td class="small">Goes through the IT service, so a version change touches one place.</td></tr><tr><td><b>Location as a fact sheet</b></td><td class="small">Locations are master data of their own in the hierarchy region → country → location (city) → type; IT services are provided for them, hardware stands at them.</td></tr></tbody></table>
+<h2>Reference: fact sheet types of the standard model</h2>
 <p class="muted">Fact sheet types, subtypes, fields and relations according to the EAM meta model (source: vendor documentation, excerpt). The classic types Process, User Group and Project are called Business Context,
 Organization and Initiative in v4. System is an optional type that replaces the old Application subtype Deployment.</p>
 <table class="grid">

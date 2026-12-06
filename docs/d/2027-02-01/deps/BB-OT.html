@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dependencies</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <a href="../../../d/2027-02-01/concept.html">Concept</a>
+    <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
+      <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../d/2027-02-01/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2027-02-01/cockpit.html">Management cockpit</a>
+        <a href="../../../d/2027-02-01/domain/infra.html">IT leadership domains</a><a href="../../../d/2027-02-01/services.html">Service catalog (service owners)</a>
+        <a href="../../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../../d/2027-02-01/org.html">Organization and departments</a><a href="../../../d/2027-02-01/me.html">My workplace</a></div></div>
+    <div class="menu"><span>Architecture (EAM)</span>
+      <div class="drop">
+        <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model</a><a href="../../../d/2027-02-01/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
+        <a href="../../../d/2027-02-01/ea/capabilities.html">Capability map</a>
+        <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
+        <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../d/2027-02-01/history.html">History 2010 to today</a>
+        <a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <hr>
+        <a href="../../../d/2027-02-01/t/ea/fact_sheet.html">Fact Sheets</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span>Configuration (CMDB)</span>
+      <div class="drop"><a href="../../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span>Assets (AM)</span>
+      <div class="drop"><a href="../../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../../d/2027-02-01/t/asset/person.html">People</a><a href="../../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../d/2027-02-01/locations.html"><b>All locations</b></a><a href="../../../d/2027-02-01/map.html"><b>World map</b></a><hr>
+        <a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2027-02-01/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2027-02-01/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2027-02-01/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2027-02-01/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2027-02-01/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2027-02-01/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2027-02-01/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2027-02-01/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2027-02-01/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2027-02-01/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2027-02-01/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2027-02-01/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2027-02-01/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2027-02-01/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2027-02-01/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../d/2027-02-01/map.html">Locations worldwide (map)</a><a href="../../../d/2027-02-01/graph__a9ada4047c.html">Capability map (graphical)</a>
+        <a href="../../../d/2027-02-01/graph__a930e45c2a.html">Capabilities by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../../d/2027-02-01/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../../d/2027-02-01/discovery/software.html">Software → capability</a></div></div>
+    <a href="../../../d/2027-02-01/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2027-02-01/vci.html">Virtual CIs</a>
+    <a href="../../../d/2027-02-01/rules.html">Mapping rules</a>
+    <a href="../../../d/2027-02-01/system-rules.html">System rules</a>
+    <a href="../../../d/2027-02-01/trace.html">Traceability</a>
+    <a href="../../../d/2027-02-01/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">As-of date</label>
+    <select id="static-date"><option value="2026-12-05" >2026-12-05</option><option value="2027-02-01" selected>2027-02-01</option><option value="2027-12-31" >2027-12-31</option></select></div>
+  
+</header>
+<main>
+
+<div class="crumbs"><a href="../../../d/2027-02-01/deps.html">Dependency views</a> / BB-OT</div>
+<h1><span class="fsicon fs-ITComponent">I</span> OT Network (Shopfloor)
+<span class="chip fsl-ITComponent">IT service (building block)</span></h1>
+<p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-02-01/ea/metamodel.html">meta model</a> and in the colours of the
+fact sheet types. Click a box to move on; IT services, applications and platforms open their own view. Red outline = past end of life on 2027-02-01.
+<a href="../../../d/2027-02-01/t/ea/fact_sheet/row/BB-OT.html">Fact sheet details</a> · <a href="../../../d/2027-02-01/service/BB-OT.html">Service view</a>.</p>
+<div class="concept"><svg viewBox="0 0 1100 532" class="conceptmap depmap" role="img" aria-label="Dependencies of OT Network (Shopfloor)">
+  <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Strategy and transformation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="194" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="210">Application and data</text><rect class="lane" x="4" y="286" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="302">Technology</text><rect class="lane" x="4" y="378" width="1092" height="142" rx="8"/>
+  <text class="lanelabel" x="14" y="394">Operations</text>
+  <line class="edge" x1="204" y1="308" x2="204" y2="168" marker-end="url(#darr)"/><line class="edge" x1="288" y1="330" x2="605" y2="330" marker-end="url(#darr)"/><line class="edge" x1="288" y1="330" x2="783" y2="330" marker-end="url(#darr)"/><line class="edge" x1="204" y1="76" x2="204" y2="308" marker-end="url(#darr)"/><line class="edge" x1="204" y1="260" x2="204" y2="308" marker-end="url(#darr)"/><line class="edge" x1="689" y1="260" x2="204" y2="308" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="204" y2="400" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="382" y2="400" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="560" y2="400" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="738" y2="400" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="916" y2="400" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="204" y2="458" marker-end="url(#darr)"/><line class="edge" x1="204" y1="352" x2="382" y2="458" marker-end="url(#darr)"/>
+  <text class="elabel" x="204" y="235" text-anchor="middle"><tspan class="halo">fulfills</tspan></text><text class="elabel" x="446" y="327" text-anchor="middle"><tspan class="halo">consists of</tspan></text><text class="elabel" x="204" y="189" text-anchor="middle"><tspan class="halo">bundles</tspan></text><text class="elabel" x="204" y="281" text-anchor="middle"><tspan class="halo">runs on</tspan></text><text class="elabel" x="446" y="281" text-anchor="middle"><tspan class="halo">runs on</tspan></text>
+  <a href="../../../d/2027-02-01/deps/PLT-NET.html"><g class="node fsn-Platform">
+    <title>Enterprise Network Platform · PLT-NET</title>
+    <rect x="120" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="126" y="38" width="14" height="14" rx="3"/>
+    <text x="146" y="50" class="ntitle small">Enterprise Network …</text>
+    <text x="146" y="66" class="ncount">PLT-NET</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row/CAP-NET-OT.html"><g class="node fsn-BusinessCapability">
+    <title>OT / Shopfloor Network · CAP-NET-OT</title>
+    <rect x="120" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="126" y="130" width="14" height="14" rx="3"/>
+    <text x="146" y="142" class="ntitle small">OT / Shopfloor Network</text>
+    <text x="146" y="158" class="ncount">CAP-NET-OT</text>
+  </g></a><a href="../../../d/2027-02-01/deps/APP-IOT.html"><g class="node fsn-Application">
+    <title>Machine Data Analytics · APP-IOT</title>
+    <rect x="120" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="126" y="222" width="14" height="14" rx="3"/>
+    <text x="146" y="234" class="ntitle small">Machine Data Analytics</text>
+    <text x="146" y="250" class="ncount">APP-IOT</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row/SYS-IOT-PRD.html"><g class="node fsn-System">
+    <title>Machine Data Analytics Production · SYS-IOT-PRD</title>
+    <rect x="605" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="611" y="222" width="14" height="14" rx="3"/>
+    <text x="631" y="234" class="ntitle small">Machine Data Analyt…</text>
+    <text x="631" y="250" class="ncount">SYS-IOT-PRD</text>
+  </g></a><a href="../../../d/2027-02-01/deps/BB-OT.html"><g class="node fsn-ITComponent focus">
+    <title>OT Network (Shopfloor) · BB-OT</title>
+    <rect x="120" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="126" y="314" width="14" height="14" rx="3"/>
+    <text x="146" y="326" class="ntitle small">OT Network (Shopfloor)</text>
+    <text x="146" y="342" class="ncount">BB-OT</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row/ITC-IE3400.html"><g class="node fsn-ITComponent">
+    <title>Cisco Catalyst IE3400 · ITC-IE3400</title>
+    <rect x="605" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="611" y="314" width="14" height="14" rx="3"/>
+    <text x="631" y="326" class="ntitle small">Cisco Catalyst IE3400</text>
+    <text x="631" y="342" class="ncount">ITC-IE3400</text>
+  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row/ITC-IOSXE179.html"><g class="node fsn-ITComponent eol">
+    <title>Cisco IOS XE 17.9 · ITC-IOSXE179 · past end of life</title>
+    <rect x="783" y="308" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="789" y="314" width="14" height="14" rx="3"/>
+    <text x="809" y="326" class="ntitle small">Cisco IOS XE 17.9</text>
+    <text x="809" y="342" class="ncount">ITC-IOSXE179</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-6A3F2D3C3A.html"><g class="node cmdb">
+    <title>DET-PL-OT · 28 CIs</title>
+    <rect x="120" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="130" y="418" class="ntitle small">DET-PL-OT</text>
+    <text x="130" y="434" class="ncount">28 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-CCCA1AB1D8.html"><g class="node cmdb">
+    <title>ING-PL-OT · 2 CIs</title>
+    <rect x="298" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="308" y="418" class="ntitle small">ING-PL-OT</text>
+    <text x="308" y="434" class="ncount">2 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-5F8F5E2D8B.html"><g class="node cmdb">
+    <title>JNB-PL-OT · 14 CIs</title>
+    <rect x="476" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="486" y="418" class="ntitle small">JNB-PL-OT</text>
+    <text x="486" y="434" class="ncount">14 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-9715302865.html"><g class="node cmdb">
+    <title>MIL-PL-OT · 22 CIs</title>
+    <rect x="654" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="664" y="418" class="ntitle small">MIL-PL-OT</text>
+    <text x="664" y="434" class="ncount">22 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-E5D9A90F53.html"><g class="node cmdb">
+    <title>MTY-PL-OT · 23 CIs</title>
+    <rect x="832" y="400" width="168" height="44" rx="7"/>
+    
+    <text x="842" y="418" class="ntitle small">MTY-PL-OT</text>
+    <text x="842" y="434" class="ncount">23 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-ACE78A2DFD.html"><g class="node cmdb">
+    <title>SHA-PL-OT · 30 CIs</title>
+    <rect x="120" y="458" width="168" height="44" rx="7"/>
+    
+    <text x="130" y="476" class="ntitle small">SHA-PL-OT</text>
+    <text x="130" y="492" class="ncount">30 CIs</text>
+  </g></a><a href="../../../d/2027-02-01/vci/VCI-E9CC2AD96C.html"><g class="node cmdb">
+    <title>WAW-PL-OT · 21 CIs</title>
+    <rect x="298" y="458" width="168" height="44" rx="7"/>
+    
+    <text x="308" y="476" class="ntitle small">WAW-PL-OT</text>
+    <text x="308" y="492" class="ncount">21 CIs</text>
+  </g></a>
+</svg></div>
+
+</main>
+<footer>v0.4.0 · as of 2027-02-01 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2027-02-01", "file": "deps/BB-OT.html", "route": "/deps/BB-OT", "routeFile": "deps/BB-OT.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.fact_sheet"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>

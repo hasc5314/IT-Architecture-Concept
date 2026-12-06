@@ -19,7 +19,7 @@
         <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
-        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a><a href="../../d/2026-12-05/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a><a href="../../d/2026-12-05/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../d/2026-12-05/ea/capabilities.html">Capability map</a>
         <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
@@ -58,39 +58,65 @@
 <main>
 <h1>Locations <span class="count">30</span></h1>
 <p class="muted">What sits where (hardware, Virtual CIs, software) and which services supply the location, with EoL status on reference date 2026-12-05.</p>
+<p class="small">Structure: <b>region</b> → <b>country</b> → <b>location</b> (city) → <b>type</b> (datacenter, office, plant, R&amp;D lab).
+The location code is <code>&lt;CITY&gt;-&lt;TYPE&gt;</code>, so one location can hold several types, e.g. Munich: MUC-DC, MUC-OF, MUC-RD.</p>
 
-<h2>Datacenter</h2>
+<h2>APAC <span class="count">6 locations</span></h2>
+
+<h3>Australia · Sydney <span class="muted small">Office</span></h3>
 <div class="cards">
-<a class="card" href="../../d/2026-12-05/locations/ASH-DC.html">
-  <div class="card-h"><b>Datacenter Ashburn</b><span class="muted small">ASH-DC · Ashburn</span></div>
-  <div class="card-k"><span><b>430</b> Assets</span><span><b>26</b> services for</span><span><b>8</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:393" class="seg seg0" title="Virtual Server: 393"></span><span style="flex:16" class="seg seg1" title="Server: 16"></span><span style="flex:15" class="seg seg2" title="Switch: 15"></span><span style="flex:4" class="seg seg3" title="Firewall: 4"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Virtual Server 393 · Server 16 · Switch 15 · Firewall 4 · Router 2</div>
-  <div class="small">Software: 463 installations
-    <span class="chip bad">10 EoL</span>
-    <span class="chip warn">85 EoL soon</span>
+<a class="card" href="../../d/2026-12-05/locations/SYD-OF.html">
+  <div class="card-h"><b>Office Sydney</b><span class="muted small">SYD-OF · Sydney</span></div>
+  <div class="card-k"><span><b>218</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:200" class="seg seg0" title="Laptop: 200"></span><span style="flex:7" class="seg seg1" title="Switch: 7"></span><span style="flex:7" class="seg seg2" title="Wireless Access Point: 7"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 200 · Switch 7 · Wireless Access Point 7 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 411 installations
+    <span class="chip bad">74 EoL</span>
+    <span class="chip warn">148 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/FRA-DC.html">
-  <div class="card-h"><b>Datacenter Frankfurt</b><span class="muted small">FRA-DC · Frankfurt</span></div>
-  <div class="card-k"><span><b>24</b> Assets</span><span><b>27</b> services for</span><span><b>14</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:15" class="seg seg0" title="Virtual Server: 15"></span><span style="flex:3" class="seg seg1" title="Server: 3"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Switch: 2"></span><span style="flex:1" class="seg seg4" title="Router: 1"></span><span style="flex:1" class="seg seg5" title="Storage Array: 1"></span></div>
-  <div class="small muted">Virtual Server 15 · Server 3 · Firewall 2 · Switch 2 · Router 1 · Storage Array 1</div>
-  <div class="small">Software: 31 installations
-    <span class="chip bad">6 EoL</span>
-    <span class="chip warn">9 EoL soon</span>
+</a></div>
+
+<h3>China · Shanghai <span class="muted small">Plant</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/SHA-PL.html">
+  <div class="card-h"><b>Plant Shanghai</b><span class="muted small">SHA-PL · Shanghai</span></div>
+  <div class="card-k"><span><b>1336</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:731" class="seg seg0" title="Industrial PC: 731"></span><span style="flex:469" class="seg seg1" title="Laptop: 469"></span><span style="flex:40" class="seg seg2" title="Wireless Access Point: 40"></span><span style="flex:32" class="seg seg3" title="Switch: 32"></span><span style="flex:30" class="seg seg4" title="Industrial Switch: 30"></span><span style="flex:30" class="seg seg5" title="Server: 30"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
+  <div class="small muted">Industrial PC 731 · Laptop 469 · Wireless Access Point 40 · Switch 32 · Industrial Switch 30 · Server 30 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 1765 installations
+    <span class="chip bad">239 EoL</span>
+    <span class="chip warn">349 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/MUC-DC.html">
-  <div class="card-h"><b>Datacenter Munich</b><span class="muted small">MUC-DC · Munich</span></div>
-  <div class="card-k"><span><b>29</b> Assets</span><span><b>27</b> services for</span><span><b>12</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:20" class="seg seg0" title="Virtual Server: 20"></span><span style="flex:3" class="seg seg1" title="Server: 3"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Switch: 2"></span><span style="flex:1" class="seg seg4" title="Router: 1"></span><span style="flex:1" class="seg seg5" title="Storage Array: 1"></span></div>
-  <div class="small muted">Virtual Server 20 · Server 3 · Firewall 2 · Switch 2 · Router 1 · Storage Array 1</div>
-  <div class="small">Software: 38 installations
-    <span class="chip bad">3 EoL</span>
-    <span class="chip warn">15 EoL soon</span>
+</a></div>
+
+<h3>India · Bangalore <span class="muted small">R&amp;D Lab</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/BLR-RD.html">
+  <div class="card-h"><b>R&amp;D Center Bangalore</b><span class="muted small">BLR-RD · Bangalore</span></div>
+  <div class="card-k"><span><b>577</b> Assets</span><span><b>29</b> services for</span><span><b>6</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:260" class="seg seg0" title="Laptop: 260"></span><span style="flex:260" class="seg seg1" title="Workstation: 260"></span><span style="flex:20" class="seg seg2" title="Server: 20"></span><span style="flex:18" class="seg seg3" title="Wireless Access Point: 18"></span><span style="flex:15" class="seg seg4" title="Switch: 15"></span><span style="flex:2" class="seg seg5" title="Firewall: 2"></span><span style="flex:2" class="seg seg0" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 260 · Workstation 260 · Server 20 · Wireless Access Point 18 · Switch 15 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 1039 installations
+    <span class="chip bad">122 EoL</span>
+    <span class="chip warn">443 EoL soon</span>
     </div>
-</a>
+</a></div>
+
+<h3>Japan · Tokyo <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/TYO-OF.html">
+  <div class="card-h"><b>Office Tokyo</b><span class="muted small">TYO-OF · Tokyo</span></div>
+  <div class="card-k"><span><b>387</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:360" class="seg seg0" title="Laptop: 360"></span><span style="flex:12" class="seg seg1" title="Wireless Access Point: 12"></span><span style="flex:11" class="seg seg2" title="Switch: 11"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 360 · Wireless Access Point 12 · Switch 11 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 735 installations
+    <span class="chip bad">125 EoL</span>
+    <span class="chip warn">266 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Singapore · Singapore <span class="muted small">Datacenter</span></h3>
+<div class="cards">
 <a class="card" href="../../d/2026-12-05/locations/SIN-DC.html">
   <div class="card-h"><b>Datacenter Singapore</b><span class="muted small">SIN-DC · Singapore</span></div>
   <div class="card-k"><span><b>379</b> Assets</span><span><b>26</b> services for</span><span><b>8</b> Virtual CIs</span></div>
@@ -102,28 +128,76 @@
     </div>
 </a></div>
 
-<h2>Office</h2>
+<h3>South Korea · Seoul <span class="muted small">Office</span></h3>
 <div class="cards">
-<a class="card" href="../../d/2026-12-05/locations/BCN-OF.html">
-  <div class="card-h"><b>Office Barcelona</b><span class="muted small">BCN-OF · Barcelona</span></div>
-  <div class="card-k"><span><b>282</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:260" class="seg seg0" title="Laptop: 260"></span><span style="flex:9" class="seg seg1" title="Switch: 9"></span><span style="flex:9" class="seg seg2" title="Wireless Access Point: 9"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 260 · Switch 9 · Wireless Access Point 9 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 533 installations
-    <span class="chip bad">108 EoL</span>
-    <span class="chip warn">187 EoL soon</span>
+<a class="card" href="../../d/2026-12-05/locations/SEL-OF.html">
+  <div class="card-h"><b>Office Seoul</b><span class="muted small">SEL-OF · Seoul</span></div>
+  <div class="card-k"><span><b>260</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:240" class="seg seg0" title="Laptop: 240"></span><span style="flex:8" class="seg seg1" title="Switch: 8"></span><span style="flex:8" class="seg seg2" title="Wireless Access Point: 8"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 240 · Switch 8 · Wireless Access Point 8 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 492 installations
+    <span class="chip bad">79 EoL</span>
+    <span class="chip warn">182 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/BER-OF.html">
-  <div class="card-h"><b>Office Berlin</b><span class="muted small">BER-OF · Berlin</span></div>
-  <div class="card-k"><span><b>14</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:12" class="seg seg0" title="Laptop: 12"></span><span style="flex:1" class="seg seg1" title="Router: 1"></span><span style="flex:1" class="seg seg2" title="Switch: 1"></span></div>
-  <div class="small muted">Laptop 12 · Router 1 · Switch 1</div>
-  <div class="small">Software: 26 installations
-    <span class="chip bad">5 EoL</span>
-    <span class="chip warn">9 EoL soon</span>
+</a></div>
+
+
+<h2>Americas <span class="count">6 locations</span></h2>
+
+<h3>Brazil · Sao Paulo <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/SAO-OF.html">
+  <div class="card-h"><b>Office Sao Paulo</b><span class="muted small">SAO-OF · Sao Paulo</span></div>
+  <div class="card-k"><span><b>324</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:300" class="seg seg0" title="Laptop: 300"></span><span style="flex:10" class="seg seg1" title="Switch: 10"></span><span style="flex:10" class="seg seg2" title="Wireless Access Point: 10"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 300 · Switch 10 · Wireless Access Point 10 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 614 installations
+    <span class="chip bad">114 EoL</span>
+    <span class="chip warn">212 EoL soon</span>
     </div>
-</a>
+</a></div>
+
+<h3>Canada · Toronto <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/TOR-OF.html">
+  <div class="card-h"><b>Office Toronto</b><span class="muted small">TOR-OF · Toronto</span></div>
+  <div class="card-k"><span><b>240</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:220" class="seg seg0" title="Laptop: 220"></span><span style="flex:8" class="seg seg1" title="Switch: 8"></span><span style="flex:8" class="seg seg2" title="Wireless Access Point: 8"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 220 · Switch 8 · Wireless Access Point 8 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 452 installations
+    <span class="chip bad">79 EoL</span>
+    <span class="chip warn">163 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Mexico · Monterrey <span class="muted small">Plant</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/MTY-PL.html">
+  <div class="card-h"><b>Plant Monterrey</b><span class="muted small">MTY-PL · Monterrey</span></div>
+  <div class="card-k"><span><b>1060</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:557" class="seg seg0" title="Industrial PC: 557"></span><span style="flex:393" class="seg seg1" title="Laptop: 393"></span><span style="flex:32" class="seg seg2" title="Wireless Access Point: 32"></span><span style="flex:26" class="seg seg3" title="Switch: 26"></span><span style="flex:25" class="seg seg4" title="Server: 25"></span><span style="flex:23" class="seg seg5" title="Industrial Switch: 23"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
+  <div class="small muted">Industrial PC 557 · Laptop 393 · Wireless Access Point 32 · Switch 26 · Server 25 · Industrial Switch 23 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 1421 installations
+    <span class="chip bad">205 EoL</span>
+    <span class="chip warn">295 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>USA · Ashburn <span class="muted small">Datacenter</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/ASH-DC.html">
+  <div class="card-h"><b>Datacenter Ashburn</b><span class="muted small">ASH-DC · Ashburn</span></div>
+  <div class="card-k"><span><b>430</b> Assets</span><span><b>26</b> services for</span><span><b>8</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:393" class="seg seg0" title="Virtual Server: 393"></span><span style="flex:16" class="seg seg1" title="Server: 16"></span><span style="flex:15" class="seg seg2" title="Switch: 15"></span><span style="flex:4" class="seg seg3" title="Firewall: 4"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Virtual Server 393 · Server 16 · Switch 15 · Firewall 4 · Router 2</div>
+  <div class="small">Software: 463 installations
+    <span class="chip bad">10 EoL</span>
+    <span class="chip warn">85 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>USA · Chicago <span class="muted small">Office</span></h3>
+<div class="cards">
 <a class="card" href="../../d/2026-12-05/locations/CHI-OF.html">
   <div class="card-h"><b>Office Chicago</b><span class="muted small">CHI-OF · Chicago</span></div>
   <div class="card-k"><span><b>514</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
@@ -133,15 +207,73 @@
     <span class="chip bad">168 EoL</span>
     <span class="chip warn">354 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/DXB-OF.html">
-  <div class="card-h"><b>Office Dubai</b><span class="muted small">DXB-OF · Dubai</span></div>
-  <div class="card-k"><span><b>64</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:54" class="seg seg0" title="Laptop: 54"></span><span style="flex:4" class="seg seg1" title="Switch: 4"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Router: 2"></span><span style="flex:2" class="seg seg4" title="Wireless Access Point: 2"></span></div>
-  <div class="small muted">Laptop 54 · Switch 4 · Firewall 2 · Router 2 · Wireless Access Point 2</div>
-  <div class="small">Software: 116 installations
-    <span class="chip bad">18 EoL</span>
-    <span class="chip warn">47 EoL soon</span>
+</a></div>
+
+<h3>USA · Detroit <span class="muted small">Plant</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/DET-PL.html">
+  <div class="card-h"><b>Plant Detroit</b><span class="muted small">DET-PL · Detroit</span></div>
+  <div class="card-k"><span><b>1229</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:692" class="seg seg0" title="Industrial PC: 692"></span><span style="flex:408" class="seg seg1" title="Laptop: 408"></span><span style="flex:37" class="seg seg2" title="Wireless Access Point: 37"></span><span style="flex:30" class="seg seg3" title="Server: 30"></span><span style="flex:30" class="seg seg4" title="Switch: 30"></span><span style="flex:28" class="seg seg5" title="Industrial Switch: 28"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
+  <div class="small muted">Industrial PC 692 · Laptop 408 · Wireless Access Point 37 · Server 30 · Switch 30 · Industrial Switch 28 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 1600 installations
+    <span class="chip bad">210 EoL</span>
+    <span class="chip warn">311 EoL soon</span>
+    </div>
+</a></div>
+
+
+<h2>EMEA <span class="count">15 locations</span></h2>
+
+<h3>Austria · Vienna <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/VIE-OF.html">
+  <div class="card-h"><b>Office Vienna</b><span class="muted small">VIE-OF · Vienna</span></div>
+  <div class="card-k"><span><b>197</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:180" class="seg seg0" title="Laptop: 180"></span><span style="flex:7" class="seg seg1" title="Switch: 7"></span><span style="flex:6" class="seg seg2" title="Wireless Access Point: 6"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 180 · Switch 7 · Wireless Access Point 6 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 371 installations
+    <span class="chip bad">61 EoL</span>
+    <span class="chip warn">134 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>France · Paris <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/PAR-OF.html">
+  <div class="card-h"><b>Office Paris</b><span class="muted small">PAR-OF · Paris</span></div>
+  <div class="card-k"><span><b>451</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:420" class="seg seg0" title="Laptop: 420"></span><span style="flex:14" class="seg seg1" title="Wireless Access Point: 14"></span><span style="flex:13" class="seg seg2" title="Switch: 13"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 420 · Wireless Access Point 14 · Switch 13 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 857 installations
+    <span class="chip bad">146 EoL</span>
+    <span class="chip warn">310 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Germany · Berlin <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/BER-OF.html">
+  <div class="card-h"><b>Office Berlin</b><span class="muted small">BER-OF · Berlin</span></div>
+  <div class="card-k"><span><b>14</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:12" class="seg seg0" title="Laptop: 12"></span><span style="flex:1" class="seg seg1" title="Router: 1"></span><span style="flex:1" class="seg seg2" title="Switch: 1"></span></div>
+  <div class="small muted">Laptop 12 · Router 1 · Switch 1</div>
+  <div class="small">Software: 26 installations
+    <span class="chip bad">5 EoL</span>
+    <span class="chip warn">9 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Germany · Frankfurt <span class="muted small">Datacenter, Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/FRA-DC.html">
+  <div class="card-h"><b>Datacenter Frankfurt</b><span class="muted small">FRA-DC · Frankfurt</span></div>
+  <div class="card-k"><span><b>24</b> Assets</span><span><b>27</b> services for</span><span><b>14</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:15" class="seg seg0" title="Virtual Server: 15"></span><span style="flex:3" class="seg seg1" title="Server: 3"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Switch: 2"></span><span style="flex:1" class="seg seg4" title="Router: 1"></span><span style="flex:1" class="seg seg5" title="Storage Array: 1"></span></div>
+  <div class="small muted">Virtual Server 15 · Server 3 · Firewall 2 · Switch 2 · Router 1 · Storage Array 1</div>
+  <div class="small">Software: 31 installations
+    <span class="chip bad">6 EoL</span>
+    <span class="chip warn">9 EoL soon</span>
     </div>
 </a>
 <a class="card" href="../../d/2026-12-05/locations/FRA-OF.html">
@@ -153,7 +285,10 @@
     <span class="chip bad">6 EoL</span>
     <span class="chip warn">8 EoL soon</span>
     </div>
-</a>
+</a></div>
+
+<h3>Germany · Hamburg <span class="muted small">Office</span></h3>
+<div class="cards">
 <a class="card" href="../../d/2026-12-05/locations/HAM-OF.html">
   <div class="card-h"><b>Office Hamburg</b><span class="muted small">HAM-OF · Hamburg</span></div>
   <div class="card-k"><span><b>14</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
@@ -163,15 +298,31 @@
     <span class="chip bad">7 EoL</span>
     <span class="chip warn">7 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/LON-OF.html">
-  <div class="card-h"><b>Office London</b><span class="muted small">LON-OF · London</span></div>
-  <div class="card-k"><span><b>557</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:520" class="seg seg0" title="Laptop: 520"></span><span style="flex:18" class="seg seg1" title="Wireless Access Point: 18"></span><span style="flex:15" class="seg seg2" title="Switch: 15"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 520 · Wireless Access Point 18 · Switch 15 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 1059 installations
-    <span class="chip bad">181 EoL</span>
-    <span class="chip warn">388 EoL soon</span>
+</a></div>
+
+<h3>Germany · Ingolstadt <span class="muted small">Plant</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/ING-PL.html">
+  <div class="card-h"><b>Plant Ingolstadt</b><span class="muted small">ING-PL · Ingolstadt</span></div>
+  <div class="card-k"><span><b>14</b> Assets</span><span><b>31</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:10" class="seg seg0" title="Industrial PC: 10"></span><span style="flex:2" class="seg seg1" title="Industrial Switch: 2"></span><span style="flex:1" class="seg seg2" title="Router: 1"></span><span style="flex:1" class="seg seg3" title="Switch: 1"></span></div>
+  <div class="small muted">Industrial PC 10 · Industrial Switch 2 · Router 1 · Switch 1</div>
+  <div class="small">Software: 18 installations
+    <span class="chip bad">8 EoL</span>
+    <span class="chip warn">1 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Germany · Munich <span class="muted small">Datacenter, Office, R&amp;D Lab</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/MUC-DC.html">
+  <div class="card-h"><b>Datacenter Munich</b><span class="muted small">MUC-DC · Munich</span></div>
+  <div class="card-k"><span><b>29</b> Assets</span><span><b>27</b> services for</span><span><b>12</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:20" class="seg seg0" title="Virtual Server: 20"></span><span style="flex:3" class="seg seg1" title="Server: 3"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Switch: 2"></span><span style="flex:1" class="seg seg4" title="Router: 1"></span><span style="flex:1" class="seg seg5" title="Storage Array: 1"></span></div>
+  <div class="small muted">Virtual Server 20 · Server 3 · Firewall 2 · Switch 2 · Router 1 · Storage Array 1</div>
+  <div class="small">Software: 38 installations
+    <span class="chip bad">3 EoL</span>
+    <span class="chip warn">15 EoL soon</span>
     </div>
 </a>
 <a class="card" href="../../d/2026-12-05/locations/MUC-OF.html">
@@ -184,119 +335,19 @@
     <span class="chip warn">15 EoL soon</span>
     </div>
 </a>
-<a class="card" href="../../d/2026-12-05/locations/PAR-OF.html">
-  <div class="card-h"><b>Office Paris</b><span class="muted small">PAR-OF · Paris</span></div>
-  <div class="card-k"><span><b>451</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:420" class="seg seg0" title="Laptop: 420"></span><span style="flex:14" class="seg seg1" title="Wireless Access Point: 14"></span><span style="flex:13" class="seg seg2" title="Switch: 13"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 420 · Wireless Access Point 14 · Switch 13 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 857 installations
-    <span class="chip bad">146 EoL</span>
-    <span class="chip warn">310 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/SAO-OF.html">
-  <div class="card-h"><b>Office Sao Paulo</b><span class="muted small">SAO-OF · Sao Paulo</span></div>
-  <div class="card-k"><span><b>324</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:300" class="seg seg0" title="Laptop: 300"></span><span style="flex:10" class="seg seg1" title="Switch: 10"></span><span style="flex:10" class="seg seg2" title="Wireless Access Point: 10"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 300 · Switch 10 · Wireless Access Point 10 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 614 installations
-    <span class="chip bad">114 EoL</span>
-    <span class="chip warn">212 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/SEL-OF.html">
-  <div class="card-h"><b>Office Seoul</b><span class="muted small">SEL-OF · Seoul</span></div>
-  <div class="card-k"><span><b>260</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:240" class="seg seg0" title="Laptop: 240"></span><span style="flex:8" class="seg seg1" title="Switch: 8"></span><span style="flex:8" class="seg seg2" title="Wireless Access Point: 8"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 240 · Switch 8 · Wireless Access Point 8 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 492 installations
-    <span class="chip bad">79 EoL</span>
-    <span class="chip warn">182 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/SYD-OF.html">
-  <div class="card-h"><b>Office Sydney</b><span class="muted small">SYD-OF · Sydney</span></div>
-  <div class="card-k"><span><b>218</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:200" class="seg seg0" title="Laptop: 200"></span><span style="flex:7" class="seg seg1" title="Switch: 7"></span><span style="flex:7" class="seg seg2" title="Wireless Access Point: 7"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 200 · Switch 7 · Wireless Access Point 7 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 411 installations
-    <span class="chip bad">74 EoL</span>
-    <span class="chip warn">148 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/TOR-OF.html">
-  <div class="card-h"><b>Office Toronto</b><span class="muted small">TOR-OF · Toronto</span></div>
-  <div class="card-k"><span><b>240</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:220" class="seg seg0" title="Laptop: 220"></span><span style="flex:8" class="seg seg1" title="Switch: 8"></span><span style="flex:8" class="seg seg2" title="Wireless Access Point: 8"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 220 · Switch 8 · Wireless Access Point 8 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 452 installations
-    <span class="chip bad">79 EoL</span>
-    <span class="chip warn">163 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/TYO-OF.html">
-  <div class="card-h"><b>Office Tokyo</b><span class="muted small">TYO-OF · Tokyo</span></div>
-  <div class="card-k"><span><b>387</b> Assets</span><span><b>29</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:360" class="seg seg0" title="Laptop: 360"></span><span style="flex:12" class="seg seg1" title="Wireless Access Point: 12"></span><span style="flex:11" class="seg seg2" title="Switch: 11"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 360 · Wireless Access Point 12 · Switch 11 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 735 installations
-    <span class="chip bad">125 EoL</span>
-    <span class="chip warn">266 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/VIE-OF.html">
-  <div class="card-h"><b>Office Vienna</b><span class="muted small">VIE-OF · Vienna</span></div>
-  <div class="card-k"><span><b>197</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:180" class="seg seg0" title="Laptop: 180"></span><span style="flex:7" class="seg seg1" title="Switch: 7"></span><span style="flex:6" class="seg seg2" title="Wireless Access Point: 6"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 180 · Switch 7 · Wireless Access Point 6 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 371 installations
-    <span class="chip bad">61 EoL</span>
-    <span class="chip warn">134 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/ZRH-OF.html">
-  <div class="card-h"><b>Office Zurich</b><span class="muted small">ZRH-OF · Zurich</span></div>
-  <div class="card-k"><span><b>176</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:160" class="seg seg0" title="Laptop: 160"></span><span style="flex:6" class="seg seg1" title="Switch: 6"></span><span style="flex:6" class="seg seg2" title="Wireless Access Point: 6"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 160 · Switch 6 · Wireless Access Point 6 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 330 installations
-    <span class="chip bad">64 EoL</span>
-    <span class="chip warn">118 EoL soon</span>
+<a class="card" href="../../d/2026-12-05/locations/MUC-RD.html">
+  <div class="card-h"><b>R&amp;D Center Munich</b><span class="muted small">MUC-RD · Munich</span></div>
+  <div class="card-k"><span><b>8</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:6" class="seg seg0" title="Workstation: 6"></span><span style="flex:1" class="seg seg1" title="Router: 1"></span><span style="flex:1" class="seg seg2" title="Switch: 1"></span></div>
+  <div class="small muted">Workstation 6 · Router 1 · Switch 1</div>
+  <div class="small">Software: 12 installations
+    
+    <span class="chip warn">8 EoL soon</span>
     </div>
 </a></div>
 
-<h2>Plant</h2>
+<h3>Italy · Milan <span class="muted small">Plant</span></h3>
 <div class="cards">
-<a class="card" href="../../d/2026-12-05/locations/DET-PL.html">
-  <div class="card-h"><b>Plant Detroit</b><span class="muted small">DET-PL · Detroit</span></div>
-  <div class="card-k"><span><b>1229</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:692" class="seg seg0" title="Industrial PC: 692"></span><span style="flex:408" class="seg seg1" title="Laptop: 408"></span><span style="flex:37" class="seg seg2" title="Wireless Access Point: 37"></span><span style="flex:30" class="seg seg3" title="Server: 30"></span><span style="flex:30" class="seg seg4" title="Switch: 30"></span><span style="flex:28" class="seg seg5" title="Industrial Switch: 28"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
-  <div class="small muted">Industrial PC 692 · Laptop 408 · Wireless Access Point 37 · Server 30 · Switch 30 · Industrial Switch 28 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 1600 installations
-    <span class="chip bad">210 EoL</span>
-    <span class="chip warn">311 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/ING-PL.html">
-  <div class="card-h"><b>Plant Ingolstadt</b><span class="muted small">ING-PL · Ingolstadt</span></div>
-  <div class="card-k"><span><b>14</b> Assets</span><span><b>31</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:10" class="seg seg0" title="Industrial PC: 10"></span><span style="flex:2" class="seg seg1" title="Industrial Switch: 2"></span><span style="flex:1" class="seg seg2" title="Router: 1"></span><span style="flex:1" class="seg seg3" title="Switch: 1"></span></div>
-  <div class="small muted">Industrial PC 10 · Industrial Switch 2 · Router 1 · Switch 1</div>
-  <div class="small">Software: 18 installations
-    <span class="chip bad">8 EoL</span>
-    <span class="chip warn">1 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/JNB-PL.html">
-  <div class="card-h"><b>Plant Johannesburg</b><span class="muted small">JNB-PL · Johannesburg</span></div>
-  <div class="card-k"><span><b>670</b> Assets</span><span><b>31</b> services for</span><span><b>7</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:348" class="seg seg0" title="Industrial PC: 348"></span><span style="flex:252" class="seg seg1" title="Laptop: 252"></span><span style="flex:20" class="seg seg2" title="Wireless Access Point: 20"></span><span style="flex:17" class="seg seg3" title="Switch: 17"></span><span style="flex:15" class="seg seg4" title="Server: 15"></span><span style="flex:14" class="seg seg5" title="Industrial Switch: 14"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
-  <div class="small muted">Industrial PC 348 · Laptop 252 · Wireless Access Point 20 · Switch 17 · Server 15 · Industrial Switch 14 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 902 installations
-    <span class="chip bad">142 EoL</span>
-    <span class="chip warn">189 EoL soon</span>
-    </div>
-</a>
 <a class="card" href="../../d/2026-12-05/locations/MIL-PL.html">
   <div class="card-h"><b>Plant Milan</b><span class="muted small">MIL-PL · Milan</span></div>
   <div class="card-k"><span><b>1006</b> Assets</span><span><b>31</b> services for</span><span><b>7</b> Virtual CIs</span></div>
@@ -306,27 +357,10 @@
     <span class="chip bad">171 EoL</span>
     <span class="chip warn">289 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/MTY-PL.html">
-  <div class="card-h"><b>Plant Monterrey</b><span class="muted small">MTY-PL · Monterrey</span></div>
-  <div class="card-k"><span><b>1060</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:557" class="seg seg0" title="Industrial PC: 557"></span><span style="flex:393" class="seg seg1" title="Laptop: 393"></span><span style="flex:32" class="seg seg2" title="Wireless Access Point: 32"></span><span style="flex:26" class="seg seg3" title="Switch: 26"></span><span style="flex:25" class="seg seg4" title="Server: 25"></span><span style="flex:23" class="seg seg5" title="Industrial Switch: 23"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
-  <div class="small muted">Industrial PC 557 · Laptop 393 · Wireless Access Point 32 · Switch 26 · Server 25 · Industrial Switch 23 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 1421 installations
-    <span class="chip bad">205 EoL</span>
-    <span class="chip warn">295 EoL soon</span>
-    </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/SHA-PL.html">
-  <div class="card-h"><b>Plant Shanghai</b><span class="muted small">SHA-PL · Shanghai</span></div>
-  <div class="card-k"><span><b>1336</b> Assets</span><span><b>30</b> services for</span><span><b>7</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:731" class="seg seg0" title="Industrial PC: 731"></span><span style="flex:469" class="seg seg1" title="Laptop: 469"></span><span style="flex:40" class="seg seg2" title="Wireless Access Point: 40"></span><span style="flex:32" class="seg seg3" title="Switch: 32"></span><span style="flex:30" class="seg seg4" title="Industrial Switch: 30"></span><span style="flex:30" class="seg seg5" title="Server: 30"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
-  <div class="small muted">Industrial PC 731 · Laptop 469 · Wireless Access Point 40 · Switch 32 · Industrial Switch 30 · Server 30 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 1765 installations
-    <span class="chip bad">239 EoL</span>
-    <span class="chip warn">349 EoL soon</span>
-    </div>
-</a>
+</a></div>
+
+<h3>Poland · Warsaw <span class="muted small">Plant</span></h3>
+<div class="cards">
 <a class="card" href="../../d/2026-12-05/locations/WAW-PL.html">
   <div class="card-h"><b>Plant Warsaw</b><span class="muted small">WAW-PL · Warsaw</span></div>
   <div class="card-k"><span><b>953</b> Assets</span><span><b>31</b> services for</span><span><b>7</b> Virtual CIs</span></div>
@@ -338,18 +372,34 @@
     </div>
 </a></div>
 
-<h2>R&amp;D Lab</h2>
+<h3>South Africa · Johannesburg <span class="muted small">Plant</span></h3>
 <div class="cards">
-<a class="card" href="../../d/2026-12-05/locations/BLR-RD.html">
-  <div class="card-h"><b>R&amp;D Center Bangalore</b><span class="muted small">BLR-RD · Bangalore</span></div>
-  <div class="card-k"><span><b>577</b> Assets</span><span><b>29</b> services for</span><span><b>6</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:260" class="seg seg0" title="Laptop: 260"></span><span style="flex:260" class="seg seg1" title="Workstation: 260"></span><span style="flex:20" class="seg seg2" title="Server: 20"></span><span style="flex:18" class="seg seg3" title="Wireless Access Point: 18"></span><span style="flex:15" class="seg seg4" title="Switch: 15"></span><span style="flex:2" class="seg seg5" title="Firewall: 2"></span><span style="flex:2" class="seg seg0" title="Router: 2"></span></div>
-  <div class="small muted">Laptop 260 · Workstation 260 · Server 20 · Wireless Access Point 18 · Switch 15 · Firewall 2 · Router 2</div>
-  <div class="small">Software: 1039 installations
-    <span class="chip bad">122 EoL</span>
-    <span class="chip warn">443 EoL soon</span>
+<a class="card" href="../../d/2026-12-05/locations/JNB-PL.html">
+  <div class="card-h"><b>Plant Johannesburg</b><span class="muted small">JNB-PL · Johannesburg</span></div>
+  <div class="card-k"><span><b>670</b> Assets</span><span><b>31</b> services for</span><span><b>7</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:348" class="seg seg0" title="Industrial PC: 348"></span><span style="flex:252" class="seg seg1" title="Laptop: 252"></span><span style="flex:20" class="seg seg2" title="Wireless Access Point: 20"></span><span style="flex:17" class="seg seg3" title="Switch: 17"></span><span style="flex:15" class="seg seg4" title="Server: 15"></span><span style="flex:14" class="seg seg5" title="Industrial Switch: 14"></span><span style="flex:2" class="seg seg0" title="Firewall: 2"></span><span style="flex:2" class="seg seg1" title="Router: 2"></span></div>
+  <div class="small muted">Industrial PC 348 · Laptop 252 · Wireless Access Point 20 · Switch 17 · Server 15 · Industrial Switch 14 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 902 installations
+    <span class="chip bad">142 EoL</span>
+    <span class="chip warn">189 EoL soon</span>
     </div>
-</a>
+</a></div>
+
+<h3>Spain · Barcelona <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/BCN-OF.html">
+  <div class="card-h"><b>Office Barcelona</b><span class="muted small">BCN-OF · Barcelona</span></div>
+  <div class="card-k"><span><b>282</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:260" class="seg seg0" title="Laptop: 260"></span><span style="flex:9" class="seg seg1" title="Switch: 9"></span><span style="flex:9" class="seg seg2" title="Wireless Access Point: 9"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 260 · Switch 9 · Wireless Access Point 9 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 533 installations
+    <span class="chip bad">108 EoL</span>
+    <span class="chip warn">187 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>Sweden · Gothenburg <span class="muted small">R&amp;D Lab</span></h3>
+<div class="cards">
 <a class="card" href="../../d/2026-12-05/locations/GOT-RD.html">
   <div class="card-h"><b>R&amp;D Center Gothenburg</b><span class="muted small">GOT-RD · Gothenburg</span></div>
   <div class="card-k"><span><b>471</b> Assets</span><span><b>30</b> services for</span><span><b>6</b> Virtual CIs</span></div>
@@ -359,17 +409,47 @@
     <span class="chip bad">89 EoL</span>
     <span class="chip warn">368 EoL soon</span>
     </div>
-</a>
-<a class="card" href="../../d/2026-12-05/locations/MUC-RD.html">
-  <div class="card-h"><b>R&amp;D Center Munich</b><span class="muted small">MUC-RD · Munich</span></div>
-  <div class="card-k"><span><b>8</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
-  <div class="bar"><span style="flex:6" class="seg seg0" title="Workstation: 6"></span><span style="flex:1" class="seg seg1" title="Router: 1"></span><span style="flex:1" class="seg seg2" title="Switch: 1"></span></div>
-  <div class="small muted">Workstation 6 · Router 1 · Switch 1</div>
-  <div class="small">Software: 12 installations
-    
-    <span class="chip warn">8 EoL soon</span>
+</a></div>
+
+<h3>Switzerland · Zurich <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/ZRH-OF.html">
+  <div class="card-h"><b>Office Zurich</b><span class="muted small">ZRH-OF · Zurich</span></div>
+  <div class="card-k"><span><b>176</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:160" class="seg seg0" title="Laptop: 160"></span><span style="flex:6" class="seg seg1" title="Switch: 6"></span><span style="flex:6" class="seg seg2" title="Wireless Access Point: 6"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 160 · Switch 6 · Wireless Access Point 6 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 330 installations
+    <span class="chip bad">64 EoL</span>
+    <span class="chip warn">118 EoL soon</span>
     </div>
 </a></div>
+
+<h3>United Arab Emirates · Dubai <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/DXB-OF.html">
+  <div class="card-h"><b>Office Dubai</b><span class="muted small">DXB-OF · Dubai</span></div>
+  <div class="card-k"><span><b>64</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:54" class="seg seg0" title="Laptop: 54"></span><span style="flex:4" class="seg seg1" title="Switch: 4"></span><span style="flex:2" class="seg seg2" title="Firewall: 2"></span><span style="flex:2" class="seg seg3" title="Router: 2"></span><span style="flex:2" class="seg seg4" title="Wireless Access Point: 2"></span></div>
+  <div class="small muted">Laptop 54 · Switch 4 · Firewall 2 · Router 2 · Wireless Access Point 2</div>
+  <div class="small">Software: 116 installations
+    <span class="chip bad">18 EoL</span>
+    <span class="chip warn">47 EoL soon</span>
+    </div>
+</a></div>
+
+<h3>United Kingdom · London <span class="muted small">Office</span></h3>
+<div class="cards">
+<a class="card" href="../../d/2026-12-05/locations/LON-OF.html">
+  <div class="card-h"><b>Office London</b><span class="muted small">LON-OF · London</span></div>
+  <div class="card-k"><span><b>557</b> Assets</span><span><b>30</b> services for</span><span><b>5</b> Virtual CIs</span></div>
+  <div class="bar"><span style="flex:520" class="seg seg0" title="Laptop: 520"></span><span style="flex:18" class="seg seg1" title="Wireless Access Point: 18"></span><span style="flex:15" class="seg seg2" title="Switch: 15"></span><span style="flex:2" class="seg seg3" title="Firewall: 2"></span><span style="flex:2" class="seg seg4" title="Router: 2"></span></div>
+  <div class="small muted">Laptop 520 · Wireless Access Point 18 · Switch 15 · Firewall 2 · Router 2</div>
+  <div class="small">Software: 1059 installations
+    <span class="chip bad">181 EoL</span>
+    <span class="chip warn">388 EoL soon</span>
+    </div>
+</a></div>
+
 
 </main>
 <footer>v0.4.0 · as of 2026-12-05 · Data models based on common EAM, CMDB and Asset Management standards (see Data dictionary)</footer>

@@ -19,7 +19,7 @@
         <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
-        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a><a href="../../d/2026-12-05/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a><a href="../../d/2026-12-05/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../d/2026-12-05/ea/capabilities.html">Capability map</a>
         <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
@@ -67,7 +67,8 @@ Which devices belong to which Virtual CI is defined in the <a href="../../d/2026
 <p>Every object has a technical ID that never changes and a name. IDs are upper case, parts are joined with a hyphen. <b>LOC</b> always means the
 location code.</p>
 <table class="grid"><thead><tr><th>Object</th><th>Tool</th><th>ID</th><th>Name</th><th>Example</th></tr></thead><tbody>
-<tr><td><b>Location</b></td><td>EAM tool (master), CMDB, Asset Management tool</td><td><code>&lt;CITY&gt;-&lt;TYPE&gt;</code>: CITY three letters, TYPE DC (datacenter), OF (office), PL (plant), RD (R&amp;D center)</td><td>&lt;type&gt; &lt;city&gt;</td><td>MUC-DC · Datacenter Munich</td></tr>
+<tr><td><b>Location</b></td><td>EAM tool (master), CMDB, Asset Management tool</td><td><code>&lt;CITY&gt;-&lt;TYPE&gt;</code>: CITY three letters, TYPE DC (datacenter), OF (office), PL (plant), RD (R&amp;D center).
+Hierarchy <b>region → country → location (city) → type</b>; regions EMEA, Americas, APAC</td><td>&lt;type&gt; &lt;city&gt;</td><td>EMEA → Germany → Munich → MUC-DC · Datacenter Munich</td></tr>
 <tr><td><b>EAM objects</b></td><td>EAM tool</td><td><code>&lt;PREFIX&gt;-&lt;CODE&gt;</code>, prefix by object type (table below)</td><td>business name, no location</td><td>APP-ERP · ITC-WS2025</td></tr>
 <tr><td><b>Building block (IT service)</b></td><td>EAM tool</td><td><code>BB-&lt;CODE&gt;</code>, CODE 2 to 8 letters, unique</td><td>service name</td><td>BB-MWS · Managed Windows Server (VM)</td></tr>
 <tr><td><b>Virtual CI</b></td><td>CMDB</td><td><code>VCI-&lt;10 hex&gt;</code>, generated</td><td><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code> (section 2)</td><td>MUC-DC-MWS</td></tr>
@@ -111,7 +112,7 @@ IT component in the EAM tool, so a lifecycle change in the EAM tool changes the 
 
 <h2 id="mandatory">3. Mandatory attributes and relations</h2>
 <table class="grid"><thead><tr><th>Object</th><th>Mandatory attributes</th><th>Mandatory relations</th></tr></thead><tbody>
-<tr><td><b>Location</b></td><td>code, name, type, city, country, coordinates</td><td>physical location CI in the CMDB with the same code</td></tr>
+<tr><td><b>Location</b></td><td>code, name, region, country, city, type, coordinates</td><td>physical location CI in the CMDB with the same code</td></tr>
 <tr><td><b>Business capability</b></td><td>ID, name, level, description</td><td>parent capability (from level 2)</td></tr>
 <tr><td><b>Application</b></td><td>ID, name, lifecycle, business criticality, functional and technical fit</td><td>capability, organization, IT components or platform</td></tr>
 <tr><td><b>Platform</b></td><td>ID, name, owner role</td><td>building blocks it consists of, capability</td></tr>
@@ -140,6 +141,8 @@ IT component in the EAM tool, so a lifecycle change in the EAM tool changes the 
 <p class="small">Evaluated live against the current data.</p>
 <table class="grid"><thead><tr><th>Rule</th><th>Expected</th><th class="num">Checked</th><th class="num">Deviations</th><th>Examples and notes</th></tr></thead><tbody>
 <tr><td><b>Location codes</b></td><td class="small"><code>&lt;CITY&gt;-&lt;TYPE&gt;</code></td><td class="num">30</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Location hierarchy complete</b></td><td class="small"><code>region → country → location (city) → type; the asset tool uses the same region</code></td><td class="num">30</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>EAM object IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by object type</code></td><td class="num">233</td>
 <td class="num"><span class="ok">0</span></td>
@@ -170,6 +173,18 @@ IT component in the EAM tool, so a lifecycle change in the EAM tool changes the 
 <td class="small"></td></tr><tr><td><b>Building blocks with a service scope</b></td><td class="small"><code>global, regional or local</code></td><td class="num">33</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Regional and local building blocks provided for locations</b></td><td class="small"><code>at least one location assigned</code></td><td class="num">33</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>IT service in exactly one platform</b></td><td class="small"><code>platform bundles IT service: exactly 1</code></td><td class="num">33</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>IT service fulfills a capability</b></td><td class="small"><code>at least 1 capability</code></td><td class="num">33</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Application runs on an IT service</b></td><td class="small"><code>at least 1 IT service, never a product version directly</code></td><td class="num">11</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>IT component with provider and tech category</b></td><td class="small"><code>exactly 1 provider, exactly 1 tech category</code></td><td class="num">50</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Interface with one providing application</b></td><td class="small"><code>exactly 1 provider application</code></td><td class="num">4</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Initiative contributes to an objective</b></td><td class="small"><code>at least 1 objective</code></td><td class="num">6</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Client host names start with the location code</b></td><td class="small"><code>&lt;LOC&gt;-&lt;DEVICE TYPE&gt;-&lt;NUMBER&gt;</code></td><td class="num">10,000</td>
 <td class="num"><span class="warn">9,524</span></td>

@@ -19,7 +19,7 @@
         <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
-        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model</a><a href="../../d/2027-12-31/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model</a><a href="../../d/2027-12-31/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Capability map</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
@@ -61,9 +61,9 @@
 compliance come from the configurable rules below.</p>
 <form class="toolbar" method="get">
   <select name="region" onchange="this.form.submit()"><option value="">All regions</option>
-    <option >APAC</option><option >Americas</option><option >EMEA</option><option >Germany Central</option><option >Germany North</option><option >Germany South</option></select>
+    <option >APAC</option><option >Americas</option><option >EMEA</option></select>
   <select name="loc" onchange="this.form.submit()"><option value="">All locations</option>
-    <option value="SIN-DC" >Datacenter Singapore (SIN-DC)</option><option value="SEL-OF" >Office Seoul (SEL-OF)</option><option value="SYD-OF" >Office Sydney (SYD-OF)</option><option value="TYO-OF" >Office Tokyo (TYO-OF)</option><option value="SHA-PL" >Plant Shanghai (SHA-PL)</option><option value="BLR-RD" >R&amp;D Center Bangalore (BLR-RD)</option><option value="ASH-DC" >Datacenter Ashburn (ASH-DC)</option><option value="CHI-OF" >Office Chicago (CHI-OF)</option><option value="SAO-OF" >Office Sao Paulo (SAO-OF)</option><option value="TOR-OF" >Office Toronto (TOR-OF)</option><option value="DET-PL" >Plant Detroit (DET-PL)</option><option value="MTY-PL" selected>Plant Monterrey (MTY-PL)</option><option value="BCN-OF" >Office Barcelona (BCN-OF)</option><option value="DXB-OF" >Office Dubai (DXB-OF)</option><option value="LON-OF" >Office London (LON-OF)</option><option value="PAR-OF" >Office Paris (PAR-OF)</option><option value="VIE-OF" >Office Vienna (VIE-OF)</option><option value="ZRH-OF" >Office Zurich (ZRH-OF)</option><option value="JNB-PL" >Plant Johannesburg (JNB-PL)</option><option value="MIL-PL" >Plant Milan (MIL-PL)</option><option value="WAW-PL" >Plant Warsaw (WAW-PL)</option><option value="GOT-RD" >R&amp;D Center Gothenburg (GOT-RD)</option><option value="FRA-DC" >Datacenter Frankfurt (FRA-DC)</option><option value="FRA-OF" >Office Frankfurt (FRA-OF)</option><option value="BER-OF" >Office Berlin (BER-OF)</option><option value="HAM-OF" >Office Hamburg (HAM-OF)</option><option value="MUC-DC" >Datacenter Munich (MUC-DC)</option><option value="MUC-OF" >Office Munich (MUC-OF)</option><option value="ING-PL" >Plant Ingolstadt (ING-PL)</option><option value="MUC-RD" >R&amp;D Center Munich (MUC-RD)</option></select>
+    <option value="SIN-DC" >Datacenter Singapore (SIN-DC)</option><option value="SEL-OF" >Office Seoul (SEL-OF)</option><option value="SYD-OF" >Office Sydney (SYD-OF)</option><option value="TYO-OF" >Office Tokyo (TYO-OF)</option><option value="SHA-PL" >Plant Shanghai (SHA-PL)</option><option value="BLR-RD" >R&amp;D Center Bangalore (BLR-RD)</option><option value="ASH-DC" >Datacenter Ashburn (ASH-DC)</option><option value="CHI-OF" >Office Chicago (CHI-OF)</option><option value="SAO-OF" >Office Sao Paulo (SAO-OF)</option><option value="TOR-OF" >Office Toronto (TOR-OF)</option><option value="DET-PL" >Plant Detroit (DET-PL)</option><option value="MTY-PL" selected>Plant Monterrey (MTY-PL)</option><option value="FRA-DC" >Datacenter Frankfurt (FRA-DC)</option><option value="MUC-DC" >Datacenter Munich (MUC-DC)</option><option value="BCN-OF" >Office Barcelona (BCN-OF)</option><option value="BER-OF" >Office Berlin (BER-OF)</option><option value="DXB-OF" >Office Dubai (DXB-OF)</option><option value="FRA-OF" >Office Frankfurt (FRA-OF)</option><option value="HAM-OF" >Office Hamburg (HAM-OF)</option><option value="LON-OF" >Office London (LON-OF)</option><option value="MUC-OF" >Office Munich (MUC-OF)</option><option value="PAR-OF" >Office Paris (PAR-OF)</option><option value="VIE-OF" >Office Vienna (VIE-OF)</option><option value="ZRH-OF" >Office Zurich (ZRH-OF)</option><option value="ING-PL" >Plant Ingolstadt (ING-PL)</option><option value="JNB-PL" >Plant Johannesburg (JNB-PL)</option><option value="MIL-PL" >Plant Milan (MIL-PL)</option><option value="WAW-PL" >Plant Warsaw (WAW-PL)</option><option value="GOT-RD" >R&amp;D Center Gothenburg (GOT-RD)</option><option value="MUC-RD" >R&amp;D Center Munich (MUC-RD)</option></select>
   
   
   <a class="btn ghost" href="../../d/2027-12-31/discovery.html">Reset</a>
@@ -99,7 +99,7 @@ compliance come from the configurable rules below.</p>
 <tr><td><a href="../../d/2027-12-31/discovery/devices.html?loc=MTY-PL&amp;net=1&amp;am=0">On the network, but not in Asset Management</a></td><td class="num">36</td></tr>
 <tr><td>Assets "Deployed" not seen in any source</td><td class="num">0</td></tr>
 </tbody></table>
-<p class="muted small">Calculated in 5 ms over the merged device view.</p>
+<p class="muted small">Calculated in 7 ms over the merged device view.</p>
 </section>
 </div>
 

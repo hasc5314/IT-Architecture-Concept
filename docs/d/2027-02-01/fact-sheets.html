@@ -19,7 +19,7 @@
         <a href="../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../d/2027-02-01/org.html">Organization and departments</a><a href="../../d/2027-02-01/me.html">My workplace</a></div></div>
     <div class="menu"><span>Architecture (EAM)</span>
       <div class="drop">
-        <a href="../../d/2027-02-01/ea/metamodel.html">Meta model</a><a href="../../d/2027-02-01/fact-sheets.html">Fact sheet types (DE/EN)</a>
+        <a href="../../d/2027-02-01/ea/metamodel.html">Meta model</a><a href="../../d/2027-02-01/fact-sheets.html">Fact sheet types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Capability map</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; building blocks</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
@@ -314,9 +314,9 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
 <td lang="de">Physischer Ort: Rechenzentrum, Büro, Werk oder Forschungszentrum. Nur Hardware steht an einem Standort; Services werden für Standorte erbracht.</td><td lang="en">Physical place: datacenter, office, plant or R&amp;D center. Only hardware stands at a location; services are provided for locations.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
-<td lang="de">Standorte mit Adresse und Koordinaten; Stammdaten im EAM-Tool, gespiegelt als Physical Location CI in der CMDB.</td><td lang="en">Sites with address and coordinates; master data in the EAM tool, mirrored as a physical location CI in the CMDB.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Standorte mit Adresse und Koordinaten in der Hierarchie Region → Land → Standort (Stadt) → Typ, z. B. EMEA → Deutschland → München → Rechenzentrum (MUC-DC). Stammdaten im EAM-Tool, gespiegelt als Physical Location CI in der CMDB.</td><td lang="en">Sites with address and coordinates in the hierarchy region → country → location (city) → type, e.g. EMEA → Germany → Munich → datacenter (MUC-DC). Master data in the EAM tool, mirrored as a physical location CI in the CMDB.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Räume, Racks (Detail im Asset Management) und Organisationen.</td><td lang="en">Rooms, racks (detail in asset management) and organizations.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
-<td lang="de">Code, Name, Typ, Stadt, Land, Koordinaten</td><td lang="en">Code, name, type, city, country, coordinates</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Code, Name, Region, Land, Stadt, Typ, Koordinaten</td><td lang="en">Code, name, region, country, city, type, coordinates</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">Building Block (wird erbracht für), Virtual CI, Asset, Physical Location CI</td><td lang="en">Building block (provided for), Virtual CI, asset, physical location CI</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Enterprise Architecture mit der Leitung der Standort-IT</td><td lang="en">Enterprise Architecture with the site IT lead</td></tr>
 </tbody></table>
