@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
         <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
         <a href="../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -83,7 +84,7 @@ Hierarchy <b>region → country → location (city) → type</b>; regions EMEA, 
 <tr><td><b>Rule template</b></td><td>CMDB</td><td><code>TPL-&lt;CODE of the technology service&gt;</code>; client classes <code>CLS-&lt;CLASS&gt;</code></td><td>pattern of the Virtual CI name</td><td>TPL-MWS</td></tr>
 </tbody></table>
 <p class="small">ID prefixes of the Architecture elements:
-<code>CAP</code> BusinessCapability · <code>BC</code> BusinessContext · <code>OBJ</code> Objective · <code>ORG</code> Organization · <code>APP</code> Application · <code>IF</code> Interface · <code>DO</code> DataObject · <code>SYS</code> System · <code>PLT</code> Platform · <code>ITC</code> ITComponent · <code>TRM</code> TechCategory · <code>PRV</code> Provider · <code>INI</code> Initiative · <code>ABB</code> ABB · <code>DRV</code> Driver · <code>GOAL</code> Goal · <code>REQ</code> Requirement · <code>PRN</code> Principle · <code>BB</code> technology service (IT component of subtype service).</p>
+<code>CAP</code> BusinessCapability · <code>BC</code> BusinessContext · <code>OBJ</code> Objective · <code>ORG</code> Organization · <code>APP</code> Application · <code>IF</code> Interface · <code>DO</code> DataObject · <code>SYS</code> System · <code>PLT</code> Platform · <code>ITC</code> ITComponent · <code>TRM</code> TechCategory · <code>PRV</code> Provider · <code>INI</code> Initiative · <code>ABB</code> ABB · <code>DRV</code> Driver · <code>GOAL</code> Goal · <code>REQ</code> Requirement · <code>PRN</code> Principle · <code>REG</code> Regulation · <code>BB</code> technology service (IT component of subtype service).</p>
 
 <h2 id="vci">2. Creating Virtual CIs</h2>
 <ol>
@@ -145,7 +146,7 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Location hierarchy complete</b></td><td class="small"><code>region → country → location (city) → type; the asset tool uses the same region</code></td><td class="num">30</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Architecture element IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by element type</code></td><td class="num">301</td>
+<td class="small"></td></tr><tr><td><b>Architecture element IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by element type</code></td><td class="num">314</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Virtual CI names</b></td><td class="small"><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code></td><td class="num">186</td>
 <td class="num"><span class="ok">0</span></td>
@@ -199,7 +200,7 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Work package contributes to an objective</b></td><td class="small"><code>at least 1 objective</code></td><td class="num">10</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Requirement derived from a driver</b></td><td class="small"><code>at least 1 driver</code></td><td class="num">8</td>
+<td class="small"></td></tr><tr><td><b>Requirement derived from a driver</b></td><td class="small"><code>at least 1 driver</code></td><td class="num">9</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Principle applied by an architecture decision</b></td><td class="small"><code>at least 1 ADR</code></td><td class="num">0</td>
 <td class="num"><span class="ok">0</span></td>

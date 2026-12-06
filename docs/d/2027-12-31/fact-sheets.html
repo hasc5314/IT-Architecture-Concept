@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
         <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
         <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-12-31/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,7 +65,7 @@ wer verantwortlich ist. Namensregeln und Prüfungen stehen in den <a href="../..
 <p class="lead" lang="en">What each architecture element in the architecture repository means, what belongs in it and what does not, which attributes and relations are mandatory
 and who is accountable. Naming rules and checks are in the <a href="../../d/2027-12-31/system-rules.html">system rules</a>, the structure in the <a href="../../d/2027-12-31/ea/metamodel.html">meta model</a>.</p>
 </div>
-<p class="small"><a href="#driver">Driver</a> · <a href="#goal">Goal</a> · <a href="#objective">Objective</a> · <a href="#requirement">Requirement</a> · <a href="#principle">Architecture principle</a> · <a href="#capability">Business capability</a> · <a href="#context">Business process</a> · <a href="#organization">Organization</a> · <a href="#application">Application component</a> · <a href="#system">Application instance (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data entity</a> · <a href="#platform">Platform (group of architecture building blocks, ABBs)</a> · <a href="#bb">Technology service</a> · <a href="#abb">Architecture building block (ABB)</a> · <a href="#itc_sw">IT component software (solution building block, SBB)</a> · <a href="#itc_hw">IT component hardware (solution building block, SBB)</a> · <a href="#itc_saas">IT component SaaS (solution building block, SBB)</a> · <a href="#techcat">TRM category (technology reference model)</a> · <a href="#provider">Provider</a> · <a href="#initiative">Work package</a> · <a href="#location">Location</a> · <a href="#dispensation">Dispensation</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
+<p class="small"><a href="#driver">Driver</a> · <a href="#goal">Goal</a> · <a href="#objective">Objective</a> · <a href="#requirement">Requirement</a> · <a href="#principle">Architecture principle</a> · <a href="#regulation">Regulation and obligation</a> · <a href="#capability">Business capability</a> · <a href="#context">Business process</a> · <a href="#organization">Organization</a> · <a href="#application">Application component</a> · <a href="#system">Application instance (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data entity</a> · <a href="#platform">Platform (group of architecture building blocks, ABBs)</a> · <a href="#bb">Technology service</a> · <a href="#abb">Architecture building block (ABB)</a> · <a href="#itc_sw">IT component software (solution building block, SBB)</a> · <a href="#itc_hw">IT component hardware (solution building block, SBB)</a> · <a href="#itc_saas">IT component SaaS (solution building block, SBB)</a> · <a href="#techcat">TRM category (technology reference model)</a> · <a href="#provider">Provider</a> · <a href="#initiative">Work package</a> · <a href="#location">Location</a> · <a href="#dispensation">Dispensation</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
 
 
 <h2>Motivation</h2>
@@ -114,7 +115,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 
 
 <h3 id="requirement"><span class="fsicon fs-Requirement">R</span> Requirement <span class="muted">· Anforderung (Requirement)</span></h3>
-<p class="small">ID <code>REQ-…</code> · 8 in the model · e.g.
+<p class="small">ID <code>REQ-…</code> · 9 in the model · e.g.
 <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-IMMUT">REQ-IMMUT</a> An immutable, off-site backup copy, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-INV">REQ-INV</a> Every device and installation is inventoried with an owner, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REQ-MFA">REQ-MFA</a> Multi-factor authentication for every user</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
@@ -140,6 +141,21 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <td lang="de">ID (PRN-…), Name, Aussage, Begründung, Folgen</td><td lang="en">ID (PRN-…), name, statement, rationale, implications</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">Treiber (beantwortet), ADRs (wenden es an), Dispensations (Ausnahme davon)</td><td lang="en">Driver (answers), ADRs (apply it), dispensations (exception from it)</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Architecture Board</td><td lang="en">Architecture Board</td></tr>
+</tbody></table>
+
+
+<h3 id="regulation"><span class="fsicon fs-Regulation">R</span> Regulation and obligation <span class="muted">· Regulierung und Pflicht (Regulation)</span></h3>
+<p class="small">ID <code>REG-…</code> · 12 in the model · e.g.
+<a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR">REG-GDPR</a> GDPR (EU) 2016/679, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR-30">REG-GDPR-30</a> GDPR Art. 30: records of processing activities, <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR-32">REG-GDPR-32</a> GDPR Art. 32: security of processing</p>
+<table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
+<tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
+<td lang="de">Gesetz oder Norm, die das Unternehmen einhalten muss (z. B. NIS2, DSGVO), und ihre einzelnen Pflichten als Unterelemente, z. B. „NIS2 Art. 21(2)(c): Business Continuity und Backup“.</td><td lang="en">Law or standard the company must comply with (e.g. NIS2, GDPR), with its single obligations as child elements, e.g. &#34;NIS2 Art. 21(2)(c): business continuity and backup&#34;.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Die Regulierung als Elternelement, darunter je Pflicht ein Element mit Artikel.</td><td lang="en">The regulation as parent, below it one element per obligation with its article.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Die eigene Umsetzung (das sind Requirements und Prinzipien) und der Nachweis je Gerät (das liefern CMDB und Asset Management). Faustregel: Steht es im Gesetzestext, ist es eine Pflicht; steht es in unserer Richtlinie, ist es ein Requirement.</td><td lang="en">The own implementation (requirements and principles) and the evidence per device (CMDB and asset management). Rule of thumb: if it is in the legal text, it is an obligation; if it is in our policy, it is a requirement.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">ID (REG-…), Name mit Artikel, Beschreibung, Elternelement</td><td lang="en">ID (REG-…), name with article, description, parent</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">Requirement (fordert), Technology Service und Application (gilt für); darüber Virtual CIs, CIs, Assets und Standorte</td><td lang="en">Requirement (demands), technology service and application (applies to); through them Virtual CIs, CIs, assets and locations</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Informationssicherheit bzw. Datenschutz mit Enterprise Architecture</td><td lang="en">Information security or data protection with Enterprise Architecture</td></tr>
 </tbody></table>
 
 <h2>Business</h2>

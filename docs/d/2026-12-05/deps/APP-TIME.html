@@ -21,13 +21,14 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
         <a href="../../../d/2026-12-05/history.html">History 2010 to today</a>
         <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
         <a href="../../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2026-12-05/glossary.html">Terms across the standards</a>
         <hr>
         <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
@@ -64,130 +65,143 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
 <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-TIME">Architecture element details</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 672" class="conceptmap depmap" role="img" aria-label="Dependencies of Time &amp; Attendance">
+<div class="concept"><svg viewBox="0 0 1100 764" class="conceptmap depmap" role="img" aria-label="Dependencies of Time &amp; Attendance">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="lane" x="4" y="10" width="1092" height="200" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Business</text><rect class="lane" x="4" y="218" width="1092" height="200" rx="8"/>
-  <text class="lanelabel" x="14" y="234">Application and data</text><rect class="lane" x="4" y="426" width="1092" height="142" rx="8"/>
-  <text class="lanelabel" x="14" y="442">Technology</text><rect class="lane" x="4" y="576" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="592">Implementation and migration</text>
-  <line class="edge" x1="456" y1="284" x2="695" y2="448" marker-end="url(#darr)"/><line class="edge" x1="456" y1="284" x2="873" y2="448" marker-end="url(#darr)"/><line class="edge" x1="456" y1="284" x2="695" y2="506" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="855" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="535" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="535" y2="134" marker-end="url(#darr)"/><line class="edge" x1="372" y1="262" x2="300" y2="262" marker-end="url(#darr)"/><line class="edge" x1="456" y1="284" x2="216" y2="298" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="216" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="216" y2="192" marker-end="url(#darr)"/><line class="edge" x1="456" y1="240" x2="216" y2="134" marker-end="url(#darr)"/><line class="edge" x1="456" y1="284" x2="216" y2="448" marker-end="url(#darr)"/><line class="edge" x1="540" y1="262" x2="850" y2="262" marker-end="url(#darr)"/><line class="edge" x1="611" y1="262" x2="540" y2="262" marker-end="url(#darr)"/><line class="edge" x1="695" y1="298" x2="456" y2="284" marker-end="url(#darr)"/><line class="edge" x1="216" y1="598" x2="456" y2="284" marker-end="url(#darr)"/><line class="edge" x1="695" y1="284" x2="456" y2="298" marker-end="url(#darr)"/><line class="edge" x1="611" y1="262" x2="540" y2="262" marker-end="url(#darr)"/><line class="edge" x1="695" y1="342" x2="456" y2="356" marker-end="url(#darr)"/><line class="edge" x1="695" y1="298" x2="456" y2="284" marker-end="url(#darr)"/>
-  <text class="elabel" x="576" y="363" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="656" y="155" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="496" y="155" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="336" y="259" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="336" y="155" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="336" y="363" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="695" y="259" text-anchor="middle"><tspan class="halo">has instance</tspan></text><text class="elabel" x="576" y="259" text-anchor="middle"><tspan class="halo">consumed by</tspan></text><text class="elabel" x="576" y="288" text-anchor="middle"><tspan class="halo">provided by</tspan></text><text class="elabel" x="336" y="438" text-anchor="middle"><tspan class="halo">changes</tspan></text>
-  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
-    <title>Administration (Office Users) · ORG-OFFICE</title>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="310" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="326">Application and data</text><rect class="lane" x="4" y="518" width="1092" height="142" rx="8"/>
+  <text class="lanelabel" x="14" y="534">Technology</text><rect class="lane" x="4" y="668" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="684">Implementation and migration</text>
+  <line class="edge" x1="456" y1="376" x2="695" y2="540" marker-end="url(#darr)"/><line class="edge" x1="456" y1="376" x2="873" y2="540" marker-end="url(#darr)"/><line class="edge" x1="456" y1="376" x2="695" y2="598" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="855" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="535" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="535" y2="226" marker-end="url(#darr)"/><line class="edge" x1="372" y1="354" x2="300" y2="354" marker-end="url(#darr)"/><line class="edge" x1="456" y1="376" x2="216" y2="390" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="216" y2="284" marker-end="url(#darr)"/><line class="edge" x1="456" y1="332" x2="216" y2="226" marker-end="url(#darr)"/><line class="edge" x1="456" y1="376" x2="216" y2="540" marker-end="url(#darr)"/><line class="edge" x1="540" y1="354" x2="850" y2="354" marker-end="url(#darr)"/><line class="edge" x1="611" y1="354" x2="540" y2="354" marker-end="url(#darr)"/><line class="edge" x1="695" y1="390" x2="456" y2="376" marker-end="url(#darr)"/><line class="edge" x1="216" y1="690" x2="456" y2="376" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="456" y2="332" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="456" y2="332" marker-end="url(#darr)"/><line class="edge" x1="695" y1="376" x2="456" y2="390" marker-end="url(#darr)"/><line class="edge" x1="611" y1="354" x2="540" y2="354" marker-end="url(#darr)"/><line class="edge" x1="695" y1="434" x2="456" y2="448" marker-end="url(#darr)"/><line class="edge" x1="695" y1="390" x2="456" y2="376" marker-end="url(#darr)"/>
+  <text class="elabel" x="576" y="455" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="656" y="247" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="496" y="247" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="336" y="351" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="336" y="247" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="336" y="455" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="695" y="351" text-anchor="middle"><tspan class="halo">has instance</tspan></text><text class="elabel" x="576" y="351" text-anchor="middle"><tspan class="halo">consumed by</tspan></text><text class="elabel" x="576" y="380" text-anchor="middle"><tspan class="halo">provided by</tspan></text><text class="elabel" x="336" y="530" text-anchor="middle"><tspan class="halo">changes</tspan></text><text class="elabel" x="336" y="201" text-anchor="middle"><tspan class="halo">applies to</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-GDPR-30"><g class="node fsn-Regulation">
+    <title>GDPR Art. 30: records of processing activities · REG-GDPR-30</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Administration (Off…</text>
-    <text x="158" y="66" class="ncount">ORG-OFFICE</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">GDPR Art. 30: recor…</text>
+    <text x="158" y="66" class="ncount">REG-GDPR-30</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-GDPR-32"><g class="node fsn-Regulation">
+    <title>GDPR Art. 32: security of processing · REG-GDPR-32</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">GDPR Art. 32: secur…</text>
+    <text x="336" y="66" class="ncount">REG-GDPR-32</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
+    <title>Administration (Office Users) · ORG-OFFICE</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Administration (Off…</text>
+    <text x="158" y="158" class="ncount">ORG-OFFICE</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-SHOP"><g class="node fsn-Organization">
     <title>Production (Shopfloor Workers) · ORG-SHOP</title>
-    <rect x="132" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="96" width="14" height="14" rx="3"/>
-    <text x="158" y="108" class="ntitle small">Production (Shopflo…</text>
-    <text x="158" y="124" class="ncount">ORG-SHOP</text>
+    <rect x="132" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="188" width="14" height="14" rx="3"/>
+    <text x="158" y="200" class="ntitle small">Production (Shopflo…</text>
+    <text x="158" y="216" class="ncount">ORG-SHOP</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-RD"><g class="node fsn-Organization">
     <title>Research &amp; Development · ORG-RD</title>
-    <rect x="132" y="148" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="154" width="14" height="14" rx="3"/>
-    <text x="158" y="166" class="ntitle small">Research &amp; Development</text>
-    <text x="158" y="182" class="ncount">ORG-RD</text>
+    <rect x="132" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="246" width="14" height="14" rx="3"/>
+    <text x="158" y="258" class="ntitle small">Research &amp; Development</text>
+    <text x="158" y="274" class="ncount">ORG-RD</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=CAP-HR-PAY"><g class="node fsn-BusinessCapability">
     <title>Payroll · CAP-HR-PAY</title>
-    <rect x="451" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="38" width="14" height="14" rx="3"/>
-    <text x="477" y="50" class="ntitle small">Payroll</text>
-    <text x="477" y="66" class="ncount">CAP-HR-PAY</text>
+    <rect x="451" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="130" width="14" height="14" rx="3"/>
+    <text x="477" y="142" class="ntitle small">Payroll</text>
+    <text x="477" y="158" class="ncount">CAP-HR-PAY</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=CAP-HR-TIME"><g class="node fsn-BusinessCapability">
     <title>Time &amp; Attendance · CAP-HR-TIME</title>
-    <rect x="451" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="96" width="14" height="14" rx="3"/>
-    <text x="477" y="108" class="ntitle small">Time &amp; Attendance</text>
-    <text x="477" y="124" class="ncount">CAP-HR-TIME</text>
+    <rect x="451" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="188" width="14" height="14" rx="3"/>
+    <text x="477" y="200" class="ntitle small">Time &amp; Attendance</text>
+    <text x="477" y="216" class="ncount">CAP-HR-TIME</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BC-HIRE2RETIRE"><g class="node fsn-BusinessContext">
     <title>Hire to Retire · BC-HIRE2RETIRE</title>
-    <rect x="771" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="777" y="38" width="14" height="14" rx="3"/>
-    <text x="797" y="50" class="ntitle small">Hire to Retire</text>
-    <text x="797" y="66" class="ncount">BC-HIRE2RETIRE</text>
+    <rect x="771" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="777" y="130" width="14" height="14" rx="3"/>
+    <text x="797" y="142" class="ntitle small">Hire to Retire</text>
+    <text x="797" y="158" class="ncount">BC-HIRE2RETIRE</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-EMPLOYEE"><g class="node fsn-DataObject">
     <title>Employee · DO-EMPLOYEE</title>
-    <rect x="132" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="246" width="14" height="14" rx="3"/>
-    <text x="158" y="258" class="ntitle small">Employee</text>
-    <text x="158" y="274" class="ncount">DO-EMPLOYEE</text>
+    <rect x="132" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="338" width="14" height="14" rx="3"/>
+    <text x="158" y="350" class="ntitle small">Employee</text>
+    <text x="158" y="366" class="ncount">DO-EMPLOYEE</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-TIME"><g class="node fsn-DataObject">
     <title>Working Time Record · DO-TIME</title>
-    <rect x="132" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="304" width="14" height="14" rx="3"/>
-    <text x="158" y="316" class="ntitle small">Working Time Record</text>
-    <text x="158" y="332" class="ncount">DO-TIME</text>
+    <rect x="132" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="396" width="14" height="14" rx="3"/>
+    <text x="158" y="408" class="ntitle small">Working Time Record</text>
+    <text x="158" y="424" class="ncount">DO-TIME</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-TIME.html"><g class="node fsn-Application focus">
     <title>Time &amp; Attendance · APP-TIME</title>
-    <rect x="372" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="246" width="14" height="14" rx="3"/>
-    <text x="398" y="258" class="ntitle small">Time &amp; Attendance</text>
-    <text x="398" y="274" class="ncount">APP-TIME</text>
+    <rect x="372" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="338" width="14" height="14" rx="3"/>
+    <text x="398" y="350" class="ntitle small">Time &amp; Attendance</text>
+    <text x="398" y="366" class="ncount">APP-TIME</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-AD.html"><g class="node fsn-Application">
     <title>Active Directory · APP-AD</title>
-    <rect x="372" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="304" width="14" height="14" rx="3"/>
-    <text x="398" y="316" class="ntitle small">Active Directory</text>
-    <text x="398" y="332" class="ncount">APP-AD</text>
+    <rect x="372" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="396" width="14" height="14" rx="3"/>
+    <text x="398" y="408" class="ntitle small">Active Directory</text>
+    <text x="398" y="424" class="ncount">APP-AD</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-HR.html"><g class="node fsn-Application">
     <title>HR &amp; Payroll · APP-HR</title>
-    <rect x="372" y="356" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="362" width="14" height="14" rx="3"/>
-    <text x="398" y="374" class="ntitle small">HR &amp; Payroll</text>
-    <text x="398" y="390" class="ncount">APP-HR</text>
+    <rect x="372" y="448" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="454" width="14" height="14" rx="3"/>
+    <text x="398" y="466" class="ntitle small">HR &amp; Payroll</text>
+    <text x="398" y="482" class="ncount">APP-HR</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=IF-AD-TIME"><g class="node fsn-Interface">
     <title>Active Directory -&gt; Time &amp; Attendance identities · IF-AD-TIME</title>
-    <rect x="611" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="246" width="14" height="14" rx="3"/>
-    <text x="637" y="258" class="ntitle small">Active Directory -&gt;…</text>
-    <text x="637" y="274" class="ncount">IF-AD-TIME</text>
+    <rect x="611" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="338" width="14" height="14" rx="3"/>
+    <text x="637" y="350" class="ntitle small">Active Directory -&gt;…</text>
+    <text x="637" y="366" class="ncount">IF-AD-TIME</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=IF-TIME-HR"><g class="node fsn-Interface">
     <title>Time &amp; Attendance -&gt; Payroll working times · IF-TIME-HR</title>
-    <rect x="611" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="304" width="14" height="14" rx="3"/>
-    <text x="637" y="316" class="ntitle small">Time &amp; Attendance -…</text>
-    <text x="637" y="332" class="ncount">IF-TIME-HR</text>
+    <rect x="611" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="396" width="14" height="14" rx="3"/>
+    <text x="637" y="408" class="ntitle small">Time &amp; Attendance -…</text>
+    <text x="637" y="424" class="ncount">IF-TIME-HR</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-TIME-PRD"><g class="node fsn-System">
     <title>Time &amp; Attendance Production · SYS-TIME-PRD</title>
-    <rect x="850" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="856" y="246" width="14" height="14" rx="3"/>
-    <text x="876" y="258" class="ntitle small">Time &amp; Attendance P…</text>
-    <text x="876" y="274" class="ncount">SYS-TIME-PRD</text>
+    <rect x="850" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="856" y="338" width="14" height="14" rx="3"/>
+    <text x="876" y="350" class="ntitle small">Time &amp; Attendance P…</text>
+    <text x="876" y="366" class="ncount">SYS-TIME-PRD</text>
   </g></a><a href="../../../d/2026-12-05/deps/PLT-HDC.html"><g class="node fsn-Platform">
     <title>Hybrid Datacenter Platform · PLT-HDC</title>
-    <rect x="132" y="448" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="454" width="14" height="14" rx="3"/>
-    <text x="158" y="466" class="ntitle small">Hybrid Datacenter P…</text>
-    <text x="158" y="482" class="ncount">PLT-HDC</text>
+    <rect x="132" y="540" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="546" width="14" height="14" rx="3"/>
+    <text x="158" y="558" class="ntitle small">Hybrid Datacenter P…</text>
+    <text x="158" y="574" class="ncount">PLT-HDC</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-DIR.html"><g class="node fsn-ITComponent">
     <title>Directory Service · BB-DIR</title>
-    <rect x="611" y="448" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="454" width="14" height="14" rx="3"/>
-    <text x="637" y="466" class="ntitle small">Directory Service</text>
-    <text x="637" y="482" class="ncount">BB-DIR</text>
+    <rect x="611" y="540" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="546" width="14" height="14" rx="3"/>
+    <text x="637" y="558" class="ntitle small">Directory Service</text>
+    <text x="637" y="574" class="ncount">BB-DIR</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-MSSQL.html"><g class="node fsn-ITComponent">
     <title>Managed MS SQL Server · BB-MSSQL</title>
-    <rect x="789" y="448" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="795" y="454" width="14" height="14" rx="3"/>
-    <text x="815" y="466" class="ntitle small">Managed MS SQL Server</text>
-    <text x="815" y="482" class="ncount">BB-MSSQL</text>
+    <rect x="789" y="540" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="795" y="546" width="14" height="14" rx="3"/>
+    <text x="815" y="558" class="ntitle small">Managed MS SQL Server</text>
+    <text x="815" y="574" class="ncount">BB-MSSQL</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-MWS.html"><g class="node fsn-ITComponent">
     <title>Managed Windows Server (VM) · BB-MWS</title>
-    <rect x="611" y="506" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="512" width="14" height="14" rx="3"/>
-    <text x="637" y="524" class="ntitle small">Managed Windows Ser…</text>
-    <text x="637" y="540" class="ncount">BB-MWS</text>
+    <rect x="611" y="598" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="604" width="14" height="14" rx="3"/>
+    <text x="637" y="616" class="ntitle small">Managed Windows Ser…</text>
+    <text x="637" y="632" class="ncount">BB-MWS</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SQL2016"><g class="node fsn-Initiative">
     <title>Migrate SQL Server 2016 instances · INI-SQL2016</title>
-    <rect x="132" y="598" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Initiative)" x="138" y="604" width="14" height="14" rx="3"/>
-    <text x="158" y="616" class="ntitle small">Migrate SQL Server …</text>
-    <text x="158" y="632" class="ncount">INI-SQL2016</text>
+    <rect x="132" y="690" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Initiative)" x="138" y="696" width="14" height="14" rx="3"/>
+    <text x="158" y="708" class="ntitle small">Migrate SQL Server …</text>
+    <text x="158" y="724" class="ncount">INI-SQL2016</text>
   </g></a>
 </svg></div>
 
