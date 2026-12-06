@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dependencies</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../../d/2026-12-05/org.html">Organization and departments</a><a href="../../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+
+<div class="crumbs"><a href="../../../d/2026-12-05/deps.html">Dependency views</a> / APP-DWH</div>
+<h1><span class="fsicon fs-Application">A</span> Enterprise Data Warehouse
+<span class="chip fsl-Application">Application component</span></h1>
+<p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
+element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
+<a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-DWH">Architecture element details</a>.</p>
+<div class="concept"><svg viewBox="0 0 1100 556" class="conceptmap depmap" role="img" aria-label="Dependencies of Enterprise Data Warehouse">
+  <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="4" y="10" width="1092" height="142" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Business</text><rect class="lane" x="4" y="160" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="176">Application and data</text><rect class="lane" x="4" y="368" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="384">Technology</text><rect class="lane" x="4" y="460" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="476">Implementation and migration</text>
+  <line class="edge" x1="456" y1="226" x2="695" y2="390" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="855" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="535" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="535" y2="134" marker-end="url(#darr)"/><line class="edge" x1="372" y1="204" x2="300" y2="204" marker-end="url(#darr)"/><line class="edge" x1="456" y1="226" x2="216" y2="240" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="216" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="216" y2="134" marker-end="url(#darr)"/><line class="edge" x1="456" y1="226" x2="216" y2="390" marker-end="url(#darr)"/><line class="edge" x1="540" y1="204" x2="850" y2="204" marker-end="url(#darr)"/><line class="edge" x1="611" y1="204" x2="540" y2="204" marker-end="url(#darr)"/><line class="edge" x1="695" y1="240" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="216" y1="482" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="695" y1="240" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="695" y1="284" x2="456" y2="298" marker-end="url(#darr)"/><line class="edge" x1="611" y1="204" x2="540" y2="204" marker-end="url(#darr)"/><line class="edge" x1="695" y1="226" x2="456" y2="240" marker-end="url(#darr)"/>
+  <text class="elabel" x="576" y="305" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="656" y="126" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="496" y="126" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="336" y="201" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="336" y="126" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="336" y="305" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="695" y="201" text-anchor="middle"><tspan class="halo">has instance</tspan></text><text class="elabel" x="576" y="201" text-anchor="middle"><tspan class="halo">consumed by</tspan></text><text class="elabel" x="336" y="351" text-anchor="middle"><tspan class="halo">changes</tspan></text><text class="elabel" x="576" y="288" text-anchor="middle"><tspan class="halo">provided by</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
+    <title>Administration (Office Users) · ORG-OFFICE</title>
+    <rect x="132" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">Administration (Off…</text>
+    <text x="158" y="66" class="ncount">ORG-OFFICE</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-SHOP"><g class="node fsn-Organization">
+    <title>Production (Shopfloor Workers) · ORG-SHOP</title>
+    <rect x="132" y="90" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="96" width="14" height="14" rx="3"/>
+    <text x="158" y="108" class="ntitle small">Production (Shopflo…</text>
+    <text x="158" y="124" class="ncount">ORG-SHOP</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=CAP-FIN-CTL"><g class="node fsn-BusinessCapability">
+    <title>Controlling · CAP-FIN-CTL</title>
+    <rect x="451" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="38" width="14" height="14" rx="3"/>
+    <text x="477" y="50" class="ntitle small">Controlling</text>
+    <text x="477" y="66" class="ncount">CAP-FIN-CTL</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=CAP-MFG-MDA"><g class="node fsn-BusinessCapability">
+    <title>Machine Data Analytics · CAP-MFG-MDA</title>
+    <rect x="451" y="90" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="96" width="14" height="14" rx="3"/>
+    <text x="477" y="108" class="ntitle small">Machine Data Analytics</text>
+    <text x="477" y="124" class="ncount">CAP-MFG-MDA</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD"><g class="node fsn-BusinessContext">
+    <title>Plan to Produce · BC-PLAN2PROD</title>
+    <rect x="771" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="777" y="38" width="14" height="14" rx="3"/>
+    <text x="797" y="50" class="ntitle small">Plan to Produce</text>
+    <text x="797" y="66" class="ncount">BC-PLAN2PROD</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-MACHINE"><g class="node fsn-DataObject">
+    <title>Machine Data · DO-MACHINE</title>
+    <rect x="132" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="188" width="14" height="14" rx="3"/>
+    <text x="158" y="200" class="ntitle small">Machine Data</text>
+    <text x="158" y="216" class="ncount">DO-MACHINE</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-ORDER"><g class="node fsn-DataObject">
+    <title>Production Order · DO-ORDER</title>
+    <rect x="132" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="246" width="14" height="14" rx="3"/>
+    <text x="158" y="258" class="ntitle small">Production Order</text>
+    <text x="158" y="274" class="ncount">DO-ORDER</text>
+  </g></a><a href="../../../d/2026-12-05/deps/APP-DWH.html"><g class="node fsn-Application focus">
+    <title>Enterprise Data Warehouse · APP-DWH</title>
+    <rect x="372" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="188" width="14" height="14" rx="3"/>
+    <text x="398" y="200" class="ntitle small">Enterprise Data Warehouse</text>
+    <text x="398" y="216" class="ncount">APP-DWH</text>
+  </g></a><a href="../../../d/2026-12-05/deps/APP-MES.html"><g class="node fsn-Application">
+    <title>MES (Manufacturing Execution) · APP-MES</title>
+    <rect x="372" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="246" width="14" height="14" rx="3"/>
+    <text x="398" y="258" class="ntitle small">MES (Manufacturing …</text>
+    <text x="398" y="274" class="ncount">APP-MES</text>
+  </g></a><a href="../../../d/2026-12-05/deps/APP-IOT.html"><g class="node fsn-Application">
+    <title>Machine Data Analytics · APP-IOT</title>
+    <rect x="372" y="298" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="304" width="14" height="14" rx="3"/>
+    <text x="398" y="316" class="ntitle small">Machine Data Analytics</text>
+    <text x="398" y="332" class="ncount">APP-IOT</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=IF-MES-DWH"><g class="node fsn-Interface">
+    <title>MES -&gt; Data Warehouse production results · IF-MES-DWH</title>
+    <rect x="611" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="188" width="14" height="14" rx="3"/>
+    <text x="637" y="200" class="ntitle small">MES -&gt; Data Warehou…</text>
+    <text x="637" y="216" class="ncount">IF-MES-DWH</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=IF-IOT-DWH"><g class="node fsn-Interface">
+    <title>Machine Data Analytics -&gt; Data Warehouse aggregates · IF-IOT-DWH</title>
+    <rect x="611" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="246" width="14" height="14" rx="3"/>
+    <text x="637" y="258" class="ntitle small">Machine Data Analyt…</text>
+    <text x="637" y="274" class="ncount">IF-IOT-DWH</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-DWH-PRD"><g class="node fsn-System">
+    <title>Data Warehouse Account · SYS-DWH-PRD</title>
+    <rect x="850" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="856" y="188" width="14" height="14" rx="3"/>
+    <text x="876" y="200" class="ntitle small">Data Warehouse Account</text>
+    <text x="876" y="216" class="ncount">SYS-DWH-PRD</text>
+  </g></a><a href="../../../d/2026-12-05/deps/PLT-DATA.html"><g class="node fsn-Platform">
+    <title>Data Platform · PLT-DATA</title>
+    <rect x="132" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="396" width="14" height="14" rx="3"/>
+    <text x="158" y="408" class="ntitle small">Data Platform</text>
+    <text x="158" y="424" class="ncount">PLT-DATA</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-CDWH.html"><g class="node fsn-ITComponent">
+    <title>Cloud Data Warehouse · BB-CDWH</title>
+    <rect x="611" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="396" width="14" height="14" rx="3"/>
+    <text x="637" y="408" class="ntitle small">Cloud Data Warehouse</text>
+    <text x="637" y="424" class="ncount">BB-CDWH</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-DWH"><g class="node fsn-Initiative">
+    <title>Introduce a cloud data warehouse · INI-DWH</title>
+    <rect x="132" y="482" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Initiative)" x="138" y="488" width="14" height="14" rx="3"/>
+    <text x="158" y="500" class="ntitle small">Introduce a cloud d…</text>
+    <text x="158" y="516" class="ncount">INI-DWH</text>
+  </g></a>
+</svg></div>
+
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "deps/APP-DWH.html", "route": "/deps/APP-DWH", "routeFile": "deps/APP-DWH.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost and KPIs per service</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>Cost and KPIs per service and CI</h1>
+<p class="lead">Value, resources and performance per technology service, as of Baseline 2026-12-05. Cost runs bottom up: every CI has its asset,
+the asset has its purchase value and its contracts. The service adds up the CIs in its Virtual CIs.</p>
+<div class="kpis">
+<div class="kpi"><b>634,631</b><span>Cost p.a. in services (EUR)</span></div>
+<div class="kpi"><b>552,820</b><span>of which depreciation</span></div>
+<div class="kpi"><b>81,811</b><span>of which contracts</span></div>
+<div class="kpi"><b>185</b><span>Non-conformant CIs</span></div>
+<div class="kpi"><b>39</b><span>Open changes on these CIs</span></div>
+</div>
+<p class="small muted">How it is computed: depreciation = purchase value / 5 years, straight line. Contract share = annual contract cost
+split evenly over the assets the contract covers. Costs come from the ERP into the asset management tool; the figures here are model
+data. A CI that is in two Virtual CIs counts in both services. Software licences and application cost sit with the applications (table below).</p>
+
+<h2 id="services">Per technology service</h2>
+<div class="scroll"><table class="grid"><thead><tr><th>Service</th><th>Service level</th><th class="num">Sites</th><th class="num">CIs</th><th class="num">Purchase value</th>
+<th class="num">Depreciation p.a.</th><th class="num">Contracts p.a.</th><th class="num">Cost p.a.</th><th class="num">Cost per CI</th><th class="num">On standard</th><th class="num">Non-conformant</th><th class="num">Open changes</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a><br><span class="muted small">business · Workplace Services</span></td>
+<td class="small">Bronze 99.0 %</td>
+<td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td>
+<td class="num">0</td><td class="num"><b>0</b></td><td class="num">–</td>
+<td class="num">–</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-DSW.html">Distribution Switching</a><br><span class="muted small">technology · Network Ops</span></td>
+<td class="small">Gold 99.9 %</td>
+<td class="num">1</td><td class="num">32</td><td class="num">230,000</td><td class="num">46,000</td>
+<td class="num">11,692</td><td class="num"><b>57,692</b></td><td class="num">1,803</td>
+<td class="num">72 %</td><td class="num"><span class="chip bad">9</span></td><td class="num">9</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a><br><span class="muted small">application · Workplace Services</span></td>
+<td class="small">Silver 99.5 %</td>
+<td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td>
+<td class="num">0</td><td class="num"><b>0</b></td><td class="num">–</td>
+<td class="num">–</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a><br><span class="muted small">business · Workplace Services</span></td>
+<td class="small">Silver 99.5 %</td>
+<td class="num">1</td><td class="num">297</td><td class="num">415,800</td><td class="num">83,160</td>
+<td class="num">12,556</td><td class="num"><b>95,716</b></td><td class="num">322</td>
+<td class="num">100 %</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-M365A.html">Microsoft 365 Apps (Office)</a><br><span class="muted small">application · Workplace Services</span></td>
+<td class="small">Silver 99.5 %</td>
+<td class="num">1</td><td class="num">456</td><td class="num">638,400</td><td class="num">127,680</td>
+<td class="num">19,278</td><td class="num"><b>146,958</b></td><td class="num">322</td>
+<td class="num">68 %</td><td class="num"><span class="chip bad">146</span></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-OT.html">OT Network (Shopfloor)</a><br><span class="muted small">technology · OT Support Plant</span></td>
+<td class="small">Gold 99.9 %</td>
+<td class="num">1</td><td class="num">30</td><td class="num">135,000</td><td class="num">27,000</td>
+<td class="num">10,962</td><td class="num"><b>37,962</b></td><td class="num">1,265</td>
+<td class="num">0 %</td><td class="num"><span class="chip bad">30</span></td><td class="num">30</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-PP.html">Power Platform</a><br><span class="muted small">application · Workplace Services</span></td>
+<td class="small">Bronze 99.0 %</td>
+<td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td>
+<td class="num">0</td><td class="num"><b>0</b></td><td class="num">–</td>
+<td class="num">–</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-RDW.html">R&amp;D Workstation</a><br><span class="muted small">business · Workplace Services</span></td>
+<td class="small">Silver 99.5 %</td>
+<td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td>
+<td class="num">0</td><td class="num"><b>0</b></td><td class="num">–</td>
+<td class="num">–</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a><br><span class="muted small">business · Network Ops</span></td>
+<td class="small">Silver 99.5 %</td>
+<td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td>
+<td class="num">0</td><td class="num"><b>0</b></td><td class="num">–</td>
+<td class="num">–</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a><br><span class="muted small">business · OT Support Plant</span></td>
+<td class="small">Gold 99.9 %</td>
+<td class="num">1</td><td class="num">629</td><td class="num">1,320,900</td><td class="num">264,180</td>
+<td class="num">26,592</td><td class="num"><b>290,772</b></td><td class="num">462</td>
+<td class="num">100 %</td><td class="num">0</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/service/BB-WAN.html">WAN Routing</a><br><span class="muted small">technology · Network Ops</span></td>
+<td class="small">Gold 99.9 %</td>
+<td class="num">1</td><td class="num">2</td><td class="num">24,000</td><td class="num">4,800</td>
+<td class="num">731</td><td class="num"><b>5,531</b></td><td class="num">2,765</td>
+<td class="num">100 %</td><td class="num">0</td><td class="num">0</td></tr>
+</tbody></table></div>
+<p class="small muted">Services without hardware of their own (SaaS, or services whose hardware is counted in another service) are left out of this table; their cost is a contract or application cost.
+"On standard" = CIs whose components are standard, trial or deprecated but still supported (compliance level consistent, compliant, conformant or fully conformant).
+The KPI targets: availability as in the service level, non-conformant CIs 0 by the target state, cost per CI tracked per year.</p>
+
+<h2 id="ci">Per CI: the 15 most expensive</h2>
+<p class="small muted">Every one of the 1,336 computer system CIs has its cost line; the asset carries purchase value, contracts and owner.</p>
+<table class="grid"><thead><tr><th>CI</th><th>Type</th><th>Site</th><th>Services</th><th class="num">Purchase</th><th class="num">Depreciation p.a.</th><th class="num">Contracts p.a.</th><th class="num">Cost p.a.</th><th>Compliance</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11266">sha-pl-fw-001.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11266">AST-11266</a></td><td class="small">Firewall</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">30,000</td><td class="num">6,000</td><td class="num">10,500</td><td class="num"><b>16,500</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11267">sha-pl-fw-002.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11267">AST-11267</a></td><td class="small">Firewall</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">30,000</td><td class="num">6,000</td><td class="num">10,500</td><td class="num"><b>16,500</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11232">sha-pl-dsw-001.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11232">AST-11232</a></td><td class="small">Switch</td><td class="small">SHA-PL</td>
+<td class="small">Distribution Switching</td>
+<td class="num">25,000</td><td class="num">5,000</td><td class="num">365</td><td class="num"><b>5,365</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11233">sha-pl-dsw-002.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11233">AST-11233</a></td><td class="small">Switch</td><td class="small">SHA-PL</td>
+<td class="small">Distribution Switching</td>
+<td class="num">25,000</td><td class="num">5,000</td><td class="num">365</td><td class="num"><b>5,365</b></td><td class="small">non conformant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11202">sha-pl-srv-001.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11202">AST-11202</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11203">sha-pl-srv-002.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11203">AST-11203</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11204">sha-pl-srv-003.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11204">AST-11204</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11205">sha-pl-srv-004.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11205">AST-11205</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11206">sha-pl-srv-005.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11206">AST-11206</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">fully conformant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11207">sha-pl-srv-006.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11207">AST-11207</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11208">sha-pl-srv-007.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11208">AST-11208</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">fully conformant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11209">sha-pl-srv-008.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11209">AST-11209</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11210">sha-pl-srv-009.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11210">AST-11210</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">fully conformant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11211">sha-pl-srv-010.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11211">AST-11211</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11212">sha-pl-srv-011.example.local</a><br><a class="small muted" href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11212">AST-11212</a></td><td class="small">Server</td><td class="small">SHA-PL</td>
+<td class="small"></td>
+<td class="num">14,000</td><td class="num">2,800</td><td class="num">42</td><td class="num"><b>2,842</b></td><td class="small">compliant</td></tr>
+</tbody></table>
+
+<h2 id="applications">Applications: run cost p.a.</h2>
+<table class="grid"><thead><tr><th>Application</th><th>Criticality</th><th class="num">Licence</th><th class="num">Maintenance</th><th class="num">Support</th><th class="num">Total p.a.</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a></td><td class="small">missionCritical</td><td class="num">180,000</td><td class="num">45,000</td><td class="num">60,000</td><td class="num"><b>285,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a></td><td class="small">businessCritical</td><td class="num">210,000</td><td class="num">0</td><td class="num">15,000</td><td class="num"><b>225,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a></td><td class="small">businessCritical</td><td class="num">75,000</td><td class="num">15,000</td><td class="num">20,000</td><td class="num"><b>110,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-MES">MES (Manufacturing Execution)</a></td><td class="small">missionCritical</td><td class="num">60,000</td><td class="num">18,000</td><td class="num">24,000</td><td class="num"><b>102,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a></td><td class="small">businessCritical</td><td class="num">40,000</td><td class="num">8,000</td><td class="num">10,000</td><td class="num"><b>58,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td><td class="small">businessOperational</td><td class="num">36,000</td><td class="num">0</td><td class="num">9,000</td><td class="num"><b>45,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a></td><td class="small">businessCritical</td><td class="num">18,000</td><td class="num">4,000</td><td class="num">5,000</td><td class="num"><b>27,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a></td><td class="small">businessCritical</td><td class="num">12,000</td><td class="num">3,000</td><td class="num">6,000</td><td class="num"><b>21,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td><td class="small">businessOperational</td><td class="num">0</td><td class="num">12,000</td><td class="num">8,000</td><td class="num"><b>20,000</b></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td><td class="small">missionCritical</td><td class="num">0</td><td class="num">4,000</td><td class="num">12,000</td><td class="num"><b>16,000</b></td></tr>
+</tbody></table>
+<p class="small">Shared technology services are allocated to the business services that use them by number of consuming CIs. This allocation is a
+defined rule, the app shows the direct cost. Related: <a href="../../d/2026-12-05/service-layer.html">Service layer</a> · <a href="../../d/2026-12-05/cockpit.html">Management cockpit</a></p>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "service-kpis.html", "route": "/service-kpis", "routeFile": "service-kpis.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

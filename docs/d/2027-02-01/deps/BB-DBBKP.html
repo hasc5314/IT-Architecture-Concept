@@ -10,7 +10,8 @@
 <header class="top">
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../../d/2027-02-01/concept.html">Concept</a>
+    <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -53,10 +54,13 @@
     <a href="../../../d/2027-02-01/trace.html">Traceability</a>
     <a href="../../../d/2027-02-01/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../../d/2027-02-01/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" selected>Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
 
 <div class="crumbs"><a href="../../../d/2027-02-01/deps.html">Dependency views</a> / BB-DBBKP</div>
@@ -65,123 +69,74 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-02-01/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2027-02-01.
 <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-DBBKP">Architecture element details</a> · <a href="../../../d/2027-02-01/service/BB-DBBKP.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 522" class="conceptmap depmap" role="img" aria-label="Dependencies of Database Backup">
+<div class="concept"><svg viewBox="0 0 1100 314" class="conceptmap depmap" role="img" aria-label="Dependencies of Database Backup">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
   <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="118">Application and data</text><rect class="lane" x="4" y="194" width="1092" height="316" rx="8"/>
-  <text class="lanelabel" x="14" y="210">Technology</text>
-  <line class="edge" x1="492" y1="238" x2="515" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="448" marker-end="url(#darr)"/><line class="edge" x1="300" y1="238" x2="324" y2="238" marker-end="url(#darr)"/><line class="edge" x1="216" y1="168" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="695" y1="168" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="408" y1="332" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="390" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="408" y1="274" x2="408" y2="260" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="572" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="750" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="707" y2="238" marker-end="url(#darr)"/><line class="edge" x1="599" y1="260" x2="791" y2="274" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="898" y2="238" marker-end="url(#darr)"/><line class="edge" x1="599" y1="260" x2="982" y2="274" marker-end="url(#darr)"/><line class="edge" x1="599" y1="260" x2="982" y2="332" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="235" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="351" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="235" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="189" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="552" y="189" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="235" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="235" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-A"><g class="node fsn-Regulation">
-    <title>NIS2 Art. 21(2)(a): risk analysis and security policies · REG-NIS2-A</title>
-    <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(a):…</text>
-    <text x="158" y="66" class="ncount">REG-NIS2-A</text>
-  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-C"><g class="node fsn-Regulation">
-    <title>NIS2 Art. 21(2)(c): business continuity and backup · REG-NIS2-C</title>
-    <rect x="310" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
-    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(c):…</text>
-    <text x="336" y="66" class="ncount">REG-NIS2-C</text>
-  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-E"><g class="node fsn-Regulation">
-    <title>NIS2 Art. 21(2)(e): vulnerability handling · REG-NIS2-E</title>
-    <rect x="488" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Regulation)" x="494" y="38" width="14" height="14" rx="3"/>
-    <text x="514" y="50" class="ntitle small">NIS2 Art. 21(2)(e):…</text>
-    <text x="514" y="66" class="ncount">REG-NIS2-E</text>
-  </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-I"><g class="node fsn-Regulation">
-    <title>NIS2 Art. 21(2)(i): access control and asset management · REG-NIS2-I</title>
-    <rect x="666" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Regulation)" x="672" y="38" width="14" height="14" rx="3"/>
-    <text x="692" y="50" class="ntitle small">NIS2 Art. 21(2)(i):…</text>
-    <text x="692" y="66" class="ncount">REG-NIS2-I</text>
-  </g></a><a href="../../../d/2027-02-01/deps/APP-MES.html"><g class="node fsn-Application">
+  <text class="lanelabel" x="14" y="26">Application and data</text><rect class="lane" x="4" y="102" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Technology</text>
+  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="695" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="182" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="982" y2="182" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="982" y2="240" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="552" y="97" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2027-02-01/deps/APP-MES.html"><g class="node fsn-Application">
     <title>MES (Manufacturing Execution) · APP-MES</title>
-    <rect x="132" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="130" width="14" height="14" rx="3"/>
-    <text x="158" y="142" class="ntitle small">MES (Manufacturing …</text>
-    <text x="158" y="158" class="ncount">APP-MES</text>
+    <rect x="132" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">MES (Manufacturing …</text>
+    <text x="158" y="66" class="ncount">APP-MES</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=SYS-MES-PRD"><g class="node fsn-System">
     <title>MES Production · SYS-MES-PRD</title>
-    <rect x="611" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="130" width="14" height="14" rx="3"/>
-    <text x="637" y="142" class="ntitle small">MES Production</text>
-    <text x="637" y="158" class="ncount">SYS-MES-PRD</text>
+    <rect x="611" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="38" width="14" height="14" rx="3"/>
+    <text x="637" y="50" class="ntitle small">MES Production</text>
+    <text x="637" y="66" class="ncount">SYS-MES-PRD</text>
   </g></a><a href="../../../d/2027-02-01/deps/PLT-DATA.html"><g class="node fsn-Platform">
     <title>Data Platform · PLT-DATA</title>
-    <rect x="132" y="216" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="222" width="14" height="14" rx="3"/>
-    <text x="158" y="234" class="ntitle small">Data Platform</text>
-    <text x="158" y="250" class="ncount">PLT-DATA</text>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Data Platform</text>
+    <text x="158" y="158" class="ncount">PLT-DATA</text>
   </g></a><a href="../../../d/2027-02-01/deps/BB-DBBKP.html"><g class="node fsn-ITComponent focus">
     <title>Database Backup · BB-DBBKP</title>
-    <rect x="324" y="216" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="222" width="14" height="14" rx="3"/>
-    <text x="350" y="234" class="ntitle small">Database Backup</text>
-    <text x="350" y="250" class="ncount">BB-DBBKP</text>
-  </g></a><a href="../../../d/2027-02-01/deps/BB-CH.html"><g class="node fsn-ITComponent">
-    <title>ClickHouse Analytics Cluster · BB-CH</title>
-    <rect x="324" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="280" width="14" height="14" rx="3"/>
-    <text x="350" y="292" class="ntitle small">ClickHouse Analytic…</text>
-    <text x="350" y="308" class="ncount">BB-CH</text>
-  </g></a><a href="../../../d/2027-02-01/deps/BB-MSSQL.html"><g class="node fsn-ITComponent">
-    <title>Managed MS SQL Server · BB-MSSQL</title>
-    <rect x="324" y="332" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="338" width="14" height="14" rx="3"/>
-    <text x="350" y="350" class="ntitle small">Managed MS SQL Server</text>
-    <text x="350" y="366" class="ncount">BB-MSSQL</text>
-  </g></a><a href="../../../d/2027-02-01/deps/BB-ORA.html"><g class="node fsn-ITComponent">
-    <title>Managed Oracle Database · BB-ORA</title>
-    <rect x="324" y="390" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="396" width="14" height="14" rx="3"/>
-    <text x="350" y="408" class="ntitle small">Managed Oracle Database</text>
-    <text x="350" y="424" class="ncount">BB-ORA</text>
-  </g></a><a href="../../../d/2027-02-01/deps/BB-OBJ.html"><g class="node fsn-ITComponent">
-    <title>S3 Object Storage (immutable) · BB-OBJ</title>
-    <rect x="324" y="448" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="454" width="14" height="14" rx="3"/>
-    <text x="350" y="466" class="ntitle small">S3 Object Storage (…</text>
-    <text x="350" y="482" class="ncount">BB-OBJ</text>
+    <rect x="324" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
+    <text x="350" y="142" class="ntitle small">Database Backup</text>
+    <text x="350" y="158" class="ncount">BB-DBBKP</text>
   </g></a><a href="../../../d/2027-02-01/deps/ABB-DBBKP.html"><g class="node fsn-ABB">
     <title>Database backup with log backup · ABB-DBBKP</title>
-    <rect x="515" y="216" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="222" width="14" height="14" rx="3"/>
-    <text x="541" y="234" class="ntitle small">Database backup wit…</text>
-    <text x="541" y="250" class="ncount">ABB-DBBKP</text>
+    <rect x="515" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
+    <text x="541" y="142" class="ntitle small">Database backup wit…</text>
+    <text x="541" y="158" class="ncount">ABB-DBBKP</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ONTAP914"><g class="node fsn-ITComponent eol">
     <title>NetApp ONTAP 9.14.1 · ITC-ONTAP914 · past end of life</title>
-    <rect x="707" y="216" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="222" width="14" height="14" rx="3"/>
-    <text x="733" y="234" class="ntitle small">NetApp ONTAP 9.14.1</text>
-    <text x="733" y="250" class="ncount">ITC-ONTAP914</text>
+    <rect x="707" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
+    <text x="733" y="142" class="ntitle small">NetApp ONTAP 9.14.1</text>
+    <text x="733" y="158" class="ncount">ITC-ONTAP914</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-VBR12"><g class="node fsn-ITComponent">
     <title>Veeam Backup &amp; Replication 12 · ITC-VBR12</title>
-    <rect x="707" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="280" width="14" height="14" rx="3"/>
-    <text x="733" y="292" class="ntitle small">Veeam Backup &amp; Repl…</text>
-    <text x="733" y="308" class="ncount">ITC-VBR12</text>
+    <rect x="707" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="188" width="14" height="14" rx="3"/>
+    <text x="733" y="200" class="ntitle small">Veeam Backup &amp; Repl…</text>
+    <text x="733" y="216" class="ncount">ITC-VBR12</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-ANALYTICS"><g class="node fsn-TechCategory">
     <title>Analytics Databases · TRM-ANALYTICS</title>
-    <rect x="898" y="216" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="222" width="14" height="14" rx="3"/>
-    <text x="924" y="234" class="ntitle small">Analytics Databases</text>
-    <text x="924" y="250" class="ncount">TRM-ANALYTICS</text>
+    <rect x="898" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
+    <text x="924" y="142" class="ntitle small">Analytics Databases</text>
+    <text x="924" y="158" class="ncount">TRM-ANALYTICS</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-BACKUP"><g class="node fsn-TechCategory">
     <title>Backup &amp; Recovery · TRM-BACKUP</title>
-    <rect x="898" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="280" width="14" height="14" rx="3"/>
-    <text x="924" y="292" class="ntitle small">Backup &amp; Recovery</text>
-    <text x="924" y="308" class="ncount">TRM-BACKUP</text>
+    <rect x="898" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="188" width="14" height="14" rx="3"/>
+    <text x="924" y="200" class="ntitle small">Backup &amp; Recovery</text>
+    <text x="924" y="216" class="ncount">TRM-BACKUP</text>
   </g></a><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=TRM-DB"><g class="node fsn-TechCategory">
     <title>Relational Databases · TRM-DB</title>
-    <rect x="898" y="332" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="338" width="14" height="14" rx="3"/>
-    <text x="924" y="350" class="ntitle small">Relational Databases</text>
-    <text x="924" y="366" class="ncount">TRM-DB</text>
+    <rect x="898" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="246" width="14" height="14" rx="3"/>
+    <text x="924" y="258" class="ntitle small">Relational Databases</text>
+    <text x="924" y="274" class="ncount">TRM-DB</text>
   </g></a>
 </svg></div>
 

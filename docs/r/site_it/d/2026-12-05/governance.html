@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture governance</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>Architecture governance</h1>
+<p class="lead">The governance log of the architecture repository in TOGAF terms: why we change (motivation), the rules every decision follows
+(principles), what may be used (standards), how far the deployed reality matches the architecture (compliance), the approved exceptions
+(dispensations) and what still separates the states (gaps). States: <b>Baseline</b> 2026-12-05 → <b>Transition</b> 2027-02-01 → <b>Target</b> 2027-12-31.
+How this fits the Architecture Development Method (ADM) is on the <a href="../../d/2026-12-05/method.html">method page</a>.</p>
+
+<h2 id="motivation">Motivation: drivers, goals, objectives, requirements</h2>
+<table class="grid"><thead><tr><th>Driver</th><th>Goals it motivates</th><th>Requirements derived from it</th><th>Principles that answer it</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DRV-COST"><b>Cost pressure</b></a><br><span class="small muted">Energy, licences and hardware prices rise; IT has to do more with the same budget.</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=GOAL-COST">Lower cost to operate</a><br></td>
+<td class="small"></td>
+<td class="small"><a href="#PRN-01">PRN-01</a> Virtualization first<br><a href="#PRN-02">PRN-02</a> SaaS first for commodity services<br><a href="#PRN-10">PRN-10</a> Use assets for their economic life<br><a href="#PRN-11">PRN-11</a> Standardize and consolidate<br><a href="#PRN-12">PRN-12</a> Keep an exit option<br><a href="#PRN-13">PRN-13</a> Central services, local only where needed<br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DRV-DIGI"><b>Digital manufacturing</b></a><br><span class="small muted">Competitors connect lines and use machine data to raise output and quality.</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=GOAL-DIGI">Connected, data-driven production</a> ← <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-SHOP">Digitize the shopfloor</a><br></td>
+<td class="small"></td>
+<td class="small"><a href="#PRN-04">PRN-04</a> Lifecycle follows the business asset<br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DRV-OBSOL"><b>Vendor end of support</b></a><br><span class="small muted">Products leave vendor support on fixed dates; unsupported technology gets no fixes.</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=GOAL-RISK">IT without unmanaged technology risk</a> ← <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a><br></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-SUP">Production runs only on vendor-supported technology</a><br></td>
+<td class="small"><a href="#PRN-02">PRN-02</a> SaaS first for commodity services<br><a href="#PRN-03">PRN-03</a> No end-of-life technology in production<br><a href="#PRN-04">PRN-04</a> Lifecycle follows the business asset<br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DRV-REG"><b>Regulation</b></a><br><span class="small muted">NIS2 and GDPR require risk management, evidence and data protection.</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=GOAL-RISK">IT without unmanaged technology risk</a> ← <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a><br></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br></td>
+<td class="small"><a href="#PRN-05">PRN-05</a> Know what runs<br><a href="#PRN-07">PRN-07</a> Recoverability before availability<br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DRV-THREAT"><b>Cyber threat level</b></a><br><span class="small muted">Ransomware and supply chain attacks hit industry (WannaCry, NotPetya, Log4Shell).</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=GOAL-RISK">IT without unmanaged technology risk</a> ← <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a><br></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-IMMUT">An immutable, off-site backup copy</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br></td>
+<td class="small"><a href="#PRN-03">PRN-03</a> No end-of-life technology in production<br><a href="#PRN-05">PRN-05</a> Know what runs<br><a href="#PRN-06">PRN-06</a> Segment and contain<br><a href="#PRN-07">PRN-07</a> Recoverability before availability<br><a href="#PRN-08">PRN-08</a> Staged change<br><a href="#PRN-09">PRN-09</a> Identity is the perimeter<br></td></tr>
+</tbody></table>
+
+<h2 id="principles">Architecture principles</h2>
+<p class="muted">Derived from the 37 architecture decisions since 2010; every ADR applies exactly one principle.</p>
+<table class="grid"><thead><tr><th>Principle</th><th>Statement</th><th>Rationale</th><th>Implications</th><th>Applied by</th></tr></thead><tbody>
+<tr id="PRN-01"><td><b>Virtualization first</b><br><span class="muted small">PRN-01</span></td><td>New server workloads run virtualized.</td><td class="small">Better use of hardware, faster provisioning, hardware-independent recovery.</td>
+<td class="small">Physical servers only with a reason (appliance, licence, performance).</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-002.html" title="Virtualization first for new servers">ADR-002</a>, <a href="../../d/2026-12-05/adr/ADR-025.html" title="2025 hardware wave with a new virtualization version">ADR-025</a></td></tr><tr id="PRN-02"><td><b>SaaS first for commodity services</b><br><span class="muted small">PRN-02</span></td><td>Commodity services such as mail and collaboration are bought as SaaS.</td><td class="small">No own operation of non-differentiating services; evergreen versions.</td>
+<td class="small">Exit and data residency are checked before every SaaS decision.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-012.html" title="Mail and collaboration as SaaS">ADR-012</a></td></tr><tr id="PRN-03"><td><b>No end-of-life technology in production</b><br><span class="muted small">PRN-03</span></td><td>Production runs only on technology the vendor supports.</td><td class="small">Unsupported technology receives no security fixes.</td>
+<td class="small">Every product version has a planned replacement before its end of life; exceptions need a dispensation.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-001.html" title="New client operating system generation as the standard">ADR-001</a>, <a href="../../d/2026-12-05/adr/ADR-003.html" title="Server operating system: new generation as the standard">ADR-003</a>, <a href="../../d/2026-12-05/adr/ADR-007.html" title="Client operating system: new generation with feature updates">ADR-007</a>, <a href="../../d/2026-12-05/adr/ADR-013.html" title="Server operating system: migration program before end of support in 2020">ADR-013</a>, <a href="../../d/2026-12-05/adr/ADR-020.html" title="Client operating system: next generation, migration before end of support in 2025">ADR-020</a>, <a href="../../d/2026-12-05/adr/ADR-021.html" title="Remaining systems with a discontinued server operating system">ADR-021</a>, <a href="../../d/2026-12-05/adr/ADR-026.html" title="Relational database: replace the version before end of support in 2026">ADR-026</a>, <a href="../../d/2026-12-05/adr/ADR-027.html" title="Storage renewal 2026/2027">ADR-027</a></td></tr><tr id="PRN-04"><td><b>Lifecycle follows the business asset</b><br><span class="muted small">PRN-04</span></td><td>Clients that are part of a machine follow the lifecycle of that machine.</td><td class="small">A production line runs 10 to 15 years; its PC cannot change every 3.</td>
+<td class="small">Long-term channels, isolation and a dispensation instead of forced upgrades.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-029.html" title="Production clients on a long-term channel">ADR-029</a>, <a href="../../d/2026-12-05/adr/ADR-033.html" title="Line PCs follow the lifecycle of the production line">ADR-033</a></td></tr><tr id="PRN-05"><td><b>Know what runs</b><br><span class="muted small">PRN-05</span></td><td>Every device and installation is inventoried and has an owner.</td><td class="small">Nothing unknown can be patched, licensed or reported.</td>
+<td class="small">Discovery feeds the inventory; unknown devices are worked off.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-004.html" title="Complete software inventory as a prerequisite for patch management">ADR-004</a>, <a href="../../d/2026-12-05/adr/ADR-018.html" title="Software bill of materials and normalization for every installation">ADR-018</a>, <a href="../../d/2026-12-05/adr/ADR-024.html" title="Complete inventory and clear ownership per asset">ADR-024</a>, <a href="../../d/2026-12-05/adr/ADR-037.html" title="NIS2 evidence directly from the asset inventory">ADR-037</a></td></tr><tr id="PRN-06"><td><b>Segment and contain</b><br><span class="muted small">PRN-06</span></td><td>Networks are split into zones; what cannot be patched is isolated.</td><td class="small">An attacker or a fault stays inside one zone.</td>
+<td class="small">Inter-zone traffic only through the firewall; OT in its own zone.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-006.html" title="Vendor change for firewalls (next-generation firewall)">ADR-006</a>, <a href="../../d/2026-12-05/adr/ADR-010.html" title="Network segmentation and isolation of unsupported systems">ADR-010</a></td></tr><tr id="PRN-07"><td><b>Recoverability before availability</b><br><span class="muted small">PRN-07</span></td><td>Every critical service can be restored from an immutable copy.</td><td class="small">High availability does not help against ransomware or logical errors.</td>
+<td class="small">Immutable backup copy, restore tested yearly.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-008.html" title="Vendor change for backup: from tape to disk">ADR-008</a>, <a href="../../d/2026-12-05/adr/ADR-019.html" title="Immutable backup copy">ADR-019</a></td></tr><tr id="PRN-08"><td><b>Staged change</b><br><span class="muted small">PRN-08</span></td><td>Updates, including those of security software, roll out in rings.</td><td class="small">A faulty update hits a small ring first, not the whole company.</td>
+<td class="small">Pilot ring, broad ring, critical systems last.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-023.html" title="Staggered update rings for security software as well">ADR-023</a>, <a href="../../d/2026-12-05/adr/ADR-032.html" title="Updates for security agents and operating systems in rings">ADR-032</a></td></tr><tr id="PRN-09"><td><b>Identity is the perimeter</b><br><span class="muted small">PRN-09</span></td><td>Access is granted per identity and device, not per network location.</td><td class="small">Users work from anywhere; the network edge no longer protects.</td>
+<td class="small">MFA, conditional access, EDR on every device.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-011.html" title="Hybrid identity with a cloud directory">ADR-011</a>, <a href="../../d/2026-12-05/adr/ADR-014.html" title="Remote access for the whole workforce">ADR-014</a>, <a href="../../d/2026-12-05/adr/ADR-015.html" title="Vendor change for endpoint protection: EDR instead of antivirus">ADR-015</a></td></tr><tr id="PRN-10"><td><b>Use assets for their economic life</b><br><span class="muted small">PRN-10</span></td><td>Hardware runs as long as it is supported and economic, not on a fixed calendar.</td><td class="small">Saves cost and supply risk.</td>
+<td class="small">Replacement on failure or end of support, at most a defined maximum age.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-005.html" title="Refresh server hardware on a 5-year cycle">ADR-005</a>, <a href="../../d/2026-12-05/adr/ADR-009.html" title="Laptops on a 3-year cycle, desktops phased out">ADR-009</a>, <a href="../../d/2026-12-05/adr/ADR-017.html" title="Stretch the hardware refresh because of supply shortage">ADR-017</a>, <a href="../../d/2026-12-05/adr/ADR-028.html" title="Run laptops until failure, 5 years at most">ADR-028</a>, <a href="../../d/2026-12-05/adr/ADR-031.html" title="Server hardware 7 instead of 5 years">ADR-031</a></td></tr><tr id="PRN-11"><td><b>Standardize and consolidate</b><br><span class="muted small">PRN-11</span></td><td>Few standard platforms and sites instead of many variants.</td><td class="small">Every variant costs knowledge, licences and patches.</td>
+<td class="small">New workloads on the standard (e.g. Linux first).</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-016.html" title="Consolidate sites (shrinkage of 10 %)">ADR-016</a>, <a href="../../d/2026-12-05/adr/ADR-036.html" title="Linux first for new server workloads">ADR-036</a></td></tr><tr id="PRN-12"><td><b>Keep an exit option</b><br><span class="muted small">PRN-12</span></td><td>Strategic vendors are used so that a switch stays possible.</td><td class="small">Licence changes after acquisitions can double cost.</td>
+<td class="small">Avoid proprietary features where a standard exists.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-022.html" title="Virtualization: stay, with an exit option">ADR-022</a>, <a href="../../d/2026-12-05/adr/ADR-030.html" title="Virtualization platform: renew the subscription or switch">ADR-030</a></td></tr><tr id="PRN-13"><td><b>Central services, local only where needed</b><br><span class="muted small">PRN-13</span></td><td>Services are delivered centrally or regionally; locally only what physics needs.</td><td class="small">Small sites cannot run their own IT well.</td>
+<td class="small">Local are only network, clients and plant systems.</td><td class="small"><a href="../../d/2026-12-05/adr/ADR-034.html" title="Virtual workplaces for plant clients">ADR-034</a>, <a href="../../d/2026-12-05/adr/ADR-035.html" title="Serve small sites regionally instead of locally">ADR-035</a></td></tr>
+</tbody></table>
+
+<h2 id="standards">Standards Information Base</h2>
+<p class="muted">Vendor end of life answers "is it supported?", the standard status answers "may we use it?": trial, standard, deprecated, retired
+(our four values; TOGAF only asks for a standards base). Derived from the lifecycle as of the baseline. Installations in use:
+<span class="chip sib-trial">Trial 0</span> <span class="chip sib-standard">Standard 1344</span> <span class="chip sib-deprecated">Deprecated 182</span> <span class="chip sib-retired">Retired 239</span> </p>
+<table class="grid"><thead><tr><th>IT component (solution building block, SBB)</th><th>Status</th><th>End of life</th><th class="num">Installations</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-09-30</td><td class="num">39</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH258">ClickHouse 25.8 LTS</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-08-29</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2016">Microsoft SQL Server 2016</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-07-14</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-10-13</td><td class="num">13</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2025-08-27</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VB365-8">Veeam Backup for Microsoft 365 8</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-09-03</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2025-10-14</td><td class="num">41</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2026-11-10</td><td class="num">108</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WES7">Windows Embedded Standard 7</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2020-10-13</td><td class="num">38</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2012R2">Windows Server 2012 R2</a></td><td><span class="chip sib-retired">Retired</span></td>
+<td>2023-10-10</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-09-30</td><td class="num">25</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH263">ClickHouse 26.3 LTS</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-03-26</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2019">Microsoft SQL Server 2019</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2030-01-08</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-05-03</td><td class="num">2</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL8">Red Hat Enterprise Linux 8</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2029-05-31</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ESXI8">VMware vSphere ESXi 8</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-10-11</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-02-28</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10LTSC19">Windows 10 Enterprise LTSC 2019</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2029-01-09</td><td class="num">131</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2027-01-12</td><td class="num">2</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2029-01-09</td><td class="num">7</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td><td><span class="chip sib-deprecated">Deprecated</span></td>
+<td>2031-10-14</td><td class="num">15</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SNOW">Snowflake Data Cloud</a></td><td><span class="chip sib-trial">Trial</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C8300">Cisco Catalyst 8300</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2032-01-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9136">Cisco Catalyst 9136 Access Point</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2032-01-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9300">Cisco Catalyst 9300</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2030-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9500">Cisco Catalyst 9500</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2031-01-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IE3400">Cisco Catalyst IE3400</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2031-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-LAT5450">Dell Latitude 5450</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2029-03-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OPTXE4">Dell OptiPlex XE4</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2030-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2031-02-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PREC5860">Dell Precision 5860 Tower</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2031-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-EXO">Exchange Online</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">456</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-MDE">Microsoft Defender for Endpoint</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ENTRA">Microsoft Entra ID</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-INTUNE">Microsoft Intune</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2022">Microsoft SQL Server 2022</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2033-01-11</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-TEAMS">Microsoft Teams</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-AFFA400">NetApp AFF A400</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2030-01-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2027-01-31</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ODB">OneDrive for Business</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ORA19">Oracle Database 19c</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2029-12-31</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OXIDIZED">Oxidized 0.30</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PA3410">Palo Alto PA-3410</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2032-06-01</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PAUTO">Power Automate</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL9">Red Hat Enterprise Linux 9</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2032-05-31</td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SPO">SharePoint Online</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td></td><td class="num">0</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10IOT21">Windows 10 IoT Enterprise LTSC 2021</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2032-01-13</td><td class="num">562</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2027-10-12</td><td class="num">320</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td><td><span class="chip sib-standard">Standard</span></td>
+<td>2034-11-14</td><td class="num">6</td></tr></tbody></table>
+
+<h2 id="compliance">Compliance levels</h2>
+<p class="muted">TOGAF compliance levels and how this concept assigns them. Virtual CIs follow from their building block, computer system CIs from the
+standard status of their operating system (worst wins).</p>
+<table class="grid"><thead><tr><th>Level</th><th>Here it means</th><th class="num">Virtual CIs</th><th class="num">Computer system CIs</th></tr></thead><tbody>
+<tr><td><span class="chip cl-irrelevant">Irrelevant</span></td><td class="small">No relation to an architecture building block (e.g. no EA link).</td><td class="num">0</td><td class="num">40</td></tr><tr><td><span class="chip cl-consistent">Consistent</span></td><td class="small">Part of the specification implemented, the rest open (component on trial).</td><td class="num">0</td><td class="num">0</td></tr><tr><td><span class="chip cl-compliant">Compliant</span></td><td class="small">Everything implemented follows the specification, but uses a deprecated standard.</td><td class="num">0</td><td class="num">182</td></tr><tr><td><span class="chip cl-conformant">Conformant</span></td><td class="small">Implements the building block; Virtual CI with a building block and standard components.</td><td class="num">6</td><td class="num">0</td></tr><tr><td><span class="chip cl-fully_conformant">Fully conformant</span></td><td class="small">Exactly the standard: CI whose components all have the status standard.</td><td class="num">0</td><td class="num">888</td></tr><tr><td><span class="chip cl-non_conformant">Non-conformant</span></td><td class="small">Something deviates: retired component, or a client that fails a compliance rule.</td><td class="num">1</td><td class="num">226</td></tr>
+</tbody></table>
+
+<h2 id="dispensations">Dispensations</h2>
+<p class="muted">Every <code>-CLIENT-NC</code> Virtual CI is a non-conformant scope. Instead of a parking lot it gets a time-limited dispensation:
+owner is the site IT, approver the Architecture Board, expiry after 180 days.</p>
+<table class="grid"><thead><tr><th>Dispensation</th><th>Scope</th><th class="num">Clients</th><th>Owner</th><th>Principle</th><th>Granted</th><th>Expires</th><th>Status</th></tr></thead><tbody>
+<tr><td>DSP-BCN-OF</td><td><a href="../../d/2026-12-05/vci/VCI-36D8D59D74.html">BCN-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Barcelona</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BER-OF</td><td><a href="../../d/2026-12-05/vci/VCI-680B72918E.html">BER-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Berlin</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BLR-RD</td><td><a href="../../d/2026-12-05/vci/VCI-3B7C02D7EB.html">BLR-RD-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Bangalore</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-CHI-OF</td><td><a href="../../d/2026-12-05/vci/VCI-AC2E0B976F.html">CHI-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Chicago</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DET-PL</td><td><a href="../../d/2026-12-05/vci/VCI-3AA610F9D4.html">DET-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Detroit</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DXB-OF</td><td><a href="../../d/2026-12-05/vci/VCI-5522C717ED.html">DXB-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Dubai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-FRA-OF</td><td><a href="../../d/2026-12-05/vci/VCI-89BCFDB025.html">FRA-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Frankfurt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-GOT-RD</td><td><a href="../../d/2026-12-05/vci/VCI-ECCDD44E06.html">GOT-RD-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Gothenburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-HAM-OF</td><td><a href="../../d/2026-12-05/vci/VCI-5CACAC1BD6.html">HAM-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Hamburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ING-PL</td><td><a href="../../d/2026-12-05/vci/VCI-E7D7A0EC12.html">ING-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Ingolstadt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-JNB-PL</td><td><a href="../../d/2026-12-05/vci/VCI-5C60015688.html">JNB-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Johannesburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-LON-OF</td><td><a href="../../d/2026-12-05/vci/VCI-DB8A8F9826.html">LON-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT London</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MIL-PL</td><td><a href="../../d/2026-12-05/vci/VCI-B3FA41E4EA.html">MIL-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Milan</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MTY-PL</td><td><a href="../../d/2026-12-05/vci/VCI-3C96F1487B.html">MTY-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Monterrey</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-OF</td><td><a href="../../d/2026-12-05/vci/VCI-DD0C60BE2E.html">MUC-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-RD</td><td><a href="../../d/2026-12-05/vci/VCI-927356BF0E.html">MUC-RD-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-PAR-OF</td><td><a href="../../d/2026-12-05/vci/VCI-ECF72C78AF.html">PAR-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Paris</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SAO-OF</td><td><a href="../../d/2026-12-05/vci/VCI-30AD6B80AE.html">SAO-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Sao Paulo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SEL-OF</td><td><a href="../../d/2026-12-05/vci/VCI-F393AA73E2.html">SEL-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Seoul</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SHA-PL</td><td><a href="../../d/2026-12-05/vci/VCI-396DF3EAA8.html">SHA-PL-CLIENT-NC</a></td><td class="num">274</td>
+<td>Site IT Shanghai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SYD-OF</td><td><a href="../../d/2026-12-05/vci/VCI-5244BAF1EA.html">SYD-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Sydney</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TOR-OF</td><td><a href="../../d/2026-12-05/vci/VCI-337E25C95A.html">TOR-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Toronto</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TYO-OF</td><td><a href="../../d/2026-12-05/vci/VCI-A6696A2A8C.html">TYO-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Tokyo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-VIE-OF</td><td><a href="../../d/2026-12-05/vci/VCI-16443C2F87.html">VIE-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Vienna</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-WAW-PL</td><td><a href="../../d/2026-12-05/vci/VCI-376AFA73FB.html">WAW-PL-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Warsaw</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ZRH-OF</td><td><a href="../../d/2026-12-05/vci/VCI-FE7E5D02FF.html">ZRH-OF-CLIENT-NC</a></td><td class="num">0</td>
+<td>Site IT Zurich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr>
+</tbody></table>
+<p class="small muted">Reason (same for all): Clients fail a compliance rule (operating system past end of life, no EDR, unmanaged or stale). Site IT fixes or replaces them; until then they stay isolated in their zone.</p>
+
+<h2 id="mapping-rate">Mapping rate: target, date and accountability per site</h2>
+<p>Two numbers per site show how well the measured reality is mapped to the architecture: the share of <b>non-compliant clients</b> (in the
+-CLIENT-NC Virtual CI, not yet in a technology service) and the share of devices <b>seen on the network without an asset</b> (error report).
+The <b>site IT lead</b> is accountable for both at the site: works the error report and owns the dispensation. The service owner of the client
+services supports with the standard, the Architecture Board approves any extension.</p>
+<table class="grid"><thead><tr><th>Target by</th><th class="num">Non-compliant clients per site, at most</th><th class="num">Seen without an asset, at most</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>2027-06-03</td><td class="num">5.0 %</td><td class="num">1.0 %</td><td class="small">Dispensations expire: every site at most 5 % non-compliant clients.</td></tr><tr><td>Target 2027-12-31</td><td class="num">2.0 %</td><td class="num">0.5 %</td><td class="small">Target architecture: at most 2 % per site, the rest only with a new dispensation.</td></tr>
+</tbody></table>
+<p class="small muted">Every entry on the error report is resolved within 10 working days: register the asset (it then becomes a CI by
+reconciliation), remove the device from the network, or mark it as foreign equipment with a reason (guest, supplier, machine controller).
+Status below as of Baseline 2026-12-05, against the first target.</p>
+<div class="scroll short"><table class="grid"><thead><tr><th>Site</th><th>Accountable</th><th class="num">Clients</th><th class="num">Non-compliant</th><th class="num">Share</th>
+<th class="num">Devices seen</th><th class="num">Without asset</th><th class="num">Share</th><th>Status</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a> <span class="small muted">Plant Shanghai</span></td><td class="small">Site IT Shanghai</td>
+<td class="num">1,200</td><td class="num">274</td><td class="num">22.8 %</td>
+<td class="num">1,295</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?am=0&amp;loc=SHA-PL&amp;net=1">47</a></td><td class="num">3.6 %</td>
+<td><span class="chip warn">above target</span></td></tr>
+</tbody></table></div>
+
+<h2 id="gaps">Gaps between the states</h2>
+<p class="muted">What is still in the baseline and which work package closes it, by the transition or by the target state.</p>
+<table class="grid"><thead><tr><th>Gap</th><th>Element</th><th>From → to</th><th>Work package</th><th>Due</th></tr></thead><tbody>
+<tr><td>GAP-07</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2012R2">Windows Server 2012 R2</a></td><td>Baseline → Transition</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a></td><td>2027-01-12</td></tr><tr><td>GAP-08</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td><td>Baseline → Transition</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a></td><td>2027-01-12</td></tr><tr><td>GAP-01</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH258">ClickHouse 25.8 LTS</a></td><td>Baseline → Transition</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a></td><td>2027-01-31</td></tr><tr><td>GAP-04</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td><td>Baseline → Transition</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a></td><td>2027-01-31</td></tr><tr><td>GAP-02</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td><td>2027-03-31</td></tr><tr><td>GAP-03</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td><td>2027-03-31</td></tr><tr><td>GAP-06</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2016">Microsoft SQL Server 2016</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a></td><td>2027-03-31</td></tr><tr><td>GAP-05</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WES7">Windows Embedded Standard 7</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a></td><td>2027-06-30</td></tr><tr><td>GAP-09</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a></td><td>2027-09-30</td></tr><tr><td>GAP-10</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-SNOW">Snowflake</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a></td><td>2027-09-30</td></tr><tr><td>GAP-13</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-DELL">Dell</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-HWSUP">Add a second server hardware provider</a></td><td>2027-12-31</td></tr><tr><td>GAP-11</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a></td><td>2029-12-31</td></tr><tr><td>GAP-12</td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-SAP">SAP</a></td><td>Baseline → Target</td>
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a></td><td>2029-12-31</td></tr>
+</tbody></table>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "governance.html", "route": "/governance", "routeFile": "governance.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

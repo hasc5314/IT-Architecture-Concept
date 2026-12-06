@@ -10,7 +10,8 @@
 <header class="top">
   <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../d/2027-12-31/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-12-31/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -53,10 +54,13 @@
     <a href="../../d/2027-12-31/trace.html">Traceability</a>
     <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../d/2027-12-31/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
 
 
@@ -112,7 +116,7 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   <a href="../../d/2027-12-31/governance.html#motivation"><g class="node biz fsn-Driver">
     <rect x="20" y="40" width="150" height="64" rx="7"/>
     <text x="30" y="60" class="ntitle">Motivation</text>
-    <text x="160" y="60" text-anchor="end" class="ncount">21</text>
+    <text x="160" y="60" text-anchor="end" class="ncount">20</text>
     <text x="30" y="76" class="nsub">drivers, goals, requirements</text>
   </g></a>
   <a href="../../d/2027-12-31/governance.html#principles"><g class="node ea fsn-Principle">
@@ -549,7 +553,7 @@ hardware CI, with contract, cost and owner, and it stands at the same location. 
 <h3>Servers: what runs in the technology service?</h3>
 <p>A technology service such as "Managed Server (VM)" is a Virtual CI at a location. Its members have operating systems in
 different versions, and the software running on them hangs off them. The detail page shows this as a distribution with lifecycle.</p>
-<ul><li><a href="../../d/2027-12-31/vci/VCI-0B54C6015A.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-4612B27938.html">Database service in a data center</a> · 3 CIs</li></ul>
+<ul><li><a href="../../d/2027-12-31/vci/VCI-91DB9A868F.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-75A2A2EE00.html">Database service in a data center</a> · 3 CIs</li></ul>
 </section>
 <section>
 <h3>Clients: classes per location</h3>
@@ -558,7 +562,7 @@ Each location has one Virtual CI per class on the matching technology service, w
 <p>Non-compliant clients do not belong to any technology service yet. The <b>site IT of the location</b> is accountable for them at first:
 Each location has a "Non-compliant clients" Virtual CI with the site IT as accountable, and the assets
 carry the role "Owned by" for this group. Once the devices become compliant, they move to the Virtual CI of their technology service.</p>
-<ul><li><a href="../../d/2027-12-31/vci/VCI-251ACA6E79.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-3538FB8894.html">Production clients at a plant</a> · 464 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-6362E7EC24.html">Non-compliant clients at a plant</a> · 201 CIs</li></ul>
+<ul><li><a href="../../d/2027-12-31/vci/VCI-7A4C90196A.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-82B42AE9B1.html">Production clients at a plant</a> · 464 CIs</li><li><a href="../../d/2027-12-31/vci/VCI-B3FA41E4EA.html">Non-compliant clients at a plant</a> · 201 CIs</li></ul>
 <table class="grid"><tbody>
 <tr><td>Office Clients</td><td class="num">24 locations</td><td class="num">3918 CIs</td></tr>
 <tr><td>Production Clients</td><td class="num">7 locations</td><td class="num">2924 CIs</td></tr>

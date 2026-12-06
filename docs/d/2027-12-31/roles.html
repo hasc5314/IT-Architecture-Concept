@@ -10,7 +10,8 @@
 <header class="top">
   <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../d/2027-12-31/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-12-31/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -53,14 +54,127 @@
     <a href="../../d/2027-12-31/trace.html">Traceability</a>
     <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../d/2027-12-31/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
 <h1>Views by role</h1>
 <p class="lead">Same data, but each stakeholder has different concerns. Following TOGAF stakeholder management, each card names the stakeholder, the concerns, the viewpoint that answers them and the views in this app.
 Numbers are live, as of Target 2027-12-31. The <a href="../../d/2027-12-31/concept.html">concept</a> shows how everything fits together. How it came about is shown in the <a href="../../d/2027-12-31/history.html">time travel since 2010</a> with the <a href="../../d/2027-12-31/adr.html">architecture decisions</a>.</p>
+<section id="viewas" class="card">
+<h2>View as a role</h2>
+<p class="small">Pick a role to see the app with its eyes. <b>Pages</b> are limited to the levels the role needs; <b>rows</b> are limited to its
+scope (its site, its service, its domain, its department, itself) in the configuration and asset data, the way row level security works in a
+database. The architecture repository stays readable for everyone: decisions are shared, what is deployed where is not.
+In this static edition a few sample roles are prepared; the local app offers every role with any scope.</p>
+<table class="grid viewas"><thead><tr><th>Role</th><th>Rows</th><th>Levels it sees</th><th></th></tr></thead><tbody>
+<tr class="on">
+<td><b>Senior Enterprise Architect</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><a class="button small" href="../../index.html">View as Senior Enterprise Architect (full data)</a>
+</td></tr><tr class="">
+<td><b>CEO</b><br><span class="muted small">Executive board</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><a class="button small" href="../../r/ceo/index.html">View as CEO</a>
+</td></tr><tr class="">
+<td><b>CFO</b><br><span class="muted small">Executive board</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>CIO</b><br><span class="muted small">Executive board</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Business unit head</b><br><span class="muted small">Executive board</span></td>
+<td class="small">the people of one business unit and their devices</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Head of Infrastructure</b><br><span class="muted small">IT leadership</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Head of Cloud</b><br><span class="muted small">IT leadership</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Head of Data</b><br><span class="muted small">IT leadership</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Head of Engineering Applications</b><br><span class="muted small">IT leadership</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Head of Manufacturing Applications</b><br><span class="muted small">IT leadership</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Service Owner</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">one technology service</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><a class="button small" href="../../r/service_owner/index.html">View as Service Owner, Managed Windows Client</a>
+</td></tr><tr class="">
+<td><b>Asset Management</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>ITSM</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Governance</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>CISO / Security</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Software Asset Management</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Procurement / vendor management</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Site IT lead</b><br><span class="muted small">Site and department</span></td>
+<td class="small">one site</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><a class="button small" href="../../r/site_it/index.html">View as Site IT lead, Plant Shanghai</a>
+</td></tr><tr class="">
+<td><b>Department head</b><br><span class="muted small">Site and department</span></td>
+<td class="small">the people of one department and their devices</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>User</b><br><span class="muted small">Site and department</span></td>
+<td class="small">one person and their devices</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: Virtual CIs, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><a class="button small" href="../../r/user/index.html">View as a user</a>
+</td></tr>
+</tbody></table>
+</section>
 
 <h2>Executive board</h2>
 <div class="rolegrid">

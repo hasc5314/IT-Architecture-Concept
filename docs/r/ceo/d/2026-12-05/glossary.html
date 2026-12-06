@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms across the standards</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        
+        <a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a>
+        <a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        
+        
+        
+        
+        
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        
+      </div></div>
+    
+    
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a>
+        </div></div>
+    
+    
+    
+    
+    
+    
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> CEO</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>Terms across the standards</h1>
+<p class="lead">The same thing has a different name in every framework. This table translates the terms used in this concept into TOGAF,
+ArchiMate, IT4IT, ITIL and CMDB, and asset management. It is our reading for this concept, not a normative mapping.</p>
+<div class="scroll"><table class="grid"><thead><tr><th>Here</th><th>TOGAF</th><th>ArchiMate</th><th>IT4IT (value stream: data object)</th><th>ITIL, CMDB</th><th>Asset management</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><b>Business capability</b></td><td class="small">Business capability</td><td class="small">Capability</td><td class="small">S2P: (input to) Conceptual Service</td><td class="small">–</td><td class="small">–</td><td class="small muted">What the business must be able to do; stable, business only.</td></tr><tr><td><b>Value stream, business process</b></td><td class="small">Value stream, business process</td><td class="small">Value stream, Business process</td><td class="small">–</td><td class="small">Value stream</td><td class="small">–</td><td class="small muted">End-to-end flow that creates customer value (Procure to Pay, Plan to Produce ...).</td></tr><tr><td><b>Organization unit</b></td><td class="small">Organization unit, actor</td><td class="small">Business actor</td><td class="small">–</td><td class="small">Customer, consumer</td><td class="small">Cost centre</td><td class="small muted">Who uses a service and pays for it.</td></tr><tr><td><b>Business service</b></td><td class="small">Business service</td><td class="small">Business service</td><td class="small">S2P: Conceptual Service; R2F: Offer</td><td class="small">Service, service offering</td><td class="small">–</td><td class="small muted">What a business user orders, e.g. Managed Windows Client.</td></tr><tr><td><b>Application</b></td><td class="small">Application component</td><td class="small">Application component</td><td class="small">R2D: Logical Service (application part)</td><td class="small">Application CI</td><td class="small">Software licence</td><td class="small muted">Logical application, not its installations.</td></tr><tr><td><b>Application service</b></td><td class="small">Information system service</td><td class="small">Application service</td><td class="small">S2P: Conceptual Service</td><td class="small">Service (application)</td><td class="small">–</td><td class="small muted">An application offered as a service, e.g. collaboration suite.</td></tr><tr><td><b>Technology service</b></td><td class="small">Technology service (platform service)</td><td class="small">Technology service</td><td class="small">S2P: Conceptual Service; R2D: Logical Service</td><td class="small">Supporting (technical) service</td><td class="small">–</td><td class="small muted">What IT provides to applications and other services, e.g. Managed Windows Server.</td></tr><tr><td><b>Architecture building block (ABB)</b></td><td class="small">Architecture building block</td><td class="small">(no own element; abstract Node)</td><td class="small">R2D: Logical Service</td><td class="small">–</td><td class="small">–</td><td class="small muted">Logical, vendor-neutral design of a technology service.</td></tr><tr><td><b>Solution building block (SBB), IT component</b></td><td class="small">Solution building block</td><td class="small">System software, Device, Node</td><td class="small">R2D: Service Release Blueprint</td><td class="small">Product, operating system CI</td><td class="small">Product catalogue, model</td><td class="small muted">Concrete product and version with its lifecycle.</td></tr><tr><td><b>Technology reference model (TRM) category</b></td><td class="small">TRM taxonomy</td><td class="small">Grouping</td><td class="small">–</td><td class="small">–</td><td class="small">Category tier 1 to 3</td><td class="small muted">Where a building block sits in the technology taxonomy.</td></tr><tr><td><b>Virtual CI</b></td><td class="small">(deployed SBB per location, Solutions Landscape)</td><td class="small">Node at a Location (grouping)</td><td class="small">D2C: Actual Service (instance)</td><td class="small">CI collection, service instance</td><td class="small">–</td><td class="small muted">One per technology service and location; members follow from a rule.</td></tr><tr><td><b>Configuration item (CI)</b></td><td class="small">(Solutions Landscape)</td><td class="small">Node, Device, System software</td><td class="small">D2C: Actual Service CI</td><td class="small">Configuration item</td><td class="small">Linked to the asset</td><td class="small muted">What runs: computer system, operating system, product.</td></tr><tr><td><b>Asset</b></td><td class="small">–</td><td class="small">Equipment, Device (physical)</td><td class="small">supporting function, outside the four value streams</td><td class="small">IT asset</td><td class="small">Asset with contract, cost, owner</td><td class="small muted">Commercial twin of a hardware CI; 1:1 by reconciliation ID.</td></tr><tr><td><b>Location</b></td><td class="small">Location</td><td class="small">Location</td><td class="small">–</td><td class="small">Location (CI attribute)</td><td class="small">Site</td><td class="small muted">Master data, not a layer; only hardware stands at a location.</td></tr><tr><td><b>Discovery record, device</b></td><td class="small">–</td><td class="small">–</td><td class="small">D2C: discovery feeds Actual Service CIs</td><td class="small">Discovery, reconciliation</td><td class="small">Inventory scan</td><td class="small muted">What the systems measure on the network (AS-IS).</td></tr><tr><td><b>Requirement</b></td><td class="small">Requirement</td><td class="small">Requirement</td><td class="small">R2D: Requirement</td><td class="small">–</td><td class="small">–</td><td class="small muted">What the architecture must fulfil, derived from a driver.</td></tr><tr><td><b>Regulation, obligation</b></td><td class="small">Requirement, constraint (from a driver)</td><td class="small">Constraint, Requirement</td><td class="small">S2P: Policy</td><td class="small">Compliance requirement</td><td class="small">–</td><td class="small muted">Article of a law (NIS2, GDPR) that applies to services and applications.</td></tr><tr><td><b>Principle</b></td><td class="small">Architecture principle</td><td class="small">Principle</td><td class="small">S2P: Policy</td><td class="small">Guiding principle</td><td class="small">–</td><td class="small muted">Lasting rule; every ADR applies one.</td></tr><tr><td><b>Architecture decision record (ADR)</b></td><td class="small">Architecture decision (governance log)</td><td class="small">Assessment, Outcome</td><td class="small">S2P: Portfolio decision</td><td class="small">–</td><td class="small">–</td><td class="small muted">Why a standard, vendor or operating model changed.</td></tr><tr><td><b>Dispensation</b></td><td class="small">Dispensation</td><td class="small">–</td><td class="small">–</td><td class="small">Exception, risk acceptance</td><td class="small">–</td><td class="small muted">Time-limited exception with owner, reason and expiry.</td></tr><tr><td><b>Baseline, Transition, Target</b></td><td class="small">Baseline, transition and target architecture</td><td class="small">Plateau</td><td class="small">S2P: Roadmap</td><td class="small">–</td><td class="small">–</td><td class="small muted">Architecture states 2026-12-05, 2027-02-01, 2027-12-31.</td></tr><tr><td><b>Gap</b></td><td class="small">Gap</td><td class="small">Gap</td><td class="small">S2P: Portfolio backlog item</td><td class="small">–</td><td class="small">–</td><td class="small muted">What separates two states; closed by a work package.</td></tr><tr><td><b>Work package</b></td><td class="small">Work package</td><td class="small">Work package</td><td class="small">S2P: Portfolio backlog item; R2D: project</td><td class="small">Project (large change)</td><td class="small">–</td><td class="small muted">Strategic, tactical or operational change.</td></tr><tr><td><b>Operational change</b></td><td class="small">–</td><td class="small">–</td><td class="small">R2D/D2C: RFC (change)</td><td class="small">Change</td><td class="small">Asset status change</td><td class="small muted">Change on single CIs in operations.</td></tr><tr><td><b>Provider, contract</b></td><td class="small">Contract, business actor</td><td class="small">Business actor, Contract</td><td class="small">R2F: Subscription; supplier</td><td class="small">Supplier, contract</td><td class="small">Contract, vendor</td><td class="small muted">Licences are provider contracts; costs come from the ERP.</td></tr><tr><td><b>Compliance level</b></td><td class="small">Compliance (irrelevant to non-conformant)</td><td class="small">–</td><td class="small">–</td><td class="small">Audit result</td><td class="small">–</td><td class="small muted">How far a CI or Virtual CI matches its building block.</td></tr>
+</tbody></table></div>
+<p class="small muted">IT4IT value streams: S2P Strategy to Portfolio, R2D Requirement to Deploy, R2F Request to Fulfill, D2C Detect to Correct.
+"–" means the framework has no own term for it. Element types with their definitions: <a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a>.</p>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "glossary.html", "route": "/glossary", "routeFile": "glossary.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

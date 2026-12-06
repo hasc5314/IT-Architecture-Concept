@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software & EoL</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>Software and operating systems with end of life</h1>
+<p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
+linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
+<div class="kpis">
+  <div class="kpi"><b>15</b><span>Products / versions</span></div>
+  <div class="kpi"><b>1765</b><span>Installations</span></div>
+  <div class="kpi bad"><b>239</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>349</b><span>EoL within 12 months</span></div>
+</div>
+<form class="toolbar" method="get">
+  <input type="search" name="q" value="" placeholder="Product or vendor …">
+  <select name="kind" onchange="this.form.submit()"><option value="">Type: all</option>
+    <option value="OS" >Operating system</option><option value="Product" >Installed product</option><option value="SaaS" >SaaS</option></select>
+  <select name="platform" onchange="this.form.submit()"><option value="">Platform: all</option>
+    <option >Server</option><option >Client</option><option >Network</option><option >Storage</option><option >Cloud</option></select>
+  <select name="cat" onchange="this.form.submit()"><option value="">Category: all</option>
+    <option >Analytics Databases</option><option >Endpoint Management</option><option >Endpoint Security</option><option >Identity &amp; Access</option><option >Network Operating Systems</option><option >Operating Systems</option><option >Productivity &amp; Collaboration Suites</option><option >Workflow Automation</option></select>
+  <select name="loc" onchange="this.form.submit()"><option value="">Location: all</option>
+    <option value="ASH-DC" >ASH-DC · Datacenter Ashburn</option><option value="BCN-OF" >BCN-OF · Office Barcelona</option><option value="BER-OF" >BER-OF · Office Berlin</option><option value="BLR-RD" >BLR-RD · R&amp;D Center Bangalore</option><option value="CHI-OF" >CHI-OF · Office Chicago</option><option value="DET-PL" >DET-PL · Plant Detroit</option><option value="DXB-OF" >DXB-OF · Office Dubai</option><option value="FRA-DC" >FRA-DC · Datacenter Frankfurt</option><option value="FRA-OF" >FRA-OF · Office Frankfurt</option><option value="GOT-RD" >GOT-RD · R&amp;D Center Gothenburg</option><option value="HAM-OF" >HAM-OF · Office Hamburg</option><option value="ING-PL" >ING-PL · Plant Ingolstadt</option><option value="JNB-PL" >JNB-PL · Plant Johannesburg</option><option value="LON-OF" >LON-OF · Office London</option><option value="MIL-PL" >MIL-PL · Plant Milan</option><option value="MTY-PL" >MTY-PL · Plant Monterrey</option><option value="MUC-DC" >MUC-DC · Datacenter Munich</option><option value="MUC-OF" >MUC-OF · Office Munich</option><option value="MUC-RD" >MUC-RD · R&amp;D Center Munich</option><option value="PAR-OF" >PAR-OF · Office Paris</option><option value="SAO-OF" >SAO-OF · Office Sao Paulo</option><option value="SEL-OF" >SEL-OF · Office Seoul</option><option value="SHA-PL" selected>SHA-PL · Plant Shanghai</option><option value="SIN-DC" >SIN-DC · Datacenter Singapore</option><option value="SYD-OF" >SYD-OF · Office Sydney</option><option value="TOR-OF" >TOR-OF · Office Toronto</option><option value="TYO-OF" >TYO-OF · Office Tokyo</option><option value="VIE-OF" >VIE-OF · Office Vienna</option><option value="WAW-PL" >WAW-PL · Plant Warsaw</option><option value="ZRH-OF" >ZRH-OF · Office Zurich</option></select>
+  <select name="status" onchange="this.form.submit()"><option value="">Status: all</option>
+    <option value="bad" >EoL</option><option value="warn" >EoL &lt; 12 months</option><option value="ok" >supported</option><option value="none" >no EoL date</option></select>
+  <button>Filter</button><a class="btn ghost" href="../../d/2026-12-05/software.html">Reset</a>
+  <span class="spacer"></span>
+  <a class="btn ghost" href="../../d/2026-12-05/software/export__3ba2cdf01a.csv">CSV</a>
+</form>
+<div class="scroll">
+<table class="grid list">
+<thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
+<th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
+<tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-WES7#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WES7">Windows Embedded Standard 7</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">38</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2015-10-13</td>
+<td><b>2020-10-13</b></td><td class="num">-2244</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-W10-22H2#detail'" class="sel">
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">41</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-IOSXE179#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">39</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-03-30</td>
+<td><b>2026-09-30</b></td><td class="num">-66</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-OFFLTSC21#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+<td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">13</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
+<td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">108</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-WS2016#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2022-01-11</td>
+<td><b>2027-01-12</b></td><td class="num">38</td>
+<td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-PANOS111#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">2</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-11-03</td>
+<td><b>2027-05-03</b></td><td class="num">149</td>
+<td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-IOSXE1712#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">25</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-03-30</td>
+<td><b>2027-09-30</b></td><td class="num">299</td>
+<td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-W11-24H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">320</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
+<td><b>2027-10-12</b></td><td class="num">311</td>
+<td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-W10LTSC19#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10LTSC19">Windows 10 Enterprise LTSC 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">131</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">766</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-WS2019#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">7</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
+<td><b>2029-01-09</b></td><td class="num">766</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-WS2022#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">15</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-10-13</td>
+<td><b>2031-10-14</b></td><td class="num">1774</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-W10IOT21#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10IOT21">Windows 10 IoT Enterprise LTSC 2021</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">562</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-01-12</td>
+<td><b>2032-01-13</b></td><td class="num">1865</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-WS2025#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">6</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td>2029-11-13</td>
+<td><b>2034-11-14</b></td><td class="num">2901</td>
+<td><span class="chip ok">supported</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=SHA-PL&itc=ITC-M365APPS#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+<td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">456</td>
+<td class="small"><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">no EoL date</span></td>
+<td class="muted small">No fixed end of life</td></tr>
+</tbody></table></div>
+
+<section id="detail" style="margin-top:16px">
+<h2>Windows 10 22H2 <span class="count">41</span> <span class="chip bad">EoL</span></h2>
+<p class="muted">Source: https://endoflife.date/windows (release 10-22h2, refreshed 2026-12-05)</p>
+<table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
+<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10097">SHA-NB-00096</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10097-OS">CS-AST-10097-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10100">SHA-NB-00099</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10100-OS">CS-AST-10100-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10102">SHA-NB-00101</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10102-OS">CS-AST-10102-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10114">SHA-NB-00113</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10114-OS">CS-AST-10114-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10124">SHA-NB-00123</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10124-OS">CS-AST-10124-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10158">SHA-NB-00157</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10158-OS">CS-AST-10158-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10193">SHA-NB-00192</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10193-OS">CS-AST-10193-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10259">SHA-NB-00258</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10259-OS">CS-AST-10259-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10298">SHA-NB-00297</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10298-OS">CS-AST-10298-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10341">SHA-NB-00340</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10341-OS">CS-AST-10341-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10378">SHA-NB-00377</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10378-OS">CS-AST-10378-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10387">SHA-NB-00386</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10387-OS">CS-AST-10387-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10443">SHA-NB-00442</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10443-OS">CS-AST-10443-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10549">SHA-NB-00548</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10549-OS">CS-AST-10549-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10550">SHA-NB-00549</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10550-OS">CS-AST-10550-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10567">SHA-NB-00566</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10567-OS">CS-AST-10567-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10622">SHA-NB-00621</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10622-OS">CS-AST-10622-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10626">SHA-NB-00625</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10626-OS">CS-AST-10626-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10633">SHA-NB-00632</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10633-OS">CS-AST-10633-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10662">SHA-NB-00661</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10662-OS">CS-AST-10662-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10701">SHA-NB-00700</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10701-OS">CS-AST-10701-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10779">SHA-NB-00778</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10779-OS">CS-AST-10779-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10781">SHA-NB-00780</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10781-OS">CS-AST-10781-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10809">SHA-NB-00808</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10809-OS">CS-AST-10809-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10818">SHA-NB-00817</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10818-OS">CS-AST-10818-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10836">SHA-NB-00835</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10836-OS">CS-AST-10836-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10838">SHA-NB-00837</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10838-OS">CS-AST-10838-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10854">SHA-NB-00853</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10854-OS">CS-AST-10854-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10874">SHA-NB-00873</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10874-OS">CS-AST-10874-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10876">SHA-NB-00875</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10876-OS">CS-AST-10876-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-10950">SHA-NB-00949</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-10950-OS">CS-AST-10950-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11006">SHA-NB-01005</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11006-OS">CS-AST-11006-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11011">SHA-NB-01010</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11011-OS">CS-AST-11011-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11034">SHA-NB-01033</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11034-OS">CS-AST-11034-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11036">SHA-NB-01035</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11036-OS">CS-AST-11036-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11048">SHA-NB-01047</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11048-OS">CS-AST-11048-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11094">SHA-NB-01093</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11094-OS">CS-AST-11094-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11104">SHA-NB-01103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11104-OS">CS-AST-11104-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11171">SHA-NB-01170</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11171-OS">CS-AST-11171-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11177">SHA-NB-01176</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11177-OS">CS-AST-11177-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-11193">SHA-NB-01192</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-11193-OS">CS-AST-11193-OS</a></td></tr></tbody></table>
+</section>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "software__3ba2cdf01a.html", "route": "/software", "routeFile": "software.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

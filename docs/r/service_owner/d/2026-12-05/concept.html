@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Service Owner · Managed Windows Client</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+
+
+
+
+<h1>The idea: from capability to asset</h1>
+<p class="lead">Three views, one chain. The <b>architecture</b> defines what should exist and why, following the TOGAF standard.
+The <b>configuration</b> (CMDB and asset management) derives its configuration items (CIs) from it. Beside it stands the
+<b>AS-IS view</b>: what the systems measure on the network. The measured data is mapped to the CIs and keeps the assets current;
+whatever cannot be mapped goes to the error report of the site where it shows up.</p>
+<p class="muted small">Read the picture top down (defined, then derived) and right to left (measured, then mapped). Each box links to its page;
+counts are live, as of Baseline 2026-12-05. <span class="rtag-legend">ID or name rule</span> tags show the <a href="../../d/2026-12-05/system-rules.html">system rules</a>;
+click one for the full rule. Which page belongs to which phase of the Architecture Development Method (ADM) is on the <a href="../../d/2026-12-05/method.html">Method</a> page.</p>
+
+<div class="concept">
+<svg viewBox="0 0 1200 860" class="conceptmap cmap2" role="img" aria-label="Concept: architecture defines, configuration derives, measured AS-IS data maps and keeps current">
+  <defs><marker id="arrm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="10" y="10" width="170" height="390" rx="8"/>
+  <text class="lanelabel" x="18" y="28" text-anchor="start">Governance</text><rect class="lane" x="186" y="10" width="904" height="390" rx="8"/>
+  <text class="lanelabel" x="194" y="28" text-anchor="start">Architecture: what should exist</text><rect class="lane" x="556" y="402" width="534" height="82" rx="8"/>
+  <text class="lanelabel" x="564" y="420" text-anchor="start">Change: work packages</text><rect class="lane" x="10" y="490" width="540" height="350" rx="8"/>
+  <text class="lanelabel" x="18" y="508" text-anchor="start">Configuration: CMDB, asset management</text><rect class="lane" x="556" y="490" width="534" height="350" rx="8"/>
+  <text class="lanelabel" x="1082" y="508" text-anchor="end">AS-IS: measured by the systems</text>
+  <line class="edge" x1="600" y1="72" x2="670" y2="72" marker-end="url(#arrm)"/>
+  <text class="elabel" x="635" y="67" text-anchor="middle">need</text><line class="edge" x1="840" y1="72" x2="910" y2="72" marker-end="url(#arrm)"/>
+  <text class="elabel" x="875" y="67" text-anchor="middle">realized by</text><line class="edge" x1="755" y1="104" x2="755" y2="130" marker-end="url(#arrm)"/>
+  <text class="elabel" x="760" y="121">supported by</text><line class="edge" x1="995" y1="104" x2="995" y2="130" marker-end="url(#arrm)"/>
+  <text class="elabel" x="1000" y="121">realized by</text><line class="edge" x1="840" y1="162" x2="910" y2="162" marker-end="url(#arrm)"/>
+  <text class="elabel" x="875" y="157" text-anchor="middle">offers</text><line class="edge" x1="600" y1="162" x2="670" y2="162" marker-end="url(#arrm)"/>
+  <text class="elabel" x="635" y="157" text-anchor="middle">connects</text><line class="edge" x1="755" y1="194" x2="755" y2="220" marker-end="url(#arrm)"/>
+  <text class="elabel" x="760" y="211">runs on</text><line class="edge" x1="670" y1="252" x2="600" y2="252" marker-end="url(#arrm)"/>
+  <text class="elabel" x="635" y="247" text-anchor="middle">realized by</text><line class="edge" x1="430" y1="252" x2="360" y2="252" marker-end="url(#arrm)"/>
+  <text class="elabel" x="395" y="247" text-anchor="middle">classified</text><line class="edge dashed" x1="360" y1="188" x2="430" y2="226" marker-end="url(#arrm)"/>
+  <text class="elabel" x="395" y="202" text-anchor="middle">groups</text><line class="edge" x1="515" y1="284" x2="515" y2="310" marker-end="url(#arrm)"/>
+  <text class="elabel" x="520" y="301">implemented by</text><line class="edge" x1="600" y1="278" x2="670" y2="316" marker-end="url(#arrm)"/>
+  <line class="edge" x1="430" y1="342" x2="360" y2="342" marker-end="url(#arrm)"/>
+  <text class="elabel" x="395" y="337" text-anchor="middle">from</text><line class="edge" x1="840" y1="252" x2="1100" y2="252" marker-end="url(#arrm)"/>
+  <text class="elabel" x="970" y="247" text-anchor="middle">provided for</text><line class="edge" x1="497" y1="374" x2="408" y2="530" marker-end="url(#arrm)"/>
+  <text class="elabel" x="457" y="456">deployed as</text><line class="edge" x1="860" y1="453" x2="790" y2="453" marker-end="url(#arrm)"/>
+  <text class="elabel" x="825" y="448" text-anchor="middle">breaks down</text><line class="edge" x1="709" y1="428" x2="738" y2="374" marker-end="url(#arrm)"/>
+  <text class="elabel" x="728" y="405">replaces</text><line class="edge" x1="190" y1="672" x2="260" y2="672" marker-end="url(#arrm)"/>
+  <text class="elabel" x="225" y="667" text-anchor="middle">changes</text><line class="edge dashed" x1="190" y1="562" x2="260" y2="562" marker-end="url(#arrm)"/>
+  <text class="elabel" x="225" y="557" text-anchor="middle">covers</text><line class="edge" x1="390" y1="594" x2="390" y2="640" marker-end="url(#arrm)"/>
+  <text class="elabel" x="395" y="621">members</text><line class="edge" x1="390" y1="704" x2="390" y2="750" marker-end="url(#arrm)"/>
+  <text class="elabel" x="395" y="731">1:1</text><line class="edge" x1="190" y1="782" x2="260" y2="782" marker-end="url(#arrm)"/>
+  <text class="elabel" x="225" y="777" text-anchor="middle">covers</text><line class="edge" x1="520" y1="782" x2="1100" y2="782" marker-end="url(#arrm)"/>
+  <text class="elabel" x="810" y="777" text-anchor="middle">stands in</text><line class="edge" x1="792" y1="594" x2="738" y2="640" marker-end="url(#arrm)"/>
+  <line class="edge" x1="600" y1="672" x2="520" y2="672" marker-end="url(#arrm)"/>
+  <text class="elabel" x="560" y="667" text-anchor="middle">mapped to</text><line class="edge" x1="800" y1="672" x2="870" y2="672" marker-end="url(#arrm)"/>
+  <text class="elabel" x="835" y="667" text-anchor="middle">no CI</text><line class="edge" x1="610" y1="704" x2="480" y2="750" marker-end="url(#arrm)"/>
+  <text class="elabel" x="545" y="722" text-anchor="middle">keeps current</text>
+  <a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz fsn-Driver">
+    <rect x="20" y="40" width="150" height="64" rx="7"/>
+    <text x="30" y="60" class="ntitle">Motivation</text>
+    <text x="160" y="60" text-anchor="end" class="ncount">20</text>
+    <text x="30" y="76" class="nsub">drivers, goals, requirements</text>
+  </g></a>
+  <a href="../../d/2026-12-05/governance.html#principles"><g class="node ea fsn-Principle">
+    <rect x="20" y="130" width="150" height="64" rx="7"/>
+    <text x="30" y="150" class="ntitle">Principles</text>
+    <text x="160" y="150" text-anchor="end" class="ncount">13</text>
+    <text x="30" y="166" class="nsub">and standards (SIB)</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#principle"><g class="rtag"><title>System rule</title><rect x="28" y="173" width="61" height="15" rx="7"/>
+    <text x="58.5" y="184" text-anchor="middle">PRN-&lt;NN&gt;</text></g></a><a href="../../d/2026-12-05/governance.html#gaps"><g class="node ea fsn-Initiative">
+    <rect x="20" y="220" width="150" height="64" rx="7"/>
+    <text x="30" y="240" class="ntitle">Architecture states</text>
+    <text x="160" y="240" text-anchor="end" class="ncount">13</text>
+    <text x="30" y="256" class="nsub">baseline to target, gaps</text>
+  </g></a>
+  <a href="../../d/2026-12-05/adr.html"><g class="node ea">
+    <rect x="20" y="310" width="150" height="64" rx="7"/>
+    <text x="30" y="330" class="ntitle">Decisions (ADR)</text>
+    <text x="160" y="330" text-anchor="end" class="ncount">37</text>
+    <text x="30" y="346" class="nsub">each applies a principle</text>
+  </g></a>
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=BusinessContext"><g class="node biz fsn-BusinessContext">
+    <rect x="430" y="40" width="170" height="64" rx="7"/>
+    <text x="440" y="60" class="ntitle">Business processes</text>
+    <text x="590" y="60" text-anchor="end" class="ncount">5</text>
+    
+  </g></a>
+  <a href="../../d/2026-12-05/ea/capabilities.html"><g class="node biz fsn-BusinessCapability">
+    <rect x="670" y="40" width="170" height="64" rx="7"/>
+    <text x="680" y="60" class="ntitle">Business capabilities</text>
+    <text x="830" y="60" text-anchor="end" class="ncount">27</text>
+    <text x="680" y="76" class="nsub">business only</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#capability"><g class="rtag"><title>System rule</title><rect x="678" y="83" width="73" height="15" rx="7"/>
+    <text x="714.5" y="94" text-anchor="middle">CAP-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?is_building_block=1&amp;service_type=business"><g class="node ea fsn-ITComponent">
+    <rect x="910" y="40" width="170" height="64" rx="7"/>
+    <text x="920" y="60" class="ntitle">Business services</text>
+    <text x="1070" y="60" text-anchor="end" class="ncount">5</text>
+    <text x="920" y="76" class="nsub">end-user services</text>
+  </g></a>
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Interface"><g class="node ea fsn-Interface">
+    <rect x="430" y="130" width="170" height="64" rx="7"/>
+    <text x="440" y="150" class="ntitle">Interfaces, data</text>
+    <text x="590" y="150" text-anchor="end" class="ncount">8</text>
+    <text x="440" y="166" class="nsub">owned by applications</text>
+  </g></a>
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Application"><g class="node ea fsn-Application">
+    <rect x="670" y="130" width="170" height="64" rx="7"/>
+    <text x="680" y="150" class="ntitle">Applications</text>
+    <text x="830" y="150" text-anchor="end" class="ncount">13</text>
+    
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#application"><g class="rtag"><title>System rule</title><rect x="678" y="173" width="73" height="15" rx="7"/>
+    <text x="714.5" y="184" text-anchor="middle">APP-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?is_building_block=1&amp;service_type=application"><g class="node ea fsn-ITComponent">
+    <rect x="910" y="130" width="170" height="64" rx="7"/>
+    <text x="920" y="150" class="ntitle">Application services</text>
+    <text x="1070" y="150" text-anchor="end" class="ncount">3</text>
+    
+  </g></a>
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Platform"><g class="node ea fsn-Platform">
+    <rect x="190" y="130" width="170" height="64" rx="7"/>
+    <text x="200" y="150" class="ntitle">Platforms</text>
+    <text x="350" y="150" text-anchor="end" class="ncount">5</text>
+    <text x="200" y="166" class="nsub">group building blocks</text>
+  </g></a>
+  <a href="../../d/2026-12-05/system-rules.html#vci"><g class="rtag"><title>System rule</title><rect x="198" y="173" width="73" height="15" rx="7"/>
+    <text x="234.5" y="184" text-anchor="middle">PLT-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/ea/trm.html"><g class="node ea fsn-TechCategory">
+    <rect x="190" y="220" width="170" height="64" rx="7"/>
+    <text x="200" y="240" class="ntitle">TRM categories</text>
+    <text x="350" y="240" text-anchor="end" class="ncount">45</text>
+    <text x="200" y="256" class="nsub">technology reference model</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#techcat"><g class="rtag"><title>System rule</title><rect x="198" y="263" width="73" height="15" rx="7"/>
+    <text x="234.5" y="274" text-anchor="middle">TRM-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ABB"><g class="node ea fsn-ABB">
+    <rect x="430" y="220" width="170" height="64" rx="7"/>
+    <text x="440" y="240" class="ntitle">Building blocks (ABB)</text>
+    <text x="590" y="240" text-anchor="end" class="ncount">34</text>
+    <text x="440" y="256" class="nsub">logical, vendor-neutral</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#abb"><g class="rtag"><title>System rule</title><rect x="438" y="263" width="73" height="15" rx="7"/>
+    <text x="474.5" y="274" text-anchor="middle">ABB-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?is_building_block=1&amp;service_type=technology"><g class="node ea fsn-ITComponent">
+    <rect x="670" y="220" width="170" height="64" rx="7"/>
+    <text x="680" y="240" class="ntitle">Technology services</text>
+    <text x="830" y="240" text-anchor="end" class="ncount">26</text>
+    <text x="680" y="256" class="nsub">global, regional, local</text>
+  </g></a>
+  <a href="../../d/2026-12-05/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="678" y="263" width="67" height="15" rx="7"/>
+    <text x="711.5" y="274" text-anchor="middle">BB-&lt;CODE&gt;</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Provider"><g class="node ea fsn-Provider">
+    <rect x="190" y="310" width="170" height="64" rx="7"/>
+    <text x="200" y="330" class="ntitle">Providers</text>
+    <text x="350" y="330" text-anchor="end" class="ncount">14</text>
+    <text x="200" y="346" class="nsub">strategic choice</text>
+  </g></a>
+  <a href="../../d/2026-12-05/software.html"><g class="node ea fsn-ITComponent">
+    <rect x="430" y="310" width="170" height="64" rx="7"/>
+    <text x="440" y="330" class="ntitle">Software (SBB)</text>
+    <text x="590" y="330" text-anchor="end" class="ncount">40</text>
+    <text x="440" y="346" class="nsub">portfolio: what for</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#itc_sw"><g class="rtag"><title>System rule</title><rect x="438" y="353" width="122" height="15" rx="7"/>
+    <text x="499.0" y="364" text-anchor="middle">ITC-&lt;CODE&gt;/version</text></g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ITComponent&amp;subtype=hardware"><g class="node ea fsn-ITComponent">
+    <rect x="670" y="310" width="170" height="64" rx="7"/>
+    <text x="680" y="330" class="ntitle">Hardware (SBB)</text>
+    <text x="830" y="330" text-anchor="end" class="ncount">11</text>
+    <text x="680" y="346" class="nsub">device models</text>
+  </g></a>
+  <a href="../../d/2026-12-05/fact-sheets.html#itc_hw"><g class="rtag"><title>System rule</title><rect x="678" y="353" width="122" height="15" rx="7"/>
+    <text x="739.0" y="364" text-anchor="middle">ITC-&lt;CODE&gt; = model</text></g></a><a href="../../d/2026-12-05/work-packages.html#tactical"><g class="node ea fsn-Initiative">
+    <rect x="600" y="428" width="190" height="50" rx="7"/>
+    <text x="610" y="448" class="ntitle">Tactical</text>
+    <text x="780" y="448" text-anchor="end" class="ncount">7</text>
+    <text x="610" y="464" class="nsub">projects: close gaps to the transition</text>
+  </g></a>
+  <a href="../../d/2026-12-05/work-packages.html#strategic"><g class="node ea fsn-Initiative">
+    <rect x="860" y="428" width="200" height="50" rx="7"/>
+    <text x="870" y="448" class="ntitle">Strategic</text>
+    <text x="1050" y="448" text-anchor="end" class="ncount">3</text>
+    <text x="870" y="464" class="nsub">initiatives, programs: change the target</text>
+  </g></a>
+  <a href="../../d/2026-12-05/work-packages.html#operational"><g class="node cmdb">
+    <rect x="20" y="640" width="170" height="64" rx="7"/>
+    <text x="30" y="660" class="ntitle">Operational changes</text>
+    <text x="180" y="660" text-anchor="end" class="ncount">0</text>
+    <text x="30" y="676" class="nsub">ITSM, on single CIs</text>
+  </g></a>
+  <a href="../../d/2026-12-05/governance.html#dispensations"><g class="node ea">
+    <rect x="20" y="530" width="170" height="64" rx="7"/>
+    <text x="30" y="550" class="ntitle">Dispensations</text>
+    <text x="180" y="550" text-anchor="end" class="ncount">26</text>
+    <text x="30" y="566" class="nsub">non-conformant, expiry</text>
+  </g></a>
+  <a href="../../d/2026-12-05/vci.html"><g class="node cmdb">
+    <rect x="260" y="530" width="260" height="64" rx="7"/>
+    <text x="270" y="550" class="ntitle">Virtual CI</text>
+    <text x="510" y="550" text-anchor="end" class="ncount">24</text>
+    <text x="270" y="566" class="nsub">building block per location, members by rule</text>
+  </g></a>
+  <a href="../../d/2026-12-05/system-rules.html#vci"><g class="rtag"><title>System rule</title><rect x="268" y="573" width="171" height="15" rx="7"/>
+    <text x="353.5" y="584" text-anchor="middle">&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</text></g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=ComputerSystem"><g class="node cmdb">
+    <rect x="260" y="640" width="260" height="64" rx="7"/>
+    <text x="270" y="660" class="ntitle">Configuration items</text>
+    <text x="510" y="660" text-anchor="end" class="ncount">3918</text>
+    <text x="270" y="676" class="nsub">computer system, OS, product</text>
+  </g></a>
+  <a href="../../d/2026-12-05/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="268" y="683" width="91" height="15" rx="7"/>
+    <text x="313.5" y="694" text-anchor="middle">CS-&lt;asset ID&gt;</text></g></a><g><g class="node am">
+    <rect x="20" y="750" width="170" height="64" rx="7"/>
+    <text x="30" y="770" class="ntitle">Contracts, licences</text>
+    <text x="180" y="770" text-anchor="end" class="ncount">1</text>
+    <text x="30" y="786" class="nsub">with providers, costs from ERP</text>
+  </g></g>
+  <a href="../../d/2026-12-05/t/asset/asset.html"><g class="node am">
+    <rect x="260" y="750" width="260" height="64" rx="7"/>
+    <text x="270" y="770" class="ntitle">Assets</text>
+    <text x="510" y="770" text-anchor="end" class="ncount">3918</text>
+    <text x="270" y="786" class="nsub">1:1 twin of the hardware CI</text>
+  </g></a>
+  <a href="../../d/2026-12-05/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="268" y="793" width="97" height="15" rx="7"/>
+    <text x="316.5" y="804" text-anchor="middle">AST-&lt;5 digits&gt;</text></g></a><a href="../../d/2026-12-05/discovery/sources.html"><g class="node ops">
+    <rect x="600" y="530" width="460" height="64" rx="7"/>
+    <text x="610" y="550" class="ntitle">Measured data from the systems</text>
+    <text x="1050" y="550" text-anchor="end" class="ncount">3918</text>
+    <text x="610" y="566" class="nsub">endpoint protection · DHCP · directory · endpoint mgmt · network · virtualization</text>
+  </g></a>
+  <a href="../../d/2026-12-05/discovery.html"><g class="node ops">
+    <rect x="600" y="640" width="200" height="64" rx="7"/>
+    <text x="610" y="660" class="ntitle">Matching and rules</text>
+    <text x="790" y="660" text-anchor="end" class="ncount">12</text>
+    <text x="610" y="676" class="nsub">classify, normalize software</text>
+  </g></a>
+  <a href="../../d/2026-12-05/rules.html"><g class="rtag"><title>System rule</title><rect x="608" y="683" width="91" height="15" rx="7"/>
+    <text x="653.5" y="694" text-anchor="middle">mapping rules</text></g></a><a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0"><g class="node warn">
+    <rect x="870" y="640" width="190" height="64" rx="7"/>
+    <text x="880" y="660" class="ntitle">Error report per site</text>
+    <text x="1050" y="660" text-anchor="end" class="ncount">0</text>
+    <text x="880" y="676" class="nsub">on the network, no CI</text>
+  </g></a>
+  <a href="../../d/2026-12-05/map.html"><g class="node ea">
+    <rect x="1100" y="20" width="90" height="820" rx="7"/>
+    <text x="1145.0" y="44" text-anchor="middle" class="ntitle">Location</text>
+    <text x="1145.0" y="62" text-anchor="middle" class="ncount">30</text>
+    <text x="1145.0" y="90" text-anchor="middle" class="nsub">master data</text><text x="1145.0" y="105" text-anchor="middle" class="nsub"></text><text x="1145.0" y="120" text-anchor="middle" class="nsub">region</text><text x="1145.0" y="135" text-anchor="middle" class="nsub">→ country</text><text x="1145.0" y="150" text-anchor="middle" class="nsub">→ location</text><text x="1145.0" y="165" text-anchor="middle" class="nsub">→ type</text><text x="1145.0" y="180" text-anchor="middle" class="nsub"></text><text x="1145.0" y="195" text-anchor="middle" class="nsub">services:</text><text x="1145.0" y="210" text-anchor="middle" class="nsub">provided for</text><text x="1145.0" y="225" text-anchor="middle" class="nsub"></text><text x="1145.0" y="240" text-anchor="middle" class="nsub">hardware:</text><text x="1145.0" y="255" text-anchor="middle" class="nsub">stands in</text>
+    
+  </g></a>
+  
+</svg>
+</div>
+
+<h2>The chain</h2>
+<ol class="steps">
+<li><b>Architecture: business.</b> <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=BusinessContext">Business processes</a> need
+  <a href="../../d/2026-12-05/ea/capabilities.html">business capabilities</a>. Capabilities are business only; technical abilities such as databases or
+  backup are categories of the <a href="../../d/2026-12-05/ea/trm.html">technology reference model (TRM)</a>. Capabilities are realized by business services
+  and supported by applications.</li>
+<li><b>Architecture: applications and technology.</b> Applications offer application services and run on
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?is_building_block=1&amp;service_type=technology">technology services</a>. Each technology service realizes one
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ABB">architecture building block (ABB)</a>, the logical, vendor-neutral design, classified in the TRM.
+  The ABB is implemented by solution building blocks (SBBs): <a href="../../d/2026-12-05/software.html">software</a> and
+  <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ITComponent&amp;subtype=hardware">hardware models</a>. The architecture decides the portfolio: which
+  software we use and what for, and which <a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Provider">providers</a> we choose.</li>
+<li><b>Service layer (a view, not a fourth layer).</b> Business and application services are <i>composed of</i> technology services,
+  with eight checked rules: never upwards, no cycles, no service level above its weakest part, every business service with customers and
+  value streams. Architecture decides what may exist, service management runs it for the customer: portfolio stage, owner, service level.
+  <a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a>, <a href="../../d/2026-12-05/service-kpis.html">cost and KPIs per service and CI</a>.</li>
+<li><b>Governance.</b> Drivers, goals and requirements explain why; <a href="../../d/2026-12-05/governance.html#principles">principles</a> and standards
+  guide the decisions, and every <a href="../../d/2026-12-05/adr.html">ADR</a> applies one (reviewed by the Architecture Board quarterly, by <a href="../../d/2026-12-05/adr.html#review">priority</a>).
+  Regulations such as NIS2 and GDPR are elements too: each obligation demands requirements and applies to services and applications, down to
+  CIs, assets and locations (<a href="../../d/2026-12-05/compliance.html">compliance obligations</a>). Baseline (2026-12-05), Transition (2027-02-01) and Target
+  (2027-12-31) differ by <a href="../../d/2026-12-05/governance.html#gaps">gaps</a> that work packages close.</li>
+<li><b>Change: strategic, tactical, operational.</b> Projects and initiatives are TOGAF work packages; in ITIL a project is a
+  large change. <i>Strategic</i> work packages (3 to 5 years, for example a new ERP or another provider) change the target
+  architecture and are decided in an ADR. <i>Tactical</i> work packages (6 to 24 months, for example replacing Windows Server 2016)
+  close gaps to the transition and replace building blocks. They run as <i>operational</i> changes on single CIs in operations.
+  <a href="../../d/2026-12-05/work-packages.html">Work packages by level</a>.</li>
+<li><b>Location is master data, not a layer.</b> A service is <i>provided for</i> locations: global, for a region, or for one
+  location. Only hardware <i>stands in</i> a location: the hardware CI and its asset. Both sides meet over the location code.
+  <a href="../../d/2026-12-05/map.html">World map</a>, <a href="../../d/2026-12-05/locations.html">location list</a>.</li>
+<li><b>Configuration: derived from the architecture.</b> Where the hardware of a technology service stands, the CMDB holds a
+  <a href="../../d/2026-12-05/vci.html">Virtual CI</a> per location. A rule decides which CIs are members (<a href="../../d/2026-12-05/rules.html">mapping rules</a>,
+  <a href="../../d/2026-12-05/system-rules.html">system rules</a>, <a href="../../d/2026-12-05/fact-sheets.html">element types</a>). Each CI carries a compliance level; a
+  non-conformant group is covered by a <a href="../../d/2026-12-05/governance.html#dispensations">dispensation</a> with owner, reason and expiry. The
+  <a href="../../d/2026-12-05/t/asset/asset.html">asset</a> is the commercial twin of the hardware CI. Contracts and licences with providers are documented
+  here, costs come from the ERP. Assets that are not on the network are maintained and assigned by hand; they have a reason to exist.</li>
+<li><b>AS-IS: measured by the systems.</b> Endpoint protection, DHCP, directory services, endpoint management, network and
+  virtualization see everything on the network (<a href="../../d/2026-12-05/discovery/sources.html">data sources</a>). The data is matched to CIs and assets
+  by serial number, hostname and MAC, devices are <a href="../../d/2026-12-05/discovery.html">classified by rules</a> and software is
+  <a href="../../d/2026-12-05/discovery/software.html">normalized</a> to IT components. Matched data keeps the assets current. A device on the network
+  without a CI goes to the <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">error report</a> of the site where it shows up: the site IT registers the
+  asset (it then becomes a CI), removes the device, or marks it as foreign equipment with a reason, within ten working days. Targets and
+  accountability per site: <a href="../../d/2026-12-05/governance.html#mapping-rate">mapping rate</a>. This feedback is
+  phase G and H of the ADM: implementation governance and architecture change management.</li>
+</ol>
+<p><b>Worked examples.</b> How the layers interlock end to end is shown on three cases: an office suite as a cloud service on standard endpoints, time tracking with identity, local servers and a central database, and manufacturing execution at the plants with a cloud data warehouse. <a href="../../d/2026-12-05/examples.html">Worked examples</a>.</p>
+
+<h2>Architecture repository by TOGAF layer</h2>
+<p>The architecture repository describes what should exist and why: motivation on top, then business, application and data, technology
+and finally implementation and migration. Locations are a list in the repository too: the service names its scope (global, regional, local),
+but nothing in the repository stands at a location.</p>
+<svg viewBox="0 0 1100 575" class="conceptmap" role="img" aria-label="Architecture repository by TOGAF layer">
+  <defs><marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="4" y="10" width="1092" height="85" rx="8"/>
+  <text class="lanelabel" x="1088" y="26" text-anchor="end">Motivation</text><rect class="lane" x="4" y="105" width="1092" height="85" rx="8"/>
+  <text class="lanelabel" x="1088" y="121" text-anchor="end">Business</text><rect class="lane" x="4" y="200" width="1092" height="85" rx="8"/>
+  <text class="lanelabel" x="1088" y="216" text-anchor="end">Application and data</text><rect class="lane" x="4" y="295" width="1092" height="175" rx="8"/>
+  <text class="lanelabel" x="1088" y="311" text-anchor="end">Technology</text><rect class="lane" x="4" y="480" width="1092" height="85" rx="8"/>
+  <text class="lanelabel" x="1088" y="496" text-anchor="end">Implementation and migration</text>
+  <line class="edge" x1="190" y1="55" x2="240" y2="55" marker-end="url(#arr2)"/>
+  <text class="elabel" x="215" y="49" text-anchor="middle">motivates</text><line class="edge" x1="460" y1="55" x2="410" y2="55" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="49" text-anchor="middle">measures</text><line class="edge" x1="680" y1="55" x2="190" y2="55" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="49" text-anchor="middle">from</text><line class="edge dashed" x1="900" y1="55" x2="850" y2="55" marker-end="url(#arr2)"/>
+  <line class="edge" x1="410" y1="150" x2="460" y2="150" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="144" text-anchor="middle">needs</text><line class="edge" x1="545" y1="80" x2="545" y2="125" marker-end="url(#arr2)"/>
+  <text class="elabel" x="550" y="106">improves</text><line class="edge" x1="630" y1="150" x2="680" y2="150" marker-end="url(#arr2)"/>
+  <text class="elabel" x="655" y="144" text-anchor="middle">realized by</text><line class="edge" x1="487" y1="175" x2="383" y2="220" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="192" text-anchor="middle">supported by</text><line class="edge" x1="267" y1="220" x2="163" y2="175" marker-end="url(#arr2)"/>
+  <text class="elabel" x="215" y="192" text-anchor="middle">used by</text><line class="edge" x1="410" y1="245" x2="680" y2="245" marker-end="url(#arr2)"/>
+  <text class="elabel" x="545" y="239" text-anchor="middle">offers</text><line class="edge" x1="325" y1="270" x2="325" y2="315" marker-end="url(#arr2)"/>
+  <text class="elabel" x="330" y="296">runs on</text><line class="edge" x1="410" y1="340" x2="460" y2="340" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="334" text-anchor="middle">realized by</text><line class="edge dashed" x1="190" y1="340" x2="460" y2="340" marker-end="url(#arr2)"/>
+  <text class="elabel" x="325" y="334" text-anchor="middle">groups</text><line class="edge" x1="630" y1="340" x2="680" y2="340" marker-end="url(#arr2)"/>
+  <text class="elabel" x="655" y="334" text-anchor="middle">classified by</text><line class="edge" x1="484" y1="365" x2="386" y2="405" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="379" text-anchor="middle">implemented by</text><line class="edge" x1="545" y1="365" x2="545" y2="405" marker-end="url(#arr2)"/>
+  <line class="edge" x1="630" y1="430" x2="680" y2="430" marker-end="url(#arr2)"/>
+  <text class="elabel" x="655" y="424" text-anchor="middle">from</text><line class="edge dashed" x1="850" y1="245" x2="900" y2="245" marker-end="url(#arr2)"/>
+  <text class="elabel" x="875" y="239" text-anchor="middle">for</text><line class="edge" x1="190" y1="245" x2="240" y2="245" marker-end="url(#arr2)"/>
+  <text class="elabel" x="215" y="239" text-anchor="middle">connects</text><line class="edge" x1="410" y1="525" x2="460" y2="525" marker-end="url(#arr2)"/>
+  <text class="elabel" x="435" y="519" text-anchor="middle">closes</text><line class="edge dashed" x1="777" y1="500" x2="973" y2="80" marker-end="url(#arr2)"/>
+  <text class="elabel" x="880" y="294">applies</text><line class="edge dashed" x1="985" y1="500" x2="985" y2="270" marker-end="url(#arr2)"/>
+  
+  <a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz fsn-Driver">
+    <rect x="20" y="30" width="170" height="50" rx="7"/>
+    <text x="105.0" y="60.0" text-anchor="middle" class="ntitle small">Driver</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz">
+    <rect x="240" y="30" width="170" height="50" rx="7"/>
+    <text x="325.0" y="60.0" text-anchor="middle" class="ntitle small">Goal</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz fsn-Objective">
+    <rect x="460" y="30" width="170" height="50" rx="7"/>
+    <text x="545.0" y="60.0" text-anchor="middle" class="ntitle small">Objective</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#motivation"><g class="node biz fsn-Requirement">
+    <rect x="680" y="30" width="170" height="50" rx="7"/>
+    <text x="765.0" y="60.0" text-anchor="middle" class="ntitle small">Requirement</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#principles"><g class="node biz fsn-Principle">
+    <rect x="900" y="30" width="170" height="50" rx="7"/>
+    <text x="985.0" y="60.0" text-anchor="middle" class="ntitle small">Principle</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Organization"><g class="node biz fsn-Organization">
+    <rect x="20" y="125" width="170" height="50" rx="7"/>
+    <text x="105.0" y="155.0" text-anchor="middle" class="ntitle small">Organization</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=BusinessContext"><g class="node biz fsn-BusinessContext">
+    <rect x="240" y="125" width="170" height="50" rx="7"/>
+    <text x="325.0" y="155.0" text-anchor="middle" class="ntitle small">Business process</text>
+  </g></a><a href="../../d/2026-12-05/ea/capabilities.html"><g class="node biz fsn-BusinessCapability">
+    <rect x="460" y="125" width="170" height="50" rx="7"/>
+    <text x="545.0" y="155.0" text-anchor="middle" class="ntitle small">Business capability</text>
+  </g></a><a href="../../d/2026-12-05/services.html"><g class="node ea fsn-ITComponent">
+    <rect x="680" y="125" width="170" height="50" rx="7"/>
+    <text x="765.0" y="155.0" text-anchor="middle" class="ntitle small">Business service</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Interface"><g class="node ea fsn-Interface">
+    <rect x="20" y="220" width="170" height="50" rx="7"/>
+    <text x="105.0" y="250.0" text-anchor="middle" class="ntitle small">Interface, data object</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Application"><g class="node ea fsn-Application">
+    <rect x="240" y="220" width="170" height="50" rx="7"/>
+    <text x="325.0" y="250.0" text-anchor="middle" class="ntitle small">Application</text>
+  </g></a><a href="../../d/2026-12-05/services.html"><g class="node ea fsn-ITComponent">
+    <rect x="680" y="220" width="170" height="50" rx="7"/>
+    <text x="765.0" y="250.0" text-anchor="middle" class="ntitle small">Application service</text>
+  </g></a><a href="../../d/2026-12-05/locations.html"><g class="node ea">
+    <rect x="900" y="220" width="170" height="50" rx="7"/>
+    <text x="985.0" y="250.0" text-anchor="middle" class="ntitle small">Location</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Platform"><g class="node ea fsn-Platform">
+    <rect x="20" y="315" width="170" height="50" rx="7"/>
+    <text x="105.0" y="345.0" text-anchor="middle" class="ntitle small">Platform</text>
+  </g></a><a href="../../d/2026-12-05/services.html"><g class="node ea fsn-ITComponent">
+    <rect x="240" y="315" width="170" height="50" rx="7"/>
+    <text x="325.0" y="345.0" text-anchor="middle" class="ntitle small">Technology service</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ABB"><g class="node ea fsn-ABB">
+    <rect x="460" y="315" width="170" height="50" rx="7"/>
+    <text x="545.0" y="345.0" text-anchor="middle" class="ntitle small">ABB</text>
+  </g></a><a href="../../d/2026-12-05/ea/trm.html"><g class="node ea fsn-TechCategory">
+    <rect x="680" y="315" width="170" height="50" rx="7"/>
+    <text x="765.0" y="345.0" text-anchor="middle" class="ntitle small">Ref. model category (TRM)</text>
+  </g></a><a href="../../d/2026-12-05/software.html"><g class="node ea fsn-ITComponent">
+    <rect x="240" y="405" width="170" height="50" rx="7"/>
+    <text x="325.0" y="435.0" text-anchor="middle" class="ntitle small">IT component (SBB): software</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=ITComponent&amp;subtype=hardware"><g class="node ea fsn-ITComponent">
+    <rect x="460" y="405" width="170" height="50" rx="7"/>
+    <text x="545.0" y="435.0" text-anchor="middle" class="ntitle small">IT component (SBB): hardware</text>
+  </g></a><a href="../../d/2026-12-05/t/ea/fact_sheet.html?type=Provider"><g class="node ea fsn-Provider">
+    <rect x="680" y="405" width="170" height="50" rx="7"/>
+    <text x="765.0" y="435.0" text-anchor="middle" class="ntitle small">Provider</text>
+  </g></a><a href="../../d/2026-12-05/cockpit.html"><g class="node ea fsn-Initiative">
+    <rect x="240" y="500" width="170" height="50" rx="7"/>
+    <text x="325.0" y="530.0" text-anchor="middle" class="ntitle small">Work package</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#gaps"><g class="node ea">
+    <rect x="460" y="500" width="170" height="50" rx="7"/>
+    <text x="545.0" y="530.0" text-anchor="middle" class="ntitle small">Gap</text>
+  </g></a><a href="../../d/2026-12-05/adr.html"><g class="node ea">
+    <rect x="680" y="500" width="170" height="50" rx="7"/>
+    <text x="765.0" y="530.0" text-anchor="middle" class="ntitle small">Decision record (ADR)</text>
+  </g></a><a href="../../d/2026-12-05/governance.html#dispensations"><g class="node ea">
+    <rect x="900" y="500" width="170" height="50" rx="7"/>
+    <text x="985.0" y="530.0" text-anchor="middle" class="ntitle small">Dispensation</text>
+  </g></a>
+  
+</svg>
+
+<h2>Solutions landscape: CMDB and asset management</h2>
+<p>The CMDB describes what is actually running and where it stands. The Virtual CI is the bridge: one per technology service and location, its
+members follow from a rule. Physical things have a location, logical things inherit it. The asset is the commercial twin of the
+hardware CI, with contract, cost and owner, and it stands at the same location. Dashed boxes are references to the architecture repository.</p>
+<svg viewBox="0 0 1100 520" class="conceptmap" role="img" aria-label="Target structure in CMDB and asset management">
+  <defs><marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="lane" x="4" y="10" width="1092" height="75" rx="8"/>
+  <text class="lanelabel" x="1088" y="26" text-anchor="end">Architecture repository</text><rect class="lane" x="4" y="95" width="1092" height="255" rx="8"/>
+  <text class="lanelabel" x="1088" y="111" text-anchor="end">Solutions landscape: CMDB</text><rect class="lane" x="4" y="360" width="1092" height="85" rx="8"/>
+  <text class="lanelabel" x="1088" y="376" text-anchor="end">Solutions landscape: Asset management</text><rect class="lane" x="4" y="455" width="1092" height="60" rx="8"/>
+  <text class="lanelabel" x="1088" y="471" text-anchor="end">Sources</text>
+  <line class="edge dashed" x1="400" y1="115" x2="400" y2="71" marker-end="url(#arr3)"/>
+  <text class="elabel" x="405" y="97">realizes</text><line class="edge" x1="240" y1="140" x2="290" y2="140" marker-end="url(#arr3)"/>
+  <text class="elabel" x="265" y="134" text-anchor="middle">members</text><line class="edge" x1="479" y1="165" x2="606" y2="205" marker-end="url(#arr3)"/>
+  <line class="edge" x1="810" y1="230" x2="870" y2="230" marker-end="url(#arr3)"/>
+  <text class="elabel" x="840" y="224" text-anchor="middle">located in</text><line class="edge dashed" x1="965" y1="205" x2="965" y2="71" marker-end="url(#arr3)"/>
+  <text class="elabel" x="970" y="142">same code</text><line class="edge" x1="510" y1="230" x2="560" y2="230" marker-end="url(#arr3)"/>
+  <text class="elabel" x="535" y="224" text-anchor="middle">hosted on</text><line class="edge" x1="674" y1="205" x2="656" y2="165" marker-end="url(#arr3)"/>
+  <text class="elabel" x="670" y="189">runs</text><line class="edge" x1="727" y1="205" x2="793" y2="165" marker-end="url(#arr3)"/>
+  <text class="elabel" x="760" y="179" text-anchor="middle">installed</text><line class="edge dashed" x1="668" y1="115" x2="709" y2="71" marker-end="url(#arr3)"/>
+  <line class="edge dashed" x1="806" y1="115" x2="756" y2="71" marker-end="url(#arr3)"/>
+  <text class="elabel" x="781" y="87" text-anchor="middle">version of</text><line class="edge" x1="599" y1="255" x2="479" y2="290" marker-end="url(#arr3)"/>
+  <line class="edge" x1="685" y1="380" x2="685" y2="255" marker-end="url(#arr3)"/>
+  <text class="elabel" x="690" y="322">1:1</text><line class="edge" x1="725" y1="380" x2="925" y2="255" marker-end="url(#arr3)"/>
+  <text class="elabel" x="825" y="312" text-anchor="middle">stands at</text><line class="edge" x1="510" y1="405" x2="560" y2="405" marker-end="url(#arr3)"/>
+  <line class="edge" x1="870" y1="405" x2="810" y2="405" marker-end="url(#arr3)"/>
+  <line class="edge" x1="584" y1="465" x2="643" y2="430" marker-end="url(#arr3)"/>
+  <text class="elabel" x="613" y="442" text-anchor="middle">enrich</text>
+  <a href="../../d/2026-12-05/services.html"><g class="node ref">
+    <rect x="290" y="25" width="220" height="46" rx="7"/>
+    <text x="400.0" y="53.0" text-anchor="middle" class="ntitle small">Technology service, building block</text>
+  </g></a><a href="../../d/2026-12-05/software.html"><g class="node ref fsn-ITComponent">
+    <rect x="620" y="25" width="220" height="46" rx="7"/>
+    <text x="730.0" y="53.0" text-anchor="middle" class="ntitle small">IT component (SBB, lifecycle)</text>
+  </g></a><a href="../../d/2026-12-05/locations.html"><g class="node ref">
+    <rect x="870" y="25" width="190" height="46" rx="7"/>
+    <text x="965.0" y="53.0" text-anchor="middle" class="ntitle small">Location</text>
+  </g></a><a href="../../d/2026-12-05/vci.html"><g class="node cmdb">
+    <rect x="40" y="115" width="200" height="50" rx="7"/>
+    <text x="140.0" y="145.0" text-anchor="middle" class="ntitle small">Rule template</text>
+  </g></a><a href="../../d/2026-12-05/vci.html"><g class="node cmdb">
+    <rect x="290" y="115" width="220" height="50" rx="7"/>
+    <text x="400.0" y="145.0" text-anchor="middle" class="ntitle small">Virtual CI: building block per location</text>
+  </g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=OperatingSystem"><g class="node cmdb">
+    <rect x="560" y="115" width="170" height="50" rx="7"/>
+    <text x="645.0" y="145.0" text-anchor="middle" class="ntitle small">Operating system CI</text>
+  </g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=Product"><g class="node cmdb">
+    <rect x="750" y="115" width="170" height="50" rx="7"/>
+    <text x="835.0" y="145.0" text-anchor="middle" class="ntitle small">Product CI (software)</text>
+  </g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=VirtualSystemEnabler"><g class="node cmdb">
+    <rect x="290" y="205" width="220" height="50" rx="7"/>
+    <text x="400.0" y="235.0" text-anchor="middle" class="ntitle small">Virtual system (VM)</text>
+  </g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=ComputerSystem"><g class="node cmdb">
+    <rect x="560" y="205" width="250" height="50" rx="7"/>
+    <text x="685.0" y="235.0" text-anchor="middle" class="ntitle small">Computer system (hardware)</text>
+  </g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=PhysicalLocation"><g class="node cmdb">
+    <rect x="870" y="205" width="190" height="50" rx="7"/>
+    <text x="965.0" y="235.0" text-anchor="middle" class="ntitle small">Physical location CI</text>
+  </g></a><a href="../../d/2026-12-05/discovery/devices.html?net=1"><g class="node cmdb">
+    <rect x="290" y="290" width="220" height="46" rx="7"/>
+    <text x="400.0" y="318.0" text-anchor="middle" class="ntitle small">Network link</text>
+  </g></a><g><g class="node am">
+    <rect x="290" y="380" width="220" height="50" rx="7"/>
+    <text x="400.0" y="410.0" text-anchor="middle" class="ntitle small">Contract, cost</text>
+  </g></g><a href="../../d/2026-12-05/t/asset/asset.html"><g class="node am">
+    <rect x="560" y="380" width="250" height="50" rx="7"/>
+    <text x="685.0" y="410.0" text-anchor="middle" class="ntitle small">Asset</text>
+  </g></a><a href="../../d/2026-12-05/org.html"><g class="node am">
+    <rect x="870" y="380" width="190" height="50" rx="7"/>
+    <text x="965.0" y="410.0" text-anchor="middle" class="ntitle small">People and roles (owned by)</text>
+  </g></a><a href="../../d/2026-12-05/discovery/sources.html"><g class="node ops">
+    <rect x="290" y="465" width="520" height="40" rx="7"/>
+    <text x="550.0" y="490.0" text-anchor="middle" class="ntitle small">Discovery sources: match, classify, normalize</text>
+  </g></a>
+  
+</svg>
+<table class="grid"><thead><tr><th>Link</th><th>Architecture repository</th><th>CMDB / asset management</th><th>Key</th></tr></thead><tbody>
+<tr><td>Service</td><td>Technology service, its architecture building block (ABB) and solution building blocks (SBBs)</td><td>Virtual CI deploys the SBBs, one per location</td><td>technology service ID on the Virtual CI</td></tr>
+<tr><td>Lifecycle</td><td>IT component with release and end of support</td><td>Operating system and product CIs</td><td>IT component ID on the CI</td></tr>
+<tr><td>Location</td><td>Location (scope of the service)</td><td>Physical location CI; asset location</td><td>location code</td></tr>
+<tr><td>Hardware</td><td>IT component: hardware (model)</td><td>Computer system CI and asset, 1:1</td><td>reconciliation ID, serial number</td></tr>
+</tbody></table>
+
+<h2>Examples</h2>
+<div class="cols">
+<section>
+<h3>Servers: what runs in the technology service?</h3>
+<p>A technology service such as "Managed Server (VM)" is a Virtual CI at a location. Its members have operating systems in
+different versions, and the software running on them hangs off them. The detail page shows this as a distribution with lifecycle.</p>
+<ul></ul>
+</section>
+<section>
+<h3>Clients: classes per location</h3>
+<p>The sources show whether a device is an office, production, or R&amp;D client and whether it meets all compliance rules.
+Each location has one Virtual CI per class on the matching technology service, with the compliant devices.</p>
+<p>Non-compliant clients do not belong to any technology service yet. The <b>site IT of the location</b> is accountable for them at first:
+Each location has a "Non-compliant clients" Virtual CI with the site IT as accountable, and the assets
+carry the role "Owned by" for this group. Once the devices become compliant, they move to the Virtual CI of their technology service.</p>
+<ul><li><a href="../../d/2026-12-05/vci/VCI-7A4C90196A.html">Office clients at an office location</a> · 13 CIs</li></ul>
+<table class="grid"><tbody>
+<tr><td>Office Clients</td><td class="num">24 locations</td><td class="num">3918 CIs</td></tr></tbody></table>
+</section>
+</div>
+
+<h2>Who looks at what?</h2>
+<p>The <a href="../../d/2026-12-05/history.html">history</a> shows how today's environment developed since 2010: growth and shrinkage, hardware cycles, operating system and version changes, justified in <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a> and aligned with real events.</p>
+<p>The same chain answers different questions for each role. The <a href="../../d/2026-12-05/roles.html">views by role</a> lead directly to the right view:</p>
+<table class="grid"><thead><tr><th>Role</th><th>Entry point into the chain</th><th>View</th></tr></thead><tbody>
+<tr><td>CEO, CFO, CIO, division heads</td><td>Capability, application, cost, work package</td><td><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a></td></tr>
+<tr><td>CIO direct reports (infrastructure, cloud, data, engineering, manufacturing)</td><td>Technology reference model (TRM) categories of their domain → technology services → architecture building blocks (ABBs) → solution building blocks (SBBs)</td><td><a href="../../d/2026-12-05/domain/infra.html">Domains</a></td></tr>
+<tr><td>Enterprise architect</td><td>the whole model, gaps between the states, principles and standards</td><td><a href="../../d/2026-12-05/ea/metamodel.html">Meta model</a>, <a href="../../d/2026-12-05/ea/trm.html">Technology reference model (TRM)</a>, <a href="../../d/2026-12-05/governance.html">Governance</a>, <a href="../../d/2026-12-05/method.html">Method</a></td></tr>
+<tr><td>Service owner</td><td>technology service → locations → Virtual CIs → versions</td><td><a href="../../d/2026-12-05/services.html">Service catalog</a></td></tr>
+<tr><td>Asset management, ITSM, governance, security, SAM, procurement</td><td>Asset, CI, sources, rules, contracts</td><td><a href="../../d/2026-12-05/ops.html">Operations and governance</a></td></tr>
+<tr><td>Site IT lead</td><td>Location → hardware here, services for the location, own responsibility</td><td><a href="../../d/2026-12-05/locations.html">Locations</a></td></tr>
+<tr><td>Department heads, users</td><td>Organization → application → technology service</td><td><a href="../../d/2026-12-05/org.html">Organization</a>, <a href="../../d/2026-12-05/me.html">My workplace</a></td></tr>
+</tbody></table>
+
+<h2>Deliberately simplified</h2>
+<ul class="small">
+<li>All data is fictional and the sources are simulated. The app only displays data. Maintenance happens separately.</li>
+<li>Software on clients comes from the discovery sources and is not written to the CMDB as individual product CIs. On servers,
+  the functionally relevant products (databases, backup) exist as product CIs. The Virtual CI page shows both views.</li>
+<li>Devices that only appear on the network and have no asset are not CMDB members yet. Discovery sees them (DHCP, network, endpoint
+  protection, directory), they stand on the <a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0">error report</a> of their site until the asset is
+  registered or the device is removed.</li>
+<li>Costs come from the ERP via the asset management tool; the cost per service adds up its CIs. Allocation of shared services is a defined rule, not computed.</li>
+<li>The same terms mean different things in TOGAF, ArchiMate, IT4IT, ITIL and asset management: <a href="../../d/2026-12-05/glossary.html">terms across the standards</a>.</li>
+</ul>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "concept.html", "route": "/concept", "routeFile": "concept.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From Architecture to Asset</title>
+<title>From architecture to asset: the idea</title>
 <link rel="stylesheet" href="../../static/app.css">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../d/2026-12-05/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -53,227 +54,103 @@
     <a href="../../d/2026-12-05/trace.html">Traceability</a>
     <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
-<h1>Dashboard</h1>
-<div class="kpis">
-  <div class="kpi"><b>314</b><span>EA architecture elements</span></div>
-  <div class="kpi"><b>31115</b><span>CIs</span></div>
-  <div class="kpi"><b>11914</b><span>Assets</span></div>
-  <div class="kpi"><b>186</b><span>Virtual CIs</span></div>
-</div>
-<div class="cols">
-<section>
-<h2>OS end-of-life exposure per location</h2>
-<p class="muted">EoL comes from the lifecycle of the IT component in EA. Right column: reference date + 90 days (2027-03-05).</p>
-<table class="grid">
-<thead><tr><th>Location</th><th class="num">Assets with OS</th><th class="num">EoL now</th><th class="num">EoL in 90 days</th></tr></thead>
-<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ASH-DC">ASH-DC</a></td>
-<td class="num">430</td><td class="num bad">9</td>
-<td class="num warn">42</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BCN-OF">BCN-OF</a></td>
-<td class="num">273</td><td class="num bad">86</td>
-<td class="num ">86</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BER-OF">BER-OF</a></td>
-<td class="num">14</td><td class="num bad">5</td>
-<td class="num ">5</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BLR-RD">BLR-RD</a></td>
-<td class="num">559</td><td class="num bad">100</td>
-<td class="num warn">104</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=CHI-OF">CHI-OF</a></td>
-<td class="num">498</td><td class="num bad">144</td>
-<td class="num ">144</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL">DET-PL</a></td>
-<td class="num">1192</td><td class="num bad">191</td>
-<td class="num ">191</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DXB-OF">DXB-OF</a></td>
-<td class="num">62</td><td class="num bad">15</td>
-<td class="num ">15</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-DC">FRA-DC</a></td>
-<td class="num">24</td><td class="num bad">4</td>
-<td class="num warn">6</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-OF">FRA-OF</a></td>
-<td class="num">14</td><td class="num bad">6</td>
-<td class="num ">6</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=GOT-RD">GOT-RD</a></td>
-<td class="num">457</td><td class="num bad">71</td>
-<td class="num warn">73</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=HAM-OF">HAM-OF</a></td>
-<td class="num">14</td><td class="num bad">7</td>
-<td class="num ">7</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ING-PL">ING-PL</a></td>
-<td class="num">14</td><td class="num bad">4</td>
-<td class="num ">4</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=JNB-PL">JNB-PL</a></td>
-<td class="num">650</td><td class="num bad">125</td>
-<td class="num warn">127</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=LON-OF">LON-OF</a></td>
-<td class="num">539</td><td class="num bad">151</td>
-<td class="num ">151</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MIL-PL">MIL-PL</a></td>
-<td class="num">976</td><td class="num bad">156</td>
-<td class="num warn">158</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MTY-PL">MTY-PL</a></td>
-<td class="num">1028</td><td class="num bad">184</td>
-<td class="num warn">186</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-DC">MUC-DC</a></td>
-<td class="num">29</td><td class="num bad">2</td>
-<td class="num warn">5</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-OF">MUC-OF</a></td>
-<td class="num">16</td><td class="num bad">1</td>
-<td class="num ">1</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-RD">MUC-RD</a></td>
-<td class="num">8</td><td class="num ">0</td>
-<td class="num ">0</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=PAR-OF">PAR-OF</a></td>
-<td class="num">437</td><td class="num bad">127</td>
-<td class="num ">127</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SAO-OF">SAO-OF</a></td>
-<td class="num">314</td><td class="num bad">102</td>
-<td class="num ">102</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SEL-OF">SEL-OF</a></td>
-<td class="num">252</td><td class="num bad">70</td>
-<td class="num ">70</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SHA-PL">SHA-PL</a></td>
-<td class="num">1296</td><td class="num bad">226</td>
-<td class="num warn">228</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SIN-DC">SIN-DC</a></td>
-<td class="num">379</td><td class="num bad">15</td>
-<td class="num warn">44</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SYD-OF">SYD-OF</a></td>
-<td class="num">211</td><td class="num bad">63</td>
-<td class="num ">63</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TOR-OF">TOR-OF</a></td>
-<td class="num">232</td><td class="num bad">69</td>
-<td class="num ">69</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TYO-OF">TYO-OF</a></td>
-<td class="num">375</td><td class="num bad">109</td>
-<td class="num ">109</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=VIE-OF">VIE-OF</a></td>
-<td class="num">191</td><td class="num bad">57</td>
-<td class="num ">57</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=WAW-PL">WAW-PL</a></td>
-<td class="num">924</td><td class="num bad">138</td>
-<td class="num warn">139</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ZRH-OF">ZRH-OF</a></td>
-<td class="num">170</td><td class="num bad">52</td>
-<td class="num ">52</td></tr></tbody></table>
-<h2>Operating systems in use</h2>
-<table class="grid"><thead><tr><th>IT Component</th><th>End of life</th><th class="num">Assets</th></tr></thead>
-<tbody><tr><td>Windows Embedded Standard 7</td><td><span class="chip bad">2020-10-13</span></td><td class="num">172</td></tr><tr><td>Windows Server 2012 R2</td><td><span class="chip bad">2023-10-10</span></td><td class="num">24</td></tr><tr><td>PAN-OS 10.2</td><td><span class="chip bad">2025-08-27</span></td><td class="num">11</td></tr><tr><td>Windows 10 22H2</td><td><span class="chip bad">2025-10-14</span></td><td class="num">592</td></tr><tr><td>Cisco IOS XE 17.9</td><td><span class="chip bad">2026-09-30</span></td><td class="num">266</td></tr><tr><td>Windows 11 Enterprise 23H2</td><td><span class="chip bad">2026-11-10</span></td><td class="num">1224</td></tr><tr><td>Windows Server 2016</td><td><span class="chip warn">2027-01-12</span></td><td class="num">80</td></tr><tr><td>NetApp ONTAP 9.14.1</td><td><span class="chip warn">2027-01-31</span></td><td class="num">2</td></tr><tr><td>PAN-OS 11.1</td><td><span class="chip ok">2027-05-03</span></td><td class="num">41</td></tr><tr><td>Ubuntu Server 22.04 LTS</td><td><span class="chip ok">2027-06-01</span></td><td class="num">112</td></tr><tr><td>Cisco IOS XE 17.12</td><td><span class="chip ok">2027-09-30</span></td><td class="num">258</td></tr><tr><td>VMware vSphere ESXi 8</td><td><span class="chip ok">2027-10-11</span></td><td class="num">34</td></tr><tr><td>Windows 11 Enterprise 24H2</td><td><span class="chip ok">2027-10-12</span></td><td class="num">4730</td></tr><tr><td>Windows 10 Enterprise LTSC 2019</td><td><span class="chip ok">2029-01-09</span></td><td class="num">639</td></tr><tr><td>Windows Server 2019</td><td><span class="chip ok">2029-01-09</span></td><td class="num">217</td></tr><tr><td>Red Hat Enterprise Linux 8</td><td><span class="chip ok">2029-05-31</span></td><td class="num">77</td></tr><tr><td>Windows Server 2022</td><td><span class="chip ok">2031-10-14</span></td><td class="num">313</td></tr><tr><td>Windows 10 IoT Enterprise LTSC 2021</td><td><span class="chip ok">2032-01-13</span></td><td class="num">2576</td></tr><tr><td>Red Hat Enterprise Linux 9</td><td><span class="chip ok">2032-05-31</span></td><td class="num">102</td></tr><tr><td>Windows Server 2025</td><td><span class="chip ok">2034-11-14</span></td><td class="num">108</td></tr></tbody></table>
+<section class="intro-hero">
+<h1>From architecture to asset</h1>
+<p class="lead">One chain connects what the business needs with every device that delivers it. <b>Architecture decides</b> what may
+exist, <b>configuration follows</b> by rules, and <b>what the systems measure</b> keeps both honest.</p>
 </section>
-<section>
-<h2>Assets per status and location</h2>
-<table class="grid">
-<thead><tr><th>Status</th><th class="num">ASH-DC</th><th class="num">BCN-OF</th><th class="num">BER-OF</th><th class="num">BLR-RD</th><th class="num">CHI-OF</th><th class="num">DET-PL</th><th class="num">DXB-OF</th><th class="num">FRA-DC</th><th class="num">FRA-OF</th><th class="num">GOT-RD</th><th class="num">HAM-OF</th><th class="num">ING-PL</th><th class="num">JNB-PL</th><th class="num">LON-OF</th><th class="num">MIL-PL</th><th class="num">MTY-PL</th><th class="num">MUC-DC</th><th class="num">MUC-OF</th><th class="num">MUC-RD</th><th class="num">PAR-OF</th><th class="num">SAO-OF</th><th class="num">SEL-OF</th><th class="num">SHA-PL</th><th class="num">SIN-DC</th><th class="num">SYD-OF</th><th class="num">TOR-OF</th><th class="num">TYO-OF</th><th class="num">VIE-OF</th><th class="num">WAW-PL</th><th class="num">ZRH-OF</th><th class="num">Σ</th></tr></thead>
-<tbody><tr><td><span class="chip">Deployed</span></td>
 
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ASH-DC&amp;status=Deployed">430</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BCN-OF&amp;status=Deployed">265</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BER-OF&amp;status=Deployed">14</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BLR-RD&amp;status=Deployed">551</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=CHI-OF&amp;status=Deployed">487</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL&amp;status=Deployed">1157</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DXB-OF&amp;status=Deployed">61</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-DC&amp;status=Deployed">24</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-OF&amp;status=Deployed">11</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=GOT-RD&amp;status=Deployed">436</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=HAM-OF&amp;status=Deployed">11</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ING-PL&amp;status=Deployed">14</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=JNB-PL&amp;status=Deployed">635</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=LON-OF&amp;status=Deployed">526</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MIL-PL&amp;status=Deployed">954</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MTY-PL&amp;status=Deployed">1006</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-DC&amp;status=Deployed">29</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-OF&amp;status=Deployed">16</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MUC-RD&amp;status=Deployed">8</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=PAR-OF&amp;status=Deployed">427</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SAO-OF&amp;status=Deployed">299</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SEL-OF&amp;status=Deployed">243</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SHA-PL&amp;status=Deployed">1276</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SIN-DC&amp;status=Deployed">379</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SYD-OF&amp;status=Deployed">207</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TOR-OF&amp;status=Deployed">222</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TYO-OF&amp;status=Deployed">370</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=VIE-OF&amp;status=Deployed">184</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=WAW-PL&amp;status=Deployed">909</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ZRH-OF&amp;status=Deployed">169</a></td>
-<td class="num"><b>11320</b></td></tr><tr><td><span class="chip">End of Life</span></td>
+<svg viewBox="0 0 1100 372" class="conceptmap intro-map" role="img" aria-label="The chain from business capability to asset, with the measured AS-IS view feeding back">
+  <defs><marker id="iarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="band arch" x="12" y="58" width="604" height="150" rx="10"/><text class="bandlabel" x="26" y="82">ARCHITECTURE · decides what may exist</text>
+  <rect class="band cfg" x="620" y="58" width="468" height="150" rx="10"/><text class="bandlabel" x="634" y="82">CONFIGURATION · follows by rules</text>
+  <rect class="band asis" x="620" y="262" width="468" height="96" rx="10"/><text class="bandlabel" x="634" y="284">AS-IS · what the systems measure</text>
+  <text class="why" x="12" y="30">Why? Drivers, goals and principles guide every decision. Each element below links to its live list.</text>
+  
+  <line class="edge" x1="156" y1="154.0" x2="176" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/ea/capabilities.html"><g class="node ibox arch"><rect x="24" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="90.0" y="124" text-anchor="middle">Business capability</text>
+    <text class="iwhat" x="90.0" y="142" text-anchor="middle">what the company must be</text><text class="iwhat" x="90.0" y="154" text-anchor="middle">able to do</text>
+    <text class="inum" x="90.0" y="196" text-anchor="middle">27</text></g></a>
+  
+  <line class="edge" x1="308" y1="154.0" x2="328" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/deps.html"><g class="node ibox arch"><rect x="176" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="242.0" y="124" text-anchor="middle">Application</text>
+    <text class="iwhat" x="242.0" y="142" text-anchor="middle">software the business</text><text class="iwhat" x="242.0" y="154" text-anchor="middle">works with</text>
+    <text class="inum" x="242.0" y="196" text-anchor="middle">13</text></g></a>
+  
+  <line class="edge" x1="460" y1="154.0" x2="480" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/services.html"><g class="node ibox arch"><rect x="328" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="394.0" y="124" text-anchor="middle">Technology service</text>
+    <text class="iwhat" x="394.0" y="142" text-anchor="middle">what IT provides, for</text><text class="iwhat" x="394.0" y="154" text-anchor="middle">which sites</text>
+    <text class="inum" x="394.0" y="196" text-anchor="middle">34</text></g></a>
+  
+  <line class="edge" x1="612" y1="154.0" x2="632" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/ea/trm.html"><g class="node ibox arch"><rect x="480" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="546.0" y="124" text-anchor="middle">Building block</text>
+    <text class="iwhat" x="546.0" y="142" text-anchor="middle">logical design (ABB) and</text><text class="iwhat" x="546.0" y="154" text-anchor="middle">the products that</text><text class="iwhat" x="546.0" y="166" text-anchor="middle">implement it (SBB)</text>
+    <text class="inum" x="546.0" y="196" text-anchor="middle">85</text></g></a>
+  
+  <line class="edge" x1="764" y1="154.0" x2="784" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/vci.html"><g class="node ibox cfg"><rect x="632" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="698.0" y="124" text-anchor="middle">Virtual CI</text>
+    <text class="iwhat" x="698.0" y="142" text-anchor="middle">the service&#39;s hardware</text><text class="iwhat" x="698.0" y="154" text-anchor="middle">at one site, found by a</text><text class="iwhat" x="698.0" y="166" text-anchor="middle">rule</text>
+    <text class="inum" x="698.0" y="196" text-anchor="middle">186</text></g></a>
+  
+  <line class="edge" x1="916" y1="154.0" x2="936" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/t/cmdb/ci.html"><g class="node ibox cfg"><rect x="784" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="850.0" y="124" text-anchor="middle">CI</text>
+    <text class="iwhat" x="850.0" y="142" text-anchor="middle">one configured device or</text><text class="iwhat" x="850.0" y="154" text-anchor="middle">installation</text>
+    <text class="inum" x="850.0" y="196" text-anchor="middle">11,914</text></g></a>
+  
+  
+  <a href="../../d/2026-12-05/t/asset/asset.html"><g class="node ibox cfg"><rect x="936" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="1002.0" y="124" text-anchor="middle">Asset</text>
+    <text class="iwhat" x="1002.0" y="142" text-anchor="middle">what was bought: cost,</text><text class="iwhat" x="1002.0" y="154" text-anchor="middle">contract, owner</text>
+    <text class="inum" x="1002.0" y="196" text-anchor="middle">11,914</text></g></a>
+  
+  
+  <a href="../../d/2026-12-05/discovery/sources.html"><g class="node ibox asis"><rect x="740" y="294" width="336" height="52" rx="8"/>
+    <text class="ititle" x="908" y="314" text-anchor="middle">Endpoint management, network, directory, protection</text>
+    <text class="iwhat" x="908" y="332" text-anchor="middle">7 sources see 12,281 devices</text></g></a>
+  <line class="edge" x1="850.0" y1="294" x2="850.0" y2="204" marker-end="url(#iarr)"/>
+  <line class="edge" x1="1002.0" y1="294" x2="1002.0" y2="204" marker-end="url(#iarr)"/>
+  <text class="elabel" x="856.0" y="246">maps to</text><text class="elabel" x="1008.0" y="246">keeps current</text>
+  <a href="../../d/2026-12-05/discovery.html"><g class="node ibox warn"><rect x="330" y="294" width="250" height="52" rx="8"/>
+    <text class="ititle" x="455" y="314" text-anchor="middle">Error report per site</text>
+    <text class="iwhat" x="455" y="332" text-anchor="middle">371 devices on the network without an asset</text></g></a>
+  <line class="edge" x1="740" y1="320" x2="580" y2="320" marker-end="url(#iarr)"/>
+  <text class="elabel" x="596" y="312">no match</text>
+</svg>
 
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BCN-OF&amp;status=End of Life">2</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BLR-RD&amp;status=End of Life">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=CHI-OF&amp;status=End of Life">4</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL&amp;status=End of Life">12</a></td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-OF&amp;status=End of Life">1</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=GOT-RD&amp;status=End of Life">4</a></td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=JNB-PL&amp;status=End of Life">6</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=LON-OF&amp;status=End of Life">8</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MIL-PL&amp;status=End of Life">13</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MTY-PL&amp;status=End of Life">9</a></td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=PAR-OF&amp;status=End of Life">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SAO-OF&amp;status=End of Life">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SEL-OF&amp;status=End of Life">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SHA-PL&amp;status=End of Life">13</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SYD-OF&amp;status=End of Life">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TOR-OF&amp;status=End of Life">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TYO-OF&amp;status=End of Life">4</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=VIE-OF&amp;status=End of Life">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=WAW-PL&amp;status=End of Life">8</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ZRH-OF&amp;status=End of Life">1</a></td>
-<td class="num"><b>110</b></td></tr><tr><td><span class="chip">In Inventory</span></td>
-
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BCN-OF&amp;status=In Inventory">9</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BLR-RD&amp;status=In Inventory">12</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=CHI-OF&amp;status=In Inventory">15</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL&amp;status=In Inventory">36</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DXB-OF&amp;status=In Inventory">2</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-OF&amp;status=In Inventory">1</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=GOT-RD&amp;status=In Inventory">18</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=HAM-OF&amp;status=In Inventory">2</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=JNB-PL&amp;status=In Inventory">17</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=LON-OF&amp;status=In Inventory">19</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MIL-PL&amp;status=In Inventory">27</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MTY-PL&amp;status=In Inventory">33</a></td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=PAR-OF&amp;status=In Inventory">14</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SAO-OF&amp;status=In Inventory">12</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SEL-OF&amp;status=In Inventory">7</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SHA-PL&amp;status=In Inventory">34</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SYD-OF&amp;status=In Inventory">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TOR-OF&amp;status=In Inventory">9</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TYO-OF&amp;status=In Inventory">9</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=VIE-OF&amp;status=In Inventory">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=WAW-PL&amp;status=In Inventory">25</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ZRH-OF&amp;status=In Inventory">4</a></td>
-<td class="num"><b>315</b></td></tr><tr><td><span class="chip">In Repair</span></td>
-
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BCN-OF&amp;status=In Repair">6</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=BLR-RD&amp;status=In Repair">9</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=CHI-OF&amp;status=In Repair">8</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL&amp;status=In Repair">24</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=DXB-OF&amp;status=In Repair">1</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=FRA-OF&amp;status=In Repair">1</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=GOT-RD&amp;status=In Repair">13</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=HAM-OF&amp;status=In Repair">1</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=JNB-PL&amp;status=In Repair">12</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=LON-OF&amp;status=In Repair">4</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MIL-PL&amp;status=In Repair">12</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=MTY-PL&amp;status=In Repair">12</a></td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=PAR-OF&amp;status=In Repair">7</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SAO-OF&amp;status=In Repair">10</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SEL-OF&amp;status=In Repair">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SHA-PL&amp;status=In Repair">13</a></td>
-<td class="num">·</td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=SYD-OF&amp;status=In Repair">3</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TOR-OF&amp;status=In Repair">6</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=TYO-OF&amp;status=In Repair">4</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=VIE-OF&amp;status=In Repair">5</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=WAW-PL&amp;status=In Repair">11</a></td>
-<td class="num"><a href="../../d/2026-12-05/t/asset/asset.html?location_code=ZRH-OF&amp;status=In Repair">2</a></td>
-<td class="num"><b>169</b></td></tr></tbody></table>
-<h2>Assets per type</h2>
-<table class="grid"><tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Laptop">Laptop</a></td><td class="num">6137</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Industrial PC">Industrial PC</a></td><td class="num">3387</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Virtual Server">Virtual Server</a></td><td class="num">774</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Workstation">Workstation</a></td><td class="num">476</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Wireless Access Point">Wireless Access Point</a></td><td class="num">336</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Switch">Switch</a></td><td class="num">332</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Server">Server</a></td><td class="num">226</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Industrial Switch">Industrial Switch</a></td><td class="num">140</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Firewall">Firewall</a></td><td class="num">52</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Router">Router</a></td><td class="num">52</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?tier3=Storage Array">Storage Array</a></td><td class="num">2</td></tr></tbody></table>
-</section>
+<div class="intro-steps">
+  <section class="card"><h3>1 · Architecture decides</h3><p>Capabilities need applications, applications use technology services, each service has one
+    logical design and approved products. Standards, principles and decisions say what may be used.</p>
+    <p class="small"><a href="../../d/2026-12-05/governance.html">Governance</a> · <a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a> · <a href="../../d/2026-12-05/adr.html">Decisions</a></p></section>
+  <section class="card"><h3>2 · Configuration follows</h3><p>A rule per service and site collects the matching devices into a Virtual CI. What does not
+    fit the standard drops out and is visible at once, with a responsible owner.</p>
+    <p class="small"><a href="../../d/2026-12-05/vci.html">Virtual CIs</a> · <a href="../../d/2026-12-05/rules.html">Mapping rules</a> · <a href="../../d/2026-12-05/compliance.html">Compliance</a></p></section>
+  <section class="card"><h3>3 · Reality closes the loop</h3><p>The systems that see devices every day keep the assets current. Anything on the network
+    without an asset goes to the error report of the site where it appears.</p>
+    <p class="small"><a href="../../d/2026-12-05/discovery.html">Client funnel</a> · <a href="../../d/2026-12-05/discovery/sources.html">Data sources</a> · <a href="../../d/2026-12-05/locations.html">Sites</a></p></section>
 </div>
 
+<h2>Where to go next</h2>
+<div class="intro-next">
+  <a class="card" href="../../d/2026-12-05/concept.html"><b>Concept</b><span>All layers, rules and how they fit together</span></a>
+  <a class="card" href="../../d/2026-12-05/examples.html"><b>Worked examples</b><span>Three needs followed through every layer</span></a>
+  <a class="card" href="../../d/2026-12-05/roles.html"><b>Views by role</b><span>The same data for CEO, service owner, site IT, user</span></a>
+  <a class="card" href="../../d/2026-12-05/work-packages.html"><b>Change</b><span>Strategic, tactical and operational work packages</span></a>
+</div>
+<p class="small muted">Read it as Baseline 2026-12-05: switch Baseline, Transition and Target at the top right to see how the landscape changes.</p>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
 <script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "index.html", "route": "/", "routeFile": "index.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>

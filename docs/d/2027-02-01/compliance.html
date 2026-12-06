@@ -10,7 +10,8 @@
 <header class="top">
   <a class="brand" href="../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../d/2027-02-01/concept.html">Concept</a>
+    <div class="menu"><a href="../../d/2027-02-01/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -53,10 +54,13 @@
     <a href="../../d/2027-02-01/trace.html">Traceability</a>
     <a href="../../d/2027-02-01/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../d/2027-02-01/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" selected>Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
 <h1>Compliance obligations: from the regulation to the asset</h1>
 <p class="lead">Regulations such as NIS2 and GDPR are elements of their own. Each obligation (one article) <b>demands</b> requirements and
@@ -69,90 +73,6 @@ the locations, so the evidence can be collected per device.</p>
 <a class="fsl-ITComponent" href="../../d/2027-02-01/services.html">Technology service</a> / <a class="fsl-Application" href="../../d/2027-02-01/t/ea/fact_sheet.html?type=Application">Application</a> →
 <a href="../../d/2027-02-01/vci.html">Virtual CI</a> → <a href="../../d/2027-02-01/t/cmdb/ci.html">CI</a> → <a href="../../d/2027-02-01/t/asset/asset.html">Asset</a> → <a href="../../d/2027-02-01/locations.html">Location</a></p>
 
-
-<h2 id="REG-NIS2"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2">NIS2 Directive (EU) 2022/2555</a></h2>
-<p class="muted small">Cybersecurity risk management and reporting for essential and important entities.</p>
-<div class="scroll"><table class="grid"><thead><tr><th>Obligation</th><th>Requirements</th><th>Decisions</th><th>Applies to</th>
-<th class="num">Virtual CIs</th><th class="num">CIs</th><th class="num">Assets</th><th class="num">Sites</th><th class="num">Open: non-conformant CIs</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-A"><b>NIS2 Art. 21(2)(a): risk analysis and security policies</b></a><br><span class="small muted">Policies on risk analysis and information system security.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-OTSEG">OT separated from office networks</a><br><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-SUP">Production runs only on vendor-supported technology</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a>, <a href="../../d/2027-02-01/adr/ADR-010.html">ADR-010</a>, <a href="../../d/2027-02-01/adr/ADR-020.html">ADR-020</a>, <a href="../../d/2027-02-01/adr/ADR-021.html">ADR-021</a>, <a href="../../d/2027-02-01/adr/ADR-025.html">ADR-025</a>, <a href="../../d/2027-02-01/adr/ADR-026.html">ADR-026</a></td>
-<td class="small">
-<details><summary>27 technology services</summary><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a>, <a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a>, <a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a>, <a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a>, <a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a>, <a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a>, <a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a>, <a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a>, <a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a>, <a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a>, <a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a>, <a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a>, <a href="../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a>, <a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a>, <a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a>, <a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a>, <a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a>, <a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a>, <a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a>, <a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a>, <a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a>, <a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></details>
-<span class="muted">+ 7 built on them (service layer)</span></td>
-<td class="num">160</td><td class="num">10,704</td><td class="num">10,704</td><td class="num">30</td>
-<td class="num"><span class="chip bad">2,009</span> <span class="small muted">18.8 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-B"><b>NIS2 Art. 21(2)(b): incident handling</b></a><br><span class="small muted">Detect, analyse and respond to incidents; report significant ones within 24 hours.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a>, <a href="../../d/2027-02-01/adr/ADR-018.html">ADR-018</a>, <a href="../../d/2027-02-01/adr/ADR-024.html">ADR-024</a></td>
-<td class="small">
-<details><summary>2 technology services</summary><a href="../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a>, <a href="../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a></details>
-<span class="muted">+ 5 built on them (service layer)</span></td>
-<td class="num">59</td><td class="num">9,373</td><td class="num">9,373</td><td class="num">26</td>
-<td class="num"><span class="chip bad">1,739</span> <span class="small muted">18.6 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-C"><b>NIS2 Art. 21(2)(c): business continuity and backup</b></a><br><span class="small muted">Backup management, disaster recovery and crisis management.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-IMMUT">An immutable, off-site backup copy</a><br><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-RTO">Tier-1 services recoverable within 24 hours</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-008.html">ADR-008</a>, <a href="../../d/2027-02-01/adr/ADR-019.html">ADR-019</a></td>
-<td class="small">
-<details><summary>8 technology services</summary><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a>, <a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a>, <a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a>, <a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a>, <a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a>, <a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a>, <a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></details>
-<span class="muted">+ 25 built on them (service layer)</span></td>
-<td class="num">160</td><td class="num">10,704</td><td class="num">10,704</td><td class="num">30</td>
-<td class="num"><span class="chip bad">2,009</span> <span class="small muted">18.8 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-D"><b>NIS2 Art. 21(2)(d): supply chain security</b></a><br><span class="small muted">Security of the relationships with direct suppliers and service providers.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-SUPPLY">Every provider of a critical service is assessed and bound by security clauses</a><br></td>
-<td class="small"></td>
-<td class="small">
-<details><summary>6 technology services</summary><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a>, <a href="../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a>, <a href="../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a>, <a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a>, <a href="../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a>, <a href="../../d/2027-02-01/service/BB-PP.html">Power Platform</a></details>
-<span class="muted">+ 6 built on them (service layer)</span></td>
-<td class="num">59</td><td class="num">9,373</td><td class="num">9,373</td><td class="num">26</td>
-<td class="num"><span class="chip bad">1,739</span> <span class="small muted">18.6 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-E"><b>NIS2 Art. 21(2)(e): vulnerability handling</b></a><br><span class="small muted">Security in acquisition, development and maintenance, including vulnerability handling.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-SUP">Production runs only on vendor-supported technology</a><br><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a>, <a href="../../d/2027-02-01/adr/ADR-005.html">ADR-005</a>, <a href="../../d/2027-02-01/adr/ADR-015.html">ADR-015</a>, <a href="../../d/2027-02-01/adr/ADR-020.html">ADR-020</a>, <a href="../../d/2027-02-01/adr/ADR-021.html">ADR-021</a>, <a href="../../d/2027-02-01/adr/ADR-023.html">ADR-023</a>, <a href="../../d/2027-02-01/adr/ADR-025.html">ADR-025</a>, <a href="../../d/2027-02-01/adr/ADR-026.html">ADR-026</a></td>
-<td class="small">
-<details><summary>27 technology services</summary><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a>, <a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a>, <a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a>, <a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a>, <a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a>, <a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a>, <a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a>, <a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a>, <a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a>, <a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a>, <a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a>, <a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a>, <a href="../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a>, <a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a>, <a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a>, <a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a>, <a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a>, <a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a>, <a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a>, <a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a>, <a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a>, <a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></details>
-<span class="muted">+ 7 built on them (service layer)</span></td>
-<td class="num">160</td><td class="num">10,704</td><td class="num">10,704</td><td class="num">30</td>
-<td class="num"><span class="chip bad">2,009</span> <span class="small muted">18.8 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-I"><b>NIS2 Art. 21(2)(i): access control and asset management</b></a><br><span class="small muted">Know the assets, control who accesses them.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a>, <a href="../../d/2027-02-01/adr/ADR-018.html">ADR-018</a>, <a href="../../d/2027-02-01/adr/ADR-024.html">ADR-024</a></td>
-<td class="small">
-<details><summary>27 technology services</summary><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a>, <a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a>, <a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a>, <a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a>, <a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a>, <a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a>, <a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a>, <a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a>, <a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a>, <a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a>, <a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a>, <a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a>, <a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a>, <a href="../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a>, <a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a>, <a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a>, <a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a>, <a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a>, <a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a>, <a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a>, <a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a>, <a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a>, <a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a>, <a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></details>
-<span class="muted">+ 7 built on them (service layer)</span></td>
-<td class="num">160</td><td class="num">10,704</td><td class="num">10,704</td><td class="num">30</td>
-<td class="num"><span class="chip bad">2,009</span> <span class="small muted">18.8 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-NIS2-J"><b>NIS2 Art. 21(2)(j): multi-factor authentication</b></a><br><span class="small muted">MFA or continuous authentication where appropriate.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-011.html">ADR-011</a>, <a href="../../d/2027-02-01/adr/ADR-014.html">ADR-014</a></td>
-<td class="small">
-<details><summary>3 technology services</summary><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a>, <a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a>, <a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></details>
-<span class="muted">+ 10 built on them (service layer)</span></td>
-<td class="num">61</td><td class="num">9,377</td><td class="num">9,377</td><td class="num">28</td>
-<td class="num"><span class="chip bad">1,739</span> <span class="small muted">18.5 %</span></td></tr>
-</tbody></table></div>
-
-<h2 id="REG-GDPR"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-GDPR">GDPR (EU) 2016/679</a></h2>
-<p class="muted small">Protection of personal data.</p>
-<div class="scroll"><table class="grid"><thead><tr><th>Obligation</th><th>Requirements</th><th>Decisions</th><th>Applies to</th>
-<th class="num">Virtual CIs</th><th class="num">CIs</th><th class="num">Assets</th><th class="num">Sites</th><th class="num">Open: non-conformant CIs</th></tr></thead><tbody>
-<tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-GDPR-30"><b>GDPR Art. 30: records of processing activities</b></a><br><span class="small muted">Every application that processes personal data is listed with purpose, data and recipients.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-INV">Every device and installation is inventoried with an owner</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a>, <a href="../../d/2027-02-01/adr/ADR-018.html">ADR-018</a>, <a href="../../d/2027-02-01/adr/ADR-024.html">ADR-024</a></td>
-<td class="small">Applications: <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a><br>
-
-<span class="muted">+ 7 through the applications</span><br></td>
-<td class="num">38</td><td class="num">6,769</td><td class="num">6,769</td><td class="num">29</td>
-<td class="num"><span class="chip bad">1,740</span> <span class="small muted">25.7 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-GDPR-32"><b>GDPR Art. 32: security of processing</b></a><br><span class="small muted">Appropriate technical measures: access control, patching, restore after an incident.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-IMMUT">An immutable, off-site backup copy</a><br><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-MFA">Multi-factor authentication for every user</a><br><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-PATCH">Security patches in 30 days, critical ones in 72 hours</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-004.html">ADR-004</a>, <a href="../../d/2027-02-01/adr/ADR-011.html">ADR-011</a>, <a href="../../d/2027-02-01/adr/ADR-014.html">ADR-014</a>, <a href="../../d/2027-02-01/adr/ADR-015.html">ADR-015</a>, <a href="../../d/2027-02-01/adr/ADR-019.html">ADR-019</a>, <a href="../../d/2027-02-01/adr/ADR-023.html">ADR-023</a></td>
-<td class="small">Applications: <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-HR">HR &amp; Payroll</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a><br>
-
-<span class="muted">+ 7 through the applications</span><br></td>
-<td class="num">38</td><td class="num">6,769</td><td class="num">6,769</td><td class="num">29</td>
-<td class="num"><span class="chip bad">1,740</span> <span class="small muted">25.7 %</span></td></tr><tr><td><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REG-GDPR-44"><b>GDPR Art. 44 ff.: transfers to third countries</b></a><br><span class="small muted">Personal data leaves the EU only with an adequate safeguard.</span></td>
-<td class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=REQ-RESID">Personal data stays in the EU</a><br></td>
-<td class="small"><a href="../../d/2027-02-01/adr/ADR-012.html">ADR-012</a></td>
-<td class="small">Applications: <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-DWH">Enterprise Data Warehouse</a>, <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a><br>
-<details><summary>3 technology services</summary><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a>, <a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a>, <a href="../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></details>
-<span class="muted">+ 2 through the applications</span><br><span class="muted">+ 8 built on them (service layer)</span></td>
-<td class="num">60</td><td class="num">9,374</td><td class="num">9,374</td><td class="num">27</td>
-<td class="num"><span class="chip bad">1,739</span> <span class="small muted">18.6 %</span></td></tr>
-</tbody></table></div>
 
 
 <h2 id="evidence">Where the evidence comes from</h2>

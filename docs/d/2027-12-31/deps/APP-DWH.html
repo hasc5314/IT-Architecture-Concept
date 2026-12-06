@@ -10,7 +10,8 @@
 <header class="top">
   <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
-    <a href="../../../d/2027-12-31/concept.html">Concept</a>
+    <div class="menu"><a href="../../../d/2027-12-31/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -53,10 +54,13 @@
     <a href="../../../d/2027-12-31/trace.html">Traceability</a>
     <a href="../../../d/2027-12-31/dictionary.html">Data dictionary</a>
   </nav>
+  <a class="rolechip" href="../../../d/2027-12-31/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Senior Enterprise Architect</a>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
   
 </header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
 
 <div class="crumbs"><a href="../../../d/2027-12-31/deps.html">Dependency views</a> / APP-DWH</div>
@@ -65,119 +69,112 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2027-12-31/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2027-12-31.
 <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-DWH">Architecture element details</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 648" class="conceptmap depmap" role="img" aria-label="Dependencies of Enterprise Data Warehouse">
+<div class="concept"><svg viewBox="0 0 1100 556" class="conceptmap depmap" role="img" aria-label="Dependencies of Enterprise Data Warehouse">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="142" rx="8"/>
-  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="252" width="1092" height="200" rx="8"/>
-  <text class="lanelabel" x="14" y="268">Application and data</text><rect class="lane" x="4" y="460" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="476">Technology</text><rect class="lane" x="4" y="552" width="1092" height="84" rx="8"/>
-  <text class="lanelabel" x="14" y="568">Implementation and migration</text>
-  <line class="edge" x1="456" y1="318" x2="695" y2="482" marker-end="url(#darr)"/><line class="edge" x1="456" y1="274" x2="855" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="274" x2="535" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="274" x2="535" y2="226" marker-end="url(#darr)"/><line class="edge" x1="372" y1="296" x2="300" y2="296" marker-end="url(#darr)"/><line class="edge" x1="456" y1="318" x2="216" y2="332" marker-end="url(#darr)"/><line class="edge" x1="456" y1="274" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="456" y1="274" x2="216" y2="226" marker-end="url(#darr)"/><line class="edge" x1="456" y1="318" x2="216" y2="482" marker-end="url(#darr)"/><line class="edge" x1="540" y1="296" x2="850" y2="296" marker-end="url(#darr)"/><line class="edge" x1="611" y1="296" x2="540" y2="296" marker-end="url(#darr)"/><line class="edge" x1="695" y1="332" x2="456" y2="318" marker-end="url(#darr)"/><line class="edge" x1="216" y1="574" x2="456" y2="318" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="456" y2="274" marker-end="url(#darr)"/><line class="edge" x1="695" y1="332" x2="456" y2="318" marker-end="url(#darr)"/><line class="edge" x1="695" y1="376" x2="456" y2="390" marker-end="url(#darr)"/><line class="edge" x1="611" y1="296" x2="540" y2="296" marker-end="url(#darr)"/><line class="edge" x1="695" y1="318" x2="456" y2="332" marker-end="url(#darr)"/>
-  <text class="elabel" x="576" y="397" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="656" y="218" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="496" y="218" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="336" y="293" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="336" y="218" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="336" y="397" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="695" y="293" text-anchor="middle"><tspan class="halo">has instance</tspan></text><text class="elabel" x="576" y="293" text-anchor="middle"><tspan class="halo">consumed by</tspan></text><text class="elabel" x="336" y="443" text-anchor="middle"><tspan class="halo">changes</tspan></text><text class="elabel" x="336" y="172" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="576" y="380" text-anchor="middle"><tspan class="halo">provided by</tspan></text>
-  <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=REG-GDPR-44"><g class="node fsn-Regulation">
-    <title>GDPR Art. 44 ff.: transfers to third countries · REG-GDPR-44</title>
-    <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">GDPR Art. 44 ff.: t…</text>
-    <text x="158" y="66" class="ncount">REG-GDPR-44</text>
-  </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
+  <rect class="lane" x="4" y="10" width="1092" height="142" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Business</text><rect class="lane" x="4" y="160" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="176">Application and data</text><rect class="lane" x="4" y="368" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="384">Technology</text><rect class="lane" x="4" y="460" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="476">Implementation and migration</text>
+  <line class="edge" x1="456" y1="226" x2="695" y2="390" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="855" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="535" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="535" y2="134" marker-end="url(#darr)"/><line class="edge" x1="372" y1="204" x2="300" y2="204" marker-end="url(#darr)"/><line class="edge" x1="456" y1="226" x2="216" y2="240" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="216" y2="76" marker-end="url(#darr)"/><line class="edge" x1="456" y1="182" x2="216" y2="134" marker-end="url(#darr)"/><line class="edge" x1="456" y1="226" x2="216" y2="390" marker-end="url(#darr)"/><line class="edge" x1="540" y1="204" x2="850" y2="204" marker-end="url(#darr)"/><line class="edge" x1="611" y1="204" x2="540" y2="204" marker-end="url(#darr)"/><line class="edge" x1="695" y1="240" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="216" y1="482" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="695" y1="240" x2="456" y2="226" marker-end="url(#darr)"/><line class="edge" x1="695" y1="284" x2="456" y2="298" marker-end="url(#darr)"/><line class="edge" x1="611" y1="204" x2="540" y2="204" marker-end="url(#darr)"/><line class="edge" x1="695" y1="226" x2="456" y2="240" marker-end="url(#darr)"/>
+  <text class="elabel" x="576" y="305" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="656" y="126" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="496" y="126" text-anchor="middle"><tspan class="halo">supports</tspan></text><text class="elabel" x="336" y="201" text-anchor="middle"><tspan class="halo">creates, uses</tspan></text><text class="elabel" x="336" y="126" text-anchor="middle"><tspan class="halo">used by</tspan></text><text class="elabel" x="336" y="305" text-anchor="middle"><tspan class="halo">part of</tspan></text><text class="elabel" x="695" y="201" text-anchor="middle"><tspan class="halo">has instance</tspan></text><text class="elabel" x="576" y="201" text-anchor="middle"><tspan class="halo">consumed by</tspan></text><text class="elabel" x="336" y="351" text-anchor="middle"><tspan class="halo">changes</tspan></text><text class="elabel" x="576" y="288" text-anchor="middle"><tspan class="halo">provided by</tspan></text>
+  <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
     <title>Administration (Office Users) · ORG-OFFICE</title>
-    <rect x="132" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="130" width="14" height="14" rx="3"/>
-    <text x="158" y="142" class="ntitle small">Administration (Off…</text>
-    <text x="158" y="158" class="ncount">ORG-OFFICE</text>
+    <rect x="132" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">Administration (Off…</text>
+    <text x="158" y="66" class="ncount">ORG-OFFICE</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ORG-SHOP"><g class="node fsn-Organization">
     <title>Production (Shopfloor Workers) · ORG-SHOP</title>
-    <rect x="132" y="182" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="188" width="14" height="14" rx="3"/>
-    <text x="158" y="200" class="ntitle small">Production (Shopflo…</text>
-    <text x="158" y="216" class="ncount">ORG-SHOP</text>
+    <rect x="132" y="90" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="96" width="14" height="14" rx="3"/>
+    <text x="158" y="108" class="ntitle small">Production (Shopflo…</text>
+    <text x="158" y="124" class="ncount">ORG-SHOP</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-FIN-CTL"><g class="node fsn-BusinessCapability">
     <title>Controlling · CAP-FIN-CTL</title>
-    <rect x="451" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="130" width="14" height="14" rx="3"/>
-    <text x="477" y="142" class="ntitle small">Controlling</text>
-    <text x="477" y="158" class="ncount">CAP-FIN-CTL</text>
+    <rect x="451" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="38" width="14" height="14" rx="3"/>
+    <text x="477" y="50" class="ntitle small">Controlling</text>
+    <text x="477" y="66" class="ncount">CAP-FIN-CTL</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=CAP-MFG-MDA"><g class="node fsn-BusinessCapability">
     <title>Machine Data Analytics · CAP-MFG-MDA</title>
-    <rect x="451" y="182" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="188" width="14" height="14" rx="3"/>
-    <text x="477" y="200" class="ntitle small">Machine Data Analytics</text>
-    <text x="477" y="216" class="ncount">CAP-MFG-MDA</text>
+    <rect x="451" y="90" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessCapability)" x="457" y="96" width="14" height="14" rx="3"/>
+    <text x="477" y="108" class="ntitle small">Machine Data Analytics</text>
+    <text x="477" y="124" class="ncount">CAP-MFG-MDA</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BC-PLAN2PROD"><g class="node fsn-BusinessContext">
     <title>Plan to Produce · BC-PLAN2PROD</title>
-    <rect x="771" y="124" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="777" y="130" width="14" height="14" rx="3"/>
-    <text x="797" y="142" class="ntitle small">Plan to Produce</text>
-    <text x="797" y="158" class="ncount">BC-PLAN2PROD</text>
+    <rect x="771" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="777" y="38" width="14" height="14" rx="3"/>
+    <text x="797" y="50" class="ntitle small">Plan to Produce</text>
+    <text x="797" y="66" class="ncount">BC-PLAN2PROD</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DO-MACHINE"><g class="node fsn-DataObject">
     <title>Machine Data · DO-MACHINE</title>
-    <rect x="132" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="280" width="14" height="14" rx="3"/>
-    <text x="158" y="292" class="ntitle small">Machine Data</text>
-    <text x="158" y="308" class="ncount">DO-MACHINE</text>
+    <rect x="132" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="188" width="14" height="14" rx="3"/>
+    <text x="158" y="200" class="ntitle small">Machine Data</text>
+    <text x="158" y="216" class="ncount">DO-MACHINE</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=DO-ORDER"><g class="node fsn-DataObject">
     <title>Production Order · DO-ORDER</title>
-    <rect x="132" y="332" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="338" width="14" height="14" rx="3"/>
-    <text x="158" y="350" class="ntitle small">Production Order</text>
-    <text x="158" y="366" class="ncount">DO-ORDER</text>
+    <rect x="132" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-DataObject)" x="138" y="246" width="14" height="14" rx="3"/>
+    <text x="158" y="258" class="ntitle small">Production Order</text>
+    <text x="158" y="274" class="ncount">DO-ORDER</text>
   </g></a><a href="../../../d/2027-12-31/deps/APP-DWH.html"><g class="node fsn-Application focus">
     <title>Enterprise Data Warehouse · APP-DWH</title>
-    <rect x="372" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="280" width="14" height="14" rx="3"/>
-    <text x="398" y="292" class="ntitle small">Enterprise Data Warehouse</text>
-    <text x="398" y="308" class="ncount">APP-DWH</text>
+    <rect x="372" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="188" width="14" height="14" rx="3"/>
+    <text x="398" y="200" class="ntitle small">Enterprise Data Warehouse</text>
+    <text x="398" y="216" class="ncount">APP-DWH</text>
   </g></a><a href="../../../d/2027-12-31/deps/APP-MES.html"><g class="node fsn-Application">
     <title>MES (Manufacturing Execution) · APP-MES</title>
-    <rect x="372" y="332" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="338" width="14" height="14" rx="3"/>
-    <text x="398" y="350" class="ntitle small">MES (Manufacturing …</text>
-    <text x="398" y="366" class="ncount">APP-MES</text>
+    <rect x="372" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="246" width="14" height="14" rx="3"/>
+    <text x="398" y="258" class="ntitle small">MES (Manufacturing …</text>
+    <text x="398" y="274" class="ncount">APP-MES</text>
   </g></a><a href="../../../d/2027-12-31/deps/APP-IOT.html"><g class="node fsn-Application">
     <title>Machine Data Analytics · APP-IOT</title>
-    <rect x="372" y="390" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="396" width="14" height="14" rx="3"/>
-    <text x="398" y="408" class="ntitle small">Machine Data Analytics</text>
-    <text x="398" y="424" class="ncount">APP-IOT</text>
+    <rect x="372" y="298" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="378" y="304" width="14" height="14" rx="3"/>
+    <text x="398" y="316" class="ntitle small">Machine Data Analytics</text>
+    <text x="398" y="332" class="ncount">APP-IOT</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-MES-DWH"><g class="node fsn-Interface">
     <title>MES -&gt; Data Warehouse production results · IF-MES-DWH</title>
-    <rect x="611" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="280" width="14" height="14" rx="3"/>
-    <text x="637" y="292" class="ntitle small">MES -&gt; Data Warehou…</text>
-    <text x="637" y="308" class="ncount">IF-MES-DWH</text>
+    <rect x="611" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="188" width="14" height="14" rx="3"/>
+    <text x="637" y="200" class="ntitle small">MES -&gt; Data Warehou…</text>
+    <text x="637" y="216" class="ncount">IF-MES-DWH</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=IF-IOT-DWH"><g class="node fsn-Interface">
     <title>Machine Data Analytics -&gt; Data Warehouse aggregates · IF-IOT-DWH</title>
-    <rect x="611" y="332" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="338" width="14" height="14" rx="3"/>
-    <text x="637" y="350" class="ntitle small">Machine Data Analyt…</text>
-    <text x="637" y="366" class="ncount">IF-IOT-DWH</text>
+    <rect x="611" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Interface)" x="617" y="246" width="14" height="14" rx="3"/>
+    <text x="637" y="258" class="ntitle small">Machine Data Analyt…</text>
+    <text x="637" y="274" class="ncount">IF-IOT-DWH</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=SYS-DWH-PRD"><g class="node fsn-System">
     <title>Data Warehouse Account · SYS-DWH-PRD</title>
-    <rect x="850" y="274" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="856" y="280" width="14" height="14" rx="3"/>
-    <text x="876" y="292" class="ntitle small">Data Warehouse Account</text>
-    <text x="876" y="308" class="ncount">SYS-DWH-PRD</text>
+    <rect x="850" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="856" y="188" width="14" height="14" rx="3"/>
+    <text x="876" y="200" class="ntitle small">Data Warehouse Account</text>
+    <text x="876" y="216" class="ncount">SYS-DWH-PRD</text>
   </g></a><a href="../../../d/2027-12-31/deps/PLT-DATA.html"><g class="node fsn-Platform">
     <title>Data Platform · PLT-DATA</title>
-    <rect x="132" y="482" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="488" width="14" height="14" rx="3"/>
-    <text x="158" y="500" class="ntitle small">Data Platform</text>
-    <text x="158" y="516" class="ncount">PLT-DATA</text>
+    <rect x="132" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="396" width="14" height="14" rx="3"/>
+    <text x="158" y="408" class="ntitle small">Data Platform</text>
+    <text x="158" y="424" class="ncount">PLT-DATA</text>
   </g></a><a href="../../../d/2027-12-31/deps/BB-CDWH.html"><g class="node fsn-ITComponent">
     <title>Cloud Data Warehouse · BB-CDWH</title>
-    <rect x="611" y="482" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="488" width="14" height="14" rx="3"/>
-    <text x="637" y="500" class="ntitle small">Cloud Data Warehouse</text>
-    <text x="637" y="516" class="ncount">BB-CDWH</text>
+    <rect x="611" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="617" y="396" width="14" height="14" rx="3"/>
+    <text x="637" y="408" class="ntitle small">Cloud Data Warehouse</text>
+    <text x="637" y="424" class="ncount">BB-CDWH</text>
   </g></a><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-DWH"><g class="node fsn-Initiative eol">
     <title>Introduce a cloud data warehouse · INI-DWH · past end of life</title>
-    <rect x="132" y="574" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Initiative)" x="138" y="580" width="14" height="14" rx="3"/>
-    <text x="158" y="592" class="ntitle small">Introduce a cloud d…</text>
-    <text x="158" y="608" class="ncount">INI-DWH</text>
+    <rect x="132" y="482" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Initiative)" x="138" y="488" width="14" height="14" rx="3"/>
+    <text x="158" y="500" class="ntitle small">Introduce a cloud d…</text>
+    <text x="158" y="516" class="ncount">INI-DWH</text>
   </g></a>
 </svg></div>
 

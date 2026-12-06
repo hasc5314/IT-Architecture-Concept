@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operations and governance</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<div class="crumbs"><a href="../../d/2026-12-05/roles.html">Views by role</a> / Operations and governance</div>
+<h1>Operations and governance</h1>
+<p class="lead">Work lists for asset management, ITSM, governance, security, software asset management and procurement. As of 2026-12-05.</p>
+<p class="tabs"><a href="#am">Asset Management</a><a href="#itsm">ITSM</a><a href="#gov">Governance</a><a href="#sec">Security</a><a href="#sam">SAM</a><a href="#vendor">Procurement</a></p>
+
+<h2 id="am">Asset management: Is the inventory complete and correct?</h2>
+<div class="kpis">
+  <a class="kpi warn" href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0"><b>47</b><span>Devices on the network without an asset</span></a>
+  <a class="kpi warn" href="../../d/2026-12-05/t/asset/asset.html?status=Deployed"><b>0</b><span>Deployed, not seen for 30 days</span></a>
+  <div class="kpi "><b>0</b><span>Assets in no source</span></div>
+  <div class="kpi "><b>0</b><span>Assets without a responsible group</span></div>
+  <div class="kpi "><b>0</b><span>Assets without a CI</span></div>
+  <div class="kpi"><b>0</b><span>Assets without cost data</span></div>
+</div>
+<div class="cols">
+<section><h3>Status</h3><table class="grid"><tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?status=Deployed">Deployed</a></td><td class="num">1,276</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?status=In Inventory">In Inventory</a></td><td class="num">34</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?status=End of Life">End of Life</a></td><td class="num">13</td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset.html?status=In Repair">In Repair</a></td><td class="num">13</td></tr></tbody></table></section>
+<section><h3>Sources: matching and freshness</h3>
+<table class="grid"><thead><tr><th>Source</th><th class="num">Records</th><th class="num">Matched</th><th>Last seen</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/discovery/sources.html">Active Directory</a></td><td class="num">1,236</td><td class="num">100 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Configuration Manager (software distribution)</a></td><td class="num">753</td><td class="num">100 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Microsoft Defender for Endpoint</a></td><td class="num">1,114</td><td class="num">100 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Microsoft Entra ID</a></td><td class="num">469</td><td class="num">100 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Microsoft Intune</a></td><td class="num">464</td><td class="num">100 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Network (switch MAC tables, DHCP leases)</a></td><td class="num">1,295</td><td class="num">96 %</td><td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2026-12-05/discovery/sources.html">Virtualization manager (VM and host inventory)</a></td><td class="num">0</td><td class="num">0 %</td><td class="small">None</td></tr></tbody></table></section>
+</div>
+
+<h2 id="itsm">ITSM: Is the CMDB correct, and who is responsible?</h2>
+<div class="kpis">
+  <a class="kpi" href="../../d/2026-12-05/services.html"><b>28</b><span>technology services without a Virtual CI</span></a>
+  <a class="kpi " href="../../d/2026-12-05/vci.html"><b>0 / 7</b><span>Virtual CIs without members</span></a>
+  <div class="kpi"><b>1</b><span>Virtual CIs without a technology service (site IT accountable)</span></div>
+</div>
+<div class="cols">
+<section><h3>Responsible groups</h3>
+<table class="grid"><thead><tr><th>Group</th><th class="num">Supported by</th><th class="num">Owned by (accountable)</th></tr></thead><tbody>
+<tr><td>Site IT Shanghai</td><td class="num">0</td><td class="num">274</td></tr><tr><td>OT Support Plant</td><td class="num">761</td><td class="num"></td></tr><tr><td>Workplace Services</td><td class="num">469</td><td class="num"></td></tr><tr><td>Network Ops</td><td class="num">74</td><td class="num"></td></tr><tr><td>Windows Server Ops</td><td class="num">30</td><td class="num"></td></tr><tr><td>Security Ops</td><td class="num">2</td><td class="num"></td></tr></tbody></table>
+</section>
+<section><h3>technology services without a Virtual CI</h3>
+<ul class="small"><li><a href="../../d/2026-12-05/service/BB-ADBKP.html">AD Forest Recovery</a></li><li><a href="../../d/2026-12-05/service/BB-BKP.html">Backup Service</a></li><li><a href="../../d/2026-12-05/service/BB-CH.html">ClickHouse Analytics Cluster</a></li><li><a href="../../d/2026-12-05/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-CDWH.html">Cloud Data Warehouse</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></li><li><a href="../../d/2026-12-05/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></li><li><a href="../../d/2026-12-05/service/BB-DBBKP.html">Database Backup</a></li><li><a href="../../d/2026-12-05/service/BB-DIR.html">Directory Service</a></li><li><a href="../../d/2026-12-05/service/BB-MDM.html">Endpoint Management (Intune)</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-EDR.html">Endpoint Protection (Defender)</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></li><li><a href="../../d/2026-12-05/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-IFW.html">Internet Firewall</a></li><li><a href="../../d/2026-12-05/service/BB-M365BKP.html">M365 Backup (Veeam)</a></li><li><a href="../../d/2026-12-05/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-MLS.html">Managed Linux Server (VM)</a></li><li><a href="../../d/2026-12-05/service/BB-MSSQL.html">Managed MS SQL Server</a></li><li><a href="../../d/2026-12-05/service/BB-ORA.html">Managed Oracle Database</a></li><li><a href="../../d/2026-12-05/service/BB-MWS.html">Managed Windows Server (VM)</a></li><li><a href="../../d/2026-12-05/service/BB-NCB.html">Network Config Backup</a></li><li><a href="../../d/2026-12-05/service/BB-SEG.html">Network Segmentation</a></li><li><a href="../../d/2026-12-05/service/BB-PP.html">Power Platform</a> <span class="muted">SaaS, no hardware</span></li><li><a href="../../d/2026-12-05/service/BB-RDW.html">R&amp;D Workstation</a></li><li><a href="../../d/2026-12-05/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></li><li><a href="../../d/2026-12-05/service/BB-OBJ.html">S3 Object Storage (immutable)</a></li><li><a href="../../d/2026-12-05/service/BB-VIRT.html">Virtualization Platform</a></li><li><a href="../../d/2026-12-05/service/BB-WLAN.html">Wireless LAN</a></li></ul>
+
+<h3>CIs by class</h3><table class="grid"><tbody><tr><td><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=ComputerSystem">ComputerSystem</a></td><td class="num">1,336</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=OperatingSystem">OperatingSystem</a></td><td class="num">1,296</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=Product">Product</a></td><td class="num">469</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=ConcreteCollection">ConcreteCollection</a></td><td class="num">7</td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=PhysicalLocation">PhysicalLocation</a></td><td class="num">1</td></tr></tbody></table></section>
+</div>
+
+<h2 id="gov">Governance: rules, standards, objectives, data privacy and audit</h2>
+<div class="cols">
+<section><h3>Compliance rules for clients</h3>
+<table class="grid"><thead><tr><th>Rule</th><th class="num">Violations</th></tr></thead><tbody>
+<tr><td>Defender onboarded</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Defender%20onboarded">77</a></td></tr><tr><td>OS supported</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=OS%20supported">169</a></td></tr><tr><td>Managed</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Managed">5</a></td></tr><tr><td>Management contact &lt; 30 days</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Management%20contact%20%3C%2030%20days">24</a></td></tr><tr><td>Recorded in Asset Management</td><td class="num"><a href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Recorded%20in%20Asset%20Management">5</a></td></tr></tbody></table>
+<p class="small">Standards: Standard office client. Rules are data (<a href="../../d/2026-12-05/discovery.html">client funnel</a>).</p>
+<h3>Objectives</h3><ul class="small"><li><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-EOL">Zero end-of-life components by 2027-12-31</a>: All IT components in active or phase-out lifecycle by end of 2027.</li><li><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-RESIL">Recover every critical service within 24 hours</a>: Tested backup and recovery for all L1 business capabilities.</li><li><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-RISK">Reduce technology risk</a>: No business application runs on end-of-life technology.</li><li><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=OBJ-SHOP">Digitize the shopfloor</a>: Connect all lines to MES and analytics.</li></ul></section>
+<section><h3>Data privacy</h3>
+<p class="small">0 people in asset management, 0 of them linked to devices. Personal data comes from
+"Used by" and from discovery data (hostname, last contact). The app is read-only and writes nothing back.</p>
+<table class="grid"><thead><tr><th>Data object</th><th>Classification</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-BOM">Bill of Material</a></td><td class="small">confidential</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-EMPLOYEE">Employee</a></td><td class="small">confidential</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-INVOICE">Invoice</a></td><td class="small">restrictive</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-MACHINE">Machine Data</a></td><td class="small">restrictive</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-ORDER">Production Order</a></td><td class="small">sensitive</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=DO-TIME">Working Time Record</a></td><td class="small">confidential</td></tr></tbody></table>
+<h3>Audit</h3>
+<p class="small">Every number is traceable: Virtual CIs show their rule and SQL, assets show the source and time of each enrichment,
+and EoL data comes from a dated snapshot (<a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources</a>). The architecture state at the top right (Baseline, Transition, Target or any date) shows
+another point in time.</p></section>
+</div>
+
+<h2 id="sec">Security: unprotected or end-of-life</h2>
+<div class="kpis">
+  <a class="kpi bad" href="../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Defender%20onboarded"><b>77</b><span>Clients without endpoint protection (93 % covered)</span></a>
+  <a class="kpi bad" href="../../d/2026-12-05/software__2afb71a842.html"><b>226</b><span>Assets with unsupported operating system</span></a>
+  <a class="kpi warn" href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0"><b>47</b><span>unknown devices on the network</span></a>
+</div>
+<div class="cols">
+<section><h3>Unsupported operating system by device type</h3>
+<table class="grid"><tbody><tr><td>Laptop</td><td class="num">149</td></tr><tr><td>Industrial PC</td><td class="num">38</td></tr><tr><td>Industrial Switch</td><td class="num">30</td></tr><tr><td>Switch</td><td class="num">9</td></tr></tbody></table></section>
+<section><h3>Network and firewall operating systems</h3>
+<table class="grid"><tbody><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td><td><span class="chip bad">EoL</span></td><td class="small">2025-08-27</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td><td><span class="chip bad">EoL</span></td><td class="small">2026-09-30</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td><td><span class="chip warn">EoL &lt; 12 months</span></td><td class="small">2027-05-03</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td><td><span class="chip warn">EoL &lt; 12 months</span></td><td class="small">2027-09-30</td></tr></tbody></table></section>
+</div>
+
+<h2 id="sam">Software Asset Management</h2>
+<div class="kpis">
+  <a class="kpi" href="../../d/2026-12-05/discovery/software.html"><b>6,824</b><span>Installations</span></a>
+  <div class="kpi"><b>95 %</b><span>normalized</span></div>
+  <div class="kpi"><b>13</b><span>Products</span></div>
+</div>
+<div class="cols">
+<section><h3>Most common products</h3>
+<table class="grid"><thead><tr><th>Product</th><th class="num">Devices</th><th>Lifecycle</th></tr></thead><tbody>
+<tr><td>Microsoft Edge</td><td class="num">1,169</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>MES Client</td><td class="num">704</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>TIA Portal</td><td class="num">704</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>WinCC Runtime</td><td class="num">704</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>7-Zip</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Adobe Acrobat Reader</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Cisco Secure Client (VPN)</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Google Chrome</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Microsoft Teams</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>SAP GUI</td><td class="num">436</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Microsoft 365 Apps</td><td class="num">423</td><td><span class="chip none">no EoL date</span></td></tr><tr><td>Notepad++</td><td class="num">178</td><td><span class="chip none">no EoL date</span></td></tr></tbody></table></section>
+<section><h3>Unmapped</h3>
+<table class="grid"><tbody><tr><td class="small">Zoom Workplace (64-bit)</td><td class="num">121</td></tr><tr><td class="small">TeamViewer</td><td class="num">107</td></tr><tr><td class="small">VNC Server 7</td><td class="num">65</td></tr><tr><td class="small">WinRAR 6.24 (64-bit)</td><td class="num">20</td></tr></tbody></table>
+<h3>License contracts</h3><ul class="small"></ul></section>
+</div>
+
+<h2 id="vendor">Procurement and vendor management</h2>
+<div class="cols">
+<section><h3>Vendors</h3>
+<table class="grid"><thead><tr><th>Vendor</th><th class="num">IT components</th><th class="num">Of which EoL</th></tr></thead><tbody>
+<tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-MS">Microsoft</a></td><td class="num">24</td><td class="num bad">6</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-CSCO">Cisco</a></td><td class="num">7</td><td class="num bad">1</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-DELL">Dell</a></td><td class="num">4</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-PAN">Palo Alto Networks</a></td><td class="num">3</td><td class="num bad">1</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-VEEAM">Veeam</a></td><td class="num">2</td><td class="num bad">1</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-RH">Red Hat</a></td><td class="num">2</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-NTAP">NetApp</a></td><td class="num">2</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-CH">ClickHouse</a></td><td class="num">2</td><td class="num bad">1</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-SNOW">Snowflake</a></td><td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-OSS">Open Source Community</a></td><td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-ORCL">Oracle</a></td><td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-CANON">Canonical</a></td><td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-BRCM">Broadcom</a></td><td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=PRV-SAP">SAP</a></td><td class="num">0</td><td class="num "></td></tr></tbody></table></section>
+<section><h3>Contracts by end date</h3>
+<table class="grid"><thead><tr><th>Contract</th><th>Vendor</th><th>End</th><th class="num">Assets</th><th class="num">p.a.</th></tr></thead><tbody>
+<tr><td><span class="nolink" title="Not in the view of this role">Dell ProSupport Plus</span></td><td class="small">Dell</td><td>2027-12-31</td>
+<td class="num">1,230</td><td class="num">52,000</td></tr><tr><td><span class="nolink" title="Not in the view of this role">Cisco Smart Net Total Care</span></td><td class="small">Cisco</td><td>2027-12-31</td>
+<td class="num">104</td><td class="num">38,000</td></tr><tr><td><span class="nolink" title="Not in the view of this role">Palo Alto Premium Support</span></td><td class="small">Palo Alto Networks</td><td>2027-12-31</td>
+<td class="num">2</td><td class="num">21,000</td></tr></tbody></table></section>
+</div>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "ops.html", "route": "/ops", "routeFile": "ops.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

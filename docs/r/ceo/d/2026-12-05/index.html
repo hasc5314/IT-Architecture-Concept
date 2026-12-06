@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From architecture to asset: the idea</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        
+        <a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a>
+        <a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        
+        
+        
+        
+        
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        
+      </div></div>
+    
+    
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a>
+        </div></div>
+    
+    
+    
+    
+    
+    
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> CEO</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<section class="intro-hero">
+<h1>From architecture to asset</h1>
+<p class="lead">One chain connects what the business needs with every device that delivers it. <b>Architecture decides</b> what may
+exist, <b>configuration follows</b> by rules, and <b>what the systems measure</b> keeps both honest.</p>
+</section>
+
+<svg viewBox="0 0 1100 372" class="conceptmap intro-map" role="img" aria-label="The chain from business capability to asset, with the measured AS-IS view feeding back">
+  <defs><marker id="iarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <rect class="band arch" x="12" y="58" width="604" height="150" rx="10"/><text class="bandlabel" x="26" y="82">ARCHITECTURE · decides what may exist</text>
+  <rect class="band cfg" x="620" y="58" width="468" height="150" rx="10"/><text class="bandlabel" x="634" y="82">CONFIGURATION · follows by rules</text>
+  <rect class="band asis" x="620" y="262" width="468" height="96" rx="10"/><text class="bandlabel" x="634" y="284">AS-IS · what the systems measure</text>
+  <text class="why" x="12" y="30">Why? Drivers, goals and principles guide every decision. Each element below links to its live list.</text>
+  
+  <line class="edge" x1="156" y1="154.0" x2="176" y2="154.0" marker-end="url(#iarr)"/>
+  <a href="../../d/2026-12-05/ea/capabilities.html"><g class="node ibox arch"><rect x="24" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="90.0" y="124" text-anchor="middle">Business capability</text>
+    <text class="iwhat" x="90.0" y="142" text-anchor="middle">what the company must be</text><text class="iwhat" x="90.0" y="154" text-anchor="middle">able to do</text>
+    <text class="inum" x="90.0" y="196" text-anchor="middle">27</text></g></a>
+  
+  <line class="edge" x1="308" y1="154.0" x2="328" y2="154.0" marker-end="url(#iarr)"/>
+  <g><g class="node ibox arch"><rect x="176" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="242.0" y="124" text-anchor="middle">Application</text>
+    <text class="iwhat" x="242.0" y="142" text-anchor="middle">software the business</text><text class="iwhat" x="242.0" y="154" text-anchor="middle">works with</text>
+    <text class="inum" x="242.0" y="196" text-anchor="middle">13</text></g></g>
+  
+  <line class="edge" x1="460" y1="154.0" x2="480" y2="154.0" marker-end="url(#iarr)"/>
+  <g><g class="node ibox arch"><rect x="328" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="394.0" y="124" text-anchor="middle">Technology service</text>
+    <text class="iwhat" x="394.0" y="142" text-anchor="middle">what IT provides, for</text><text class="iwhat" x="394.0" y="154" text-anchor="middle">which sites</text>
+    <text class="inum" x="394.0" y="196" text-anchor="middle">34</text></g></g>
+  
+  <line class="edge" x1="612" y1="154.0" x2="632" y2="154.0" marker-end="url(#iarr)"/>
+  <g><g class="node ibox arch"><rect x="480" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="546.0" y="124" text-anchor="middle">Building block</text>
+    <text class="iwhat" x="546.0" y="142" text-anchor="middle">logical design (ABB) and</text><text class="iwhat" x="546.0" y="154" text-anchor="middle">the products that</text><text class="iwhat" x="546.0" y="166" text-anchor="middle">implement it (SBB)</text>
+    <text class="inum" x="546.0" y="196" text-anchor="middle">85</text></g></g>
+  
+  <line class="edge" x1="764" y1="154.0" x2="784" y2="154.0" marker-end="url(#iarr)"/>
+  <g><g class="node ibox cfg"><rect x="632" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="698.0" y="124" text-anchor="middle">Virtual CI</text>
+    <text class="iwhat" x="698.0" y="142" text-anchor="middle">the service&#39;s hardware</text><text class="iwhat" x="698.0" y="154" text-anchor="middle">at one site, found by a</text><text class="iwhat" x="698.0" y="166" text-anchor="middle">rule</text>
+    <text class="inum" x="698.0" y="196" text-anchor="middle">186</text></g></g>
+  
+  <line class="edge" x1="916" y1="154.0" x2="936" y2="154.0" marker-end="url(#iarr)"/>
+  <g><g class="node ibox cfg"><rect x="784" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="850.0" y="124" text-anchor="middle">CI</text>
+    <text class="iwhat" x="850.0" y="142" text-anchor="middle">one configured device or</text><text class="iwhat" x="850.0" y="154" text-anchor="middle">installation</text>
+    <text class="inum" x="850.0" y="196" text-anchor="middle">11,914</text></g></g>
+  
+  
+  <g><g class="node ibox cfg"><rect x="936" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="1002.0" y="124" text-anchor="middle">Asset</text>
+    <text class="iwhat" x="1002.0" y="142" text-anchor="middle">what was bought: cost,</text><text class="iwhat" x="1002.0" y="154" text-anchor="middle">contract, owner</text>
+    <text class="inum" x="1002.0" y="196" text-anchor="middle">11,914</text></g></g>
+  
+  
+  <g><g class="node ibox asis"><rect x="740" y="294" width="336" height="52" rx="8"/>
+    <text class="ititle" x="908" y="314" text-anchor="middle">Endpoint management, network, directory, protection</text>
+    <text class="iwhat" x="908" y="332" text-anchor="middle">7 sources see 12,281 devices</text></g></g>
+  <line class="edge" x1="850.0" y1="294" x2="850.0" y2="204" marker-end="url(#iarr)"/>
+  <line class="edge" x1="1002.0" y1="294" x2="1002.0" y2="204" marker-end="url(#iarr)"/>
+  <text class="elabel" x="856.0" y="246">maps to</text><text class="elabel" x="1008.0" y="246">keeps current</text>
+  <g><g class="node ibox warn"><rect x="330" y="294" width="250" height="52" rx="8"/>
+    <text class="ititle" x="455" y="314" text-anchor="middle">Error report per site</text>
+    <text class="iwhat" x="455" y="332" text-anchor="middle">371 devices on the network without an asset</text></g></g>
+  <line class="edge" x1="740" y1="320" x2="580" y2="320" marker-end="url(#iarr)"/>
+  <text class="elabel" x="596" y="312">no match</text>
+</svg>
+
+<div class="intro-steps">
+  <section class="card"><h3>1 · Architecture decides</h3><p>Capabilities need applications, applications use technology services, each service has one
+    logical design and approved products. Standards, principles and decisions say what may be used.</p>
+    <p class="small"><span class="nolink" title="Not in the view of this role">Governance</span> · <span class="nolink" title="Not in the view of this role">Technology reference model</span> · <span class="nolink" title="Not in the view of this role">Decisions</span></p></section>
+  <section class="card"><h3>2 · Configuration follows</h3><p>A rule per service and site collects the matching devices into a Virtual CI. What does not
+    fit the standard drops out and is visible at once, with a responsible owner.</p>
+    <p class="small"><span class="nolink" title="Not in the view of this role">Virtual CIs</span> · <span class="nolink" title="Not in the view of this role">Mapping rules</span> · <span class="nolink" title="Not in the view of this role">Compliance</span></p></section>
+  <section class="card"><h3>3 · Reality closes the loop</h3><p>The systems that see devices every day keep the assets current. Anything on the network
+    without an asset goes to the error report of the site where it appears.</p>
+    <p class="small"><span class="nolink" title="Not in the view of this role">Client funnel</span> · <span class="nolink" title="Not in the view of this role">Data sources</span> · <span class="nolink" title="Not in the view of this role">Sites</span></p></section>
+</div>
+
+<h2>Where to go next</h2>
+<div class="intro-next">
+  <a class="card" href="../../d/2026-12-05/concept.html"><b>Concept</b><span>All layers, rules and how they fit together</span></a>
+  <a class="card" href="../../d/2026-12-05/examples.html"><b>Worked examples</b><span>Three needs followed through every layer</span></a>
+  <a class="card" href="../../d/2026-12-05/roles.html"><b>Views by role</b><span>The same data for CEO, service owner, site IT, user</span></a>
+  <a class="card" href="../../d/2026-12-05/work-packages.html"><b>Change</b><span>Strategic, tactical and operational work packages</span></a>
+</div>
+<p class="small muted">Read it as Baseline 2026-12-05: switch Baseline, Transition and Target at the top right to see how the landscape changes.</p>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "index.html", "route": "/", "routeFile": "index.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

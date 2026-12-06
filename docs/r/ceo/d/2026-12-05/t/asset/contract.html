@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contracts</title>
+<link rel="stylesheet" href="../../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    
+    <div class="menu"><a href="../../../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        
+        <a href="../../../../d/2026-12-05/org.html">Organization and departments</a><a href="../../../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a>
+        <a href="../../../../d/2026-12-05/ea/capabilities.html">Business capability map</a>
+        <a href="../../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        
+        
+        
+        
+        
+        
+        <a href="../../../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        
+      </div></div>
+    
+    
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../../d/2026-12-05/map.html">Locations worldwide (map)</a>
+        </div></div>
+    
+    
+    
+    
+    
+    
+    <a href="../../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip" href="../../../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> CEO</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<div class="crumbs">Assets / <code>contract</code></div>
+<h1>Contracts <span class="count" id="cnt">…</span></h1>
+<form class="toolbar" id="tf" onsubmit="return false">
+  <input type="search" name="q" placeholder="Search …">
+  <select name="contract_type"><option value="">contract_type: all</option>
+    <option value="Lease">Lease</option><option value="Software License">Software License</option><option value="Warranty">Warranty</option><option value="Maintenance">Maintenance</option></select><select name="status"><option value="">status: all</option>
+    <option value="Draft">Draft</option><option value="In Effect">In Effect</option><option value="Expired">Expired</option><option value="Terminated">Terminated</option></select>
+  <span id="chips"></span><button>Filter</button>
+  <a class="btn ghost" href="../../../../d/2026-12-05/t/asset/contract.html">Reset</a>
+</form>
+<div id="pg1"></div>
+<div class="scroll"><table class="grid list"><thead><tr id="hd"></tr></thead><tbody id="bd"><tr><td class="muted">Loading data …</td></tr></tbody></table></div>
+<div id="pg2"></div>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../../..", "date": "2026-12-05", "file": "t/asset/contract.html", "route": "/t/asset/contract", "routeFile": "t/asset/contract.html", "shell": true, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../../static/static.js"></script>
+
+<script>
+(async function () {
+  const L = window.StaticList, S = window.SITE;
+  const CFG = {"db": "asset", "links": {"contract_id": ["asset", "contract"]}, "pk": "contract_id", "refs": [["asset", "asset_contract", "contract_id", "Asset contracts"]], "show": ["contract_id", "name", "contract_type", "status", "vendor", "end_date", "annual_cost"], "table": "contract", "typeLabels": {}};
+  const data = await L.load(CFG.db + '.' + CFG.table + '.json');
+  const idx = Object.fromEntries(data.cols.map((c, i) => [c, i]));
+  const sp = L.params();
+  const q = (sp.get('q') || '').toLowerCase();
+  const filters = [...sp.entries()].filter(([k, v]) => k in idx && v !== '');
+  let rows = data.rows.filter((r) => filters.every(([k, v]) => String(r[idx[k]] ?? '') === v) &&
+    (!q || r.some((x) => x !== null && String(x).toLowerCase().includes(q))));
+  const sort = sp.get('sort') in idx ? sp.get('sort') : CFG.pk, dir = sp.get('dir') === 'desc' ? -1 : 1;
+  rows.sort((a, b) => { const x = a[idx[sort]], y = b[idx[sort]];
+    return (x === y ? 0 : x === null ? -1 : y === null ? 1 : (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y)))) * dir; });
+  const page = Math.max(1, parseInt(sp.get('page') || '1', 10)), size = 100;
+  document.getElementById('cnt').textContent = rows.length.toLocaleString('en-US');
+  const f = document.getElementById('tf');
+  f.q.value = sp.get('q') || '';
+  for (const [k, v] of filters) {
+    if (f.elements[k]) f.elements[k].value = v;
+    else document.getElementById('chips').insertAdjacentHTML('beforeend', '<span class="chip">' + L.esc(k) + ' = ' + L.esc(v) + '</span> ');
+  }
+  const apply = () => { const n = new URLSearchParams(sp); n.delete('page');
+    for (const el of f.elements) if (el.name) { if (el.value) n.set(el.name, el.value); else n.delete(el.name); }
+    location.href = location.pathname + (n.toString() ? '?' + n : ''); };
+  f.addEventListener('submit', apply);
+  f.querySelectorAll('select').forEach((s) => s.addEventListener('change', apply));
+  document.getElementById('hd').innerHTML = CFG.show.map((c) => '<th><a href="' +
+    L.with(L.with(sp, 'sort', c).split('?')[1] || '', 'dir', sort === c && dir === 1 ? 'desc' : 'asc') + '">' + c +
+    (sort === c ? (dir === 1 ? ' ▲' : ' ▼') : '') + '</a></th>').join('');
+  const cell = (c, v) => {
+    if (v === null || v === undefined) return '';
+    const ln = CFG.links[c];
+    if (ln) { const u = S.url('/t/' + ln[0] + '/' + ln[1] + '/row/' + encodeURIComponent(v)); return '<a href="' + u + '">' + L.esc(v) + '</a>'; }
+    if (c === 'status' || c === 'asset_lifecycle_status') return '<span class="chip st-' + String(v).replace(/ /g, '-').toLowerCase() + '">' + L.esc(v) + '</span>';
+    if (CFG.table === 'fact_sheet' && c === 'type') return '<span class="fsdot fs-' + L.esc(v) + '"></span>' + L.esc((CFG.typeLabels || {})[v] || v);
+    return L.esc(v);
+  };
+  const part = rows.slice((page - 1) * size, page * size);
+  document.getElementById('bd').innerHTML = part.length ? part.map((r) => {
+    const href = S.url('/t/' + CFG.db + '/' + CFG.table + '/row/' + encodeURIComponent(r[idx[CFG.pk]]));
+    return '<tr onclick="if(event.target.tagName!==\'A\')location.href=\'' + href + '\'">' +
+      CFG.show.map((c) => '<td>' + cell(c, r[idx[c]]) + '</td>').join('') + '</tr>'; }).join('')
+    : '<tr><td colspan="' + CFG.show.length + '" class="muted">No entries.</td></tr>';
+  const pg = L.pager(rows.length, page, size, sp);
+  document.getElementById('pg1').innerHTML = pg; document.getElementById('pg2').innerHTML = pg;
+})();
+</script>
+
+</body>
+</html>

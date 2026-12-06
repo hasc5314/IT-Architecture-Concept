@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software & EoL</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Service Owner · Managed Windows Client</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>Software and operating systems with end of life</h1>
+<p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
+linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
+<div class="kpis">
+  <div class="kpi"><b>3</b><span>Products / versions</span></div>
+  <div class="kpi"><b>664</b><span>Installations</span></div>
+  <div class="kpi bad"><b>21</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>332</b><span>EoL within 12 months</span></div>
+</div>
+<form class="toolbar" method="get">
+  <input type="search" name="q" value="" placeholder="Product or vendor …">
+  <select name="kind" onchange="this.form.submit()"><option value="">Type: all</option>
+    <option value="OS" >Operating system</option><option value="Product" >Installed product</option><option value="SaaS" >SaaS</option></select>
+  <select name="platform" onchange="this.form.submit()"><option value="">Platform: all</option>
+    <option >Server</option><option >Client</option><option >Network</option><option >Storage</option><option >Cloud</option></select>
+  <select name="cat" onchange="this.form.submit()"><option value="">Category: all</option>
+    <option >Analytics Databases</option><option >Endpoint Management</option><option >Endpoint Security</option><option >Identity &amp; Access</option><option >Operating Systems</option><option >Productivity &amp; Collaboration Suites</option><option >Workflow Automation</option></select>
+  <select name="loc" onchange="this.form.submit()"><option value="">Location: all</option>
+    <option value="ASH-DC" >ASH-DC · Datacenter Ashburn</option><option value="BCN-OF" >BCN-OF · Office Barcelona</option><option value="BER-OF" >BER-OF · Office Berlin</option><option value="BLR-RD" >BLR-RD · R&amp;D Center Bangalore</option><option value="CHI-OF" >CHI-OF · Office Chicago</option><option value="DET-PL" >DET-PL · Plant Detroit</option><option value="DXB-OF" >DXB-OF · Office Dubai</option><option value="FRA-DC" >FRA-DC · Datacenter Frankfurt</option><option value="FRA-OF" >FRA-OF · Office Frankfurt</option><option value="GOT-RD" >GOT-RD · R&amp;D Center Gothenburg</option><option value="HAM-OF" >HAM-OF · Office Hamburg</option><option value="ING-PL" >ING-PL · Plant Ingolstadt</option><option value="JNB-PL" >JNB-PL · Plant Johannesburg</option><option value="LON-OF" selected>LON-OF · Office London</option><option value="MIL-PL" >MIL-PL · Plant Milan</option><option value="MTY-PL" >MTY-PL · Plant Monterrey</option><option value="MUC-DC" >MUC-DC · Datacenter Munich</option><option value="MUC-OF" >MUC-OF · Office Munich</option><option value="MUC-RD" >MUC-RD · R&amp;D Center Munich</option><option value="PAR-OF" >PAR-OF · Office Paris</option><option value="SAO-OF" >SAO-OF · Office Sao Paulo</option><option value="SEL-OF" >SEL-OF · Office Seoul</option><option value="SHA-PL" >SHA-PL · Plant Shanghai</option><option value="SIN-DC" >SIN-DC · Datacenter Singapore</option><option value="SYD-OF" >SYD-OF · Office Sydney</option><option value="TOR-OF" >TOR-OF · Office Toronto</option><option value="TYO-OF" >TYO-OF · Office Tokyo</option><option value="VIE-OF" >VIE-OF · Office Vienna</option><option value="WAW-PL" >WAW-PL · Plant Warsaw</option><option value="ZRH-OF" >ZRH-OF · Office Zurich</option></select>
+  <select name="status" onchange="this.form.submit()"><option value="">Status: all</option>
+    <option value="bad" >EoL</option><option value="warn" >EoL &lt; 12 months</option><option value="ok" >supported</option><option value="none" >no EoL date</option></select>
+  <button>Filter</button><a class="btn ghost" href="../../d/2026-12-05/software.html">Reset</a>
+  <span class="spacer"></span>
+  <a class="btn ghost" href="../../d/2026-12-05/software/export__fafed05b83.csv">CSV</a>
+</form>
+<div class="scroll">
+<table class="grid list">
+<thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
+<th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
+<tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=LON-OF&itc=ITC-OFFLTSC21#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+<td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">21</td>
+<td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
+<td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=LON-OF&itc=ITC-W11-24H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">332</td>
+<td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
+<td><b>2027-10-12</b></td><td class="num">311</td>
+<td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=LON-OF&itc=ITC-M365APPS#detail'" class="sel">
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+<td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">311</td>
+<td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip ph-active">active</span></td><td></td>
+<td><b>–</b></td><td class="num"></td>
+<td><span class="chip none">no EoL date</span></td>
+<td class="muted small">No fixed end of life</td></tr>
+</tbody></table></div>
+
+<section id="detail" style="margin-top:16px">
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">311</span> <span class="chip none">no EoL date</span></h2>
+<p class="muted"></p>
+<table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
+<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01396">LON-NB-00003</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01396-SW-M365APPS">CS-AST-01396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01398">LON-NB-00005</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01398-SW-M365APPS">CS-AST-01398-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01400">LON-NB-00007</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01400-SW-M365APPS">CS-AST-01400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01401">LON-NB-00008</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01401-SW-M365APPS">CS-AST-01401-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01402">LON-NB-00009</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01402-SW-M365APPS">CS-AST-01402-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01403">LON-NB-00010</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01403-SW-M365APPS">CS-AST-01403-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01404">LON-NB-00011</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01404-SW-M365APPS">CS-AST-01404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01405">LON-NB-00012</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01405-SW-M365APPS">CS-AST-01405-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01408">LON-NB-00015</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01408-SW-M365APPS">CS-AST-01408-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01409">LON-NB-00016</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01409-SW-M365APPS">CS-AST-01409-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01410">LON-NB-00017</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01410-SW-M365APPS">CS-AST-01410-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01412">LON-NB-00019</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01412-SW-M365APPS">CS-AST-01412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01413">LON-NB-00020</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01413-SW-M365APPS">CS-AST-01413-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01416">LON-NB-00023</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01416-SW-M365APPS">CS-AST-01416-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01422">LON-NB-00029</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01422-SW-M365APPS">CS-AST-01422-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01425">LON-NB-00032</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01425-SW-M365APPS">CS-AST-01425-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01426">LON-NB-00033</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01426-SW-M365APPS">CS-AST-01426-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01427">LON-NB-00034</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01427-SW-M365APPS">CS-AST-01427-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01429">LON-NB-00036</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01429-SW-M365APPS">CS-AST-01429-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01430">LON-NB-00037</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01430-SW-M365APPS">CS-AST-01430-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01435">LON-NB-00042</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01435-SW-M365APPS">CS-AST-01435-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01436">LON-NB-00043</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01436-SW-M365APPS">CS-AST-01436-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01438">LON-NB-00045</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01438-SW-M365APPS">CS-AST-01438-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01440">LON-NB-00047</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01440-SW-M365APPS">CS-AST-01440-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01441">LON-NB-00048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01441-SW-M365APPS">CS-AST-01441-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01444">LON-NB-00051</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01444-SW-M365APPS">CS-AST-01444-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01445">LON-NB-00052</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01445-SW-M365APPS">CS-AST-01445-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01446">LON-NB-00053</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01446-SW-M365APPS">CS-AST-01446-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01448">LON-NB-00055</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01448-SW-M365APPS">CS-AST-01448-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01449">LON-NB-00056</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01449-SW-M365APPS">CS-AST-01449-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01450">LON-NB-00057</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01450-SW-M365APPS">CS-AST-01450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01451">LON-NB-00058</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01451-SW-M365APPS">CS-AST-01451-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01453">LON-NB-00060</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01453-SW-M365APPS">CS-AST-01453-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01454">LON-NB-00061</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01454-SW-M365APPS">CS-AST-01454-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01458">LON-NB-00065</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01458-SW-M365APPS">CS-AST-01458-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01459">LON-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01459-SW-M365APPS">CS-AST-01459-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01461">LON-NB-00068</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01461-SW-M365APPS">CS-AST-01461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01462">LON-NB-00069</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01462-SW-M365APPS">CS-AST-01462-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01464">LON-NB-00071</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01464-SW-M365APPS">CS-AST-01464-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01465">LON-NB-00072</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01465-SW-M365APPS">CS-AST-01465-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01466">LON-NB-00073</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01466-SW-M365APPS">CS-AST-01466-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01467">LON-NB-00074</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01467-SW-M365APPS">CS-AST-01467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01468">LON-NB-00075</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01468-SW-M365APPS">CS-AST-01468-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01469">LON-NB-00076</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01469-SW-M365APPS">CS-AST-01469-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01470">LON-NB-00077</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01470-SW-M365APPS">CS-AST-01470-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01471">LON-NB-00078</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01471-SW-M365APPS">CS-AST-01471-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01472">LON-NB-00079</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01472-SW-M365APPS">CS-AST-01472-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01473">LON-NB-00080</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01473-SW-M365APPS">CS-AST-01473-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01474">LON-NB-00081</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01474-SW-M365APPS">CS-AST-01474-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01477">LON-NB-00084</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01477-SW-M365APPS">CS-AST-01477-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01478">LON-NB-00085</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01478-SW-M365APPS">CS-AST-01478-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01479">LON-NB-00086</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01479-SW-M365APPS">CS-AST-01479-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01480">LON-NB-00087</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01480-SW-M365APPS">CS-AST-01480-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01481">LON-NB-00088</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01481-SW-M365APPS">CS-AST-01481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01482">LON-NB-00089</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01482-SW-M365APPS">CS-AST-01482-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01484">LON-NB-00091</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01484-SW-M365APPS">CS-AST-01484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01485">LON-NB-00092</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01485-SW-M365APPS">CS-AST-01485-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01486">LON-NB-00093</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01486-SW-M365APPS">CS-AST-01486-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01487">LON-NB-00094</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01487-SW-M365APPS">CS-AST-01487-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01488">LON-NB-00095</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01488-SW-M365APPS">CS-AST-01488-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01490">LON-NB-00097</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01490-SW-M365APPS">CS-AST-01490-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01491">LON-NB-00098</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01491-SW-M365APPS">CS-AST-01491-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01492">LON-NB-00099</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01492-SW-M365APPS">CS-AST-01492-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01493">LON-NB-00100</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01493-SW-M365APPS">CS-AST-01493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01494">LON-NB-00101</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01494-SW-M365APPS">CS-AST-01494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01495">LON-NB-00102</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01495-SW-M365APPS">CS-AST-01495-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01496">LON-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01496-SW-M365APPS">CS-AST-01496-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01497">LON-NB-00104</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01497-SW-M365APPS">CS-AST-01497-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01499">LON-NB-00106</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01499-SW-M365APPS">CS-AST-01499-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01500">LON-NB-00107</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01500-SW-M365APPS">CS-AST-01500-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01501">LON-NB-00108</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01501-SW-M365APPS">CS-AST-01501-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01502">LON-NB-00109</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01502-SW-M365APPS">CS-AST-01502-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01503">LON-NB-00110</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01503-SW-M365APPS">CS-AST-01503-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01504">LON-NB-00111</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01504-SW-M365APPS">CS-AST-01504-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01505">LON-NB-00112</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01505-SW-M365APPS">CS-AST-01505-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01506">LON-NB-00113</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01506-SW-M365APPS">CS-AST-01506-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01510">LON-NB-00117</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01510-SW-M365APPS">CS-AST-01510-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01512">LON-NB-00119</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01512-SW-M365APPS">CS-AST-01512-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01513">LON-NB-00120</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01513-SW-M365APPS">CS-AST-01513-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01515">LON-NB-00122</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01515-SW-M365APPS">CS-AST-01515-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01516">LON-NB-00123</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01516-SW-M365APPS">CS-AST-01516-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01518">LON-NB-00125</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01518-SW-M365APPS">CS-AST-01518-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01519">LON-NB-00126</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01519-SW-M365APPS">CS-AST-01519-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01522">LON-NB-00129</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01522-SW-M365APPS">CS-AST-01522-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01523">LON-NB-00130</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01523-SW-M365APPS">CS-AST-01523-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01524">LON-NB-00131</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01524-SW-M365APPS">CS-AST-01524-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01528">LON-NB-00135</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01528-SW-M365APPS">CS-AST-01528-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01529">LON-NB-00136</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01529-SW-M365APPS">CS-AST-01529-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01531">LON-NB-00138</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01531-SW-M365APPS">CS-AST-01531-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01532">LON-NB-00139</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01532-SW-M365APPS">CS-AST-01532-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01533">LON-NB-00140</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01533-SW-M365APPS">CS-AST-01533-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01534">LON-NB-00141</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01534-SW-M365APPS">CS-AST-01534-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01539">LON-NB-00146</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01539-SW-M365APPS">CS-AST-01539-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01540">LON-NB-00147</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01540-SW-M365APPS">CS-AST-01540-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01541">LON-NB-00148</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01541-SW-M365APPS">CS-AST-01541-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01544">LON-NB-00151</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01544-SW-M365APPS">CS-AST-01544-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01547">LON-NB-00154</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01547-SW-M365APPS">CS-AST-01547-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01550">LON-NB-00157</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01550-SW-M365APPS">CS-AST-01550-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01551">LON-NB-00158</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01551-SW-M365APPS">CS-AST-01551-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01555">LON-NB-00162</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01555-SW-M365APPS">CS-AST-01555-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01556">LON-NB-00163</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01556-SW-M365APPS">CS-AST-01556-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01557">LON-NB-00164</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01557-SW-M365APPS">CS-AST-01557-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01558">LON-NB-00165</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01558-SW-M365APPS">CS-AST-01558-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01562">LON-NB-00169</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01562-SW-M365APPS">CS-AST-01562-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01563">LON-NB-00170</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01563-SW-M365APPS">CS-AST-01563-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01564">LON-NB-00171</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01564-SW-M365APPS">CS-AST-01564-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01567">LON-NB-00174</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01567-SW-M365APPS">CS-AST-01567-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01568">LON-NB-00175</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01568-SW-M365APPS">CS-AST-01568-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01569">LON-NB-00176</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01569-SW-M365APPS">CS-AST-01569-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01570">LON-NB-00177</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01570-SW-M365APPS">CS-AST-01570-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01572">LON-NB-00179</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01572-SW-M365APPS">CS-AST-01572-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01574">LON-NB-00181</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01574-SW-M365APPS">CS-AST-01574-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01575">LON-NB-00182</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01575-SW-M365APPS">CS-AST-01575-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01576">LON-NB-00183</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01576-SW-M365APPS">CS-AST-01576-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01579">LON-NB-00186</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01579-SW-M365APPS">CS-AST-01579-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01580">LON-NB-00187</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01580-SW-M365APPS">CS-AST-01580-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01581">LON-NB-00188</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01581-SW-M365APPS">CS-AST-01581-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01582">LON-NB-00189</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01582-SW-M365APPS">CS-AST-01582-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01583">LON-NB-00190</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01583-SW-M365APPS">CS-AST-01583-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01585">LON-NB-00192</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01585-SW-M365APPS">CS-AST-01585-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01587">LON-NB-00194</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01587-SW-M365APPS">CS-AST-01587-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01590">LON-NB-00197</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01590-SW-M365APPS">CS-AST-01590-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01591">LON-NB-00198</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01591-SW-M365APPS">CS-AST-01591-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01592">LON-NB-00199</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01592-SW-M365APPS">CS-AST-01592-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01593">LON-NB-00200</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01593-SW-M365APPS">CS-AST-01593-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01594">LON-NB-00201</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01594-SW-M365APPS">CS-AST-01594-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01597">LON-NB-00204</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01597-SW-M365APPS">CS-AST-01597-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01600">LON-NB-00207</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01600-SW-M365APPS">CS-AST-01600-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01602">LON-NB-00209</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01602-SW-M365APPS">CS-AST-01602-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01603">LON-NB-00210</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01603-SW-M365APPS">CS-AST-01603-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01604">LON-NB-00211</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01604-SW-M365APPS">CS-AST-01604-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01605">LON-NB-00212</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01605-SW-M365APPS">CS-AST-01605-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01606">LON-NB-00213</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01606-SW-M365APPS">CS-AST-01606-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01607">LON-NB-00214</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01607-SW-M365APPS">CS-AST-01607-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01610">LON-NB-00217</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01610-SW-M365APPS">CS-AST-01610-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01611">LON-NB-00218</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01611-SW-M365APPS">CS-AST-01611-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01614">LON-NB-00221</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01614-SW-M365APPS">CS-AST-01614-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01615">LON-NB-00222</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01615-SW-M365APPS">CS-AST-01615-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01616">LON-NB-00223</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01616-SW-M365APPS">CS-AST-01616-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01617">LON-NB-00224</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01617-SW-M365APPS">CS-AST-01617-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01618">LON-NB-00225</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01618-SW-M365APPS">CS-AST-01618-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01620">LON-NB-00227</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01620-SW-M365APPS">CS-AST-01620-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01622">LON-NB-00229</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01622-SW-M365APPS">CS-AST-01622-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01624">LON-NB-00231</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01624-SW-M365APPS">CS-AST-01624-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01625">LON-NB-00232</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01625-SW-M365APPS">CS-AST-01625-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01626">LON-NB-00233</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01626-SW-M365APPS">CS-AST-01626-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01629">LON-NB-00236</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01629-SW-M365APPS">CS-AST-01629-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01631">LON-NB-00238</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01631-SW-M365APPS">CS-AST-01631-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01632">LON-NB-00239</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01632-SW-M365APPS">CS-AST-01632-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01633">LON-NB-00240</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01633-SW-M365APPS">CS-AST-01633-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01634">LON-NB-00241</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01634-SW-M365APPS">CS-AST-01634-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01637">LON-NB-00244</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01637-SW-M365APPS">CS-AST-01637-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01639">LON-NB-00246</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01639-SW-M365APPS">CS-AST-01639-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01642">LON-NB-00249</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01642-SW-M365APPS">CS-AST-01642-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01644">LON-NB-00251</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01644-SW-M365APPS">CS-AST-01644-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01645">LON-NB-00252</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01645-SW-M365APPS">CS-AST-01645-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01648">LON-NB-00255</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01648-SW-M365APPS">CS-AST-01648-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01650">LON-NB-00257</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01650-SW-M365APPS">CS-AST-01650-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01651">LON-NB-00258</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01651-SW-M365APPS">CS-AST-01651-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01653">LON-NB-00260</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01653-SW-M365APPS">CS-AST-01653-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01655">LON-NB-00262</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01655-SW-M365APPS">CS-AST-01655-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01662">LON-NB-00269</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01662-SW-M365APPS">CS-AST-01662-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01664">LON-NB-00271</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01664-SW-M365APPS">CS-AST-01664-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01666">LON-NB-00273</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01666-SW-M365APPS">CS-AST-01666-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01667">LON-NB-00274</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01667-SW-M365APPS">CS-AST-01667-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01669">LON-NB-00276</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01669-SW-M365APPS">CS-AST-01669-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01672">LON-NB-00279</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01672-SW-M365APPS">CS-AST-01672-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01673">LON-NB-00280</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01673-SW-M365APPS">CS-AST-01673-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01675">LON-NB-00282</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01675-SW-M365APPS">CS-AST-01675-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01676">LON-NB-00283</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01676-SW-M365APPS">CS-AST-01676-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01677">LON-NB-00284</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01677-SW-M365APPS">CS-AST-01677-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01679">LON-NB-00286</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01679-SW-M365APPS">CS-AST-01679-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01681">LON-NB-00288</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01681-SW-M365APPS">CS-AST-01681-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01682">LON-NB-00289</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01682-SW-M365APPS">CS-AST-01682-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01683">LON-NB-00290</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01683-SW-M365APPS">CS-AST-01683-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01688">LON-NB-00295</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01688-SW-M365APPS">CS-AST-01688-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01692">LON-NB-00299</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01692-SW-M365APPS">CS-AST-01692-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01694">LON-NB-00301</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01694-SW-M365APPS">CS-AST-01694-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01695">LON-NB-00302</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01695-SW-M365APPS">CS-AST-01695-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01698">LON-NB-00305</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01698-SW-M365APPS">CS-AST-01698-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01699">LON-NB-00306</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01699-SW-M365APPS">CS-AST-01699-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01700">LON-NB-00307</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01700-SW-M365APPS">CS-AST-01700-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01701">LON-NB-00308</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01701-SW-M365APPS">CS-AST-01701-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01702">LON-NB-00309</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01702-SW-M365APPS">CS-AST-01702-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01703">LON-NB-00310</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01703-SW-M365APPS">CS-AST-01703-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01704">LON-NB-00311</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01704-SW-M365APPS">CS-AST-01704-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01705">LON-NB-00312</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01705-SW-M365APPS">CS-AST-01705-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01706">LON-NB-00313</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01706-SW-M365APPS">CS-AST-01706-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01707">LON-NB-00314</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01707-SW-M365APPS">CS-AST-01707-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01708">LON-NB-00315</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01708-SW-M365APPS">CS-AST-01708-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01712">LON-NB-00319</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01712-SW-M365APPS">CS-AST-01712-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01713">LON-NB-00320</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01713-SW-M365APPS">CS-AST-01713-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01714">LON-NB-00321</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01714-SW-M365APPS">CS-AST-01714-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01715">LON-NB-00322</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01715-SW-M365APPS">CS-AST-01715-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01717">LON-NB-00324</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01717-SW-M365APPS">CS-AST-01717-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01718">LON-NB-00325</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01718-SW-M365APPS">CS-AST-01718-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01719">LON-NB-00326</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01719-SW-M365APPS">CS-AST-01719-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01720">LON-NB-00327</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01720-SW-M365APPS">CS-AST-01720-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01721">LON-NB-00328</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01721-SW-M365APPS">CS-AST-01721-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01722">LON-NB-00329</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01722-SW-M365APPS">CS-AST-01722-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01724">LON-NB-00331</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01724-SW-M365APPS">CS-AST-01724-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01725">LON-NB-00332</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01725-SW-M365APPS">CS-AST-01725-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01727">LON-NB-00334</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01727-SW-M365APPS">CS-AST-01727-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01729">LON-NB-00336</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01729-SW-M365APPS">CS-AST-01729-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01730">LON-NB-00337</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01730-SW-M365APPS">CS-AST-01730-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01731">LON-NB-00338</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01731-SW-M365APPS">CS-AST-01731-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01733">LON-NB-00340</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01733-SW-M365APPS">CS-AST-01733-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01735">LON-NB-00342</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01735-SW-M365APPS">CS-AST-01735-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01737">LON-NB-00344</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01737-SW-M365APPS">CS-AST-01737-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01738">LON-NB-00345</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01738-SW-M365APPS">CS-AST-01738-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01741">LON-NB-00348</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01741-SW-M365APPS">CS-AST-01741-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01742">LON-NB-00349</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01742-SW-M365APPS">CS-AST-01742-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01744">LON-NB-00351</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01744-SW-M365APPS">CS-AST-01744-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01746">LON-NB-00353</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01746-SW-M365APPS">CS-AST-01746-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01748">LON-NB-00355</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01748-SW-M365APPS">CS-AST-01748-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01749">LON-NB-00356</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01749-SW-M365APPS">CS-AST-01749-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01752">LON-NB-00359</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01752-SW-M365APPS">CS-AST-01752-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01754">LON-NB-00361</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01754-SW-M365APPS">CS-AST-01754-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01755">LON-NB-00362</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01755-SW-M365APPS">CS-AST-01755-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01756">LON-NB-00363</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01756-SW-M365APPS">CS-AST-01756-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01757">LON-NB-00364</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01757-SW-M365APPS">CS-AST-01757-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01758">LON-NB-00365</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01758-SW-M365APPS">CS-AST-01758-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01760">LON-NB-00367</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01760-SW-M365APPS">CS-AST-01760-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01762">LON-NB-00369</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01762-SW-M365APPS">CS-AST-01762-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01765">LON-NB-00372</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01765-SW-M365APPS">CS-AST-01765-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01767">LON-NB-00374</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01767-SW-M365APPS">CS-AST-01767-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01768">LON-NB-00375</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01768-SW-M365APPS">CS-AST-01768-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01769">LON-NB-00376</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01769-SW-M365APPS">CS-AST-01769-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01771">LON-NB-00378</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01771-SW-M365APPS">CS-AST-01771-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01773">LON-NB-00380</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01773-SW-M365APPS">CS-AST-01773-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01775">LON-NB-00382</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01775-SW-M365APPS">CS-AST-01775-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01777">LON-NB-00384</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01777-SW-M365APPS">CS-AST-01777-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01778">LON-NB-00385</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01778-SW-M365APPS">CS-AST-01778-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01779">LON-NB-00386</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01779-SW-M365APPS">CS-AST-01779-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01780">LON-NB-00387</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01780-SW-M365APPS">CS-AST-01780-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01781">LON-NB-00388</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01781-SW-M365APPS">CS-AST-01781-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01786">LON-NB-00393</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01786-SW-M365APPS">CS-AST-01786-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01787">LON-NB-00394</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01787-SW-M365APPS">CS-AST-01787-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01789">LON-NB-00396</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01789-SW-M365APPS">CS-AST-01789-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01791">LON-NB-00398</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01791-SW-M365APPS">CS-AST-01791-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01794">LON-NB-00401</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01794-SW-M365APPS">CS-AST-01794-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01795">LON-NB-00402</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01795-SW-M365APPS">CS-AST-01795-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01796">LON-NB-00403</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01796-SW-M365APPS">CS-AST-01796-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01797">LON-NB-00404</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01797-SW-M365APPS">CS-AST-01797-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01799">LON-NB-00406</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01799-SW-M365APPS">CS-AST-01799-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01801">LON-NB-00408</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01801-SW-M365APPS">CS-AST-01801-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01803">LON-NB-00410</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01803-SW-M365APPS">CS-AST-01803-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01804">LON-NB-00411</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01804-SW-M365APPS">CS-AST-01804-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01805">LON-NB-00412</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01805-SW-M365APPS">CS-AST-01805-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01806">LON-NB-00413</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01806-SW-M365APPS">CS-AST-01806-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01807">LON-NB-00414</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01807-SW-M365APPS">CS-AST-01807-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01808">LON-NB-00415</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01808-SW-M365APPS">CS-AST-01808-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01809">LON-NB-00416</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01809-SW-M365APPS">CS-AST-01809-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01810">LON-NB-00417</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01810-SW-M365APPS">CS-AST-01810-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01813">LON-NB-00420</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01813-SW-M365APPS">CS-AST-01813-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01814">LON-NB-00421</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01814-SW-M365APPS">CS-AST-01814-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01817">LON-NB-00424</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01817-SW-M365APPS">CS-AST-01817-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01818">LON-NB-00425</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01818-SW-M365APPS">CS-AST-01818-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01820">LON-NB-00427</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01820-SW-M365APPS">CS-AST-01820-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01821">LON-NB-00428</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01821-SW-M365APPS">CS-AST-01821-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01823">LON-NB-00430</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01823-SW-M365APPS">CS-AST-01823-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01824">LON-NB-00431</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01824-SW-M365APPS">CS-AST-01824-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01825">LON-NB-00432</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01825-SW-M365APPS">CS-AST-01825-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01828">LON-NB-00435</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01828-SW-M365APPS">CS-AST-01828-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01830">LON-NB-00437</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01830-SW-M365APPS">CS-AST-01830-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01831">LON-NB-00438</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01831-SW-M365APPS">CS-AST-01831-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01832">LON-NB-00439</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01832-SW-M365APPS">CS-AST-01832-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01833">LON-NB-00440</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01833-SW-M365APPS">CS-AST-01833-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01835">LON-NB-00442</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01835-SW-M365APPS">CS-AST-01835-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01837">LON-NB-00444</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01837-SW-M365APPS">CS-AST-01837-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01838">LON-NB-00445</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01838-SW-M365APPS">CS-AST-01838-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01839">LON-NB-00446</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01839-SW-M365APPS">CS-AST-01839-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01840">LON-NB-00447</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01840-SW-M365APPS">CS-AST-01840-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01841">LON-NB-00448</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01841-SW-M365APPS">CS-AST-01841-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01844">LON-NB-00451</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01844-SW-M365APPS">CS-AST-01844-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01845">LON-NB-00452</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01845-SW-M365APPS">CS-AST-01845-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01846">LON-NB-00453</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01846-SW-M365APPS">CS-AST-01846-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01847">LON-NB-00454</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01847-SW-M365APPS">CS-AST-01847-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01848">LON-NB-00455</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01848-SW-M365APPS">CS-AST-01848-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01851">LON-NB-00458</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01851-SW-M365APPS">CS-AST-01851-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01855">LON-NB-00462</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01855-SW-M365APPS">CS-AST-01855-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01856">LON-NB-00463</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01856-SW-M365APPS">CS-AST-01856-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01858">LON-NB-00465</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01858-SW-M365APPS">CS-AST-01858-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01859">LON-NB-00466</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01859-SW-M365APPS">CS-AST-01859-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01863">LON-NB-00470</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01863-SW-M365APPS">CS-AST-01863-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01864">LON-NB-00471</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01864-SW-M365APPS">CS-AST-01864-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01866">LON-NB-00473</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01866-SW-M365APPS">CS-AST-01866-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01871">LON-NB-00478</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01871-SW-M365APPS">CS-AST-01871-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01872">LON-NB-00479</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01872-SW-M365APPS">CS-AST-01872-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01873">LON-NB-00480</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01873-SW-M365APPS">CS-AST-01873-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01875">LON-NB-00482</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01875-SW-M365APPS">CS-AST-01875-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01878">LON-NB-00485</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01878-SW-M365APPS">CS-AST-01878-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01879">LON-NB-00486</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01879-SW-M365APPS">CS-AST-01879-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01880">LON-NB-00487</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01880-SW-M365APPS">CS-AST-01880-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01881">LON-NB-00488</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01881-SW-M365APPS">CS-AST-01881-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01882">LON-NB-00489</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01882-SW-M365APPS">CS-AST-01882-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01888">LON-NB-00495</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01888-SW-M365APPS">CS-AST-01888-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01889">LON-NB-00496</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01889-SW-M365APPS">CS-AST-01889-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01890">LON-NB-00497</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01890-SW-M365APPS">CS-AST-01890-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01891">LON-NB-00498</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01891-SW-M365APPS">CS-AST-01891-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01892">LON-NB-00499</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01892-SW-M365APPS">CS-AST-01892-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01893">LON-NB-00500</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01893-SW-M365APPS">CS-AST-01893-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01897">LON-NB-00504</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01897-SW-M365APPS">CS-AST-01897-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01899">LON-NB-00506</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01899-SW-M365APPS">CS-AST-01899-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01900">LON-NB-00507</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01900-SW-M365APPS">CS-AST-01900-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01901">LON-NB-00508</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01901-SW-M365APPS">CS-AST-01901-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01904">LON-NB-00511</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01904-SW-M365APPS">CS-AST-01904-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01905">LON-NB-00512</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01905-SW-M365APPS">CS-AST-01905-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01908">LON-NB-00515</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01908-SW-M365APPS">CS-AST-01908-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01912">LON-NB-00519</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01912-SW-M365APPS">CS-AST-01912-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01913">LON-NB-00520</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01913-SW-M365APPS">CS-AST-01913-SW-M365APPS</a></td></tr></tbody></table>
+</section>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "software__fafed05b83.html", "route": "/software", "routeFile": "software.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

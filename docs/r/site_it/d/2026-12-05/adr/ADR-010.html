@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADR-010</title>
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../../d/2026-12-05/org.html">Organization and departments</a><a href="../../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <a class="rolechip scoped" href="../../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
+    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<div class="crumbs"><a href="../../../d/2026-12-05/history.html">History</a> / <a href="../../../d/2026-12-05/adr.html">ADRs</a> / ADR-010</div>
+<h1>ADR-010: Network segmentation and isolation of unsupported systems</h1>
+<p><span class="chip ok">accepted</span>
+<span class="chip">Security</span> <span class="muted">decided 2017-07-01</span>
+
+</p>
+<div class="cols"><section>
+<h2>Context</h2><p>Ransomware spread over an old protocol in flat networks, including in plants.</p>
+<h2>Decision</h2><p>The old SMB protocol is switched off. Production (OT) and office are separated; systems without support go into their own segments.</p>
+<h2>Consequences</h2><p>Firewall rules between segments; non-compliant systems are visible and contained.</p>
+<h2>Rejected alternatives</h2><p>Patching only.</p>
+<h2>Trigger</h2><p>WannaCry and NotPetya (2017) · <a href="../../../d/2026-12-05/history.html#ereignisse">Event catalog</a></p>
+</section><section>
+<h2>Affected components</h2><ul><li><a href="../../../d/2026-12-05/service/BB-SEG.html">Network Segmentation</a>
+
+</li><li><a href="../../../d/2026-12-05/service/BB-OT.html">OT Network (Shopfloor)</a>
+
+</li></ul>
+
+<h2>Other decisions on this line</h2><ul><li><a href="../../../d/2026-12-05/adr/ADR-004.html">ADR-004</a> Complete software inventory as a prerequisite for patch management <span class="muted small">2014-05-01</span></li><li><a href="../../../d/2026-12-05/adr/ADR-018.html">ADR-018</a> Software bill of materials and normalization for every installation <span class="muted small">2021-12-20</span></li><li><a href="../../../d/2026-12-05/adr/ADR-032.html">ADR-032</a> Updates for security agents and operating systems in rings <span class="muted small">2026-12-05</span></li></ul>
+<p><a href="../../../d/2026-12-05/history.html#y2017">Key figures for 2017</a></p>
+</section></div>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "adr/ADR-010.html", "route": "/adr/ADR-010", "routeFile": "adr/ADR-010.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
+
+</body>
+</html>
