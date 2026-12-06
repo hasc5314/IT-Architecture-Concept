@@ -21,7 +21,7 @@
       <div class="drop">
         <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/method.html">Method (TOGAF ADM)</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -44,7 +44,7 @@
         <a href="../../d/2027-02-01/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
     <div class="menu"><span>Discovery</span>
       <div class="drop"><a href="../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../d/2027-02-01/discovery.html">Client-Funnel</a>
-        <a href="../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../d/2027-02-01/discovery/software.html">Software → TRM category</a></div></div>
+        <a href="../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../d/2027-02-01/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../d/2027-02-01/software.html">Software &amp; EoL</a>
     <a href="../../d/2027-02-01/vci.html">Virtual CIs</a>
     <a href="../../d/2027-02-01/rules.html">Mapping rules</a>
@@ -64,7 +64,7 @@ wer verantwortlich ist. Namensregeln und Prüfungen stehen in den <a href="../..
 <p class="lead" lang="en">What each object of the EAM model means, what belongs in it and what does not, which attributes and relations are mandatory
 and who is accountable. Naming rules and checks are in the <a href="../../d/2027-02-01/system-rules.html">system rules</a>, the structure in the <a href="../../d/2027-02-01/ea/metamodel.html">meta model</a>.</p>
 </div>
-<p class="small"><a href="#driver">Driver</a> · <a href="#goal">Goal</a> · <a href="#objective">Objective</a> · <a href="#requirement">Requirement</a> · <a href="#principle">Architecture principle</a> · <a href="#capability">Business capability</a> · <a href="#context">Business process</a> · <a href="#organization">Organization</a> · <a href="#application">Application component</a> · <a href="#system">Application instance (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data entity</a> · <a href="#platform">Platform (group of ABBs)</a> · <a href="#bb">Technology service</a> · <a href="#abb">Architecture building block (ABB)</a> · <a href="#itc_sw">IT component software (SBB)</a> · <a href="#itc_hw">IT component hardware (SBB)</a> · <a href="#itc_saas">IT component SaaS (SBB)</a> · <a href="#techcat">TRM category (technology reference model)</a> · <a href="#provider">Provider</a> · <a href="#initiative">Work package</a> · <a href="#location">Location</a> · <a href="#dispensation">Dispensation</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
+<p class="small"><a href="#driver">Driver</a> · <a href="#goal">Goal</a> · <a href="#objective">Objective</a> · <a href="#requirement">Requirement</a> · <a href="#principle">Architecture principle</a> · <a href="#capability">Business capability</a> · <a href="#context">Business process</a> · <a href="#organization">Organization</a> · <a href="#application">Application component</a> · <a href="#system">Application instance (environment)</a> · <a href="#interface">Interface</a> · <a href="#data">Data entity</a> · <a href="#platform">Platform (group of architecture building blocks, ABBs)</a> · <a href="#bb">Technology service</a> · <a href="#abb">Architecture building block (ABB)</a> · <a href="#itc_sw">IT component software (solution building block, SBB)</a> · <a href="#itc_hw">IT component hardware (solution building block, SBB)</a> · <a href="#itc_saas">IT component SaaS (solution building block, SBB)</a> · <a href="#techcat">TRM category (technology reference model)</a> · <a href="#provider">Provider</a> · <a href="#initiative">Work package</a> · <a href="#location">Location</a> · <a href="#dispensation">Dispensation</a> · <a href="#adr">Architecture decision record (ADR)</a></p>
 
 
 <h2>Motivation</h2>
@@ -151,7 +151,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
 <td lang="de">Was das Unternehmen fachlich können muss, unabhängig davon, wer es tut und womit. Capabilities sind stabil, hierarchisch (Ebene 1 und 2) und die gemeinsame Sprache zwischen Business und IT.</td><td lang="en">What the business must be able to do, regardless of who does it and with what. Capabilities are stable, hierarchical (level 1 and 2) and the common language of business and IT.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Nur fachliche Fähigkeiten als Substantiv, z. B. „Produktionsdurchführung“, „Einkauf“, „Lohnabrechnung“.</td><td lang="en">Business abilities only, as a noun, e.g. &#34;Production Execution&#34;, &#34;Procurement&#34;, &#34;Payroll&#34;.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
-<td lang="de">Technische Fähigkeiten wie Datenbankdienste oder Backup (das sind TRM-Kategorien), Abläufe (Business Process), Organisationseinheiten, Produkte. Faustregel: Ändert sich der Name, wenn man das Tool tauscht, ist es keine Capability.</td><td lang="en">Technical abilities such as database services or backup (those are TRM categories), flows (business process), organizational units, products. Rule of thumb: if the name changes when the tool is replaced, it is not a capability.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">Technische Fähigkeiten wie Datenbankdienste oder Backup (das sind TRM-Kategorien), Abläufe (Business Process), Organisationseinheiten, Produkte. Faustregel: Ändert sich der Name, wenn man das Tool tauscht, ist es keine Capability.</td><td lang="en">Technical abilities such as database services or backup (those are categories of the technology reference model, TRM), flows (business process), organizational units, products. Rule of thumb: if the name changes when the tool is replaced, it is not a capability.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID, Name, Ebene, Beschreibung, Reifegrad, übergeordnete Capability (ab Ebene 2)</td><td lang="en">ID, name, level, description, maturity, parent capability (from level 2)</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">Application (unterstützt sie, Standardweg), Technology service nur direkt, wenn keine Anwendung dazwischen liegt; Business Process, Objective</td><td lang="en">Application (supports it, the default path), technology service only directly where no application sits between; business process, objective</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Fachbereichsleitung; gepflegt von Enterprise Architecture</td><td lang="en">Business unit head; maintained by Enterprise Architecture</td></tr>
@@ -248,7 +248,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 </tbody></table>
 
 <h2>Technology</h2>
-<h3 id="platform"><span class="fsicon fs-Platform">P</span> Platform (group of ABBs) <span class="muted">· Plattform (Gruppe von ABBs)</span></h3>
+<h3 id="platform"><span class="fsicon fs-Platform">P</span> Platform (group of architecture building blocks, ABBs) <span class="muted">· Plattform (Gruppe von Architecture Building Blocks, ABBs)</span></h3>
 <p class="small">ID <code>PLT-…</code> · 5 in the model · e.g.
 <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-DATA.html">PLT-DATA</a> Data Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-DWP.html">PLT-DWP</a> Digital Workplace Platform, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/PLT-HDC.html">PLT-HDC</a> Hybrid Datacenter Platform</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
@@ -269,9 +269,9 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
-<td lang="de">Service, den IT für Standorte anbietet, z. B. „Managed Windows Server“ oder „WAN Routing“. Er hat einen Service-Typ (Business, Application, Technology), wird von genau einem ABB realisiert und ist die Klammer zum Lösungsbestand: Seine Hardware je Standort ist ein Virtual CI.</td><td lang="en">Service that IT offers for locations, e.g. &#34;Managed Windows Server&#34; or &#34;WAN Routing&#34;. It has a service type (business, application, technology), is realized by exactly one ABB and links to the solutions landscape: its hardware per location is a Virtual CI.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Service, den IT für Standorte anbietet, z. B. „Managed Windows Server“ oder „WAN Routing“. Er hat einen Service-Typ (Business, Application, Technology), wird von genau einem ABB realisiert und ist die Klammer zum Lösungsbestand: Seine Hardware je Standort ist ein Virtual CI.</td><td lang="en">Service that IT offers for locations, e.g. &#34;Managed Windows Server&#34; or &#34;WAN Routing&#34;. It has a service type (business, application, technology), is realized by exactly one architecture building block (ABB) and links to the solutions landscape: its hardware per location is a Virtual CI.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Betriebene, katalogisierte Services mit Service Owner, Service-Typ und Scope (global, regional, lokal).</td><td lang="en">Operated, cataloged services with a service owner, a service type and a scope (global, regional, local).</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
-<td lang="de">Der logische Entwurf (ABB), einzelne Produktversionen (IT Component, SBB) und Anwendungen. Ein Service hat keinen Standort, er wird für Standorte erbracht; nur Hardware steht an einem Standort.</td><td lang="en">The logical design (ABB), single product versions (IT component, SBB) and applications. A service has no location, it is provided for locations; only hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">Der logische Entwurf (ABB), einzelne Produktversionen (IT Component, SBB) und Anwendungen. Ein Service hat keinen Standort, er wird für Standorte erbracht; nur Hardware steht an einem Standort.</td><td lang="en">The logical design (architecture building block, ABB), single product versions (IT component, solution building block, SBB) and applications. A service has no location, it is provided for locations; only hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID (BB-…, später TS-…), Name, Service-Typ, Service Scope, Lebenszyklus, Service Owner, Standorte, für die er erbracht wird</td><td lang="en">ID (BB-…, later TS-…), name, service type, service scope, lifecycle, service owner, locations it is provided for</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">ABB (realisiert durch), Application (nutzt ihn), Plattform, Virtual CIs je Standort (CMDB), Regel-Template</td><td lang="en">ABB (realized by), application (uses it), platform, Virtual CIs per location (CMDB), rule template</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Service Owner</td><td lang="en">Service owner</td></tr>
@@ -284,7 +284,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
-<td lang="de">Logischer, herstellerneutraler Entwurf hinter einem Technology Service: was gebraucht wird, nicht womit, z. B. „Virtueller Windows-Server“. Umgesetzt durch IT Components (SBBs), eingeordnet im TRM.</td><td lang="en">Logical, vendor-neutral design behind a technology service: what is needed, not with what, e.g. &#34;Virtual Windows server&#34;. Implemented by IT components (SBBs), classified in the TRM.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Logischer, herstellerneutraler Entwurf hinter einem Technology Service: was gebraucht wird, nicht womit, z. B. „Virtueller Windows-Server“. Umgesetzt durch IT Components (SBBs), eingeordnet im TRM.</td><td lang="en">Logical, vendor-neutral design behind a technology service: what is needed, not with what, e.g. &#34;Virtual Windows server&#34;. Implemented by IT components (solution building blocks, SBBs), classified in the technology reference model (TRM).</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Zu Beginn genau ein ABB je Technology Service.</td><td lang="en">To start, exactly one ABB per technology service.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Produktnamen und Versionen (die stehen in den SBBs). Faustregel: Steht ein Herstellername im Namen, ist es kein ABB.</td><td lang="en">Product names and versions (those are in the SBBs). Rule of thumb: if a vendor name is in the name, it is not an ABB.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID (ABB-…), Name, Beschreibung</td><td lang="en">ID (ABB-…), name, description</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
@@ -293,7 +293,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 </tbody></table>
 
 
-<h3 id="itc_sw"><span class="fsicon fs-ITComponent">I</span> IT component software (SBB) <span class="muted">· IT Component Software (SBB)</span></h3>
+<h3 id="itc_sw"><span class="fsicon fs-ITComponent">I</span> IT component software (solution building block, SBB) <span class="muted">· IT Component Software (Solution Building Block, SBB)</span></h3>
 <p class="small">ID <code>ITC-…</code> · 31 in the model · e.g.
 <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-CH258.html">ITC-CH258</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-CH263.html">ITC-CH263</a> ClickHouse, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-ESXI8.html">ITC-ESXI8</a> VMware vSphere ESXi</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
@@ -308,7 +308,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 </tbody></table>
 
 
-<h3 id="itc_hw"><span class="fsicon fs-ITComponent">I</span> IT component hardware (SBB) <span class="muted">· IT Component Hardware (SBB)</span></h3>
+<h3 id="itc_hw"><span class="fsicon fs-ITComponent">I</span> IT component hardware (solution building block, SBB) <span class="muted">· IT Component Hardware (Solution Building Block, SBB)</span></h3>
 <p class="small">ID <code>ITC-…</code> · 11 in the model · e.g.
 <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-AFFA400.html">ITC-AFFA400</a> NetApp AFF A400, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-C8300.html">ITC-C8300</a> Cisco Catalyst 8300, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-C9136.html">ITC-C9136</a> Cisco Catalyst 9136 Access Point</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
@@ -323,7 +323,7 @@ and who is accountable. Naming rules and checks are in the <a href="../../d/2027
 </tbody></table>
 
 
-<h3 id="itc_saas"><span class="fsicon fs-ITComponent">I</span> IT component SaaS (SBB) <span class="muted">· IT Component SaaS (SBB)</span></h3>
+<h3 id="itc_saas"><span class="fsicon fs-ITComponent">I</span> IT component SaaS (solution building block, SBB) <span class="muted">· IT Component SaaS (Solution Building Block, SBB)</span></h3>
 <p class="small">ID <code>ITC-…</code> · 8 in the model · e.g.
 <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-ENTRA.html">ITC-ENTRA</a> Microsoft Entra ID, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-EXO.html">ITC-EXO</a> Exchange Online, <a href="../../d/2027-02-01/t/ea/fact_sheet/row/ITC-INTUNE.html">ITC-INTUNE</a> Microsoft Intune</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
