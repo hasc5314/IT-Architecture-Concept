@@ -23,6 +23,7 @@ under **Roles**.
 
 | Role | View |
 |---|---|
+| CEO, CIO, IT Manager, Service Owner, Site IT lead | Control panel: one condensed page per role, compliant against not compliant, top risks, work packages |
 | Executive board, CIO, CFO, business unit heads | Management cockpit: capabilities, risks, initiatives, costs, contracts |
 | Heads of IT domains (infrastructure, cloud, data, engineering, manufacturing) | Domain view: services, applications, lifecycle risks, initiatives |
 | Enterprise Architecture | Concept, meta model, capabilities per location, lifecycle |

@@ -209,3 +209,19 @@ details.tr.lvl1>summary .tag,details.tr.lvl2>summary .tag,details.tr.lvl3>summar
 .card.dr.itam{border-left-color:#b9770e}.drhead{display:flex;align-items:center;gap:10px}.drhead h3{margin:0}
 .drchecks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.drcheck{font-size:12.5px;border-radius:8px;padding:4px 10px;border:1px solid var(--line)}
 .drcheck.ok{background:#e9f7ef;border-color:#a9dcbd}.drcheck.warn{background:#fff6e0;border-color:#f0d58a}.drcheck.bad{background:#fdecea;border-color:#f1b0a8}
+/* control panels */
+.panelhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.verdict{border-radius:10px;padding:10px 16px;text-align:center;min-width:110px;background:var(--okbg);color:var(--ok)}
+.verdict.warn{background:var(--warnbg);color:var(--warn)}.verdict.bad{background:var(--badbg);color:var(--bad)}
+.verdict b{display:block;font-size:26px}.verdict span{font-size:12px}
+.paneltabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.paneltabs a{padding:4px 10px;border:1px solid var(--line);border-radius:14px;text-decoration:none;font-size:13px}
+.paneltabs a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-bottom:6px}
+.check{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:10px;padding:10px 14px;color:inherit;text-decoration:none}
+.check.warn{border-left-color:var(--warn)}.check.bad{border-left-color:var(--bad)}.check:hover{border-color:var(--brand)}
+.check b{font-size:24px}.check.bad b{color:var(--bad)}.check.warn b{color:var(--warn)}.check .chip{align-self:flex-start}
+.check .bar{height:5px;background:#eef0f4;border-radius:3px;overflow:hidden}.check .bar i{display:block;height:100%;background:var(--ok)}
+.check.warn .bar i{background:var(--warn)}.check.bad .bar i{background:var(--bad)}
+.panelcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.panelcard{color:inherit;text-decoration:none;display:block}.panelcard .verdict{float:right;margin-left:10px;padding:6px 10px;min-width:0}
+.panelcard .verdict b{font-size:18px}.panelcard.own{border-color:var(--brand)}
