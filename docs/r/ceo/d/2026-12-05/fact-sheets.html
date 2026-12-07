@@ -11,7 +11,7 @@
   <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     
     <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
       <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
@@ -119,7 +119,7 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 
 
 <h3 id="requirement"><span class="fsicon fs-Requirement">R</span> Requirement <span class="muted">· Anforderung (Requirement)</span></h3>
-<p class="small">ID <code>REQ-…</code> · 8 in the model · e.g.
+<p class="small">ID <code>REQ-…</code> · 9 in the model · e.g.
 <span class="nolink" title="Not in the view of this role">REQ-IMMUT</span> An immutable, off-site backup copy, <span class="nolink" title="Not in the view of this role">REQ-INV</span> Every device and installation is inventoried with an owner, <span class="nolink" title="Not in the view of this role">REQ-MFA</span> Multi-factor authentication for every user</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
@@ -149,8 +149,8 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 
 
 <h3 id="regulation"><span class="fsicon fs-Regulation">R</span> Regulation and obligation <span class="muted">· Regulierung und Pflicht (Regulation)</span></h3>
-<p class="small">ID <code>REG-…</code> · 0 in the model · e.g.
-</p>
+<p class="small">ID <code>REG-…</code> · 12 in the model · e.g.
+<span class="nolink" title="Not in the view of this role">REG-GDPR</span> GDPR (EU) 2016/679, <span class="nolink" title="Not in the view of this role">REG-GDPR-30</span> GDPR Art. 30: records of processing activities, <span class="nolink" title="Not in the view of this role">REG-GDPR-32</span> GDPR Art. 32: security of processing</p>
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
@@ -158,7 +158,7 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 <td lang="de">Die Regulierung als Elternelement, darunter je Pflicht ein Element mit Artikel.</td><td lang="en">The regulation as parent, below it one element per obligation with its article.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Die eigene Umsetzung (das sind Requirements und Prinzipien) und der Nachweis je Gerät (das liefern CMDB und Asset Management). Faustregel: Steht es im Gesetzestext, ist es eine Pflicht; steht es in unserer Richtlinie, ist es ein Requirement.</td><td lang="en">The own implementation (requirements and principles) and the evidence per device (CMDB and asset management). Rule of thumb: if it is in the legal text, it is an obligation; if it is in our policy, it is a requirement.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID (REG-…), Name mit Artikel, Beschreibung, Elternelement</td><td lang="en">ID (REG-…), name with article, description, parent</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
-<td lang="de">Requirement (fordert), Technology Service und Application (gilt für); darüber Virtual CIs, CIs, Assets und Standorte</td><td lang="en">Requirement (demands), technology service and application (applies to); through them Virtual CIs, CIs, assets and locations</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Requirement (fordert), Technology Service und Application (gilt für); darüber CI collections, CIs, Assets und Standorte</td><td lang="en">Requirement (demands), technology service and application (applies to); through them CI collections, CIs, assets and locations</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Informationssicherheit bzw. Datenschutz mit Enterprise Architecture</td><td lang="en">Information security or data protection with Enterprise Architecture</td></tr>
 </tbody></table>
 
@@ -289,11 +289,11 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 <table class="grid"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
-<td lang="de">Service, den IT für Standorte anbietet, z. B. „Managed Windows Server“ oder „WAN Routing“. Er hat einen Service-Typ (Business, Application, Technology), wird von genau einem ABB realisiert und ist die Klammer zum Lösungsbestand: Seine Hardware je Standort ist ein Virtual CI.</td><td lang="en">Service that IT offers for locations, e.g. &#34;Managed Windows Server&#34; or &#34;WAN Routing&#34;. It has a service type (business, application, technology), is realized by exactly one architecture building block (ABB) and links to the solutions landscape: its hardware per location is a Virtual CI.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
+<td lang="de">Service, den IT für Standorte anbietet, z. B. „Managed Windows Server“ oder „WAN Routing“. Er hat einen Service-Typ (Business, Application, Technology), wird von genau einem ABB realisiert und ist die Klammer zum Lösungsbestand: Seine Hardware je Standort ist ein CI collection.</td><td lang="en">Service that IT offers for locations, e.g. &#34;Managed Windows Server&#34; or &#34;WAN Routing&#34;. It has a service type (business, application, technology), is realized by exactly one architecture building block (ABB) and links to the solutions landscape: its hardware per location is a CI collection.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Betriebene, katalogisierte Services mit Service Owner, Service-Typ und Scope (global, regional, lokal).</td><td lang="en">Operated, cataloged services with a service owner, a service type and a scope (global, regional, local).</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Der logische Entwurf (ABB), einzelne Produktversionen (IT Component, SBB) und Anwendungen. Ein Service hat keinen Standort, er wird für Standorte erbracht; nur Hardware steht an einem Standort.</td><td lang="en">The logical design (architecture building block, ABB), single product versions (IT component, solution building block, SBB) and applications. A service has no location, it is provided for locations; only hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID (BB-…, später TS-…), Name, Service-Typ, Service Scope, Lebenszyklus, Service Owner, Standorte, für die er erbracht wird</td><td lang="en">ID (BB-…, later TS-…), name, service type, service scope, lifecycle, service owner, locations it is provided for</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
-<td lang="de">ABB (realisiert durch), Application (nutzt ihn), Plattform, Virtual CIs je Standort (CMDB), Regel-Template</td><td lang="en">ABB (realized by), application (uses it), platform, Virtual CIs per location (CMDB), rule template</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">ABB (realisiert durch), Application (nutzt ihn), Plattform, CI collections je Standort (CMDB), Regel-Template</td><td lang="en">ABB (realized by), application (uses it), platform, CI collections per location (CMDB), rule template</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Service Owner</td><td lang="en">Service owner</td></tr>
 </tbody></table>
 
@@ -351,7 +351,7 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
 <td lang="de">Vom Anbieter betriebener Cloud-Dienst ohne eigene Hardware im Unternehmen. Der Lebenszyklus folgt dem Anbieter, es gibt keine Versionen im klassischen Sinn.</td><td lang="en">Cloud service operated by the vendor with no own hardware in the company. The lifecycle follows the vendor; there are no versions in the classic sense.</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
 <td lang="de">Mail, Identität, Endpoint-Management, Kollaboration als Dienst.</td><td lang="en">Mail, identity, endpoint management, collaboration as a service.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
-<td lang="de">Selbst betriebene Software (IT Component Software). SaaS hat keine Virtual CIs, weil keine Hardware am Standort steht.</td><td lang="en">Self-operated software (IT component software). SaaS has no Virtual CIs because no hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
+<td lang="de">Selbst betriebene Software (IT Component Software). SaaS hat keine CI collections, weil keine Hardware am Standort steht.</td><td lang="en">Self-operated software (IT component software). SaaS has no CI collections because no hardware stands at a location.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">ID, Name, Anbieter, Vertrag, Datenstandort, Lebenszyklus</td><td lang="en">ID, name, vendor, contract, data location, lifecycle</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
 <td lang="de">Provider, Technology service, Capability</td><td lang="en">Provider, technology service, capability</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Service Owner des nutzenden Technology services</td><td lang="en">Service owner of the technology service that uses it</td></tr>
@@ -413,7 +413,7 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 <td lang="de">Standorte mit Adresse und Koordinaten in der Hierarchie Region → Land → Standort (Stadt) → Typ, z. B. EMEA → Deutschland → München → Rechenzentrum (MUC-DC). Stammdaten im EAM-Tool, gespiegelt als Physical Location CI in der CMDB.</td><td lang="en">Sites with address and coordinates in the hierarchy region → country → location (city) → type, e.g. EMEA → Germany → Munich → datacenter (MUC-DC). Master data in the architecture repository, mirrored as a physical location CI in the CMDB.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Räume, Racks (Detail im Asset Management) und Organisationen.</td><td lang="en">Rooms, racks (detail in asset management) and organizations.</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
 <td lang="de">Code, Name, Region, Land, Stadt, Typ, Koordinaten</td><td lang="en">Code, name, region, country, city, type, coordinates</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
-<td lang="de">Technology service (wird erbracht für), Virtual CI, Asset, Physical Location CI</td><td lang="en">Technology service (provided for), Virtual CI, asset, physical location CI</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">Technology service (wird erbracht für), CI collection, Asset, Physical Location CI</td><td lang="en">Technology service (provided for), CI collection, asset, physical location CI</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Enterprise Architecture mit der Leitung der Standort-IT</td><td lang="en">Enterprise Architecture with the site IT lead</td></tr>
 </tbody></table>
 
@@ -425,10 +425,10 @@ and who is accountable. Naming rules and checks are in the <span class="nolink" 
 <thead><tr><th></th><th>Deutsch</th><th>English</th></tr></thead><tbody>
 <tr><td><b>Definition</b><br><span class="muted small">Definition</span></td>
 <td lang="de">Befristete, genehmigte Ausnahme von einem Prinzip für einen nicht konformen Bereich, z. B. die nicht konformen Clients eines Standorts (&lt;LOC&gt;-CLIENT-NC).</td><td lang="en">Time-limited, approved exception from a principle for a non-conformant scope, e.g. the non-conformant clients of a location (&lt;LOC&gt;-CLIENT-NC).</td></tr><tr><td><b>Belongs here</b><br><span class="muted small">Gehört dazu</span></td>
-<td lang="de">Jedes -CLIENT-NC Virtual CI hat genau eine.</td><td lang="en">Every -CLIENT-NC Virtual CI has exactly one.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
+<td lang="de">Jedes -CLIENT-NC CI collection hat genau eine.</td><td lang="en">Every -CLIENT-NC CI collection has exactly one.</td></tr><tr><td><b>Does not belong here / rule of thumb</b><br><span class="muted small">Gehört nicht dazu / Faustregel</span></td>
 <td lang="de">Dauerhafte Abweichungen (dafür braucht es eine ADR).</td><td lang="en">Permanent deviations (they need an ADR).</td></tr><tr><td><b>Mandatory attributes</b><br><span class="muted small">Pflichtattribute</span></td>
-<td lang="de">ID, Bereich (Virtual CI), Owner (Standort-IT), Grund, Prinzip, erteilt am, läuft ab am, Genehmiger</td><td lang="en">ID, scope (Virtual CI), owner (site IT), reason, principle, granted on, expires on, approver</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
-<td lang="de">Virtual CI, Prinzip, Support-Gruppe</td><td lang="en">Virtual CI, principle, support group</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
+<td lang="de">ID, Bereich (CI collection), Owner (Standort-IT), Grund, Prinzip, erteilt am, läuft ab am, Genehmiger</td><td lang="en">ID, scope (CI collection), owner (site IT), reason, principle, granted on, expires on, approver</td></tr><tr><td><b>Key relations</b><br><span class="muted small">Wichtige Beziehungen</span></td>
+<td lang="de">CI collection, Prinzip, Support-Gruppe</td><td lang="en">CI collection, principle, support group</td></tr><tr><td><b>Accountable</b><br><span class="muted small">Verantwortlich</span></td>
 <td lang="de">Architecture Board (genehmigt), Standort-IT (behebt)</td><td lang="en">Architecture Board (approves), site IT (fixes)</td></tr>
 </tbody></table>
 

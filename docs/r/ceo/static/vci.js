@@ -1,4 +1,4 @@
-// Virtual CI builder: form rows <-> rule JSON, live preview via /api/vci/preview
+// CI collection builder: form rows <-> rule JSON, live preview via /api/vci/preview
 (function () {
   const fields = window.VCI_FIELDS, ops = window.VCI_OPS;
   const ta = document.getElementById('rule_json'), conds = document.getElementById('conds');

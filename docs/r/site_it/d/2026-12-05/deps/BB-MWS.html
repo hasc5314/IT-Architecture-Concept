@@ -11,7 +11,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -34,7 +34,7 @@
         <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
-      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
       <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
     <div class="menu"><span>Locations</span>
@@ -48,7 +48,7 @@
       <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
         <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
-    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/vci.html">CI collections</a>
     <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
     <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
     <a href="../../../d/2026-12-05/trace.html">Traceability</a>
@@ -74,134 +74,177 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
 <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWS">Architecture element details</a> · <a href="../../../d/2026-12-05/service/BB-MWS.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 546" class="conceptmap depmap" role="img" aria-label="Dependencies of Managed Windows Server (VM)">
+<div class="concept"><svg viewBox="0 0 1100 638" class="conceptmap depmap" role="img" aria-label="Dependencies of Managed Windows Server (VM)">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="lane" x="4" y="10" width="1092" height="200" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Application and data</text><rect class="lane" x="4" y="218" width="1092" height="316" rx="8"/>
-  <text class="lanelabel" x="14" y="234">Technology</text>
-  <line class="edge" x1="492" y1="262" x2="515" y2="262" marker-end="url(#darr)"/><line class="edge" x1="300" y1="262" x2="324" y2="262" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="216" y1="134" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="394" y1="192" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="394" y1="134" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="216" y1="192" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="873" y1="76" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="695" y1="134" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="695" y1="76" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="873" y1="134" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="683" y1="262" x2="707" y2="262" marker-end="url(#darr)"/><line class="edge" x1="599" y1="284" x2="791" y2="298" marker-end="url(#darr)"/><line class="edge" x1="599" y1="284" x2="791" y2="356" marker-end="url(#darr)"/><line class="edge" x1="599" y1="284" x2="791" y2="414" marker-end="url(#darr)"/><line class="edge" x1="599" y1="284" x2="791" y2="472" marker-end="url(#darr)"/><line class="edge" x1="683" y1="262" x2="898" y2="262" marker-end="url(#darr)"/><line class="edge" x1="599" y1="284" x2="982" y2="298" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="259" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="259" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="401" y="155" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="640" y="155" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="695" y="259" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="259" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2026-12-05/deps/APP-ERP.html"><g class="node fsn-Application">
-    <title>ERP (SAP S/4HANA) · APP-ERP</title>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="200" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Application and data</text><rect class="lane" x="4" y="310" width="1092" height="316" rx="8"/>
+  <text class="lanelabel" x="14" y="326">Technology</text>
+  <line class="edge" x1="492" y1="354" x2="515" y2="354" marker-end="url(#darr)"/><line class="edge" x1="408" y1="376" x2="408" y2="390" marker-end="url(#darr)"/><line class="edge" x1="408" y1="376" x2="408" y2="564" marker-end="url(#darr)"/><line class="edge" x1="300" y1="354" x2="324" y2="354" marker-end="url(#darr)"/><line class="edge" x1="394" y1="168" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="216" y1="168" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="216" y1="226" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="394" y1="284" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="394" y1="226" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="216" y1="284" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="873" y1="168" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="695" y1="226" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="695" y1="168" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="873" y1="226" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="408" y1="506" x2="408" y2="376" marker-end="url(#darr)"/><line class="edge" x1="408" y1="448" x2="408" y2="376" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="572" y1="76" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="683" y1="354" x2="707" y2="354" marker-end="url(#darr)"/><line class="edge" x1="599" y1="376" x2="791" y2="390" marker-end="url(#darr)"/><line class="edge" x1="599" y1="376" x2="791" y2="448" marker-end="url(#darr)"/><line class="edge" x1="599" y1="376" x2="791" y2="506" marker-end="url(#darr)"/><line class="edge" x1="599" y1="376" x2="791" y2="564" marker-end="url(#darr)"/><line class="edge" x1="683" y1="354" x2="898" y2="354" marker-end="url(#darr)"/><line class="edge" x1="599" y1="376" x2="982" y2="390" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="351" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="380" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="351" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="401" y="247" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="640" y="247" text-anchor="middle"><tspan class="halo">uses</tspan></text><text class="elabel" x="312" y="201" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="351" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="351" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-A"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(a): risk analysis and security policies · REG-NIS2-A</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">ERP (SAP S/4HANA)</text>
-    <text x="158" y="66" class="ncount">APP-ERP</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(a):…</text>
+    <text x="158" y="66" class="ncount">REG-NIS2-A</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-E"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(e): vulnerability handling · REG-NIS2-E</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(e):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-E</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-I"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(i): access control and asset management · REG-NIS2-I</title>
+    <rect x="488" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="494" y="38" width="14" height="14" rx="3"/>
+    <text x="514" y="50" class="ntitle small">NIS2 Art. 21(2)(i):…</text>
+    <text x="514" y="66" class="ncount">REG-NIS2-I</text>
+  </g></a><a href="../../../d/2026-12-05/deps/APP-ERP.html"><g class="node fsn-Application">
+    <title>ERP (SAP S/4HANA) · APP-ERP</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">ERP (SAP S/4HANA)</text>
+    <text x="158" y="158" class="ncount">APP-ERP</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-FS.html"><g class="node fsn-Application">
     <title>File Services · APP-FS</title>
-    <rect x="310" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="38" width="14" height="14" rx="3"/>
-    <text x="336" y="50" class="ntitle small">File Services</text>
-    <text x="336" y="66" class="ncount">APP-FS</text>
+    <rect x="310" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="130" width="14" height="14" rx="3"/>
+    <text x="336" y="142" class="ntitle small">File Services</text>
+    <text x="336" y="158" class="ncount">APP-FS</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-HR.html"><g class="node fsn-Application">
     <title>HR &amp; Payroll · APP-HR</title>
-    <rect x="132" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="96" width="14" height="14" rx="3"/>
-    <text x="158" y="108" class="ntitle small">HR &amp; Payroll</text>
-    <text x="158" y="124" class="ncount">APP-HR</text>
+    <rect x="132" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="188" width="14" height="14" rx="3"/>
+    <text x="158" y="200" class="ntitle small">HR &amp; Payroll</text>
+    <text x="158" y="216" class="ncount">APP-HR</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-INTRA.html"><g class="node fsn-Application">
     <title>Intranet Portal · APP-INTRA</title>
-    <rect x="310" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="96" width="14" height="14" rx="3"/>
-    <text x="336" y="108" class="ntitle small">Intranet Portal</text>
-    <text x="336" y="124" class="ncount">APP-INTRA</text>
+    <rect x="310" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="188" width="14" height="14" rx="3"/>
+    <text x="336" y="200" class="ntitle small">Intranet Portal</text>
+    <text x="336" y="216" class="ncount">APP-INTRA</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-MON.html"><g class="node fsn-Application">
     <title>Monitoring · APP-MON</title>
-    <rect x="132" y="148" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="154" width="14" height="14" rx="3"/>
-    <text x="158" y="166" class="ntitle small">Monitoring</text>
-    <text x="158" y="182" class="ncount">APP-MON</text>
+    <rect x="132" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="138" y="246" width="14" height="14" rx="3"/>
+    <text x="158" y="258" class="ntitle small">Monitoring</text>
+    <text x="158" y="274" class="ncount">APP-MON</text>
   </g></a><a href="../../../d/2026-12-05/deps/APP-TIME.html"><g class="node fsn-Application">
     <title>Time &amp; Attendance · APP-TIME</title>
-    <rect x="310" y="148" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="154" width="14" height="14" rx="3"/>
-    <text x="336" y="166" class="ntitle small">Time &amp; Attendance</text>
-    <text x="336" y="182" class="ncount">APP-TIME</text>
+    <rect x="310" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Application)" x="316" y="246" width="14" height="14" rx="3"/>
+    <text x="336" y="258" class="ntitle small">Time &amp; Attendance</text>
+    <text x="336" y="274" class="ncount">APP-TIME</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-ERP-DEV"><g class="node fsn-System">
     <title>ERP Development (DEV) · SYS-ERP-DEV</title>
-    <rect x="611" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="38" width="14" height="14" rx="3"/>
-    <text x="637" y="50" class="ntitle small">ERP Development (DEV)</text>
-    <text x="637" y="66" class="ncount">SYS-ERP-DEV</text>
+    <rect x="611" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="130" width="14" height="14" rx="3"/>
+    <text x="637" y="142" class="ntitle small">ERP Development (DEV)</text>
+    <text x="637" y="158" class="ncount">SYS-ERP-DEV</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-ERP-PRD"><g class="node fsn-System">
     <title>ERP Production (PRD) · SYS-ERP-PRD</title>
-    <rect x="789" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="795" y="38" width="14" height="14" rx="3"/>
-    <text x="815" y="50" class="ntitle small">ERP Production (PRD)</text>
-    <text x="815" y="66" class="ncount">SYS-ERP-PRD</text>
+    <rect x="789" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="795" y="130" width="14" height="14" rx="3"/>
+    <text x="815" y="142" class="ntitle small">ERP Production (PRD)</text>
+    <text x="815" y="158" class="ncount">SYS-ERP-PRD</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-ERP-QAS"><g class="node fsn-System">
     <title>ERP Quality Assurance (QAS) · SYS-ERP-QAS</title>
-    <rect x="611" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="96" width="14" height="14" rx="3"/>
-    <text x="637" y="108" class="ntitle small">ERP Quality Assuran…</text>
-    <text x="637" y="124" class="ncount">SYS-ERP-QAS</text>
+    <rect x="611" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="617" y="188" width="14" height="14" rx="3"/>
+    <text x="637" y="200" class="ntitle small">ERP Quality Assuran…</text>
+    <text x="637" y="216" class="ncount">SYS-ERP-QAS</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=SYS-TIME-PRD"><g class="node fsn-System">
     <title>Time &amp; Attendance Production · SYS-TIME-PRD</title>
-    <rect x="789" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-System)" x="795" y="96" width="14" height="14" rx="3"/>
-    <text x="815" y="108" class="ntitle small">Time &amp; Attendance P…</text>
-    <text x="815" y="124" class="ncount">SYS-TIME-PRD</text>
+    <rect x="789" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-System)" x="795" y="188" width="14" height="14" rx="3"/>
+    <text x="815" y="200" class="ntitle small">Time &amp; Attendance P…</text>
+    <text x="815" y="216" class="ncount">SYS-TIME-PRD</text>
   </g></a><a href="../../../d/2026-12-05/deps/PLT-HDC.html"><g class="node fsn-Platform">
     <title>Hybrid Datacenter Platform · PLT-HDC</title>
-    <rect x="132" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="246" width="14" height="14" rx="3"/>
-    <text x="158" y="258" class="ntitle small">Hybrid Datacenter P…</text>
-    <text x="158" y="274" class="ncount">PLT-HDC</text>
+    <rect x="132" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="338" width="14" height="14" rx="3"/>
+    <text x="158" y="350" class="ntitle small">Hybrid Datacenter P…</text>
+    <text x="158" y="366" class="ncount">PLT-HDC</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-MWS.html"><g class="node fsn-ITComponent focus">
     <title>Managed Windows Server (VM) · BB-MWS</title>
-    <rect x="324" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="246" width="14" height="14" rx="3"/>
-    <text x="350" y="258" class="ntitle small">Managed Windows Ser…</text>
-    <text x="350" y="274" class="ncount">BB-MWS</text>
+    <rect x="324" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="338" width="14" height="14" rx="3"/>
+    <text x="350" y="350" class="ntitle small">Managed Windows Ser…</text>
+    <text x="350" y="366" class="ncount">BB-MWS</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-BKP.html"><g class="node fsn-ITComponent">
+    <title>Backup Service · BB-BKP</title>
+    <rect x="324" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="396" width="14" height="14" rx="3"/>
+    <text x="350" y="408" class="ntitle small">Backup Service</text>
+    <text x="350" y="424" class="ncount">BB-BKP</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-M365BKP.html"><g class="node fsn-ITComponent">
+    <title>M365 Backup (Veeam) · BB-M365BKP</title>
+    <rect x="324" y="448" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="454" width="14" height="14" rx="3"/>
+    <text x="350" y="466" class="ntitle small">M365 Backup (Veeam)</text>
+    <text x="350" y="482" class="ncount">BB-M365BKP</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-MSSQL.html"><g class="node fsn-ITComponent">
+    <title>Managed MS SQL Server · BB-MSSQL</title>
+    <rect x="324" y="506" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="512" width="14" height="14" rx="3"/>
+    <text x="350" y="524" class="ntitle small">Managed MS SQL Server</text>
+    <text x="350" y="540" class="ncount">BB-MSSQL</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-VIRT.html"><g class="node fsn-ITComponent">
+    <title>Virtualization Platform · BB-VIRT</title>
+    <rect x="324" y="564" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="570" width="14" height="14" rx="3"/>
+    <text x="350" y="582" class="ntitle small">Virtualization Platform</text>
+    <text x="350" y="598" class="ncount">BB-VIRT</text>
   </g></a><a href="../../../d/2026-12-05/deps/ABB-MWS.html"><g class="node fsn-ABB">
     <title>Virtual Windows server · ABB-MWS</title>
-    <rect x="515" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="246" width="14" height="14" rx="3"/>
-    <text x="541" y="258" class="ntitle small">Virtual Windows server</text>
-    <text x="541" y="274" class="ncount">ABB-MWS</text>
+    <rect x="515" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="338" width="14" height="14" rx="3"/>
+    <text x="541" y="350" class="ntitle small">Virtual Windows server</text>
+    <text x="541" y="366" class="ncount">ABB-MWS</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ESXI8"><g class="node fsn-ITComponent">
     <title>VMware vSphere ESXi 8 · ITC-ESXI8</title>
-    <rect x="707" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="246" width="14" height="14" rx="3"/>
-    <text x="733" y="258" class="ntitle small">VMware vSphere ESXi 8</text>
-    <text x="733" y="274" class="ncount">ITC-ESXI8</text>
+    <rect x="707" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="338" width="14" height="14" rx="3"/>
+    <text x="733" y="350" class="ntitle small">VMware vSphere ESXi 8</text>
+    <text x="733" y="366" class="ncount">ITC-ESXI8</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016"><g class="node fsn-ITComponent">
     <title>Windows Server 2016 · ITC-WS2016</title>
-    <rect x="707" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="304" width="14" height="14" rx="3"/>
-    <text x="733" y="316" class="ntitle small">Windows Server 2016</text>
-    <text x="733" y="332" class="ncount">ITC-WS2016</text>
+    <rect x="707" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="396" width="14" height="14" rx="3"/>
+    <text x="733" y="408" class="ntitle small">Windows Server 2016</text>
+    <text x="733" y="424" class="ncount">ITC-WS2016</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2019"><g class="node fsn-ITComponent">
     <title>Windows Server 2019 · ITC-WS2019</title>
-    <rect x="707" y="356" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="362" width="14" height="14" rx="3"/>
-    <text x="733" y="374" class="ntitle small">Windows Server 2019</text>
-    <text x="733" y="390" class="ncount">ITC-WS2019</text>
+    <rect x="707" y="448" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="454" width="14" height="14" rx="3"/>
+    <text x="733" y="466" class="ntitle small">Windows Server 2019</text>
+    <text x="733" y="482" class="ncount">ITC-WS2019</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022"><g class="node fsn-ITComponent">
     <title>Windows Server 2022 · ITC-WS2022</title>
-    <rect x="707" y="414" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="420" width="14" height="14" rx="3"/>
-    <text x="733" y="432" class="ntitle small">Windows Server 2022</text>
-    <text x="733" y="448" class="ncount">ITC-WS2022</text>
+    <rect x="707" y="506" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="512" width="14" height="14" rx="3"/>
+    <text x="733" y="524" class="ntitle small">Windows Server 2022</text>
+    <text x="733" y="540" class="ncount">ITC-WS2022</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2025"><g class="node fsn-ITComponent">
     <title>Windows Server 2025 · ITC-WS2025</title>
-    <rect x="707" y="472" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="478" width="14" height="14" rx="3"/>
-    <text x="733" y="490" class="ntitle small">Windows Server 2025</text>
-    <text x="733" y="506" class="ncount">ITC-WS2025</text>
+    <rect x="707" y="564" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="570" width="14" height="14" rx="3"/>
+    <text x="733" y="582" class="ntitle small">Windows Server 2025</text>
+    <text x="733" y="598" class="ncount">ITC-WS2025</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-OS"><g class="node fsn-TechCategory">
     <title>Operating Systems · TRM-OS</title>
-    <rect x="898" y="240" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="246" width="14" height="14" rx="3"/>
-    <text x="924" y="258" class="ntitle small">Operating Systems</text>
-    <text x="924" y="274" class="ncount">TRM-OS</text>
+    <rect x="898" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="338" width="14" height="14" rx="3"/>
+    <text x="924" y="350" class="ntitle small">Operating Systems</text>
+    <text x="924" y="366" class="ncount">TRM-OS</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-VIRT"><g class="node fsn-TechCategory">
     <title>Virtualization · TRM-VIRT</title>
-    <rect x="898" y="298" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="304" width="14" height="14" rx="3"/>
-    <text x="924" y="316" class="ntitle small">Virtualization</text>
-    <text x="924" y="332" class="ncount">TRM-VIRT</text>
+    <rect x="898" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="396" width="14" height="14" rx="3"/>
+    <text x="924" y="408" class="ntitle small">Virtualization</text>
+    <text x="924" y="424" class="ncount">TRM-VIRT</text>
   </g></a>
 </svg></div>
 

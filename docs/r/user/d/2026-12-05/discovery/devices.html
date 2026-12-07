@@ -11,7 +11,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management cockpit</a>
@@ -118,7 +118,7 @@
   const e = L.esc;
   document.getElementById('bd').innerHTML = rows.slice((page - 1) * size, page * size).map((d) => '<tr>' +
     '<td><b>' + e(d.hostname || d.mac_address) + '</b><br><span class="muted small">' + e(d.mac_address) + ' ' + e(d.ip_address) + '</span></td>' +
-    '<td>' + (d.asset_id ? '<a href="' + S.url('/t/asset/asset/row/' + encodeURIComponent(d.asset_id)) + '">' + e(d.asset_id) + '</a>' : '<span class="chip warn">unknown</span>') + '</td>' +
+    '<td>' + (d.asset_id ? '<a href="' + S.url('/t/asset/asset/row/' + encodeURIComponent(d.asset_id)) + '">' + e(d.asset_id) + '</a>' : d.ci_instance_id ? '<span class="chip" title="Configuration item without an IT asset (virtual machine)">CI only</span>' : '<span class="chip warn">unknown</span>') + '</td>' +
     '<td>' + (d.location_code ? '<a href="' + S.url('/locations/' + d.location_code) + '">' + e(d.location_code) + '</a>' : '') + '</td>' +
     '<td class="small">' + e(d.device_type) + '</td>' +
     '<td class="small">' + e(d.os_name) + (d.os_eol ? ' <span class="chip bad">EoL</span>' : '') + '</td>' +

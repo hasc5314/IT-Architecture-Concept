@@ -11,7 +11,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -34,7 +34,7 @@
         <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
-      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
       <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
     <div class="menu"><span>Locations</span>
@@ -48,7 +48,7 @@
       <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
         <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
-    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/vci.html">CI collections</a>
     <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
     <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
     <a href="../../../d/2026-12-05/trace.html">Traceability</a>
@@ -74,55 +74,92 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
 <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-SEG">Architecture element details</a> · <a href="../../../d/2026-12-05/service/BB-SEG.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 222" class="conceptmap depmap" role="img" aria-label="Dependencies of Network Segmentation">
+<div class="concept"><svg viewBox="0 0 1100 372" class="conceptmap depmap" role="img" aria-label="Dependencies of Network Segmentation">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="lane" x="4" y="10" width="1092" height="200" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Technology</text>
-  <line class="edge" x1="492" y1="54" x2="515" y2="54" marker-end="url(#darr)"/><line class="edge" x1="300" y1="54" x2="324" y2="54" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="707" y2="54" marker-end="url(#darr)"/><line class="edge" x1="599" y1="76" x2="791" y2="148" marker-end="url(#darr)"/><line class="edge" x1="599" y1="76" x2="791" y2="90" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="898" y2="54" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="51" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="51" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="695" y="51" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="51" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2026-12-05/deps/PLT-NET.html"><g class="node fsn-Platform">
-    <title>Enterprise Network Platform · PLT-NET</title>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="258" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Technology</text>
+  <line class="edge" x1="492" y1="146" x2="515" y2="146" marker-end="url(#darr)"/><line class="edge" x1="408" y1="168" x2="408" y2="182" marker-end="url(#darr)"/><line class="edge" x1="408" y1="168" x2="408" y2="240" marker-end="url(#darr)"/><line class="edge" x1="300" y1="146" x2="324" y2="146" marker-end="url(#darr)"/><line class="edge" x1="408" y1="298" x2="408" y2="168" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="394" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="572" y1="76" x2="408" y2="124" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="707" y2="146" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="240" marker-end="url(#darr)"/><line class="edge" x1="599" y1="168" x2="791" y2="182" marker-end="url(#darr)"/><line class="edge" x1="683" y1="146" x2="898" y2="146" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="143" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="172" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="97" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="143" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="143" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-A"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(a): risk analysis and security policies · REG-NIS2-A</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Enterprise Network …</text>
-    <text x="158" y="66" class="ncount">PLT-NET</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(a):…</text>
+    <text x="158" y="66" class="ncount">REG-NIS2-A</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-E"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(e): vulnerability handling · REG-NIS2-E</title>
+    <rect x="310" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="316" y="38" width="14" height="14" rx="3"/>
+    <text x="336" y="50" class="ntitle small">NIS2 Art. 21(2)(e):…</text>
+    <text x="336" y="66" class="ncount">REG-NIS2-E</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-I"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(i): access control and asset management · REG-NIS2-I</title>
+    <rect x="488" y="32" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="494" y="38" width="14" height="14" rx="3"/>
+    <text x="514" y="50" class="ntitle small">NIS2 Art. 21(2)(i):…</text>
+    <text x="514" y="66" class="ncount">REG-NIS2-I</text>
+  </g></a><a href="../../../d/2026-12-05/deps/PLT-NET.html"><g class="node fsn-Platform">
+    <title>Enterprise Network Platform · PLT-NET</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Enterprise Network …</text>
+    <text x="158" y="158" class="ncount">PLT-NET</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-SEG.html"><g class="node fsn-ITComponent focus">
     <title>Network Segmentation · BB-SEG</title>
-    <rect x="324" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="38" width="14" height="14" rx="3"/>
-    <text x="350" y="50" class="ntitle small">Network Segmentation</text>
-    <text x="350" y="66" class="ncount">BB-SEG</text>
+    <rect x="324" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="130" width="14" height="14" rx="3"/>
+    <text x="350" y="142" class="ntitle small">Network Segmentation</text>
+    <text x="350" y="158" class="ncount">BB-SEG</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-DSW.html"><g class="node fsn-ITComponent">
+    <title>Distribution Switching · BB-DSW</title>
+    <rect x="324" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="188" width="14" height="14" rx="3"/>
+    <text x="350" y="200" class="ntitle small">Distribution Switching</text>
+    <text x="350" y="216" class="ncount">BB-DSW</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-IFW.html"><g class="node fsn-ITComponent">
+    <title>Internet Firewall · BB-IFW</title>
+    <rect x="324" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="246" width="14" height="14" rx="3"/>
+    <text x="350" y="258" class="ntitle small">Internet Firewall</text>
+    <text x="350" y="274" class="ncount">BB-IFW</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-OT.html"><g class="node fsn-ITComponent">
+    <title>OT Network (Shopfloor) · BB-OT</title>
+    <rect x="324" y="298" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="304" width="14" height="14" rx="3"/>
+    <text x="350" y="316" class="ntitle small">OT Network (Shopfloor)</text>
+    <text x="350" y="332" class="ncount">BB-OT</text>
   </g></a><a href="../../../d/2026-12-05/deps/ABB-SEG.html"><g class="node fsn-ABB">
     <title>Zone-based network segmentation · ABB-SEG</title>
-    <rect x="515" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="38" width="14" height="14" rx="3"/>
-    <text x="541" y="50" class="ntitle small">Zone-based network …</text>
-    <text x="541" y="66" class="ncount">ABB-SEG</text>
+    <rect x="515" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="130" width="14" height="14" rx="3"/>
+    <text x="541" y="142" class="ntitle small">Zone-based network …</text>
+    <text x="541" y="158" class="ncount">ABB-SEG</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9500"><g class="node fsn-ITComponent">
     <title>Cisco Catalyst 9500 · ITC-C9500</title>
-    <rect x="707" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="38" width="14" height="14" rx="3"/>
-    <text x="733" y="50" class="ntitle small">Cisco Catalyst 9500</text>
-    <text x="733" y="66" class="ncount">ITC-C9500</text>
+    <rect x="707" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="130" width="14" height="14" rx="3"/>
+    <text x="733" y="142" class="ntitle small">Cisco Catalyst 9500</text>
+    <text x="733" y="158" class="ncount">ITC-C9500</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111"><g class="node fsn-ITComponent">
     <title>PAN-OS 11.1 · ITC-PANOS111</title>
-    <rect x="707" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="96" width="14" height="14" rx="3"/>
-    <text x="733" y="108" class="ntitle small">PAN-OS 11.1</text>
-    <text x="733" y="124" class="ncount">ITC-PANOS111</text>
+    <rect x="707" y="182" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="188" width="14" height="14" rx="3"/>
+    <text x="733" y="200" class="ntitle small">PAN-OS 11.1</text>
+    <text x="733" y="216" class="ncount">ITC-PANOS111</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PA3410"><g class="node fsn-ITComponent">
     <title>Palo Alto PA-3410 · ITC-PA3410</title>
-    <rect x="707" y="148" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="154" width="14" height="14" rx="3"/>
-    <text x="733" y="166" class="ntitle small">Palo Alto PA-3410</text>
-    <text x="733" y="182" class="ncount">ITC-PA3410</text>
+    <rect x="707" y="240" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="246" width="14" height="14" rx="3"/>
+    <text x="733" y="258" class="ntitle small">Palo Alto PA-3410</text>
+    <text x="733" y="274" class="ncount">ITC-PA3410</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-SEG"><g class="node fsn-TechCategory">
     <title>Network Segmentation · TRM-SEG</title>
-    <rect x="898" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="38" width="14" height="14" rx="3"/>
-    <text x="924" y="50" class="ntitle small">Network Segmentation</text>
-    <text x="924" y="66" class="ncount">TRM-SEG</text>
+    <rect x="898" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="130" width="14" height="14" rx="3"/>
+    <text x="924" y="142" class="ntitle small">Network Segmentation</text>
+    <text x="924" y="158" class="ncount">TRM-SEG</text>
   </g></a>
 </svg></div>
 

@@ -11,7 +11,7 @@
   <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -34,7 +34,7 @@
         <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
-      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
       <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
     <div class="menu"><span>Locations</span>
@@ -48,7 +48,7 @@
       <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
         <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
-    <a href="../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../d/2026-12-05/vci.html">CI collections</a>
     <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
     <a href="../../d/2026-12-05/system-rules.html">System rules</a>
     <a href="../../d/2026-12-05/trace.html">Traceability</a>
@@ -67,87 +67,87 @@
 </header>
 <div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
 <main>
-<h1>Virtual CIs <span class="count">24</span></h1>
-<p class="muted">Virtual CI = technology service + location + rule. Modeled as <code>ConcreteCollection</code>, members as <code>MemberOfCollection</code>.</p>
+<h1>CI collections <span class="count">24</span></h1>
+<p class="muted">CI collection = technology service + location + rule. Modeled as <code>ConcreteCollection</code>, members as <code>MemberOfCollection</code>.</p>
 
 <div class="toolbar">
   
 </div>
 <table class="grid list">
-<thead><tr><th>Virtual CI</th><th>Technology service</th><th>Location</th><th class="num">Live (reference date)</th><th class="num">Materialized</th><th>Evaluated for</th></tr></thead>
-<tbody><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-870F13A12C'">
-<td><a href="../../d/2026-12-05/vci/VCI-870F13A12C.html">BCN-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<thead><tr><th>CI collection</th><th>Technology service</th><th>Location</th><th class="num">Live (reference date)</th><th class="num">Materialized</th><th>Evaluated for</th></tr></thead>
+<tbody><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-739A4701E2'">
+<td><a href="../../d/2026-12-05/vci/VCI-739A4701E2.html">BCN-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>BCN-OF</td><td class="num"><b>167</b></td>
-<td class="num ">167</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-4CE4BFB84C'">
-<td><a href="../../d/2026-12-05/vci/VCI-4CE4BFB84C.html">BER-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">167</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-DA811F82C8'">
+<td><a href="../../d/2026-12-05/vci/VCI-DA811F82C8.html">BER-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>BER-OF</td><td class="num"><b>6</b></td>
-<td class="num ">6</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-C86E49CD1A'">
-<td><a href="../../d/2026-12-05/vci/VCI-C86E49CD1A.html">BLR-RD-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">6</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-CCDBBC962D'">
+<td><a href="../../d/2026-12-05/vci/VCI-CCDBBC962D.html">BLR-RD-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>BLR-RD</td><td class="num"><b>152</b></td>
-<td class="num ">152</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-614C4D1CA5'">
-<td><a href="../../d/2026-12-05/vci/VCI-614C4D1CA5.html">CHI-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">152</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-BB66492804'">
+<td><a href="../../d/2026-12-05/vci/VCI-BB66492804.html">CHI-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>CHI-OF</td><td class="num"><b>311</b></td>
-<td class="num ">311</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-6394A14626'">
-<td><a href="../../d/2026-12-05/vci/VCI-6394A14626.html">DET-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">311</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-8C8486E42A'">
+<td><a href="../../d/2026-12-05/vci/VCI-8C8486E42A.html">DET-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>DET-PL</td><td class="num"><b>263</b></td>
-<td class="num ">263</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-9B9D3B3DE9'">
-<td><a href="../../d/2026-12-05/vci/VCI-9B9D3B3DE9.html">DXB-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">263</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-209D1A2418'">
+<td><a href="../../d/2026-12-05/vci/VCI-209D1A2418.html">DXB-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>DXB-OF</td><td class="num"><b>36</b></td>
-<td class="num ">36</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-D6CD461228'">
-<td><a href="../../d/2026-12-05/vci/VCI-D6CD461228.html">FRA-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">36</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-CC749CE3AE'">
+<td><a href="../../d/2026-12-05/vci/VCI-CC749CE3AE.html">FRA-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>FRA-OF</td><td class="num"><b>4</b></td>
-<td class="num ">4</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-DA1463DAAF'">
-<td><a href="../../d/2026-12-05/vci/VCI-DA1463DAAF.html">GOT-RD-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">4</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-9A95FB160A'">
+<td><a href="../../d/2026-12-05/vci/VCI-9A95FB160A.html">GOT-RD-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>GOT-RD</td><td class="num"><b>133</b></td>
-<td class="num ">133</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-219694D967'">
-<td><a href="../../d/2026-12-05/vci/VCI-219694D967.html">HAM-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">133</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-A82FDC906D'">
+<td><a href="../../d/2026-12-05/vci/VCI-A82FDC906D.html">HAM-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>HAM-OF</td><td class="num"><b>5</b></td>
-<td class="num ">5</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-4B3D36142F'">
-<td><a href="../../d/2026-12-05/vci/VCI-4B3D36142F.html">JNB-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">5</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-552CECF158'">
+<td><a href="../../d/2026-12-05/vci/VCI-552CECF158.html">JNB-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>JNB-PL</td><td class="num"><b>157</b></td>
-<td class="num ">157</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-1DD0650729'">
-<td><a href="../../d/2026-12-05/vci/VCI-1DD0650729.html">LON-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">157</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-EB891AAECF'">
+<td><a href="../../d/2026-12-05/vci/VCI-EB891AAECF.html">LON-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>LON-OF</td><td class="num"><b>332</b></td>
-<td class="num ">332</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-09E72517C6'">
-<td><a href="../../d/2026-12-05/vci/VCI-09E72517C6.html">MIL-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">332</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-AD79AB7833'">
+<td><a href="../../d/2026-12-05/vci/VCI-AD79AB7833.html">MIL-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>MIL-PL</td><td class="num"><b>235</b></td>
-<td class="num ">235</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-9CDB1058FB'">
-<td><a href="../../d/2026-12-05/vci/VCI-9CDB1058FB.html">MTY-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">235</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-FFCDA7A0EA'">
+<td><a href="../../d/2026-12-05/vci/VCI-FFCDA7A0EA.html">MTY-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>MTY-PL</td><td class="num"><b>244</b></td>
-<td class="num ">244</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-7A4C90196A'">
-<td><a href="../../d/2026-12-05/vci/VCI-7A4C90196A.html">MUC-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">244</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-FDCC0B900A'">
+<td><a href="../../d/2026-12-05/vci/VCI-FDCC0B900A.html">MUC-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>MUC-OF</td><td class="num"><b>13</b></td>
-<td class="num ">13</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-DDAE76DD4A'">
-<td><a href="../../d/2026-12-05/vci/VCI-DDAE76DD4A.html">PAR-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">13</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-7105DBB854'">
+<td><a href="../../d/2026-12-05/vci/VCI-7105DBB854.html">PAR-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>PAR-OF</td><td class="num"><b>276</b></td>
-<td class="num ">276</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-B7FE373F7F'">
-<td><a href="../../d/2026-12-05/vci/VCI-B7FE373F7F.html">SAO-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">276</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-1D837369BE'">
+<td><a href="../../d/2026-12-05/vci/VCI-1D837369BE.html">SAO-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>SAO-OF</td><td class="num"><b>181</b></td>
-<td class="num ">181</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-5C694434D4'">
-<td><a href="../../d/2026-12-05/vci/VCI-5C694434D4.html">SEL-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">181</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-E150B36B18'">
+<td><a href="../../d/2026-12-05/vci/VCI-E150B36B18.html">SEL-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>SEL-OF</td><td class="num"><b>158</b></td>
-<td class="num ">158</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-B55DF14A80'">
-<td><a href="../../d/2026-12-05/vci/VCI-B55DF14A80.html">SHA-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">158</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-5B2230007E'">
+<td><a href="../../d/2026-12-05/vci/VCI-5B2230007E.html">SHA-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>SHA-PL</td><td class="num"><b>297</b></td>
-<td class="num ">297</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-D19ADCF866'">
-<td><a href="../../d/2026-12-05/vci/VCI-D19ADCF866.html">SYD-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">297</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-C51E0C5556'">
+<td><a href="../../d/2026-12-05/vci/VCI-C51E0C5556.html">SYD-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>SYD-OF</td><td class="num"><b>127</b></td>
-<td class="num ">127</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-0CB17C6715'">
-<td><a href="../../d/2026-12-05/vci/VCI-0CB17C6715.html">TOR-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">127</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-EBF563D946'">
+<td><a href="../../d/2026-12-05/vci/VCI-EBF563D946.html">TOR-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>TOR-OF</td><td class="num"><b>137</b></td>
-<td class="num ">137</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-386DBC26E5'">
-<td><a href="../../d/2026-12-05/vci/VCI-386DBC26E5.html">TYO-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">137</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-7F321BC60E'">
+<td><a href="../../d/2026-12-05/vci/VCI-7F321BC60E.html">TYO-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>TYO-OF</td><td class="num"><b>233</b></td>
-<td class="num ">233</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-0B4950191E'">
-<td><a href="../../d/2026-12-05/vci/VCI-0B4950191E.html">VIE-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">233</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-7E484643C1'">
+<td><a href="../../d/2026-12-05/vci/VCI-7E484643C1.html">VIE-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>VIE-OF</td><td class="num"><b>113</b></td>
-<td class="num ">113</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-F592940704'">
-<td><a href="../../d/2026-12-05/vci/VCI-F592940704.html">WAW-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">113</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-98A44D5244'">
+<td><a href="../../d/2026-12-05/vci/VCI-98A44D5244.html">WAW-PL-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>WAW-PL</td><td class="num"><b>234</b></td>
-<td class="num ">234</td><td class="muted">2026-12-06</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-E3D7180905'">
-<td><a href="../../d/2026-12-05/vci/VCI-E3D7180905.html">ZRH-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
+<td class="num ">234</td><td class="muted">2026-12-07</td></tr><tr onclick="if(event.target.tagName!=='A')location.href='/vci/VCI-43D924E6AA'">
+<td><a href="../../d/2026-12-05/vci/VCI-43D924E6AA.html">ZRH-OF-MWC-OFFICE</a></td><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
 <td>ZRH-OF</td><td class="num"><b>104</b></td>
-<td class="num ">104</td><td class="muted">2026-12-06</td></tr></tbody></table>
+<td class="num ">104</td><td class="muted">2026-12-07</td></tr></tbody></table>
 <h2>Rule templates</h2>
 <table class="grid"><thead><tr><th>Template</th><th>Technology service</th><th>Name pattern</th><th></th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-BKP.html">TPL-BKP</a></td><td>Backup Service</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-CH.html">TPL-CH</a></td><td>ClickHouse Analytics Cluster</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-DIR.html">TPL-DIR</a></td><td>Directory Service</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-DSW.html">TPL-DSW</a></td><td>Distribution Switching</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-IFW.html">TPL-IFW</a></td><td>Internet Firewall</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-M365A.html">TPL-M365A</a></td><td>Microsoft 365 Apps (Office)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-M365BKP.html">TPL-M365BKP</a></td><td>M365 Backup (Veeam)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-MLS.html">TPL-MLS</a></td><td>Managed Linux Server (VM)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-MSSQL.html">TPL-MSSQL</a></td><td>Managed MS SQL Server</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-MWS.html">TPL-MWS</a></td><td>Managed Windows Server (VM)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-NCB.html">TPL-NCB</a></td><td>Network Config Backup</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-ORA.html">TPL-ORA</a></td><td>Managed Oracle Database</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-OT.html">TPL-OT</a></td><td>OT Network (Shopfloor)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-STO.html">TPL-STO</a></td><td>Enterprise Storage (NetApp AFF)</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-VIRT.html">TPL-VIRT</a></td><td>Virtualization Platform</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr><tr><td><a href="../../d/2026-12-05/t/cmdb/rule_template/row/TPL-WAN.html">TPL-WAN</a></td><td>WAN Routing</td><td><code>{location_code}-{bb_code}</code></td><td></td></tr></tbody></table>

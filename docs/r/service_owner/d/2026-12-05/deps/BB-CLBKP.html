@@ -11,7 +11,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -34,7 +34,7 @@
         <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
-      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
       <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
     <div class="menu"><span>Locations</span>
@@ -48,7 +48,7 @@
       <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
         <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
-    <a href="../../../d/2026-12-05/vci.html">Virtual CIs</a>
+    <a href="../../../d/2026-12-05/vci.html">CI collections</a>
     <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
     <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
     <a href="../../../d/2026-12-05/trace.html">Traceability</a>
@@ -74,49 +74,99 @@
 <p class="muted small">Everything this object is directly related to, in the layers of the <a href="../../../d/2026-12-05/ea/metamodel.html">meta model</a> and in the colours of the
 element types. Click a box to move on; technology services, applications and platforms open their own view. Red outline = past end of life on 2026-12-05.
 <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-CLBKP">Architecture element details</a> · <a href="../../../d/2026-12-05/service/BB-CLBKP.html">Service view</a>.</p>
-<div class="concept"><svg viewBox="0 0 1100 164" class="conceptmap depmap" role="img" aria-label="Dependencies of Client Backup (OneDrive KFM)">
+<div class="concept"><svg viewBox="0 0 1100 464" class="conceptmap depmap" role="img" aria-label="Dependencies of Client Backup (OneDrive KFM)">
   <defs><marker id="darr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
     <path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="lane" x="4" y="10" width="1092" height="142" rx="8"/>
-  <text class="lanelabel" x="14" y="26">Technology</text>
-  <line class="edge" x1="492" y1="54" x2="515" y2="54" marker-end="url(#darr)"/><line class="edge" x1="300" y1="54" x2="324" y2="54" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="707" y2="54" marker-end="url(#darr)"/><line class="edge" x1="683" y1="54" x2="898" y2="54" marker-end="url(#darr)"/><line class="edge" x1="599" y1="76" x2="982" y2="90" marker-end="url(#darr)"/>
-  <text class="elabel" x="504" y="51" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="312" y="51" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="695" y="51" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="51" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
-  <a href="../../../d/2026-12-05/deps/PLT-DWP.html"><g class="node fsn-Platform">
-    <title>Digital Workplace Platform · PLT-DWP</title>
+  <rect class="lane" x="4" y="10" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="26">Motivation</text><rect class="lane" x="4" y="102" width="1092" height="84" rx="8"/>
+  <text class="lanelabel" x="14" y="118">Business</text><rect class="lane" x="4" y="194" width="1092" height="258" rx="8"/>
+  <text class="lanelabel" x="14" y="210">Technology</text>
+  <line class="edge" x1="492" y1="238" x2="515" y2="238" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="332" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="390" marker-end="url(#darr)"/><line class="edge" x1="408" y1="260" x2="408" y2="274" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="695" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="873" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="216" y2="168" marker-end="url(#darr)"/><line class="edge" x1="408" y1="216" x2="394" y2="168" marker-end="url(#darr)"/><line class="edge" x1="300" y1="238" x2="324" y2="238" marker-end="url(#darr)"/><line class="edge" x1="216" y1="76" x2="408" y2="216" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="707" y2="238" marker-end="url(#darr)"/><line class="edge" x1="683" y1="238" x2="898" y2="238" marker-end="url(#darr)"/><line class="edge" x1="599" y1="260" x2="982" y2="274" marker-end="url(#darr)"/>
+  <text class="elabel" x="504" y="235" text-anchor="middle"><tspan class="halo">realized by</tspan></text><text class="elabel" x="408" y="293" text-anchor="middle"><tspan class="halo">composed of</tspan></text><text class="elabel" x="552" y="189" text-anchor="middle"><tspan class="halo">serves value stream</tspan></text><text class="elabel" x="312" y="189" text-anchor="middle"><tspan class="halo">serves customer</tspan></text><text class="elabel" x="312" y="235" text-anchor="middle"><tspan class="halo">offers</tspan></text><text class="elabel" x="312" y="143" text-anchor="middle"><tspan class="halo">applies to</tspan></text><text class="elabel" x="695" y="235" text-anchor="middle"><tspan class="halo">implemented by</tspan></text><text class="elabel" x="790" y="235" text-anchor="middle"><tspan class="halo">classified in</tspan></text>
+  <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=REG-NIS2-C"><g class="node fsn-Regulation">
+    <title>NIS2 Art. 21(2)(c): business continuity and backup · REG-NIS2-C</title>
     <rect x="132" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="38" width="14" height="14" rx="3"/>
-    <text x="158" y="50" class="ntitle small">Digital Workplace P…</text>
-    <text x="158" y="66" class="ncount">PLT-DWP</text>
+    <rect class="ficon" style="fill:var(--fs-Regulation)" x="138" y="38" width="14" height="14" rx="3"/>
+    <text x="158" y="50" class="ntitle small">NIS2 Art. 21(2)(c):…</text>
+    <text x="158" y="66" class="ncount">REG-NIS2-C</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-OFFICE"><g class="node fsn-Organization">
+    <title>Administration (Office Users) · ORG-OFFICE</title>
+    <rect x="132" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="138" y="130" width="14" height="14" rx="3"/>
+    <text x="158" y="142" class="ntitle small">Administration (Off…</text>
+    <text x="158" y="158" class="ncount">ORG-OFFICE</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ORG-RD"><g class="node fsn-Organization">
+    <title>Research &amp; Development · ORG-RD</title>
+    <rect x="310" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Organization)" x="316" y="130" width="14" height="14" rx="3"/>
+    <text x="336" y="142" class="ntitle small">Research &amp; Development</text>
+    <text x="336" y="158" class="ncount">ORG-RD</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BC-IDEA2PROD"><g class="node fsn-BusinessContext">
+    <title>Idea to Product (R&amp;D) · BC-IDEA2PROD</title>
+    <rect x="611" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="617" y="130" width="14" height="14" rx="3"/>
+    <text x="637" y="142" class="ntitle small">Idea to Product (R&amp;D)</text>
+    <text x="637" y="158" class="ncount">BC-IDEA2PROD</text>
+  </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BC-P2P"><g class="node fsn-BusinessContext">
+    <title>Procure to Pay · BC-P2P</title>
+    <rect x="789" y="124" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-BusinessContext)" x="795" y="130" width="14" height="14" rx="3"/>
+    <text x="815" y="142" class="ntitle small">Procure to Pay</text>
+    <text x="815" y="158" class="ncount">BC-P2P</text>
+  </g></a><a href="../../../d/2026-12-05/deps/PLT-DWP.html"><g class="node fsn-Platform">
+    <title>Digital Workplace Platform · PLT-DWP</title>
+    <rect x="132" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-Platform)" x="138" y="222" width="14" height="14" rx="3"/>
+    <text x="158" y="234" class="ntitle small">Digital Workplace P…</text>
+    <text x="158" y="250" class="ncount">PLT-DWP</text>
   </g></a><a href="../../../d/2026-12-05/deps/BB-CLBKP.html"><g class="node fsn-ITComponent focus">
     <title>Client Backup (OneDrive KFM) · BB-CLBKP</title>
-    <rect x="324" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="38" width="14" height="14" rx="3"/>
-    <text x="350" y="50" class="ntitle small">Client Backup (OneD…</text>
-    <text x="350" y="66" class="ncount">BB-CLBKP</text>
+    <rect x="324" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="222" width="14" height="14" rx="3"/>
+    <text x="350" y="234" class="ntitle small">Client Backup (OneD…</text>
+    <text x="350" y="250" class="ncount">BB-CLBKP</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-MDM.html"><g class="node fsn-ITComponent">
+    <title>Endpoint Management (Intune) · BB-MDM</title>
+    <rect x="324" y="274" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="280" width="14" height="14" rx="3"/>
+    <text x="350" y="292" class="ntitle small">Endpoint Management…</text>
+    <text x="350" y="308" class="ncount">BB-MDM</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-ENTRA.html"><g class="node fsn-ITComponent">
+    <title>Entra ID &amp; Conditional Access · BB-ENTRA</title>
+    <rect x="324" y="332" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="338" width="14" height="14" rx="3"/>
+    <text x="350" y="350" class="ntitle small">Entra ID &amp; Conditio…</text>
+    <text x="350" y="366" class="ncount">BB-ENTRA</text>
+  </g></a><a href="../../../d/2026-12-05/deps/BB-M365C.html"><g class="node fsn-ITComponent">
+    <title>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive) · BB-M365C</title>
+    <rect x="324" y="390" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="330" y="396" width="14" height="14" rx="3"/>
+    <text x="350" y="408" class="ntitle small">M365 Collaboration …</text>
+    <text x="350" y="424" class="ncount">BB-M365C</text>
   </g></a><a href="../../../d/2026-12-05/deps/ABB-CLBKP.html"><g class="node fsn-ABB">
     <title>Client data sync to personal cloud storage · ABB-CLBKP</title>
-    <rect x="515" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="38" width="14" height="14" rx="3"/>
-    <text x="541" y="50" class="ntitle small">Client data sync to…</text>
-    <text x="541" y="66" class="ncount">ABB-CLBKP</text>
+    <rect x="515" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ABB)" x="521" y="222" width="14" height="14" rx="3"/>
+    <text x="541" y="234" class="ntitle small">Client data sync to…</text>
+    <text x="541" y="250" class="ncount">ABB-CLBKP</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ODB"><g class="node fsn-ITComponent">
     <title>OneDrive for Business · ITC-ODB</title>
-    <rect x="707" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="38" width="14" height="14" rx="3"/>
-    <text x="733" y="50" class="ntitle small">OneDrive for Business</text>
-    <text x="733" y="66" class="ncount">ITC-ODB</text>
+    <rect x="707" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-ITComponent)" x="713" y="222" width="14" height="14" rx="3"/>
+    <text x="733" y="234" class="ntitle small">OneDrive for Business</text>
+    <text x="733" y="250" class="ncount">ITC-ODB</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-BACKUP"><g class="node fsn-TechCategory">
     <title>Backup &amp; Recovery · TRM-BACKUP</title>
-    <rect x="898" y="32" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="38" width="14" height="14" rx="3"/>
-    <text x="924" y="50" class="ntitle small">Backup &amp; Recovery</text>
-    <text x="924" y="66" class="ncount">TRM-BACKUP</text>
+    <rect x="898" y="216" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="222" width="14" height="14" rx="3"/>
+    <text x="924" y="234" class="ntitle small">Backup &amp; Recovery</text>
+    <text x="924" y="250" class="ncount">TRM-BACKUP</text>
   </g></a><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENT"><g class="node fsn-TechCategory">
     <title>Client Platforms · TRM-CLIENT</title>
-    <rect x="898" y="90" width="168" height="44" rx="7"/>
-    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="96" width="14" height="14" rx="3"/>
-    <text x="924" y="108" class="ntitle small">Client Platforms</text>
-    <text x="924" y="124" class="ncount">TRM-CLIENT</text>
+    <rect x="898" y="274" width="168" height="44" rx="7"/>
+    <rect class="ficon" style="fill:var(--fs-TechCategory)" x="904" y="280" width="14" height="14" rx="3"/>
+    <text x="924" y="292" class="ntitle small">Client Platforms</text>
+    <text x="924" y="308" class="ncount">TRM-CLIENT</text>
   </g></a>
 </svg></div>
 

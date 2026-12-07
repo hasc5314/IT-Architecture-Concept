@@ -11,7 +11,7 @@
   <a class="brand" href="../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/faq.html">FAQ</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -34,7 +34,7 @@
         <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
-      <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">Virtual CIs (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
+      <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
     <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
       <div class="drop"><a href="../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../d/2027-02-01/t/asset/person.html">People</a><a href="../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
     <div class="menu"><span>Locations</span>
@@ -48,7 +48,7 @@
       <div class="drop"><a href="../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../d/2027-02-01/discovery.html">Client-Funnel</a>
         <a href="../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../d/2027-02-01/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
     <a href="../../d/2027-02-01/software.html">Software &amp; EoL</a>
-    <a href="../../d/2027-02-01/vci.html">Virtual CIs</a>
+    <a href="../../d/2027-02-01/vci.html">CI collections</a>
     <a href="../../d/2027-02-01/rules.html">Mapping rules</a>
     <a href="../../d/2027-02-01/system-rules.html">System rules</a>
     <a href="../../d/2027-02-01/trace.html">Traceability</a>
@@ -73,78 +73,107 @@
 exist, <b>configuration follows</b> by rules, and <b>what the systems measure</b> keeps both honest.</p>
 </section>
 
-<svg viewBox="0 0 1100 372" class="conceptmap intro-map" role="img" aria-label="The chain from business capability to asset, with the measured AS-IS view feeding back">
+
+<svg viewBox="0 0 1100 404" class="conceptmap intro-map" role="img" aria-label="The chain from business capability to IT asset in three zones, with the measured AS-IS view and two kinds of exceptions">
   <defs><marker id="iarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
-  <rect class="band arch" x="12" y="58" width="604" height="150" rx="10"/><text class="bandlabel" x="26" y="82">ARCHITECTURE · decides what may exist</text>
-  <rect class="band cfg" x="620" y="58" width="468" height="150" rx="10"/><text class="bandlabel" x="634" y="82">CONFIGURATION · follows by rules</text>
-  <rect class="band asis" x="620" y="262" width="468" height="96" rx="10"/><text class="bandlabel" x="634" y="284">AS-IS · what the systems measure</text>
+  <rect class="band arch" x="12" y="58" width="604" height="176" rx="10"/><text class="bandlabel" x="26" y="82">1 · ARCHITECTURE · decides what may exist</text>
+  <rect class="band cfg" x="620" y="58" width="306" height="176" rx="10"/><text class="bandlabel" x="634" y="82">2 · CONFIGURATION · follows by rules</text>
+  <rect class="band itam" x="930" y="58" width="158" height="176" rx="10"/><text class="bandlabel" x="942" y="82">3 · REALITY / ITAM</text>
+  <rect class="band asis" x="452" y="286" width="636" height="106" rx="10"/><text class="bandlabel" x="466" y="306">AS-IS · what the systems measure</text>
   <text class="why" x="12" y="30">Why? Drivers, goals and principles guide every decision. Each element below links to its live list.</text>
   
   <line class="edge" x1="156" y1="154.0" x2="176" y2="154.0" marker-end="url(#iarr)"/>
   <a href="../../d/2027-02-01/ea/capabilities.html"><g class="node ibox arch"><rect x="24" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="90.0" y="124" text-anchor="middle">Business capability</text>
-    <text class="iwhat" x="90.0" y="142" text-anchor="middle">what the company must be</text><text class="iwhat" x="90.0" y="154" text-anchor="middle">able to do</text>
+    <text class="ititle" x="90.0" y="122" text-anchor="middle">Business capability</text>
+    
+    <text class="iwhat" x="90.0" y="140" text-anchor="middle">what the company must be</text><text class="iwhat" x="90.0" y="152" text-anchor="middle">able to do</text>
     <text class="inum" x="90.0" y="196" text-anchor="middle">27</text></g></a>
   
   <line class="edge" x1="308" y1="154.0" x2="328" y2="154.0" marker-end="url(#iarr)"/>
-  <a href="../../d/2027-02-01/deps.html"><g class="node ibox arch"><rect x="176" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="242.0" y="124" text-anchor="middle">Application</text>
-    <text class="iwhat" x="242.0" y="142" text-anchor="middle">software the business</text><text class="iwhat" x="242.0" y="154" text-anchor="middle">works with</text>
-    <text class="inum" x="242.0" y="196" text-anchor="middle">13</text></g></a>
+  <a href="../../d/2027-02-01/service-layer.html"><g class="node ibox arch"><rect x="176" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="242.0" y="122" text-anchor="middle">Business service &amp;</text><text class="ititle" x="242.0" y="137" text-anchor="middle">offering</text>
+    
+    <text class="iwhat" x="242.0" y="155" text-anchor="middle">what the business</text><text class="iwhat" x="242.0" y="167" text-anchor="middle">orders, with its service</text><text class="iwhat" x="242.0" y="179" text-anchor="middle">level</text>
+    <text class="inum" x="242.0" y="196" text-anchor="middle">8</text></g></a>
   
   <line class="edge" x1="460" y1="154.0" x2="480" y2="154.0" marker-end="url(#iarr)"/>
-  <a href="../../d/2027-02-01/services.html"><g class="node ibox arch"><rect x="328" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="394.0" y="124" text-anchor="middle">Technology service</text>
-    <text class="iwhat" x="394.0" y="142" text-anchor="middle">what IT provides, for</text><text class="iwhat" x="394.0" y="154" text-anchor="middle">which sites</text>
-    <text class="inum" x="394.0" y="196" text-anchor="middle">34</text></g></a>
+  <a href="../../d/2027-02-01/deps.html"><g class="node ibox arch"><rect x="328" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="394.0" y="122" text-anchor="middle">Business</text><text class="ititle" x="394.0" y="137" text-anchor="middle">application</text>
+    
+    <text class="iwhat" x="394.0" y="155" text-anchor="middle">logical blueprint, not</text><text class="iwhat" x="394.0" y="167" text-anchor="middle">its installations</text>
+    <text class="inum" x="394.0" y="196" text-anchor="middle">13</text></g></a>
   
   <line class="edge" x1="612" y1="154.0" x2="632" y2="154.0" marker-end="url(#iarr)"/>
-  <a href="../../d/2027-02-01/ea/trm.html"><g class="node ibox arch"><rect x="480" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="546.0" y="124" text-anchor="middle">Building block</text>
-    <text class="iwhat" x="546.0" y="142" text-anchor="middle">logical design (ABB) and</text><text class="iwhat" x="546.0" y="154" text-anchor="middle">the products that</text><text class="iwhat" x="546.0" y="166" text-anchor="middle">implement it (SBB)</text>
-    <text class="inum" x="546.0" y="196" text-anchor="middle">85</text></g></a>
+  <a href="../../d/2027-02-01/services.html"><g class="node ibox arch"><rect x="480" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="546.0" y="122" text-anchor="middle">Technology service</text><text class="ititle" x="546.0" y="137" text-anchor="middle">&amp; building blocks</text>
+    
+    <text class="iwhat" x="546.0" y="155" text-anchor="middle">one ABB, approved SBBs,</text><text class="iwhat" x="546.0" y="167" text-anchor="middle">the decisions (ADRs)</text>
+    <text class="inum" x="546.0" y="196" text-anchor="middle">26</text></g></a>
   
   <line class="edge" x1="764" y1="154.0" x2="784" y2="154.0" marker-end="url(#iarr)"/>
   <a href="../../d/2027-02-01/vci.html"><g class="node ibox cfg"><rect x="632" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="698.0" y="124" text-anchor="middle">Virtual CI</text>
-    <text class="iwhat" x="698.0" y="142" text-anchor="middle">the service&#39;s hardware</text><text class="iwhat" x="698.0" y="154" text-anchor="middle">at one site, found by a</text><text class="iwhat" x="698.0" y="166" text-anchor="middle">rule</text>
+    <text class="ititle" x="698.0" y="122" text-anchor="middle">CI collection</text><text class="ititle" x="698.0" y="137" text-anchor="middle">(service × site)</text>
+    
+    <text class="iwhat" x="698.0" y="155" text-anchor="middle">the service instance at</text><text class="iwhat" x="698.0" y="167" text-anchor="middle">one site, members by</text><text class="iwhat" x="698.0" y="179" text-anchor="middle">rule</text>
     <text class="inum" x="698.0" y="196" text-anchor="middle">186</text></g></a>
   
   <line class="edge" x1="916" y1="154.0" x2="936" y2="154.0" marker-end="url(#iarr)"/>
   <a href="../../d/2027-02-01/t/cmdb/ci.html"><g class="node ibox cfg"><rect x="784" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="850.0" y="124" text-anchor="middle">CI</text>
-    <text class="iwhat" x="850.0" y="142" text-anchor="middle">one configured device or</text><text class="iwhat" x="850.0" y="154" text-anchor="middle">installation</text>
-    <text class="inum" x="850.0" y="196" text-anchor="middle">11,914</text></g></a>
+    <text class="ititle" x="850.0" y="122" text-anchor="middle">Configuration items</text>
+    
+    <text class="iwhat" x="850.0" y="140" text-anchor="middle">physical, virtual and</text><text class="iwhat" x="850.0" y="152" text-anchor="middle">software</text>
+    <text class="inum" x="850.0" y="196" text-anchor="middle">30,125</text></g></a>
   
   
-  <a href="../../d/2027-02-01/t/asset/asset.html"><g class="node ibox cfg"><rect x="936" y="104" width="132" height="100" rx="8"/>
-    <text class="ititle" x="1002.0" y="124" text-anchor="middle">Asset</text>
-    <text class="iwhat" x="1002.0" y="142" text-anchor="middle">what was bought: cost,</text><text class="iwhat" x="1002.0" y="154" text-anchor="middle">contract, owner</text>
-    <text class="inum" x="1002.0" y="196" text-anchor="middle">11,914</text></g></a>
+  <a href="../../d/2027-02-01/t/asset/asset.html"><g class="node ibox itam"><rect x="936" y="104" width="132" height="100" rx="8"/>
+    <text class="ititle" x="1002.0" y="122" text-anchor="middle">IT assets</text>
+    
+    <text class="iwhat" x="1002.0" y="140" text-anchor="middle">hardware, licences,</text><text class="iwhat" x="1002.0" y="152" text-anchor="middle">contracts; in use or in</text><text class="iwhat" x="1002.0" y="164" text-anchor="middle">stock</text>
+    <text class="inum" x="1002.0" y="196" text-anchor="middle">11,145</text></g></a>
   
   
-  <a href="../../d/2027-02-01/discovery/sources.html"><g class="node ibox asis"><rect x="740" y="294" width="336" height="52" rx="8"/>
-    <text class="ititle" x="908" y="314" text-anchor="middle">Endpoint management, network, directory, protection</text>
-    <text class="iwhat" x="908" y="332" text-anchor="middle">7 sources see 12,281 devices</text></g></a>
-  <line class="edge" x1="850.0" y1="294" x2="850.0" y2="204" marker-end="url(#iarr)"/>
-  <line class="edge" x1="1002.0" y1="294" x2="1002.0" y2="204" marker-end="url(#iarr)"/>
-  <text class="elabel" x="856.0" y="246">maps to</text><text class="elabel" x="1008.0" y="246">keeps current</text>
-  <a href="../../d/2027-02-01/discovery.html"><g class="node ibox warn"><rect x="330" y="294" width="250" height="52" rx="8"/>
-    <text class="ititle" x="455" y="314" text-anchor="middle">Error report per site</text>
-    <text class="iwhat" x="455" y="332" text-anchor="middle">371 devices on the network without an asset</text></g></a>
-  <line class="edge" x1="740" y1="320" x2="580" y2="320" marker-end="url(#iarr)"/>
-  <text class="elabel" x="596" y="312">no match</text>
+  <text class="isub" x="546.0" y="222" text-anchor="middle">34 ABB · 51 SBB · 37 ADR</text>
+  <text class="isub" x="850.0" y="216" text-anchor="middle">11,140 physical · 774 virtual</text>
+  <text class="isub" x="850.0" y="228" text-anchor="middle">18,211 software (N:1)</text>
+  <text class="isub" x="1002.0" y="216" text-anchor="middle">11,140 hardware · 5 licences</text>
+  <text class="isub" x="1002.0" y="228" text-anchor="middle">10 contracts · 315 in stock</text>
+  <a href="../../d/2027-02-01/discovery/sources.html"><g class="node ibox asis"><rect x="752" y="318" width="324" height="56" rx="8"/>
+    <text class="ititle" x="914" y="338" text-anchor="middle">Discovery sources</text>
+    <text class="iwhat" x="914" y="354" text-anchor="middle">endpoint management, network, directory, protection</text>
+    <text class="iwhat" x="914" y="368" text-anchor="middle">7 sources see 12,281 devices</text></g></a>
+  <line class="edge" x1="850.0" y1="318" x2="850.0" y2="234" marker-end="url(#iarr)"/>
+  <line class="edge" x1="1002.0" y1="318" x2="1002.0" y2="234" marker-end="url(#iarr)"/>
+  <text class="elabel" x="856.0" y="276">maps to</text><text class="elabel" x="1008.0" y="276">keeps current</text>
+  <a href="../../d/2027-02-01/discovery__f5fd766e23.html"><g class="node ibox warn"><rect x="472" y="318" width="236" height="64" rx="8"/>
+    <text class="ititle" x="590" y="338" text-anchor="middle">Unmatched hardware</text>
+    <text class="iwhat" x="590" y="354" text-anchor="middle">371 devices without asset or CI (shadow IT)</text>
+    <text class="iown" x="590" y="371" text-anchor="middle">owner: site IT lead</text></g></a>
+  <line class="edge" x1="752" y1="346" x2="708" y2="346" marker-end="url(#iarr)"/>
+  <text class="elabel" x="714" y="338">no match</text>
+  <a href="../../d/2027-02-01/governance.html#compliance"><g class="node ibox warn"><rect x="170" y="318" width="270" height="64" rx="8"/>
+    <text class="ititle" x="305" y="338" text-anchor="middle">SBB / EoL compliance drift</text>
+    <text class="iwhat" x="305" y="354" text-anchor="middle">2,289 systems off the approved SBB or end of life</text>
+    <text class="iown" x="305" y="371" text-anchor="middle">owner: service owner</text></g></a>
+  <line class="edge" x1="662" y1="204" x2="420" y2="318" marker-end="url(#iarr)"/>
+  <text class="elabel" x="330" y="290">drops out of the rule</text>
+  <text class="why small" x="12" y="336">Reconciliation &amp;</text>
+  <text class="why small" x="12" y="352">drift exceptions:</text>
+  <text class="why small" x="12" y="368">two kinds, two owners</text>
 </svg>
 
+
 <div class="intro-steps">
-  <section class="card"><h3>1 · Architecture decides</h3><p>Capabilities need applications, applications use technology services, each service has one
-    logical design and approved products. Standards, principles and decisions say what may be used.</p>
+  <section class="card"><h3>1 · Architecture decides</h3><p>Capabilities are served by business services with a service level. Business
+    applications (the logical blueprint) and those services use technology services; each has one logical design (ABB), approved
+    products (SBBs) and the decisions (ADRs) behind them.</p>
     <p class="small"><a href="../../d/2027-02-01/governance.html">Governance</a> · <a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a> · <a href="../../d/2027-02-01/adr.html">Decisions</a></p></section>
-  <section class="card"><h3>2 · Configuration follows</h3><p>A rule per service and site collects the matching devices into a Virtual CI. What does not
-    fit the standard drops out and is visible at once, with a responsible owner.</p>
-    <p class="small"><a href="../../d/2027-02-01/vci.html">Virtual CIs</a> · <a href="../../d/2027-02-01/rules.html">Mapping rules</a> · <a href="../../d/2027-02-01/compliance.html">Compliance</a></p></section>
-  <section class="card"><h3>3 · Reality closes the loop</h3><p>The systems that see devices every day keep the assets current. Anything on the network
-    without an asset goes to the error report of the site where it appears.</p>
+  <section class="card"><h3>2 · Configuration follows</h3><p>A rule per service and site collects the matching configuration items into a CI collection, the
+    service instance at that site. Physical and virtual systems count alike; what does not fit the standard drops out as drift, owned by
+    the service owner.</p>
+    <p class="small"><a href="../../d/2027-02-01/vci.html">CI collections</a> · <a href="../../d/2027-02-01/rules.html">Mapping rules</a> · <a href="../../d/2027-02-01/compliance.html">Compliance</a></p></section>
+  <section class="card"><h3>3 · Reality closes the loop</h3><p>IT assets are what was bought: hardware in use or in stock, licences and contracts. A virtual
+    machine is a CI, not an asset. The systems that see devices every day keep both current; hardware nobody registered is shadow IT
+    for the site IT lead.</p>
     <p class="small"><a href="../../d/2027-02-01/discovery.html">Client funnel</a> · <a href="../../d/2027-02-01/discovery/sources.html">Data sources</a> · <a href="../../d/2027-02-01/locations.html">Sites</a></p></section>
 </div>
 

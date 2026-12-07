@@ -11,7 +11,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management cockpit</a>
@@ -72,7 +72,7 @@
 <p class="muted">Assembly Ave 1, Detroit · Americas / Plants
  · 0 people · <span class="nolink" title="Not in the view of this role">EA</span> · <a href="../../../d/2026-12-05/t/asset/asset.html?location_code=DET-PL">Assets</a></p>
 
-<p class="muted">A location has two views. <b>Hardware here</b>: what physically sits at this location, grouped into Virtual CIs.
+<p class="muted">A location has two views. <b>Hardware here</b>: what physically sits at this location, grouped into CI collections.
 <b>Services for this location</b>: which technology services supply it, no matter where their hardware sits. Global services such as the directory service
 or M365 supply all locations. Regional services come from the region's data center, local ones from the location itself.
 <a href="../../../d/2026-12-05/concept.html">Concept</a></p>
@@ -230,10 +230,10 @@ or M365 supply all locations. Regional services come from the region's data cent
 <div class="cols" style="margin-top:18px">
 <section>
 <h2>Services for this location</h2>
-<table class="grid"><thead><tr><th>technology service</th><th>Scope</th><th>Delivered from</th><th>Virtual CI</th><th class="num">CIs</th><th class="num">EoL excl.</th></tr></thead>
+<table class="grid"><thead><tr><th>technology service</th><th>Scope</th><th>Delivered from</th><th>CI collection</th><th class="num">CIs</th><th class="num">EoL excl.</th></tr></thead>
 <tbody><tr><td><span class="nolink" title="Not in the view of this role">AD Forest Recovery</span><br><span class="muted small">Backup &amp; Recovery, Identity &amp; Access</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Client Backup (OneDrive KFM)</span><br><span class="muted small">Backup &amp; Recovery, Client Platforms</span></td>
 <td class="small"><span class="chip">global</span></td>
@@ -245,11 +245,11 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">DNS, DHCP &amp; IPAM</span><br><span class="muted small">DNS, DHCP &amp; IPAM</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Directory Service</span><br><span class="muted small">Identity &amp; Access</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Endpoint Management (Intune)</span><br><span class="muted small">Endpoint Management</span></td>
 <td class="small"><span class="chip">global</span></td>
@@ -265,7 +265,7 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">M365 Backup (Veeam)</span><br><span class="muted small">Backup &amp; Recovery, Productivity &amp; Collaboration Suites</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</span><br><span class="muted small">Productivity &amp; Collaboration Suites</span></td>
 <td class="small"><span class="chip">global</span></td>
@@ -273,11 +273,11 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Network Config Backup</span><br><span class="muted small">Backup &amp; Recovery, Network Management</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Network Segmentation</span><br><span class="muted small">Network Segmentation</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Power Platform</span><br><span class="muted small">Workflow Automation</span></td>
 <td class="small"><span class="chip">global</span></td>
@@ -285,7 +285,7 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Remote Access VPN (GlobalProtect)</span><br><span class="muted small">Remote Access</span></td>
 <td class="small"><span class="chip">global</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Distribution Switching</span><br><span class="muted small">Switching, Network Operating Systems</span></td>
 <td class="small"><span class="chip">local</span></td>
@@ -313,55 +313,55 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Backup Service</span><br><span class="muted small">Backup &amp; Recovery, Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">ClickHouse Analytics Cluster</span><br><span class="muted small">Analytics Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Database Backup</span><br><span class="muted small">Backup &amp; Recovery, Relational Databases, Analytics Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Enterprise Storage (NetApp AFF)</span><br><span class="muted small">Storage Systems</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Internet Firewall</span><br><span class="muted small">Firewalls &amp; Internet Access, Network Operating Systems</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Managed Linux Server (VM)</span><br><span class="muted small">Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Managed MS SQL Server</span><br><span class="muted small">Relational Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Managed Oracle Database</span><br><span class="muted small">Relational Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Managed Windows Server (VM)</span><br><span class="muted small">Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">S3 Object Storage (immutable)</span><br><span class="muted small">Object Storage</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Virtualization Platform</span><br><span class="muted small">Virtualization, Server Hardware</span></td>
 <td class="small"><span class="chip">regional</span></td>
-<td class="small"><span class="muted">no Virtual CI</span></td>
+<td class="small"><span class="muted">no CI collection</span></td>
 <td class="small"><span class="muted">–</span></td>
 <td class="num"></td><td class="num "></td></tr></tbody></table>
 </section>
 <section>
 <h2>Hardware here</h2>
-<h3>Virtual CIs at this location</h3>
-<table class="grid"><thead><tr><th>Virtual CI</th><th>technology service / accountable</th><th class="num">CIs</th></tr></thead>
-<tbody><tr><td class="muted" colspan="3">No Virtual CIs.</td></tr></tbody></table>
+<h3>CI collections at this location</h3>
+<table class="grid"><thead><tr><th>CI collection</th><th>technology service / accountable</th><th class="num">CIs</th></tr></thead>
+<tbody><tr><td class="muted" colspan="3">No CI collections.</td></tr></tbody></table>
 <h3>Assets by type</h3>
 <table class="grid"><tbody><tr><td class="muted">No assets.</td></tr></tbody></table>
 <h3>Software on the hardware here</h3>
