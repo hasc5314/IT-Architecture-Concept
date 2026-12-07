@@ -158,8 +158,11 @@
   function exportAdrs() {
     const md = ['# Architecture decision log', '', 'IT Estate Simulator, played ' + new Date().toISOString().slice(0, 10), ''].concat(st.adrs.map((a, i) => [
       '## ADR-' + String(i + 1).padStart(3, '0') + ': ' + a.title.replace(/^ADR:\s*/, ''), '', '- Date: ' + M.qLabel(a.q), '- Trigger: ' + a.id, '', '**Context.** ' + a.context, '', '**Decision.** ' + a.decision, '', '**Consequences.** ' + a.consequence, '', '**Alternatives considered.** ' + a.alternatives.join('; '), ''].join('\n')));
-    const blob = new Blob([md.join('\n')], { type: 'text/markdown' });
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'adr-log.md'; a.click();
+    const text = md.join('\n');
+    try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown' })); a.download = 'adr-log.md'; a.click(); } catch (e) { /* sandboxed viewer */ }
+    modal(`<h2>ADR log</h2><p class="small muted">If the download did not start, copy the Markdown below.</p><textarea id="adr-md" rows="16" style="font-family:monospace;font-size:12px">${esc(text)}</textarea><div class="actions"><button id="btn-copy">Copy</button><button class="ghost" id="btn-close2">Close</button></div>`);
+    $('btn-copy').onclick = () => { const t = $('adr-md'); t.select(); (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject()).then(() => { $('btn-copy').textContent = 'Copied'; }, () => { document.execCommand('copy'); $('btn-copy').textContent = 'Copied'; }); };
+    $('btn-close2').onclick = () => { closeModal(); if (st.done) showEnd(); };
   }
 
   function ticker(text, cls) {
