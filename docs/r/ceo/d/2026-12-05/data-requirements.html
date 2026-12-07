@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data requirements</title>
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        
+        <a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a>
+        <a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        
+        
+        
+        
+        
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        
+      </div></div>
+    
+    
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a>
+        </div></div>
+    
+    
+    
+    
+    
+    
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../../r/ceo/index.html" selected>CEO</option><option value="../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" >a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious.</div>
+<main>
+<h1>What information the concept needs</h1>
+<p class="lead">To show the chain from capability to asset working, these elements must exist, at this level of detail, from these
+sources, linked by these keys. Each requirement is checked live against the demo data (Baseline 2026-12-05); a gap shows where
+the chain breaks. Table-level detail is in the <a href="../../d/2026-12-05/dictionary.html">data dictionary</a>.</p>
+
+<svg viewBox="0 0 1090 636" class="conceptmap dr-map" role="img" aria-label="Elements and how they are linked, with cardinalities">
+  <defs><marker id="drarr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a8194"/></marker></defs>
+  <path class="edge" d="M135.0,40 C135.0,8 945.0,8 945.0,40" fill="none" marker-end="url(#drarr)"/>
+  <text class="elabel" x="545" y="20" text-anchor="middle">composed of · N:M</text>
+  <path class="edge" d="M1060,328 L1080,328 L1080,68 L1060,68" fill="none" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="1076" y="250" text-anchor="end">instance of · N:1</text>
+  <line class="edge" x1="250" y1="68.0" x2="290" y2="68.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="270.0" y="64.0" text-anchor="middle">N:M</text><line class="edge" x1="560" y1="68.0" x2="520" y2="68.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="540.0" y="64.0" text-anchor="middle">N:M</text><line class="edge" x1="790" y1="68.0" x2="830" y2="68.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="810.0" y="64.0" text-anchor="middle">N:M</text><line class="edge" x1="945.0" y1="96" x2="945.0" y2="170" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="945.0" y="129.0" text-anchor="middle">1:1</text><line class="edge" x1="830" y1="198.0" x2="790" y2="198.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="810.0" y="194.0" text-anchor="middle">1:N</text><line class="edge" x1="520" y1="198.0" x2="560" y2="198.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="540.0" y="194.0" text-anchor="middle">N:M</text><line class="edge" x1="675.0" y1="430" x2="675.0" y2="226" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="675.0" y="324.0" text-anchor="middle">N:1</text><line class="edge" x1="675.0" y1="430" x2="945.0" y2="356" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="810.0" y="389.0" text-anchor="middle">N:M by rule</text><line class="edge" x1="675.0" y1="430" x2="135.0" y2="356" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="405.0" y="389.0" text-anchor="middle">N:1</text><line class="edge" x1="675.0" y1="560" x2="675.0" y2="486" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="675.0" y="519.0" text-anchor="middle">1:1 · VM 0</text><line class="edge" x1="790" y1="588.0" x2="830" y2="588.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="810.0" y="584.0" text-anchor="middle">N:M</text><line class="edge" x1="250" y1="458.0" x2="560" y2="458.0" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="405.0" y="454.0" text-anchor="middle">N:1</text><line class="edge" x1="135.0" y1="486" x2="675.0" y2="560" marker-end="url(#drarr)"/>
+  <text class="elabel bg" x="405.0" y="519.0" text-anchor="middle">N:1</text>
+  <a href="#bsvc"><g class="node ibox arch"><rect x="20" y="40" width="230" height="56" rx="8"/>
+    <text class="ititle" x="135.0" y="73" text-anchor="middle">Business service &amp; offering</text></g></a><a href="#cap"><g class="node ibox arch"><rect x="290" y="40" width="230" height="56" rx="8"/>
+    <text class="ititle" x="405.0" y="73" text-anchor="middle">Business capability</text></g></a><a href="#app"><g class="node ibox arch"><rect x="560" y="40" width="230" height="56" rx="8"/>
+    <text class="ititle" x="675.0" y="73" text-anchor="middle">Business application</text></g></a><a href="#tsvc"><g class="node ibox arch"><rect x="830" y="40" width="230" height="56" rx="8"/>
+    <text class="ititle" x="945.0" y="73" text-anchor="middle">Technology service</text></g></a><a href="#adr"><g class="node ibox arch"><rect x="290" y="170" width="230" height="56" rx="8"/>
+    <text class="ititle" x="405.0" y="203" text-anchor="middle">Architecture decision (ADR)</text></g></a><a href="#sbb"><g class="node ibox arch"><rect x="560" y="170" width="230" height="56" rx="8"/>
+    <text class="ititle" x="675.0" y="203" text-anchor="middle">Solution building block (SBB)</text></g></a><a href="#abb"><g class="node ibox arch"><rect x="830" y="170" width="230" height="56" rx="8"/>
+    <text class="ititle" x="945.0" y="203" text-anchor="middle">Architecture building block (ABB)</text></g></a><a href="#loc"><g class="node ibox cfg"><rect x="20" y="300" width="230" height="56" rx="8"/>
+    <text class="ititle" x="135.0" y="333" text-anchor="middle">Location</text></g></a><a href="#coll"><g class="node ibox cfg"><rect x="830" y="300" width="230" height="56" rx="8"/>
+    <text class="ititle" x="945.0" y="333" text-anchor="middle">CI collection (service × site)</text></g></a><a href="#disc"><g class="node ibox asis"><rect x="20" y="430" width="230" height="56" rx="8"/>
+    <text class="ititle" x="135.0" y="463" text-anchor="middle">Discovery record (AS-IS)</text></g></a><a href="#ci"><g class="node ibox cfg"><rect x="560" y="430" width="230" height="56" rx="8"/>
+    <text class="ititle" x="675.0" y="463" text-anchor="middle">Configuration item (CI)</text></g></a><a href="#asset"><g class="node ibox itam"><rect x="560" y="560" width="230" height="56" rx="8"/>
+    <text class="ititle" x="675.0" y="593" text-anchor="middle">IT asset</text></g></a><a href="#contract"><g class="node ibox itam"><rect x="830" y="560" width="230" height="56" rx="8"/>
+    <text class="ititle" x="945.0" y="593" text-anchor="middle">Contract</text></g></a>
+</svg>
+<p class="small muted">Arrows point from the element that holds the key to the one it refers to. Click a box for its requirements.</p>
+
+<h2>How the information is linked</h2>
+<table class="grid"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>Key</th><th>Cardinality</th><th>Note</th></tr></thead><tbody>
+<tr><td><a href="#bsvc">Business service &amp; offering</a></td><td>serves (via value streams)</td><td><a href="#cap">Business capability</a></td>
+<td><code>relServiceToBusinessContext, relBusinessContextToBusinessCapability</code></td><td><b>N:M</b></td><td class="small"></td></tr><tr><td><a href="#app">Business application (logical)</a></td><td>supports</td><td><a href="#cap">Business capability</a></td>
+<td><code>relApplicationToBusinessCapability</code></td><td><b>N:M</b></td><td class="small"></td></tr><tr><td><a href="#bsvc">Business service &amp; offering</a></td><td>is composed of</td><td><a href="#tsvc">Technology service</a></td>
+<td><code>relServiceComposedOf</code></td><td><b>N:M</b></td><td class="small">never upwards, no cycles</td></tr><tr><td><a href="#app">Business application (logical)</a></td><td>uses</td><td><a href="#tsvc">Technology service</a></td>
+<td><code>relApplicationToITComponent</code></td><td><b>N:M</b></td><td class="small"></td></tr><tr><td><a href="#tsvc">Technology service</a></td><td>is designed by</td><td><a href="#abb">Architecture building block (ABB)</a></td>
+<td><code>relITServiceToABB</code></td><td><b>1:1</b></td><td class="small"></td></tr><tr><td><a href="#abb">Architecture building block (ABB)</a></td><td>is implemented by</td><td><a href="#sbb">Solution building block (SBB): product and version</a></td>
+<td><code>relABBToITComponent</code></td><td><b>1:N</b></td><td class="small">approved products</td></tr><tr><td><a href="#adr">Architecture decision (ADR)</a></td><td>decides on</td><td><a href="#sbb">Solution building block (SBB): product and version</a></td>
+<td><code>adr.components</code></td><td><b>N:M</b></td><td class="small">plus the principle applied</td></tr><tr><td><a href="#tsvc">Technology service</a></td><td>is provided for</td><td><a href="#loc">Location</a></td>
+<td><code>fact_sheet_location</code></td><td><b>N:M</b></td><td class="small">the plan</td></tr><tr><td><a href="#coll">Rule-based CI collection (service × site)</a></td><td>instance of</td><td><a href="#tsvc">Technology service</a></td>
+<td><code>building_block_id</code></td><td><b>N:1</b></td><td class="small">one collection per service and site</td></tr><tr><td><a href="#coll">Rule-based CI collection (service × site)</a></td><td>at</td><td><a href="#loc">Location</a></td>
+<td><code>location_code</code></td><td><b>N:1</b></td><td class="small"></td></tr><tr><td><a href="#ci">Configuration item: physical, virtual, software</a></td><td>member of (by rule)</td><td><a href="#coll">Rule-based CI collection (service × site)</a></td>
+<td><code>MEMBEROFCOLLECTION, computed</code></td><td><b>N:M</b></td><td class="small"></td></tr><tr><td><a href="#ci">Configuration item: physical, virtual, software</a></td><td>stands at</td><td><a href="#loc">Location</a></td>
+<td><code>ELEMENTLOCATION, location_code</code></td><td><b>N:1</b></td><td class="small">hardware only</td></tr><tr><td><a href="#ci">Configuration item: physical, virtual, software</a></td><td>OS / product is version of</td><td><a href="#sbb">Solution building block (SBB): product and version</a></td>
+<td><code>ea_it_component_id</code></td><td><b>N:1</b></td><td class="small">OS and product CIs hang off their system (N:1)</td></tr><tr><td><a href="#asset">IT asset: hardware, licence</a></td><td>is the bought twin of</td><td><a href="#ci">Configuration item: physical, virtual, software</a></td>
+<td><code>ci_reconciliation_id = reconciliation_identity</code></td><td><b>1:1 / VM 0</b></td><td class="small">N:0 for virtual machines</td></tr><tr><td><a href="#asset">IT asset: hardware, licence</a></td><td>licence consumed by</td><td><a href="#ci">Configuration item: physical, virtual, software</a></td>
+<td><code>licence_use</code></td><td><b>1:N</b></td><td class="small">licence asset</td></tr><tr><td><a href="#asset">IT asset: hardware, licence</a></td><td>is covered by</td><td><a href="#contract">Contract</a></td>
+<td><code>asset_contract</code></td><td><b>N:M</b></td><td class="small"></td></tr><tr><td><a href="#disc">Discovery record (AS-IS)</a></td><td>matched to</td><td><a href="#asset">IT asset: hardware, licence</a></td>
+<td><code>serial, host name, MAC</code></td><td><b>N:1</b></td><td class="small">no match: unmatched hardware</td></tr><tr><td><a href="#disc">Discovery record (AS-IS)</a></td><td>matched to (virtual)</td><td><a href="#ci">Configuration item: physical, virtual, software</a></td>
+<td><code>host name</code></td><td><b>N:1</b></td><td class="small">virtual machines</td></tr>
+</tbody></table>
+
+<h2>Which information, at which level of detail</h2>
+
+<section class="card dr arch" id="cap">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/ea/capabilities.html">Business capability</a></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository · <b>Owner:</b> Business architect</p>
+  <p class="small"><b>Level of detail:</b> Two levels (L1, L2), about 20 to 40 in all; stable for years, says nothing about technology.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID CAP-&lt;CODE&gt;, name</td><td><span class="chip ok">required</span></td><td>stable key that applications and services refer to</td></tr><tr><td>Parent (L1 for an L2)</td><td><span class="chip ok">required</span></td><td>builds the map and rolls status up</td></tr><tr><td>Description in business terms</td><td><span class="chip ok">required</span></td><td>so the business recognises itself</td></tr><tr><td>Strategic importance</td><td><span class="chip">optional</span></td><td>weights gaps and risks</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck warn"><b>93 %</b> capabilities served by an application or a service <span class="muted">(25 of 27)</span></div></div>
+</section>
+
+<section class="card dr arch" id="bsvc">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Business service &amp; offering</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Service catalogue (service management) · <b>Owner:</b> Service owner</p>
+  <p class="small"><b>Level of detail:</b> One per orderable service, about 5 to 15; what a user can order, not how it is built.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID BB-&lt;CODE&gt;, name, service type business or application</td><td><span class="chip ok">required</span></td><td>separates the offer from the technical delivery</td></tr><tr><td>Service level (availability, support hours, restore time)</td><td><span class="chip ok">required</span></td><td>the promise to the business</td></tr><tr><td>Customers (organization units)</td><td><span class="chip ok">required</span></td><td>who uses it and pays for it</td></tr><tr><td>Value streams it serves</td><td><span class="chip ok">required</span></td><td>links the offer to the capabilities</td></tr><tr><td>Portfolio stage, service owner</td><td><span class="chip ok">required</span></td><td>pipeline, catalogue or retired; who answers for it</td></tr><tr><td>Composed of: technology services</td><td><span class="chip ok">required</span></td><td>the delivery behind the offer</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> business services with customers <span class="muted">(8 of 8)</span></div><div class="drcheck ok"><b>100 %</b> business services with value streams <span class="muted">(8 of 8)</span></div><div class="drcheck ok"><b>100 %</b> business services composed of technology services <span class="muted">(8 of 8)</span></div></div>
+</section>
+
+<section class="card dr arch" id="app">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Business application (logical)</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository · <b>Owner:</b> Application owner</p>
+  <p class="small"><b>Level of detail:</b> One per logical application, not per installation; installations are application instances.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID APP-&lt;CODE&gt;, name, description</td><td><span class="chip ok">required</span></td><td>stable key</td></tr><tr><td>Business criticality</td><td><span class="chip ok">required</span></td><td>ranks risk and the order of work</td></tr><tr><td>Capabilities it supports</td><td><span class="chip ok">required</span></td><td>why the business needs it</td></tr><tr><td>Technology services it uses</td><td><span class="chip ok">required</span></td><td>what it runs on; carries end-of-life risk up</td></tr><tr><td>Owning organization, data objects, interfaces</td><td><span class="chip">optional</span></td><td>who uses it, what data it masters</td></tr><tr><td>Run cost (licence, maintenance, support)</td><td><span class="chip">optional</span></td><td>cost per application</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> applications with business criticality <span class="muted">(13 of 13)</span></div><div class="drcheck ok"><b>100 %</b> applications linked to a capability <span class="muted">(13 of 13)</span></div><div class="drcheck ok"><b>100 %</b> applications using a technology service <span class="muted">(13 of 13)</span></div></div>
+</section>
+
+<section class="card dr arch" id="tsvc">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Technology service</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository and service catalogue · <b>Owner:</b> Service owner</p>
+  <p class="small"><b>Level of detail:</b> One per service IT provides to applications and other services, about 20 to 40.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID BB-&lt;CODE&gt;, name</td><td><span class="chip ok">required</span></td><td>the code becomes part of every collection name &lt;LOC&gt;-&lt;CODE&gt;</td></tr><tr><td>Scope global, regional or local</td><td><span class="chip ok">required</span></td><td>decides where it must exist</td></tr><tr><td>Locations it is provided for</td><td><span class="chip ok">required</span></td><td>the plan the collections are checked against</td></tr><tr><td>Exactly one ABB</td><td><span class="chip ok">required</span></td><td>the logical design behind it</td></tr><tr><td>Collection rule template</td><td><span class="chip ok">required</span></td><td>how its CIs are found at every site</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> technology services with an ABB <span class="muted">(26 of 26)</span></div><div class="drcheck ok"><b>100 %</b> technology services with a scope <span class="muted">(26 of 26)</span></div><div class="drcheck ok"><b>100 %</b> technology services provided for at least one location <span class="muted">(26 of 26)</span></div></div>
+</section>
+
+<section class="card dr arch" id="abb">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Architecture building block (ABB)</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository · <b>Owner:</b> Enterprise architect</p>
+  <p class="small"><b>Level of detail:</b> One per technology service; vendor-neutral, says what is needed, not which product.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID ABB-&lt;CODE&gt;, name</td><td><span class="chip ok">required</span></td><td></td></tr><tr><td>TRM category</td><td><span class="chip ok">required</span></td><td>where it sits in the technology reference model</td></tr><tr><td>Approved SBBs</td><td><span class="chip ok">required</span></td><td>which products may implement it</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> ABBs with a TRM category <span class="muted">(34 of 34)</span></div><div class="drcheck ok"><b>100 %</b> ABBs with at least one SBB <span class="muted">(34 of 34)</span></div></div>
+</section>
+
+<section class="card dr arch" id="sbb">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Solution building block (SBB): product and version</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository, lifecycle from the vendor · <b>Owner:</b> Enterprise architect; lifecycle data from vendor sources</p>
+  <p class="small"><b>Level of detail:</b> One per product and major version, e.g. Windows Server 2022; the version is the level where end of life happens.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID ITC-&lt;CODE&gt;, product, version</td><td><span class="chip ok">required</span></td><td>what CIs are matched to</td></tr><tr><td>End of life and end of support dates</td><td><span class="chip ok">required</span></td><td>drives every end-of-life finding</td></tr><tr><td>Standard status (standard, tolerated, deprecated)</td><td><span class="chip ok">required</span></td><td>what may still be deployed</td></tr><tr><td>Provider</td><td><span class="chip ok">required</span></td><td>contracts and vendor risk</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> SBBs with a standard status <span class="muted">(51 of 51)</span></div><div class="drcheck bad"><b>78 %</b> SBBs with an end-of-life date <span class="muted">(40 of 51)</span></div><div class="drcheck ok"><b>100 %</b> SBBs with a provider <span class="muted">(51 of 51)</span></div></div>
+</section>
+
+<section class="card dr arch" id="adr">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Architecture decision (ADR)</span></h3><span class="chip">Architecture</span></div>
+  <p class="small"><b>Source:</b> Architecture repository · <b>Owner:</b> Architecture Board</p>
+  <p class="small"><b>Level of detail:</b> One per decision on a standard, vendor or operating model.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>ID, date, status, title</td><td><span class="chip ok">required</span></td><td></td></tr><tr><td>Context, decision, consequences</td><td><span class="chip ok">required</span></td><td>why, so it can be reviewed</td></tr><tr><td>Principle applied</td><td><span class="chip ok">required</span></td><td>ties the decision to the principles</td></tr><tr><td>Affected building blocks</td><td><span class="chip ok">required</span></td><td>which SBBs it makes standard or retires</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> decisions that apply a principle <span class="muted">(37 of 37)</span></div><div class="drcheck warn"><b>84 %</b> decisions naming the building blocks they affect <span class="muted">(31 of 37)</span></div></div>
+</section>
+
+<section class="card dr cfg" id="loc">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Location</span></h3><span class="chip">Configuration</span></div>
+  <p class="small"><b>Source:</b> Master data (sites) · <b>Owner:</b> Site IT lead</p>
+  <p class="small"><b>Level of detail:</b> One per site; master data, not a layer. Only hardware stands at a location.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Location code, name, type (data center, office, plant, R&amp;D)</td><td><span class="chip ok">required</span></td><td>first part of every collection name</td></tr><tr><td>Region, country</td><td><span class="chip ok">required</span></td><td>regional services and reporting</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> locations with a type and a region <span class="muted">(30 of 30)</span></div></div>
+</section>
+
+<section class="card dr cfg" id="coll">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Rule-based CI collection (service × site)</span></h3><span class="chip">Configuration</span></div>
+  <p class="small"><b>Source:</b> CMDB, generated · <b>Owner:</b> Service owner</p>
+  <p class="small"><b>Level of detail:</b> One per technology service and site where its hardware stands; generated from the rule template, not typed in.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Name &lt;LOC&gt;-&lt;CODE&gt;</td><td><span class="chip ok">required</span></td><td>readable and unique</td></tr><tr><td>Technology service, location</td><td><span class="chip ok">required</span></td><td>service instance at the site</td></tr><tr><td>Rule (conditions on CI attributes)</td><td><span class="chip ok">required</span></td><td>decides membership; members are computed, not maintained</td></tr><tr><td>Accountable group</td><td><span class="chip">optional</span></td><td>who acts when members drop out</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck warn"><b>99 %</b> collections with at least one member <span class="muted">(185 of 186)</span></div></div>
+</section>
+
+<section class="card dr cfg" id="ci">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Configuration item: physical, virtual, software</span></h3><span class="chip">Configuration</span></div>
+  <p class="small"><b>Source:</b> CMDB, fed by discovery · <b>Owner:</b> ITSM (configuration manager)</p>
+  <p class="small"><b>Level of detail:</b> One per system (physical or virtual), plus one per operating system and installed product on it.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Instance ID, reconciliation ID, class</td><td><span class="chip ok">required</span></td><td>matches the asset and the discovery records</td></tr><tr><td>Physical or virtual, primary capability, host name</td><td><span class="chip ok">required</span></td><td>what the rules select on</td></tr><tr><td>Location (hardware)</td><td><span class="chip ok">required</span></td><td>where it stands; a virtual machine stands where its host stands</td></tr><tr><td>Operating system and products, each linked to its SBB</td><td><span class="chip ok">required</span></td><td>the bridge to lifecycle and standards</td></tr><tr><td>System role, compliance level</td><td><span class="chip">optional</span></td><td>e.g. domain controller; conformance to the architecture</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> systems with a location <span class="muted">(11,914 of 11,914)</span></div><div class="drcheck warn"><b>97 %</b> systems with an operating system CI <span class="muted">(11,000 of 11,336)</span></div><div class="drcheck ok"><b>100 %</b> OS and product CIs linked to an SBB <span class="muted">(18,211 of 18,211)</span></div></div>
+</section>
+
+<section class="card dr itam" id="asset">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">IT asset: hardware, licence</span></h3><span class="chip">Reality / ITAM</span></div>
+  <p class="small"><b>Source:</b> Asset management · <b>Owner:</b> Asset manager</p>
+  <p class="small"><b>Level of detail:</b> One per bought item: device in use, in repair or in stock, and one per licence entitlement. Not for virtual machines.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Asset ID, type, status (incl. in stock)</td><td><span class="chip ok">required</span></td><td></td></tr><tr><td>Reconciliation ID of the CI (hardware)</td><td><span class="chip ok">required</span></td><td>1:1 link to the CI</td></tr><tr><td>Serial number, location (hardware)</td><td><span class="chip ok">required</span></td><td>physical identity; how discovery finds it</td></tr><tr><td>Purchase cost, cost center</td><td><span class="chip ok">required</span></td><td>depreciation and cost per service</td></tr><tr><td>Support group, owner, user</td><td><span class="chip ok">required</span></td><td>who supports it and who uses it</td></tr><tr><td>Contracts</td><td><span class="chip ok">required</span></td><td>warranty, maintenance, licence</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> hardware assets with a CI <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a serial number <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a purchase cost <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a support group <span class="muted">(11,140 of 11,140)</span></div></div>
+</section>
+
+<section class="card dr itam" id="contract">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Contract</span></h3><span class="chip">Reality / ITAM</span></div>
+  <p class="small"><b>Source:</b> Procurement, ERP · <b>Owner:</b> Vendor management</p>
+  <p class="small"><b>Level of detail:</b> One per contract with a provider: warranty, maintenance, licence, lease.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Contract ID, vendor, type</td><td><span class="chip ok">required</span></td><td></td></tr><tr><td>Annual cost, start and end date</td><td><span class="chip ok">required</span></td><td>cost per service; what expires when</td></tr><tr><td>Assets covered</td><td><span class="chip ok">required</span></td><td>spreads the cost over the CIs</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck warn"><b>90 %</b> contracts covering at least one asset <span class="muted">(9 of 10)</span></div></div>
+</section>
+
+<section class="card dr asis" id="disc">
+  <div class="drhead"><h3><span class="nolink" title="Not in the view of this role">Discovery record (AS-IS)</span></h3><span class="chip">AS-IS</span></div>
+  <p class="small"><b>Source:</b> Endpoint protection, directory, endpoint management, DHCP and network, virtualization · <b>Owner:</b> Owner of each source system</p>
+  <p class="small"><b>Level of detail:</b> One per device per source, refreshed daily; raw, not edited.</p>
+  <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
+  <tr><td>Host name, serial number, MAC address</td><td><span class="chip ok">required</span></td><td>match keys, tried in this order: serial, host name, MAC</td></tr><tr><td>Operating system, last seen, location or subnet</td><td><span class="chip ok">required</span></td><td>currency, compliance and the site of an unknown device</td></tr><tr><td>Management and protection state</td><td><span class="chip">optional</span></td><td>e.g. onboarded to endpoint protection</td></tr>
+  </tbody></table>
+  <div class="drchecks"><div class="drcheck warn"><b>99 %</b> records matched to an asset or a CI <span class="muted">(49,578 of 49,989)</span></div></div>
+</section>
+
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "data-requirements.html", "route": "/data-requirements", "routeFile": "data-requirements.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
