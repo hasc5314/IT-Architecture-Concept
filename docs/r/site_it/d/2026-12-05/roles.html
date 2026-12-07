@@ -54,8 +54,13 @@
     <a href="../../d/2026-12-05/trace.html">Traceability</a>
     <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
   </nav>
-  <a class="rolechip scoped" href="../../d/2026-12-05/roles.html#viewas" title="Data and pages are filtered for this role. Click to change.">
-    <span>View as</span> Site IT lead · SHA-PL Plant Shanghai</a>
+  <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" selected>Site IT lead, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" >a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
   <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
     <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
   
@@ -339,7 +344,7 @@ In this static edition a few sample roles are prepared; the local app offers eve
   <ul class="small"><li>Vendors per technology</li><li>Contracts by end date</li></ul>
   <p class="small"><b>Viewpoint:</b> Provider viewpoint. <span class="muted">Vendors per technology and contract end dates</span></p>
   <div class="kpis mini"><div class="kpi "><b>111,000</b><span>Contract volume p.a. (EUR)</span></div></div>
-  <p class="rolelinks"><span class="muted small">Views:</span> <a class="btn" href="../../d/2026-12-05/ops.html#vendor">Procurement</a> </p>
+  <p class="rolelinks"><span class="muted small">Views:</span> <a class="btn" href="../../d/2026-12-05/ops.html#vendor">Procurement</a> <a class="btn" href="../../d/2026-12-05/t/asset/contract.html">Contracts</a> </p>
 </section>
 
 </div>
