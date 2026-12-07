@@ -339,14 +339,24 @@
     // pulses
     anim.pulses = anim.pulses.filter((p) => now - p.t0 < p.dur);
     for (const p of anim.pulses) { const s = st.sites.find((x) => x.code === p.site); const [x, y] = proj(s.lon, s.lat); const t = (now - p.t0) / p.dur; g.strokeStyle = `rgba(255,107,94,${1 - t})`; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 8 + t * 40, 0, 7); g.stroke(); }
-    // sites
-    for (const s of st.sites) {
-      const [x, y] = proj(s.lon, s.lat), r = 3 + Math.sqrt(M.devicesAt(s)) / 5;
-      g.fillStyle = siteColor(s); g.globalAlpha = 0.9; g.beginPath();
-      if (s.type === 'Datacenter') g.rect(x - r, y - r, r * 2, r * 2); else if (s.type === 'Plant') { g.moveTo(x, y - r * 1.2); g.lineTo(x + r * 1.1, y + r * 0.8); g.lineTo(x - r * 1.1, y + r * 0.8); g.closePath(); } else g.arc(x, y, r, 0, 7);
-      g.fill(); g.globalAlpha = 1;
-      if (s.shadow / Math.max(1, M.devicesAt(s)) > 0.03) { g.strokeStyle = COL.shadow; g.lineWidth = 2; g.stroke(); }
-      if (view.zoom > 1.6 || hover && hover.site === s.code) { g.fillStyle = COL.text; g.font = '11px sans-serif'; g.fillText(s.code, x + r + 3, y + 4); }
+    // sites as clusters of device icons; one icon stands for kW devices, depending on the map zoom
+    const maxDev = Math.max.apply(null, st.sites.map(M.devicesAt));
+    const kW = Iso.niceCeil(maxDev / Math.max(9, Math.min(49, 9 * view.zoom * view.zoom)));
+    if (view.kWorld !== kW) { view.kWorld = kW; setTimeout(renderScale, 0); }
+    const tws = Math.min(28, 11 * Math.sqrt(view.zoom));
+    const typeOf = (s) => (s.type === 'Datacenter' ? 'rack' : s.type === 'Plant' ? 'ipc' : s.type === 'R&D Lab' ? 'workstation' : 'laptop');
+    const order = st.sites.map((s) => ({ s, p: proj(s.lon, s.lat) })).sort((x, y) => x.p[1] - y.p[1]);
+    for (const { s, p: [x, y] } of order) {
+      const dev = M.devicesAt(s), n = Math.max(1, Math.ceil(dev / kW)), cols = Math.ceil(Math.sqrt(n));
+      const eolN = Math.round(n * M.siteEol(st, s)), shadowIcon = s.shadow / Math.max(1, dev) > 0.03;
+      s._r = Math.max(12, cols * tws * 0.6);
+      g.fillStyle = siteColor(s); g.globalAlpha = 0.55; g.beginPath(); g.ellipse(x, y, cols * tws * 0.62 + 4, cols * tws * 0.31 + 3, 0, 0, 7); g.fill(); g.globalAlpha = 1;
+      g.strokeStyle = siteColor(s); g.lineWidth = 1.5; g.stroke();
+      const items = [];
+      for (let i = 0; i < n + (shadowIcon ? 1 : 0); i++) { const gx = (i % cols) - (cols - 1) / 2, gy = Math.floor(i / cols) - (cols - 1) / 2; items.push({ gx, gy, t: i >= n ? 'shadow' : typeOf(s), st: i >= n ? 'shadow' : i < eolN ? 'eol' : 'std' }); }
+      items.sort((u, v) => u.gx + u.gy - v.gx - v.gy);
+      for (const it of items) Iso.draw(g, it.t, it.st, false, tws, x + (it.gx - it.gy) * tws / 2, y + (it.gx + it.gy) * tws / 4);
+      if (view.zoom > 1.6 || hover && hover.site === s.code) { g.fillStyle = COL.text; g.font = '11px sans-serif'; g.fillText(s.code, x + s._r + 3, y + 4); }
     }
     g.fillStyle = '#fff'; g.font = 'bold 11px sans-serif'; g.fillText('Central IT', hx + 10, hy - 8);
     g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.strokeRect(hx - 5, hy - 5, 10, 10);
@@ -362,118 +372,133 @@
     }
   }
 
-  // site layout: zones with tiles; each tile stands for k CIs
+  // ---------- site view: isometric floor, one icon stands for view.k devices ----------
+  const ZONE_FLOOR = { MWC: '#2c3d63', RDW: '#33405e', SHOP: '#3a4052', VIRT: '#1f2b45', MWS: '#1f2b45', NET: '#263450', IT: '#3b3355', CENTRAL: '#2d3f6b', NC: '#3a2752' };
+  const SPRITE = { MWC: 'laptop', RDW: 'workstation', SHOP: 'ipc', VIRT: 'rack', MWS: 'vm' };
+  const NET_MIX = ['firewall', 'router', 'ap', 'ap', 'switch', 'switch', 'switch', 'switch', 'ap', 'switch'];
+  function autoK(site) { return Iso.niceCeil((M.devicesAt(site) + site.shadow) / 220); }
   function buildLayout(site) {
+    const K = view.k || autoK(site); view.k = K;
     const zones = [];
-    const pad = 14, rightW = Math.max(230, W * 0.28), top = 52, gapY = 30;
-    const leftW = W - rightW - pad * 3;
-    let mainIds = ['MWC', 'RDW', 'SHOP'].filter((id) => site.fleet[id]);
-    let sideIds = ['VIRT', 'MWS', 'NET'].filter((id) => site.fleet[id]);
-    if (!mainIds.length) { mainIds = sideIds.filter((id) => id !== 'NET'); sideIds = sideIds.filter((id) => id === 'NET'); }
-    const total = mainIds.reduce((a, id) => a + Math.sqrt(site.fleet[id].n), 0) || 1;
-    let y = top;
-    const hAvail = H - top - pad - mainIds.length * gapY + gapY;
-    mainIds.forEach((id) => { const h = hAvail * Math.sqrt(site.fleet[id].n) / total; zones.push({ id, x: pad, y: y, w: leftW, h: h, kind: id }); y += h + gapY; });
-    const rx = W - rightW - pad;
-    let ry = top;
-    const fixed = [{ id: 'IT', h: 70 }].concat(site.code === 'MUC-OF' ? [{ id: 'CENTRAL', h: 84 }] : []);
-    const ncH = 40;
-    const sideAvail = H - top - pad - fixed.reduce((a, f) => a + f.h + gapY, 0) - (ncH + gapY) - sideIds.length * gapY;
-    fixed.forEach((f) => { zones.push({ id: f.id, x: rx, y: ry, w: rightW, h: f.h, kind: f.id }); ry += f.h + gapY; });
-    sideIds.forEach((id) => { const h = Math.max(36, sideAvail / sideIds.length); zones.push({ id, x: rx, y: ry, w: rightW, h, kind: id }); ry += h + gapY; });
-    zones.push({ id: 'NC', x: rx, y: H - pad - ncH, w: rightW, h: ncH, kind: 'NC' });
-    // tiles
+    const mk = (id, count, extra) => { const cols = Math.max(extra ? extra.minC || 1 : 1, Math.ceil(Math.sqrt(count * 1.4))); const rows = Math.max(extra ? extra.minR || 1 : 1, Math.ceil(count / cols)); zones.push(Object.assign({ id, kind: id, count, cols, rows, items: [] }, extra || {})); };
+    for (const id of ['MWC', 'RDW', 'SHOP', 'VIRT', 'MWS', 'NET']) { const f = site.fleet[id]; if (f) mk(id, Math.max(1, Math.ceil(f.n / K))); }
+    mk('IT', 0, { minC: Math.max(3, Math.ceil(Math.sqrt(Math.min(12, site.staff) * 2))), minR: 2 });
+    if (site.code === 'MUC-OF') mk('CENTRAL', 0, { minC: 6, minR: 3 });
+    if (site.shadow >= 0.5) mk('NC', Math.max(1, Math.ceil(site.shadow / K)));
+    // shelf packing on the grid, fleets first by size
+    const order = zones.filter((z) => M.SVC[z.id]).sort((a, b) => b.count - a.count).concat(zones.filter((z) => !M.SVC[z.id]));
+    const area = order.reduce((a, z) => a + (z.cols + 1) * (z.rows + 1), 0);
+    const width = Math.max(Math.max.apply(null, order.map((z) => z.cols)), Math.ceil(Math.sqrt(area) * 1.15));
+    let x = 1, y = 1, rowH = 0, GW = 0;
+    for (const z of order) { if (x > 1 && x + z.cols > width + 1) { x = 1; y += rowH + 1; rowH = 0; } z.gx = x; z.gy = y; x += z.cols + 1; rowH = Math.max(rowH, z.rows); GW = Math.max(GW, x); }
+    const GH = y + rowH + 1;
+    // items with state from the version mix
     for (const z of zones) {
-      z.tiles = [];
       const f = site.fleet[z.id];
-      let n = f ? f.n : z.id === 'NC' ? site.shadow : 0;
-      if (!n) continue;
-      const maxS = { MWC: 40, RDW: 44, SHOP: 34, NC: 14 }[z.kind] || 24;
-      const gap = z.kind === 'SHOP' ? 7 : 5;
-      const size = Math.round(Math.max(7, Math.min(maxS, Math.sqrt((z.w - 8) * (z.h - 8) / n) * 0.82 - gap)));
-      const cols = Math.max(1, Math.floor((z.w - 8) / (size + gap))), rows = Math.max(1, Math.floor((z.h - 8) / (size + gap + (z.kind === 'SHOP' ? 6 : 0))));
-      const maxT = cols * rows, k = Math.max(1, Math.ceil(n / maxT)), count = Math.min(maxT, Math.ceil(n / k));
-      z.k = k;
-      // category per tile from the version mix
       const cats = [];
       if (f) {
         const sv = M.SVC[z.id], std = st.levers.standard[z.id];
         const shares = f.v.map((c, i) => ({ c, cat: sv.sbb[i].eol <= st.q && !(st.ext[z.id + ':' + i] > st.q) ? 'eol' : i >= std ? 'std' : 'old', v: sv.sbb[i].v }));
-        const order = ['std', 'old', 'eol'];
-        shares.sort((a, b) => order.indexOf(a.cat) - order.indexOf(b.cat));
+        const ord = ['std', 'old', 'eol']; shares.sort((a, b) => ord.indexOf(a.cat) - ord.indexOf(b.cat));
         let acc = 0, si = 0;
-        for (let t = 0; t < count; t++) { const target = (t + 0.5) / count * f.n; while (si < shares.length - 1 && acc + shares[si].c < target) { acc += shares[si].c; si++; } cats.push(shares[si]); }
+        for (let t = 0; t < z.count; t++) { const target = (t + 0.5) / z.count * f.n; while (si < shares.length - 1 && acc + shares[si].c < target) { acc += shares[si].c; si++; } cats.push(shares[si]); }
       }
       const aged = f && !M.SVC[z.id].virtual ? Math.min(1, Math.max(0, (f.age - M.SVC[z.id].life * 0.75) / M.SVC[z.id].life)) : 0;
-      for (let t = 0; t < count; t++) {
-        const cx = z.x + 4 + (t % cols) * (size + gap), cy = z.y + 4 + Math.floor(t / cols) * (size + gap + (z.kind === 'SHOP' ? 6 : 0));
-        z.tiles.push({ x: cx, y: cy, s: size, cat: f ? cats[t].cat : 'shadow', v: f ? cats[t].v : 'unmanaged', aged: ((t * 37) % 100) / 100 < aged });
+      for (let t = 0; t < z.count; t++) {
+        const type = z.kind === 'NC' ? 'shadow' : z.kind === 'NET' ? NET_MIX[t % NET_MIX.length] : SPRITE[z.kind];
+        z.items.push({ gx: z.gx + (t % z.cols) + 0.5, gy: z.gy + Math.floor(t / z.cols) + 0.5, type, cat: f ? cats[t].cat : 'shadow', aged: ((t * 37) % 100) / 100 < aged, z });
       }
     }
-    // people: site IT at home in the IT room
+    // fit the diamond into the stage
+    const tw = Math.max(10, Math.min(72, (W - 40) * 2 / (GW + GH), (H - 70) / ((GW + GH) / 4 + 1.7)));
+    const L = { zones, GW, GH, tw, ox: W / 2 - (GW - GH) * tw / 4, oy: 0, K };
+    L.oy = Math.max(40 + tw * 1.3, (H - (GW + GH) * tw / 4) / 2 + tw * 0.5);
+    // people: site IT at home in the IT room, central teams in Munich
     const it = zones.find((z) => z.id === 'IT');
-    const nPeople = Math.min(16, site.staff);
-    anim.people = Array.from({ length: nPeople }, (_, i) => ({ x: it.x + 20 + (i % 8) * 22, y: it.y + 30 + Math.floor(i / 8) * 26, hx: it.x + 20 + (i % 8) * 22, hy: it.y + 30 + Math.floor(i / 8) * 26, tx: null, ty: null, c: '#ffd36b', wait: 0 }));
+    anim.people = Array.from({ length: Math.min(12, site.staff) }, (_, i) => { const hx = it.gx + 0.5 + (i % it.cols), hy = it.gy + 0.5 + Math.floor(i / it.cols) % it.rows; return { x: hx, y: hy, hx, hy, tx: null, ty: null, c: '#ffd36b', wait: 0 }; });
     const cz = zones.find((z) => z.id === 'CENTRAL');
-    if (cz) { let i = 0; for (const [k, t] of Object.entries(st.teams)) for (let j = 0; j < Math.min(4, Math.ceil(t.staff / 4)); j++, i++) { const x = cz.x + 16 + (i % 12) * 18, y = cz.y + 26 + Math.floor(i / 12) * 24; anim.people.push({ x, y, hx: x, hy: y, c: TEAMCOL[k], team: k, wait: 0 }); } }
-    anim.zones = zones;
+    if (cz) { let i = 0; for (const [k, t] of Object.entries(st.teams)) for (let j = 0; j < Math.min(3, Math.ceil(t.staff / 5)); j++, i++) { const hx = cz.gx + 0.4 + (i % cz.cols) * 0.95, hy = cz.gy + 0.4 + Math.floor(i / cz.cols) * 0.9; anim.people.push({ x: hx, y: hy, hx, hy, c: TEAMCOL[k], team: k, wait: 0 }); } }
+    anim.zones = zones; anim.L = L;
   }
+  const toScr = (gx, gy) => { const L = anim.L; return [L.ox + (gx - gy) * L.tw / 2, L.oy + (gx + gy) * L.tw / 4]; };
+  const fromScr = (x, y) => { const L = anim.L, a = (x - L.ox) / (L.tw / 2), b = (y - L.oy) / (L.tw / 4); return [(a + b) / 2, (b - a) / 2]; };
+  function zoneAt(mx, my) { const [gx, gy] = fromScr(mx, my); return anim.zones.find((z) => gx >= z.gx && gx <= z.gx + z.cols && gy >= z.gy && gy <= z.gy + z.rows); }
 
   function zoneTitle(site, z) {
     if (z.kind === 'IT') return 'Site IT (' + site.staff + (site.staff === 1 ? ' person)' : ' people)');
     if (z.kind === 'CENTRAL') return 'Central IT departments';
-    if (z.kind === 'NC') return 'Non-compliant · ' + site.code + '-CLIENT-NC';
-    if (z.kind === 'DCFLOOR') return 'Datacenter floor';
-    return M.SVC[z.id].name + ' · ' + collectionName(site, z.id);
+    if (z.kind === 'NC') return site.code + '-CLIENT-NC (shadow IT)';
+    return collectionName(site, z.id);
   }
 
   function drawSite(now) {
     const site = st.sites.find((s) => s.code === view.site);
-    const key = site.code + W + 'x' + H + ':' + st.q + ':' + JSON.stringify(st.levers.standard) + Object.keys(st.ext).length + site.staff;
-    if (anim.layoutKey !== key) { buildLayout(site); anim.layoutKey = key; }
+    const key = site.code + W + 'x' + H + ':' + st.q + ':' + view.k + JSON.stringify(st.levers.standard) + Object.keys(st.ext).length + site.staff + Math.round(site.shadow);
+    if (anim.layoutKey !== key) { buildLayout(site); anim.layoutKey = key; renderScale(); }
+    const L = anim.L, tw = L.tw;
     g.fillStyle = '#0f1a2e'; g.fillRect(0, 0, W, H);
-    g.fillStyle = COL.text; g.font = 'bold 13px sans-serif'; g.fillText(site.name + ' · ' + site.type + ' · ' + site.city, 14, 20);
-    const blinkOn = Math.floor(now / 300) % 2 === 0;
+    g.fillStyle = COL.text; g.font = 'bold 13px sans-serif'; g.fillText(site.name + ' · ' + site.type + ' · ' + site.city, 14, 22);
+    Iso.slab(g, tw, L.ox, L.oy, L.GW, L.GH, '#22304d', tw * 0.4);
     for (const z of anim.zones) {
-      const dim = view.sel && z.id !== view.sel && M.SVC[z.id] ? 0.25 : 1;
-      g.globalAlpha = dim;
-      g.fillStyle = z.kind === 'CENTRAL' ? '#1d2a48' : z.kind === 'NC' ? '#2a1d3f' : COL.floor; g.strokeStyle = view.sel === z.id ? '#7ea2ff' : COL.wall; g.lineWidth = view.sel === z.id ? 2 : 1;
-      g.fillRect(z.x - 2, z.y - 2, z.w + 4, z.h + 4); g.strokeRect(z.x - 2, z.y - 2, z.w + 4, z.h + 4);
-      g.fillStyle = COL.text; g.font = '11px sans-serif'; g.fillText(zoneTitle(site, z) + (z.k > 1 ? '  (1 tile = ' + z.k + ')' : ''), z.x, z.y - 6);
-      if (z.kind === 'SHOP') { g.fillStyle = '#2b3a58'; for (let yy = z.y + 4 + 12; yy < z.y + z.h; yy += 24) g.fillRect(z.x + 2, yy + 1, z.w - 4, 3); }
-      for (const t of z.tiles) {
-        const c = COL[t.cat] || COL.shadow;
-        if (z.kind === 'MWC' || z.kind === 'RDW') { g.fillStyle = '#33476e'; g.fillRect(t.x, t.y + t.s * 0.45, t.s, t.s * 0.55); g.fillStyle = c; g.fillRect(t.x + t.s * 0.2, t.y, t.s * 0.6, t.s * 0.5); }
-        else if (z.kind === 'VIRT' || z.kind === 'NET') { g.fillStyle = c; g.fillRect(t.x, t.y + 2, t.s, t.s - 4); g.fillStyle = '#0f1a2e'; g.fillRect(t.x + 1, t.y + t.s / 2 - 0.5, t.s - 2, 1); }
-        else if (z.kind === 'NC') { g.fillStyle = c; g.beginPath(); g.arc(t.x + t.s / 2, t.y + t.s / 2, t.s / 2, 0, 7); g.fill(); }
-        else { g.fillStyle = c; g.fillRect(t.x, t.y, t.s, t.s); }
-        if (t.aged) { g.fillStyle = COL.age; g.beginPath(); g.arc(t.x + t.s - 1, t.y + 1, 2.2, 0, 7); g.fill(); }
-        if (t.blinkUntil > now && blinkOn) { g.strokeStyle = '#ff6b5e'; g.lineWidth = 2; g.strokeRect(t.x - 2, t.y - 2, t.s + 4, t.s + 4); }
-      }
-      if (z.kind === 'IT' || z.kind === 'CENTRAL') { g.fillStyle = '#33476e'; for (let i = 0; i < 8; i++) g.fillRect(z.x + 12 + i * 22, z.y + z.h - 16, 16, 8); }
+      const dim = view.sel && z.id !== view.sel && M.SVC[z.id];
+      const c = [toScr(z.gx, z.gy), toScr(z.gx + z.cols, z.gy), toScr(z.gx + z.cols, z.gy + z.rows), toScr(z.gx, z.gy + z.rows)];
+      g.globalAlpha = dim ? 0.35 : 1;
+      g.beginPath(); c.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))); g.closePath();
+      g.fillStyle = ZONE_FLOOR[z.kind] || '#2c3d63'; g.fill(); g.strokeStyle = view.sel === z.id ? '#7ea2ff' : 'rgba(255,255,255,.12)'; g.lineWidth = view.sel === z.id ? 2 : 1; g.stroke();
+      if (z.kind === 'SHOP') { g.strokeStyle = '#59607a'; g.lineWidth = Math.max(1, tw * 0.08); for (let r = 0; r < z.rows; r++) { const a = toScr(z.gx + 0.1, z.gy + r + 0.85), b = toScr(z.gx + z.cols - 0.1, z.gy + r + 0.85); g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); } }
       g.globalAlpha = 1;
     }
-    // incidents: during playback tiles start blinking and people walk to them
+    // items and people back to front
+    const blinkOn = Math.floor(now / 300) % 2 === 0;
+    const list = [];
+    for (const z of anim.zones) for (const it of z.items) list.push(it);
+    for (const p of anim.people) list.push({ person: p, gx: p.x, gy: p.y });
+    list.sort((a, b) => a.gx + a.gy - b.gx - b.gy);
+    for (const it of list) {
+      const [x, y] = toScr(it.gx, it.gy);
+      if (it.person) { const s = Math.max(3, tw * 0.14); g.fillStyle = it.person.c; g.beginPath(); g.arc(x, y - s * 3.2, s * 0.8, 0, 7); g.fill(); g.fillRect(x - s * 0.7, y - s * 2.3, s * 1.4, s * 2.2); continue; }
+      g.globalAlpha = view.sel && it.z.id !== view.sel && M.SVC[it.z.id] ? 0.25 : 1;
+      if (it.blinkUntil > now) { g.fillStyle = blinkOn ? 'rgba(255,107,94,.55)' : 'rgba(255,107,94,.2)'; Iso.tile(g, tw * 0.95, x, y, g.fillStyle); }
+      Iso.draw(g, it.type, it.cat, it.aged, tw * 0.92, x, y);
+      if (it.blinkUntil > now && blinkOn) { g.fillStyle = '#ff6b5e'; g.font = 'bold ' + Math.max(10, tw * 0.4) + 'px sans-serif'; g.fillText('!', x - 3, y - tw * (it.type === 'rack' ? 1.5 : 0.95)); }
+      g.globalAlpha = 1;
+    }
+    // zone labels on the front-left edge
+    g.font = '11px sans-serif';
+    for (const z of anim.zones) {
+      const [x, y] = toScr(z.gx + z.cols / 2, z.gy + z.rows), t = zoneTitle(site, z), w = g.measureText(t).width + 10;
+      const lx = Math.max(4, Math.min(W - w - 4, x - w * 0.75)), ly = Math.min(H - 8, y + 10);
+      g.fillStyle = 'rgba(15,21,37,.85)'; g.fillRect(lx, ly - 12, w, 16); g.fillStyle = view.sel === z.id ? '#9fb9ff' : COL.text; g.fillText(t, lx + 5, ly);
+    }
+    // incidents: during playback items start blinking and site IT walks over
     const rep = anim.rep, rs = anim.playing && rep ? rep.sites[site.code] : null;
-    const tiles = anim.zones.filter((z) => z.kind !== 'IT' && z.kind !== 'CENTRAL').flatMap((z) => z.tiles);
+    const items = list.filter((i) => !i.person && i.z.kind !== 'IT' && i.z.kind !== 'CENTRAL');
     const rate = rs ? Math.min(0.5, rs.inc / 2500) : 0.004;
-    if (tiles.length && Math.random() < rate) {
-      const weighted = tiles.filter((t) => t.cat === 'eol' || t.aged || t.cat === 'shadow');
-      const t = (weighted.length && Math.random() < 0.6 ? weighted : tiles)[Math.floor(Math.random() * (weighted.length && Math.random() < 0.6 ? weighted.length : tiles.length))] || tiles[0];
+    if (items.length && Math.random() < rate) {
+      const weighted = items.filter((t) => t.cat === 'eol' || t.aged || t.cat === 'shadow');
+      const pool = weighted.length && Math.random() < 0.6 ? weighted : items;
+      const t = pool[Math.floor(Math.random() * pool.length)];
       t.blinkUntil = now + 4000;
       const free = anim.people.find((p) => !p.team && p.tx == null);
-      if (free) { free.tx = t.x + t.s / 2; free.ty = t.y + t.s + 6; free.tile = t; }
+      if (free) { free.tx = t.gx + 0.45; free.ty = t.gy + 0.45; free.item = t; }
     }
     for (const p of anim.people) {
       if (p.tx != null) {
-        const dx = p.tx - p.x, dy = p.ty - p.y, d = Math.hypot(dx, dy), sp = anim.playing ? 2.6 : 1.2;
+        const dx = p.tx - p.x, dy = p.ty - p.y, d = Math.hypot(dx, dy), sp = anim.playing ? 0.09 : 0.04;
         if (d > sp) { p.x += dx / d * sp; p.y += dy / d * sp; }
-        else if (p.tile) { p.wait = p.wait || now + 900; if (now > p.wait) { p.tile.blinkUntil = 0; p.tile = null; p.tx = p.hx; p.ty = p.hy; p.wait = 0; } }
+        else if (p.item) { p.wait = p.wait || now + 900; if (now > p.wait) { p.item.blinkUntil = 0; p.item = null; p.tx = p.hx; p.ty = p.hy; p.wait = 0; } }
         else { p.tx = null; p.ty = null; }
-      } else if (p.team && Math.random() < 0.01) { p.tx = p.hx + (Math.random() - 0.5) * 12; p.ty = p.hy + (Math.random() - 0.5) * 6; }
-      g.fillStyle = p.c; g.beginPath(); g.arc(p.x, p.y - 6, 3.2, 0, 7); g.fill(); g.fillRect(p.x - 3, p.y - 2, 6, 7);
+      } else if (p.team && Math.random() < 0.01) { p.tx = p.hx + (Math.random() - 0.5) * 0.4; p.ty = p.hy + (Math.random() - 0.5) * 0.4; }
     }
   }
+
+  function renderScale() {
+    const el = $('scalebox');
+    if (view.mode === 'world') { el.innerHTML = `1 icon ≈ <b>${fmt(view.kWorld || 1)}</b> devices <span class="muted">· scroll to zoom</span>`; return; }
+    el.innerHTML = `<button class="ghost small" id="k-in" title="More detail">+</button> 1 icon = <b>${fmt(view.k)}</b> ${view.k === 1 ? 'device' : 'devices'} <button class="ghost small" id="k-out" title="Less detail">−</button>`;
+    $('k-in').onclick = () => stepK(-1); $('k-out').onclick = () => stepK(1);
+  }
+  function stepK(dir) { const i = Iso.NICE.indexOf(view.k); const j = Math.max(0, Math.min(Iso.NICE.length - 1, (i < 0 ? 3 : i) + dir)); if (Iso.NICE[j] !== view.k) { view.k = Iso.NICE[j]; anim.layoutKey = ''; } }
 
   let hover = null;
   function frame(now) {
@@ -493,7 +518,7 @@
   function hitSite(mx, my) {
     let best = null, bd = 1e9;
     for (const s of st.sites) { const [x, y] = proj(s.lon, s.lat), d = Math.hypot(x - mx, y - my); if (d < bd) { bd = d; best = s; } }
-    return bd < 14 ? best : null;
+    return best && bd < Math.max(14, best._r || 0) ? best : null;
   }
   function onMove(e) {
     const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, tip = $('tip');
@@ -504,10 +529,10 @@
       if (s) { const d = M.devicesAt(s); html = `<b>${esc(s.name)}</b>${s.type} · ${fmt(d)} CIs · site IT ${s.staff}<br>Load ${pct(s.load || 0.8)} · lead time ${Math.round(s.lead)} d<br>Unsupported ${pct(M.siteEol(st, s))} · shadow IT ${fmt(s.shadow)}<br><span class="muted">Click to zoom in</span>`; }
     } else {
       const site = st.sites.find((x) => x.code === view.site);
-      const z = anim.zones.find((z) => mx >= z.x && mx <= z.x + z.w && my >= z.y && my <= z.y + z.h);
+      const z = anim.L ? zoneAt(mx, my) : null;
       if (z) {
         const f = site.fleet[z.id];
-        if (f) { const sv = M.SVC[z.id]; html = `<b>${esc(sv.name)}</b>${esc(collectionName(site, z.id))} · ${fmt(f.n)} CIs · team ${esc(M.TEAMS[sv.team].name)}${sv.siteWork ? ' + site IT' : ''}<br>${f.v.map((c, i) => c >= 0.5 ? esc(sv.sbb[i].v) + ': ' + fmt(c) + (sv.sbb[i].eol <= st.q ? ' (EoL)' : '') : '').filter(Boolean).join('<br>')}${sv.virtual ? '' : '<br>Average hardware age ' + f.age.toFixed(1) + ' y (life ' + sv.life + ')'}`; }
+        if (f) { const sv = M.SVC[z.id]; html = `<b>${esc(sv.name)}</b>${esc(collectionName(site, z.id))} · ${fmt(f.n)} CIs · ${z.count} icons · team ${esc(M.TEAMS[sv.team].name)}${sv.siteWork ? ' + site IT' : ''}<br>${f.v.map((c, i) => c >= 0.5 ? esc(sv.sbb[i].v) + ': ' + fmt(c) + (sv.sbb[i].eol <= st.q ? ' (EoL)' : '') : '').filter(Boolean).join('<br>')}${sv.virtual ? '' : '<br>Average hardware age ' + f.age.toFixed(1) + ' y (life ' + sv.life + ')'}`; }
         else if (z.kind === 'NC') html = `<b>Non-compliant devices</b>${fmt(site.shadow)} unmanaged devices found or estimated at this site. Site IT is accountable.`;
         else if (z.kind === 'IT') html = `<b>Site IT</b>${site.staff} people · load ${pct(site.load || 0.8)} · request lead time ${Math.round(site.lead)} days`;
         else if (z.kind === 'CENTRAL') html = `<b>Central IT departments</b>${Object.entries(st.teams).map(([k, t]) => `<span style="color:${TEAMCOL[k]}">■</span> ${esc(M.TEAMS[k].name)}: ${t.staff}`).join('<br>')}`;
@@ -524,27 +549,29 @@
     const wasDrag = drag && drag.moved; drag = null;
     if (wasDrag) return;
     if (view.mode === 'world') { const s = hitSite(mx, my); if (s) goSite(s.code); }
-    else { const z = anim.zones.find((z) => mx >= z.x && mx <= z.x + z.w && my >= z.y && my <= z.y + z.h); if (z && M.SVC[z.id]) { view.sel = view.sel === z.id ? null : z.id; renderLayers(); } }
+    else { const z = anim.L ? zoneAt(mx, my) : null; if (z && M.SVC[z.id]) { view.sel = view.sel === z.id ? null : z.id; renderLayers(); } }
   });
+  let wheelAcc = 0;
   cv.addEventListener('wheel', (e) => {
-    if (view.mode !== 'world') return; e.preventDefault();
+    e.preventDefault();
+    if (view.mode !== 'world') { wheelAcc += e.deltaY; if (Math.abs(wheelAcc) > 120) { stepK(wheelAcc < 0 ? -1 : 1); wheelAcc = 0; } return; }
     const r = cv.getBoundingClientRect(), mx = e.clientX - r.left - W / 2 - view.ox, my = e.clientY - r.top - H / 2 - view.oy;
     const z0 = view.zoom; view.zoom = Math.max(1, Math.min(8, view.zoom * (e.deltaY < 0 ? 1.2 : 1 / 1.2)));
     const f = view.zoom / z0; view.ox -= mx * (f - 1); view.oy -= my * (f - 1);
     if (view.zoom === 1) { view.ox = 0; view.oy = 0; }
   }, { passive: false });
 
-  function goSite(code) { view.mode = 'site'; view.site = code; view.sel = null; anim.layoutKey = ''; renderAll(); }
+  function goSite(code) { view.mode = 'site'; view.site = code; view.sel = null; view.k = 0; anim.layoutKey = ''; renderAll(); }
   function goWorld() { view.mode = 'world'; view.site = null; view.sel = null; renderAll(); }
 
   function renderCrumbs() {
-    $('crumbs').innerHTML = view.mode === 'world' ? '<b>World</b> <span class="muted">· scroll to zoom, drag to pan, click a site</span>' : `<a id="cr-world">World</a> › <b>${esc(view.site)}</b> <span class="muted">· click a zone or a technology service to highlight it</span>`;
+    $('crumbs').innerHTML = view.mode === 'world' ? '<b>World</b> <span class="muted">· scroll, drag, click a site</span>' : `<a id="cr-world">World</a> › <b>${esc(view.site)}</b> <span class="muted">· scroll or + / − to rescale</span>`;
     if ($('cr-world')) $('cr-world').onclick = goWorld;
-    $('legend').innerHTML = view.mode === 'world' ? '<span><i style="background:hsl(120,70%,55%)"></i>healthy</span><span><i style="background:hsl(40,70%,55%)"></i>strained</span><span><i style="background:hsl(0,70%,55%)"></i>critical</span><span>● office ▲ plant ■ datacenter</span><span><i style="background:' + COL.eol + '"></i>incident</span><span><i style="background:' + COL.old + '"></i>request</span><span><i style="background:' + COL.std + '"></i>change</span>'
+    $('legend').innerHTML = view.mode === 'world' ? '<span><i style="background:hsl(120,70%,55%)"></i>healthy</span><span><i style="background:hsl(40,70%,55%)"></i>strained</span><span><i style="background:hsl(0,70%,55%)"></i>critical</span><span>icons: desk = office, shop PC = plant, rack = datacenter, workstation = R&amp;D</span><span><i style="background:' + COL.eol + '"></i>incident</span><span><i style="background:' + COL.old + '"></i>request</span><span><i style="background:' + COL.std + '"></i>change</span>'
       : `<span><i style="background:${COL.std}"></i>standard</span><span><i style="background:${COL.old}"></i>older, supported</span><span><i style="background:${COL.eol}"></i>unsupported</span><span><i style="background:${COL.shadow}"></i>shadow IT</span><span><i style="background:${COL.age};border-radius:5px"></i>old hardware</span><span><i style="background:#ffd36b"></i>site IT</span>`;
   }
 
-  function renderAll() { renderHud(); renderCrumbs(); renderLayers(); renderTab(); }
+  function renderAll() { renderHud(); renderCrumbs(); renderLayers(); renderTab(); renderScale(); }
 
   // ---------- boot ----------
   $('btn-play').onclick = play;
