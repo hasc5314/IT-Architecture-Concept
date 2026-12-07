@@ -51,6 +51,18 @@ under **Roles**.
   consolidation and NIS2 evidence from the asset inventory. Each with figures per year and a proposed ADR. Prices and
   rates are model assumptions.
 
+## IT Estate Simulator (game)
+
+`docs/game/` is a browser game on top of the concept: you play the CIO from 2010 to 2026, one quarter per round. Real
+events from the catalogue arrive as decision cards, every choice becomes an ADR. You set staff, refresh cycles, standards
+(SBB) and migrations, change control, patch rollout, central or local governance, discovery and ITSM process training,
+then watch the quarter play out on the world map and on animated site floors, with a layer panel from business
+capability down to asset. Design: `specs/2026-12-07-simulation-game-design.md`.
+
+- Regenerate the data: `python tools/game/build_game_data.py tools/game/environment-events-2010-2026.csv`
+- Balance check (headless, Node): `node tools/game/smoke.js`
+- One-file preview: `python tools/game/bundle.py simulator.html`
+
 ## Notes
 
 - All data is fictitious and simulated. People appear only as roles.

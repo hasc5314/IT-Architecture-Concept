@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Estate Simulator · Architecture to Asset</title>
+<link rel="stylesheet" href="../static/app.css">
+<link rel="stylesheet" href="game.css">
+</head>
+<body class="game">
+<header class="top">
+  <a class="brand" href="../d/2026-12-05/index.html">Architecture <span>to Asset</span></a>
+  <nav>
+    <a href="../d/2026-12-05/concept.html">Concept</a>
+    <a href="../d/2026-12-05/history.html">History</a>
+    <a href="../d/2026-12-05/strategy.html">Strategy</a>
+    <a class="active" href="index.html">Simulator</a>
+  </nav>
+  <button class="ghost small" id="btn-help">How to play</button>
+  <button class="ghost small" id="btn-new">New game</button>
+</header>
+
+<div class="hud">
+  <div class="date"><b id="hud-date">2010 Q1</b><span id="hud-month" class="muted small"></span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="play">
+    <select id="speed" title="Playback speed">
+      <option value="20">Normal (20 s)</option>
+      <option value="7">Fast (7 s)</option>
+      <option value="0">Skip animation</option>
+    </select>
+    <button id="btn-play">Play quarter ▶</button>
+  </div>
+</div>
+
+<div class="stagewrap">
+  <div class="stagecol">
+    <div class="crumbs-bar">
+      <span id="crumbs"></span>
+      <span class="spacer"></span>
+      <span class="legend" id="legend"></span>
+    </div>
+    <div class="stage"><canvas id="stage"></canvas><div id="tip" class="tip"></div><div id="ticker" class="ticker"></div></div>
+  </div>
+  <aside class="layers" id="layers"></aside>
+</div>
+
+<div class="tabs">
+  <div class="tabbar" id="tabbar">
+    <button data-tab="levers" class="on">Levers</button>
+    <button data-tab="teams">Teams</button>
+    <button data-tab="processes">ITSM processes</button>
+    <button data-tab="decisions">Decisions (ADR)</button>
+    <button data-tab="trend">Trend</button>
+  </div>
+  <div class="tabbody" id="tabbody"></div>
+</div>
+
+<div class="modal" id="modal"><div class="card" id="modal-card"></div></div>
+
+<footer>Fictitious company, simulated data. Real events 2010 to 2026 from the event catalogue. All figures are model assumptions.</footer>
+
+<script src="data.js"></script>
+<script src="model.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
