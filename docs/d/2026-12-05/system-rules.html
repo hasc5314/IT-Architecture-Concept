@@ -76,7 +76,7 @@
 created, which attributes and relations are mandatory and who is accountable. The last section checks every rule against the current data.
 Which devices belong to which CI collection is defined in the <a href="../../d/2026-12-05/rules.html">mapping rules</a>; what each object type means is described in the <a href="../../d/2026-12-05/fact-sheets.html">element types</a> (German and English).</p>
 <p class="small">Contents: <a href="#naming">1. Naming</a> · <a href="#vci">2. Creating CI collections</a> · <a href="#mandatory">3. Mandatory attributes and relations</a> ·
-<a href="#accountable">4. Accountability</a> · <a href="#check">5. Conformance check</a></p>
+<a href="#accountable">4. Accountability</a> · <a href="#check">5. Conformance check</a> · <a href="#target">6. Target architecture: one definition per figure</a></p>
 
 <h2 id="naming">1. Naming conventions</h2>
 <p>Every object has a technical ID that never changes and a name. IDs are upper case, parts are joined with a hyphen. <b>LOC</b> always means the
@@ -121,7 +121,7 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <li><b>Lifecycle.</b> A CI collection without members stays and is reported; it is removed only when the technology service is no longer provided for the location.</li>
 </ol>
 <table class="grid"><thead><tr><th>Template</th><th>Technology service</th><th>Basis</th><th>Example name</th></tr></thead><tbody>
-<tr><td>TPL-BKP</td><td><a href="../../d/2026-12-05/service/BB-BKP.html">BB-BKP</a> Backup Service</td><td>software</td><td>FRA-DC-BKP</td></tr><tr><td>TPL-CH</td><td><a href="../../d/2026-12-05/service/BB-CH.html">BB-CH</a> ClickHouse Analytics Cluster</td><td>software</td><td>FRA-DC-CH</td></tr><tr><td>TPL-DIR</td><td><a href="../../d/2026-12-05/service/BB-DIR.html">BB-DIR</a> Directory Service</td><td>software</td><td>FRA-DC-DIR</td></tr><tr><td>TPL-DSW</td><td><a href="../../d/2026-12-05/service/BB-DSW.html">BB-DSW</a> Distribution Switching</td><td>hardware</td><td>ASH-DC-DSW</td></tr><tr><td>TPL-IFW</td><td><a href="../../d/2026-12-05/service/BB-IFW.html">BB-IFW</a> Internet Firewall</td><td>hardware</td><td>ASH-DC-IFW</td></tr><tr><td>TPL-M365A</td><td><a href="../../d/2026-12-05/service/BB-M365A.html">BB-M365A</a> Microsoft 365 Apps (Office)</td><td>software</td><td>BCN-OF-M365A</td></tr><tr><td>TPL-M365BKP</td><td><a href="../../d/2026-12-05/service/BB-M365BKP.html">BB-M365BKP</a> M365 Backup (Veeam)</td><td>software</td><td>FRA-DC-M365BKP</td></tr><tr><td>TPL-MLS</td><td><a href="../../d/2026-12-05/service/BB-MLS.html">BB-MLS</a> Managed Linux Server (VM)</td><td>software</td><td>ASH-DC-MLS</td></tr><tr><td>TPL-MSSQL</td><td><a href="../../d/2026-12-05/service/BB-MSSQL.html">BB-MSSQL</a> Managed MS SQL Server</td><td>software</td><td>ASH-DC-MSSQL</td></tr><tr><td>TPL-MWS</td><td><a href="../../d/2026-12-05/service/BB-MWS.html">BB-MWS</a> Managed Windows Server (VM)</td><td>software</td><td>ASH-DC-MWS</td></tr><tr><td>TPL-NCB</td><td><a href="../../d/2026-12-05/service/BB-NCB.html">BB-NCB</a> Network Config Backup</td><td>software</td><td>FRA-DC-NCB</td></tr><tr><td>TPL-ORA</td><td><a href="../../d/2026-12-05/service/BB-ORA.html">BB-ORA</a> Managed Oracle Database</td><td>software</td><td>ASH-DC-ORA</td></tr><tr><td>TPL-OT</td><td><a href="../../d/2026-12-05/service/BB-OT.html">BB-OT</a> OT Network (Shopfloor)</td><td>hardware</td><td>DET-PL-OT</td></tr><tr><td>TPL-STO</td><td><a href="../../d/2026-12-05/service/BB-STO.html">BB-STO</a> Enterprise Storage (NetApp AFF)</td><td>hardware</td><td>FRA-DC-STO</td></tr><tr><td>TPL-VIRT</td><td><a href="../../d/2026-12-05/service/BB-VIRT.html">BB-VIRT</a> Virtualization Platform</td><td>hardware</td><td>ASH-DC-VIRT</td></tr><tr><td>TPL-WAN</td><td><a href="../../d/2026-12-05/service/BB-WAN.html">BB-WAN</a> WAN Routing</td><td>hardware</td><td>ASH-DC-WAN</td></tr>
+<tr><td>TPL-BKP</td><td><a href="../../d/2026-12-05/service/BB-BKP.html">BB-BKP</a> Backup Service</td><td>software</td><td>FRA-DC-BKP</td></tr><tr><td>TPL-CH</td><td><a href="../../d/2026-12-05/service/BB-CH.html">BB-CH</a> ClickHouse Analytics Cluster</td><td>software</td><td>FRA-DC-CH</td></tr><tr><td>TPL-DIR</td><td><a href="../../d/2026-12-05/service/BB-DIR.html">BB-DIR</a> Directory Service</td><td>software</td><td>FRA-DC-DIR</td></tr><tr><td>TPL-DSW</td><td><a href="../../d/2026-12-05/service/BB-DSW.html">BB-DSW</a> Distribution Switching</td><td>hardware</td><td>ASH-DC-DSW</td></tr><tr><td>TPL-IFW</td><td><a href="../../d/2026-12-05/service/BB-IFW.html">BB-IFW</a> Internet Firewall</td><td>hardware</td><td>ASH-DC-IFW</td></tr><tr><td>TPL-M365A</td><td><a href="../../d/2026-12-05/service/BB-M365A.html">BB-M365A</a> Microsoft 365 Apps (Office)</td><td>software</td><td>BCN-OF-M365A</td></tr><tr><td>TPL-M365BKP</td><td><a href="../../d/2026-12-05/service/BB-M365BKP.html">BB-M365BKP</a> M365 Backup (Veeam)</td><td>software</td><td>FRA-DC-M365BKP</td></tr><tr><td>TPL-MLS</td><td><a href="../../d/2026-12-05/service/BB-MLS.html">BB-MLS</a> Managed Linux Server (VM)</td><td>software</td><td>ASH-DC-MLS</td></tr><tr><td>TPL-MSSQL</td><td><a href="../../d/2026-12-05/service/BB-MSSQL.html">BB-MSSQL</a> Managed MS SQL Server</td><td>software</td><td>ASH-DC-MSSQL</td></tr><tr><td>TPL-MWS</td><td><a href="../../d/2026-12-05/service/BB-MWS.html">BB-MWS</a> Managed Windows Server (VM)</td><td>software</td><td>ASH-DC-MWS</td></tr><tr><td>TPL-NCB</td><td><a href="../../d/2026-12-05/service/BB-NCB.html">BB-NCB</a> Network Config Backup</td><td>software</td><td>FRA-DC-NCB</td></tr><tr><td>TPL-ORA</td><td><a href="../../d/2026-12-05/service/BB-ORA.html">BB-ORA</a> Managed Oracle Database</td><td>software</td><td>ASH-DC-ORA</td></tr><tr><td>TPL-OT</td><td><a href="../../d/2026-12-05/service/BB-OT.html">BB-OT</a> OT Network (Shopfloor)</td><td>hardware</td><td>DET-PL-OT</td></tr><tr><td>TPL-SEG</td><td><a href="../../d/2026-12-05/service/BB-SEG.html">BB-SEG</a> Network Segmentation</td><td></td><td>BCN-OF-SEG</td></tr><tr><td>TPL-STO</td><td><a href="../../d/2026-12-05/service/BB-STO.html">BB-STO</a> Enterprise Storage (NetApp AFF)</td><td>hardware</td><td>FRA-DC-STO</td></tr><tr><td>TPL-VIRT</td><td><a href="../../d/2026-12-05/service/BB-VIRT.html">BB-VIRT</a> Virtualization Platform</td><td>hardware</td><td>ASH-DC-VIRT</td></tr><tr><td>TPL-WAN</td><td><a href="../../d/2026-12-05/service/BB-WAN.html">BB-WAN</a> WAN Routing</td><td>hardware</td><td>ASH-DC-WAN</td></tr><tr><td>TPL-WLAN</td><td><a href="../../d/2026-12-05/service/BB-WLAN.html">BB-WLAN</a> Wireless LAN</td><td></td><td>BCN-OF-WLAN</td></tr>
 <tr><td class="muted">none</td><td>PLT-DATA Data Platform</td><td>platform</td><td class="muted">DATA: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-DWP Digital Workplace Platform</td><td>platform</td><td class="muted">DWP: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-HDC Hybrid Datacenter Platform</td><td>platform</td><td class="muted">HDC: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-M365 Microsoft 365 Platform</td><td>platform</td><td class="muted">M365: not created yet</td></tr><tr><td class="muted">none</td><td>PLT-NET Enterprise Network Platform</td><td>platform</td><td class="muted">NET: not created yet</td></tr>
 </tbody></table>
 
@@ -146,8 +146,10 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <tr><td>IT components and lifecycle dates</td><td>head of the IT domain</td><td>Enterprise Architecture (lifecycle source)</td></tr>
 <tr><td>Locations</td><td>Enterprise Architecture</td><td>Enterprise Architecture with the site IT lead</td></tr>
 <tr><td>Rule templates and mapping rules</td><td>configuration manager</td><td>configuration manager with the service owner</td></tr>
-<tr><td>CI collections and members</td><td>service owner (accountable group)</td><td>automatic from the rules</td></tr>
+<tr><td>CI collections and members</td><td>service owner (accountable group, inherited from the technology service)</td><td>automatic from the rules</td></tr>
 <tr><td>Non-compliant clients</td><td>site IT lead of the location</td><td>site IT</td></tr>
+<tr><td>Shadow IT (seen on the network, neither asset nor CI)</td><td>site IT lead of the location; in a datacenter Datacenter Ops</td><td>site IT</td></tr>
+<tr><td>Compliance drift (CIs that dropped out of their service rule)</td><td>service owner of the technology service</td><td>service owner with the operations team</td></tr>
 <tr><td>CIs</td><td>configuration manager</td><td>automatic from discovery and reconciliation</td></tr>
 <tr><td>Assets</td><td>asset management</td><td>asset management, procurement, site IT</td></tr>
 </tbody></table>
@@ -161,13 +163,15 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Architecture element IDs</b></td><td class="small"><code>&lt;PREFIX&gt;-&lt;CODE&gt;, prefix by element type</code></td><td class="num">314</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>CI collection names</b></td><td class="small"><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code></td><td class="num">186</td>
+<td class="small"></td></tr><tr><td><b>CI collection names</b></td><td class="small"><code>&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</code></td><td class="num">226</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>One CI collection per technology service and location</b></td><td class="small"><code>at most one CI collection without qualifier</code></td><td class="num">126</td>
+<td class="small"></td></tr><tr><td><b>One CI collection per technology service and location</b></td><td class="small"><code>at most one CI collection without qualifier</code></td><td class="num">166</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Qualified CI collections next to an unqualified one</b></td><td class="small"><code>a qualified CI collection is a subset; its members must not also be counted in the unqualified one</code></td><td class="num">34</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small">Clients are grouped only by client class since the device-type templates TPL-MWC, TPL-SHOP and TPL-RDW were retired (decision 2026-12-05).</td></tr><tr><td><b>CI collections with a technology service</b></td><td class="small"><code>every CI collection belongs to a technology service (exception: non-compliant clients, accountable site IT)</code></td><td class="num">186</td>
+<td class="small">Clients are grouped only by client class since the device-type templates TPL-MWC, TPL-SHOP and TPL-RDW were retired (decision 2026-12-05).</td></tr><tr><td><b>CI collections with a technology service</b></td><td class="small"><code>every CI collection belongs to a technology service (exception: non-compliant clients, accountable site IT)</code></td><td class="num">226</td>
+<td class="num"><span class="ok">0</span></td>
+<td class="small"></td></tr><tr><td><b>Service instances accountable to the service owner</b></td><td class="small"><code>accountable group of every CI collection of a technology service = owner group of the service (inherited, not maintained per site)</code></td><td class="num">200</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Non-compliant client CI collections with an accountable site IT</b></td><td class="small"><code>accountable group = site IT of the location</code></td><td class="num">26</td>
 <td class="num"><span class="ok">0</span></td>
@@ -175,17 +179,17 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small">Next expiry: 2027-06-03.</td></tr><tr><td><b>IT components in use that are not deprecated</b></td><td class="small"><code>supported by the vendor is not enough: the standard status must not be deprecated</code></td><td class="num">31</td>
 <td class="num"><span class="warn">12</span></td>
-<td class="small">Windows Server 2016, Windows Server 2019, Windows Server 2022, VMware vSphere ESXi 8, Veeam Backup &amp; Replication 12<br>Deprecated components in use need a work package that replaces them (gap).</td></tr><tr><td><b>Asset IDs</b></td><td class="small"><code>AST-&lt;5 digits&gt; for hardware, LIC-&lt;contract&gt; for licences</code></td><td class="num">11,145</td>
+<td class="small">Windows Server 2016, Windows Server 2019, Windows Server 2022, VMware vSphere ESXi 8, Veeam Backup &amp; Replication 12<br>Deprecated components in use need a work package that replaces them (gap).</td></tr><tr><td><b>Asset IDs</b></td><td class="small"><code>AST-&lt;5 digits&gt; for hardware, LIC-&lt;contract&gt; for licences</code></td><td class="num">11,144</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Hardware assets with a location</b></td><td class="small"><code>every hardware asset stands at exactly one location</code></td><td class="num">11,140</td>
+<td class="small"></td></tr><tr><td><b>Hardware assets with a location</b></td><td class="small"><code>every hardware asset stands at exactly one location</code></td><td class="num">11,139</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Hardware assets linked to a CI</b></td><td class="small"><code>every hardware asset has its computer system CI (reconciliation ID); a virtual machine is a CI without an asset</code></td><td class="num">11,140</td>
+<td class="small"></td></tr><tr><td><b>Hardware assets linked to a CI</b></td><td class="small"><code>every hardware asset has its computer system CI (reconciliation ID); a virtual machine is a CI without an asset</code></td><td class="num">11,139</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Hardware assets with a support group</b></td><td class="small"><code>role &#39;Supported by&#39; set</code></td><td class="num">11,140</td>
+<td class="small"></td></tr><tr><td><b>Hardware assets with a support group</b></td><td class="small"><code>role &#39;Supported by&#39; set</code></td><td class="num">11,139</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Computer system CI IDs</b></td><td class="small"><code>CS-&lt;asset ID&gt;</code></td><td class="num">11,914</td>
+<td class="small"></td></tr><tr><td><b>Computer system CI IDs</b></td><td class="small"><code>CS-&lt;asset ID&gt;</code></td><td class="num">11,913</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Computer system CIs with a location</b></td><td class="small"><code>same location as the asset</code></td><td class="num">11,914</td>
+<td class="small"></td></tr><tr><td><b>Computer system CIs with a location</b></td><td class="small"><code>same location as the asset</code></td><td class="num">11,913</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Physical location CI IDs</b></td><td class="small"><code>LOC-&lt;LOC&gt;</code></td><td class="num">30</td>
 <td class="num"><span class="ok">0</span></td>
@@ -215,11 +219,29 @@ IT component in the architecture repository, so a lifecycle change in the archit
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Requirement derived from a driver</b></td><td class="small"><code>at least 1 driver</code></td><td class="num">9</td>
 <td class="num"><span class="ok">0</span></td>
-<td class="small"></td></tr><tr><td><b>Principle applied by an architecture decision</b></td><td class="small"><code>at least 1 ADR</code></td><td class="num">0</td>
+<td class="small"></td></tr><tr><td><b>Principle applied by an architecture decision</b></td><td class="small"><code>at least 1 ADR</code></td><td class="num">13</td>
 <td class="num"><span class="ok">0</span></td>
 <td class="small"></td></tr><tr><td><b>Client host names start with the location code</b></td><td class="small"><code>&lt;LOC&gt;-&lt;DEVICE TYPE&gt;-&lt;NUMBER&gt;</code></td><td class="num">10,000</td>
 <td class="num"><span class="warn">9,524</span></td>
 <td class="small">MUC-NB-001, MUC-NB-002, MUC-NB-003, MUC-NB-004, MUC-NB-005<br>Gap: client names carry only the city code (MUC-NB-…), so in a city with several sites the name does not show the location. Host names come from the sources and are not renamed here; the location comes from the asset record. Apply the rule to new devices.</td></tr>
+</tbody></table>
+
+<h2 id="target">6. Target architecture: one definition per figure</h2>
+<p class="small">Every view, control panel and conformance check uses these definitions, so a number means the same on every page.</p>
+<table class="grid"><thead><tr><th>Term</th><th>Definition</th><th>Accountable</th></tr></thead><tbody>
+<tr><td><b>Layers</b></td><td>Business service (what the business orders) → application service → technology service (ABB, realized by IT components = SBB, decided by ADRs) → service instance at a site = one rule-based CI collection &lt;LOC&gt;-&lt;CODE&gt; → CIs → assets (N:1; a virtual machine is a CI without an asset, N:0).</td><td>service owner per service</td></tr>
+<tr><td><b>Devices on the network</b></td><td>Devices a network source (DHCP, switches) has seen.</td><td>–</td></tr>
+<tr><td><b>Known device</b></td><td>Has an asset or a CI.</td><td>–</td></tr>
+<tr><td><b>Shadow IT</b></td><td>Seen on the network, neither asset nor CI. Reported to the location where it appears.</td><td>site IT; datacenter: Datacenter Ops</td></tr>
+<tr><td><b>Client</b></td><td>Windows client OS by the scope rules and recorded as an asset. Being on the network is not required. The same set feeds the client CI collections, &lt;LOC&gt;-CLIENT-NC and every client figure.</td><td>–</td></tr>
+<tr><td><b>Compliant client</b></td><td>Meets every client compliance rule (supported OS, Defender onboarded, managed, management contact &lt; 30 days, recorded in asset management). Otherwise it is in &lt;LOC&gt;-CLIENT-NC.</td><td>site IT (with dispensation)</td></tr>
+<tr><td><b>Service rule</b></td><td>Every rule template excludes CIs whose operating system or installed product is past end of life (end of life from the IT component in the architecture repository). Client classes also exclude clients that fail the client rules.</td><td>configuration manager</td></tr>
+<tr><td><b>Compliance drift</b></td><td>A CI that the rule of its service would take without the end-of-life and compliance conditions, but that drops out because of them.</td><td>service owner</td></tr>
+<tr><td><b>Technology service status</b></td><td>Not compliant: more than 10 % of its CIs drift, or it runs a component past end of life that the rule does not catch. At risk: drift up to 10 %, or a component it runs ends within 12 months. Compliant: otherwise. A component counts only if CIs of the service run it.</td><td>service owner</td></tr>
+<tr><td><b>Business service status</b></td><td>Worst status of every service it is composed of.</td><td>service owner of the business service</td></tr>
+<tr><td><b>Application on supported technology</b></td><td>No IT component below it is past end of life. Ending within 12 months is shown separately.</td><td>application owner</td></tr>
+<tr><td><b>Work package not overdue</b></td><td>Due date not yet passed. Progress is not recorded in the repository. Targets must be supported beyond the due date.</td><td>Architecture Board</td></tr>
+<tr><td><b>Thresholds</b></td><td>Compliant = 100 %. Close = up to 10 % short. Not compliant = more than 10 % short. The same for checks, sites and service instances.</td><td>–</td></tr>
 </tbody></table>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

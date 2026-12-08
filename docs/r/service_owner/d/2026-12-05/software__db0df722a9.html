@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>334</b><span>Installations</span></div>
-  <div class="kpi bad"><b>12</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>167</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>520</b><span>Installations</span></div>
+  <div class="kpi bad"><b>67</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>215</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=BCN-OF&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">17</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=BCN-OF&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">12</td>
+<td class="num">22</td>
 <td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=BCN-OF&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">28</td>
+<td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">167</td>
+<td class="num">215</td>
 <td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">155</td>
+<td class="num">238</td>
 <td class="small"><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,7 +158,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">155</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">238</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01951">BCN-NB-00001</a></td>
@@ -148,7 +170,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01952-SW-M365APPS">CS-AST-01952-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01953">BCN-NB-00003</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01953-SW-M365APPS">CS-AST-01953-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01956">BCN-NB-00006</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01953-SW-M365APPS">CS-AST-01953-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01955">BCN-NB-00005</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01955-SW-M365APPS">CS-AST-01955-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01956">BCN-NB-00006</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01956-SW-M365APPS">CS-AST-01956-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01957">BCN-NB-00007</a></td>
@@ -163,7 +188,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01959-SW-M365APPS">CS-AST-01959-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01960">BCN-NB-00010</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01960-SW-M365APPS">CS-AST-01960-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01962">BCN-NB-00012</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01960-SW-M365APPS">CS-AST-01960-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01961">BCN-NB-00011</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01961-SW-M365APPS">CS-AST-01961-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01962">BCN-NB-00012</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01962-SW-M365APPS">CS-AST-01962-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01963">BCN-NB-00013</a></td>
@@ -178,22 +206,37 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01965-SW-M365APPS">CS-AST-01965-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01966">BCN-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01966-SW-M365APPS">CS-AST-01966-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01969">BCN-NB-00019</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01966-SW-M365APPS">CS-AST-01966-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01967">BCN-NB-00017</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01967-SW-M365APPS">CS-AST-01967-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01969">BCN-NB-00019</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01969-SW-M365APPS">CS-AST-01969-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01970">BCN-NB-00020</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01970-SW-M365APPS">CS-AST-01970-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01972">BCN-NB-00022</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01970-SW-M365APPS">CS-AST-01970-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01971">BCN-NB-00021</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01972-SW-M365APPS">CS-AST-01972-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01975">BCN-NB-00025</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01971-SW-M365APPS">CS-AST-01971-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01972">BCN-NB-00022</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01972-SW-M365APPS">CS-AST-01972-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01973">BCN-NB-00023</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01973-SW-M365APPS">CS-AST-01973-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01975">BCN-NB-00025</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01975-SW-M365APPS">CS-AST-01975-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01976">BCN-NB-00026</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01976-SW-M365APPS">CS-AST-01976-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01979">BCN-NB-00029</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01976-SW-M365APPS">CS-AST-01976-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01977">BCN-NB-00027</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01977-SW-M365APPS">CS-AST-01977-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01978">BCN-NB-00028</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01978-SW-M365APPS">CS-AST-01978-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01979">BCN-NB-00029</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01979-SW-M365APPS">CS-AST-01979-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01980">BCN-NB-00030</a></td>
@@ -205,7 +248,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01981-SW-M365APPS">CS-AST-01981-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01982">BCN-NB-00032</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01982-SW-M365APPS">CS-AST-01982-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01985">BCN-NB-00035</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01982-SW-M365APPS">CS-AST-01982-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01984">BCN-NB-00034</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01984-SW-M365APPS">CS-AST-01984-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01985">BCN-NB-00035</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01985-SW-M365APPS">CS-AST-01985-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01986">BCN-NB-00036</a></td>
@@ -214,13 +260,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01986-SW-M365APPS">CS-AST-01986-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01987">BCN-NB-00037</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01987-SW-M365APPS">CS-AST-01987-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01989">BCN-NB-00039</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01987-SW-M365APPS">CS-AST-01987-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01988">BCN-NB-00038</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01988-SW-M365APPS">CS-AST-01988-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01989">BCN-NB-00039</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01989-SW-M365APPS">CS-AST-01989-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01990">BCN-NB-00040</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01990-SW-M365APPS">CS-AST-01990-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01993">BCN-NB-00043</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01990-SW-M365APPS">CS-AST-01990-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01991">BCN-NB-00041</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01991-SW-M365APPS">CS-AST-01991-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01992">BCN-NB-00042</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01992-SW-M365APPS">CS-AST-01992-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01993">BCN-NB-00043</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01993-SW-M365APPS">CS-AST-01993-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01994">BCN-NB-00044</a></td>
@@ -229,22 +284,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01994-SW-M365APPS">CS-AST-01994-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01995">BCN-NB-00045</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01995-SW-M365APPS">CS-AST-01995-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01998">BCN-NB-00048</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01995-SW-M365APPS">CS-AST-01995-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01996">BCN-NB-00046</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01998-SW-M365APPS">CS-AST-01998-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02002">BCN-NB-00052</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01996-SW-M365APPS">CS-AST-01996-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01997">BCN-NB-00047</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01997-SW-M365APPS">CS-AST-01997-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01998">BCN-NB-00048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01998-SW-M365APPS">CS-AST-01998-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01999">BCN-NB-00049</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01999-SW-M365APPS">CS-AST-01999-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02000">BCN-NB-00050</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02000-SW-M365APPS">CS-AST-02000-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02001">BCN-NB-00051</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02001-SW-M365APPS">CS-AST-02001-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02002">BCN-NB-00052</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02002-SW-M365APPS">CS-AST-02002-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02004">BCN-NB-00054</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02004-SW-M365APPS">CS-AST-02004-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02006">BCN-NB-00056</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02004-SW-M365APPS">CS-AST-02004-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02005">BCN-NB-00055</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02005-SW-M365APPS">CS-AST-02005-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02006">BCN-NB-00056</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02006-SW-M365APPS">CS-AST-02006-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02007">BCN-NB-00057</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02007-SW-M365APPS">CS-AST-02007-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02010">BCN-NB-00060</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02007-SW-M365APPS">CS-AST-02007-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02009">BCN-NB-00059</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02009-SW-M365APPS">CS-AST-02009-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02010">BCN-NB-00060</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02010-SW-M365APPS">CS-AST-02010-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02012">BCN-NB-00062</a></td>
@@ -259,7 +335,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02014-SW-M365APPS">CS-AST-02014-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02015">BCN-NB-00065</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02015-SW-M365APPS">CS-AST-02015-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02017">BCN-NB-00067</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02015-SW-M365APPS">CS-AST-02015-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02016">BCN-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02016-SW-M365APPS">CS-AST-02016-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02017">BCN-NB-00067</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02017-SW-M365APPS">CS-AST-02017-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02018">BCN-NB-00068</a></td>
@@ -271,7 +350,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02019-SW-M365APPS">CS-AST-02019-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02020">BCN-NB-00070</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02020-SW-M365APPS">CS-AST-02020-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02026">BCN-NB-00076</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02020-SW-M365APPS">CS-AST-02020-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02021">BCN-NB-00071</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02021-SW-M365APPS">CS-AST-02021-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02022">BCN-NB-00072</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02022-SW-M365APPS">CS-AST-02022-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02023">BCN-NB-00073</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02023-SW-M365APPS">CS-AST-02023-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02024">BCN-NB-00074</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02024-SW-M365APPS">CS-AST-02024-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02025">BCN-NB-00075</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02025-SW-M365APPS">CS-AST-02025-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02026">BCN-NB-00076</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02026-SW-M365APPS">CS-AST-02026-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02027">BCN-NB-00077</a></td>
@@ -283,28 +377,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02030-SW-M365APPS">CS-AST-02030-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02031">BCN-NB-00081</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02031-SW-M365APPS">CS-AST-02031-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02033">BCN-NB-00083</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02031-SW-M365APPS">CS-AST-02031-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02032">BCN-NB-00082</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02032-SW-M365APPS">CS-AST-02032-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02033">BCN-NB-00083</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02033-SW-M365APPS">CS-AST-02033-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02035">BCN-NB-00085</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02035-SW-M365APPS">CS-AST-02035-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02037">BCN-NB-00087</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02035-SW-M365APPS">CS-AST-02035-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02036">BCN-NB-00086</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02036-SW-M365APPS">CS-AST-02036-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02037">BCN-NB-00087</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02037-SW-M365APPS">CS-AST-02037-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02038">BCN-NB-00088</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02038-SW-M365APPS">CS-AST-02038-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02040">BCN-NB-00090</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02038-SW-M365APPS">CS-AST-02038-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02039">BCN-NB-00089</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02040-SW-M365APPS">CS-AST-02040-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02042">BCN-NB-00092</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02039-SW-M365APPS">CS-AST-02039-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02040">BCN-NB-00090</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02040-SW-M365APPS">CS-AST-02040-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02041">BCN-NB-00091</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02041-SW-M365APPS">CS-AST-02041-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02042">BCN-NB-00092</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02042-SW-M365APPS">CS-AST-02042-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02043">BCN-NB-00093</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02043-SW-M365APPS">CS-AST-02043-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02045">BCN-NB-00095</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02043-SW-M365APPS">CS-AST-02043-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02044">BCN-NB-00094</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02044-SW-M365APPS">CS-AST-02044-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02045">BCN-NB-00095</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02045-SW-M365APPS">CS-AST-02045-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02046">BCN-NB-00096</a></td>
@@ -313,7 +422,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02046-SW-M365APPS">CS-AST-02046-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02047">BCN-NB-00097</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02047-SW-M365APPS">CS-AST-02047-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02050">BCN-NB-00100</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02047-SW-M365APPS">CS-AST-02047-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02048">BCN-NB-00098</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02048-SW-M365APPS">CS-AST-02048-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02049">BCN-NB-00099</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02049-SW-M365APPS">CS-AST-02049-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02050">BCN-NB-00100</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02050-SW-M365APPS">CS-AST-02050-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02051">BCN-NB-00101</a></td>
@@ -322,22 +437,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02051-SW-M365APPS">CS-AST-02051-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02052">BCN-NB-00102</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02052-SW-M365APPS">CS-AST-02052-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02055">BCN-NB-00105</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02052-SW-M365APPS">CS-AST-02052-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02053">BCN-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02053-SW-M365APPS">CS-AST-02053-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02054">BCN-NB-00104</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02054-SW-M365APPS">CS-AST-02054-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02055">BCN-NB-00105</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02055-SW-M365APPS">CS-AST-02055-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02056">BCN-NB-00106</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02056-SW-M365APPS">CS-AST-02056-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02058">BCN-NB-00108</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02056-SW-M365APPS">CS-AST-02056-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02057">BCN-NB-00107</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02058-SW-M365APPS">CS-AST-02058-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02061">BCN-NB-00111</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02057-SW-M365APPS">CS-AST-02057-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02058">BCN-NB-00108</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02061-SW-M365APPS">CS-AST-02061-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02063">BCN-NB-00113</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02058-SW-M365APPS">CS-AST-02058-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02059">BCN-NB-00109</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02063-SW-M365APPS">CS-AST-02063-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02066">BCN-NB-00116</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02059-SW-M365APPS">CS-AST-02059-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02061">BCN-NB-00111</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02061-SW-M365APPS">CS-AST-02061-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02062">BCN-NB-00112</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02062-SW-M365APPS">CS-AST-02062-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02063">BCN-NB-00113</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02063-SW-M365APPS">CS-AST-02063-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02064">BCN-NB-00114</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02064-SW-M365APPS">CS-AST-02064-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02065">BCN-NB-00115</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02065-SW-M365APPS">CS-AST-02065-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02066">BCN-NB-00116</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02066-SW-M365APPS">CS-AST-02066-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02067">BCN-NB-00117</a></td>
@@ -346,28 +482,55 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02067-SW-M365APPS">CS-AST-02067-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02068">BCN-NB-00118</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02068-SW-M365APPS">CS-AST-02068-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02070">BCN-NB-00120</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02068-SW-M365APPS">CS-AST-02068-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02069">BCN-NB-00119</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02069-SW-M365APPS">CS-AST-02069-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02070">BCN-NB-00120</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02070-SW-M365APPS">CS-AST-02070-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02071">BCN-NB-00121</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02071-SW-M365APPS">CS-AST-02071-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02075">BCN-NB-00125</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02071-SW-M365APPS">CS-AST-02071-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02073">BCN-NB-00123</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02075-SW-M365APPS">CS-AST-02075-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02077">BCN-NB-00127</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02073-SW-M365APPS">CS-AST-02073-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02075">BCN-NB-00125</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02077-SW-M365APPS">CS-AST-02077-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02079">BCN-NB-00129</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02075-SW-M365APPS">CS-AST-02075-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02076">BCN-NB-00126</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02076-SW-M365APPS">CS-AST-02076-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02077">BCN-NB-00127</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02077-SW-M365APPS">CS-AST-02077-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02078">BCN-NB-00128</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02078-SW-M365APPS">CS-AST-02078-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02079">BCN-NB-00129</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02079-SW-M365APPS">CS-AST-02079-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02080">BCN-NB-00130</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02080-SW-M365APPS">CS-AST-02080-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02083">BCN-NB-00133</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02080-SW-M365APPS">CS-AST-02080-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02081">BCN-NB-00131</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02083-SW-M365APPS">CS-AST-02083-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02087">BCN-NB-00137</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02081-SW-M365APPS">CS-AST-02081-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02082">BCN-NB-00132</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02082-SW-M365APPS">CS-AST-02082-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02083">BCN-NB-00133</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02083-SW-M365APPS">CS-AST-02083-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02084">BCN-NB-00134</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02084-SW-M365APPS">CS-AST-02084-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02085">BCN-NB-00135</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02085-SW-M365APPS">CS-AST-02085-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02086">BCN-NB-00136</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02086-SW-M365APPS">CS-AST-02086-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02087">BCN-NB-00137</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02087-SW-M365APPS">CS-AST-02087-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02088">BCN-NB-00138</a></td>
@@ -394,16 +557,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02094-SW-M365APPS">CS-AST-02094-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02095">BCN-NB-00145</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02095-SW-M365APPS">CS-AST-02095-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02098">BCN-NB-00148</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02095-SW-M365APPS">CS-AST-02095-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02096">BCN-NB-00146</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02096-SW-M365APPS">CS-AST-02096-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02098">BCN-NB-00148</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02098-SW-M365APPS">CS-AST-02098-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02100">BCN-NB-00150</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02098-SW-M365APPS">CS-AST-02098-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02099">BCN-NB-00149</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02100-SW-M365APPS">CS-AST-02100-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02104">BCN-NB-00154</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02099-SW-M365APPS">CS-AST-02099-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02100">BCN-NB-00150</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02104-SW-M365APPS">CS-AST-02104-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02106">BCN-NB-00156</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02100-SW-M365APPS">CS-AST-02100-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02101">BCN-NB-00151</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02101-SW-M365APPS">CS-AST-02101-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02104">BCN-NB-00154</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02104-SW-M365APPS">CS-AST-02104-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02105">BCN-NB-00155</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02105-SW-M365APPS">CS-AST-02105-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02106">BCN-NB-00156</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02106-SW-M365APPS">CS-AST-02106-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02107">BCN-NB-00157</a></td>
@@ -415,7 +590,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02108-SW-M365APPS">CS-AST-02108-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02109">BCN-NB-00159</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02109-SW-M365APPS">CS-AST-02109-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02111">BCN-NB-00161</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02109-SW-M365APPS">CS-AST-02109-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02110">BCN-NB-00160</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02110-SW-M365APPS">CS-AST-02110-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02111">BCN-NB-00161</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02111-SW-M365APPS">CS-AST-02111-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02112">BCN-NB-00162</a></td>
@@ -424,25 +602,49 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02112-SW-M365APPS">CS-AST-02112-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02113">BCN-NB-00163</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02113-SW-M365APPS">CS-AST-02113-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02115">BCN-NB-00165</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02113-SW-M365APPS">CS-AST-02113-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02114">BCN-NB-00164</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02114-SW-M365APPS">CS-AST-02114-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02115">BCN-NB-00165</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02115-SW-M365APPS">CS-AST-02115-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02116">BCN-NB-00166</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02116-SW-M365APPS">CS-AST-02116-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02118">BCN-NB-00168</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02116-SW-M365APPS">CS-AST-02116-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02117">BCN-NB-00167</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02118-SW-M365APPS">CS-AST-02118-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02121">BCN-NB-00171</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02117-SW-M365APPS">CS-AST-02117-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02118">BCN-NB-00168</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02121-SW-M365APPS">CS-AST-02121-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02123">BCN-NB-00173</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02118-SW-M365APPS">CS-AST-02118-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02119">BCN-NB-00169</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02123-SW-M365APPS">CS-AST-02123-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02125">BCN-NB-00175</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02119-SW-M365APPS">CS-AST-02119-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02120">BCN-NB-00170</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02125-SW-M365APPS">CS-AST-02125-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02128">BCN-NB-00178</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02120-SW-M365APPS">CS-AST-02120-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02121">BCN-NB-00171</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02121-SW-M365APPS">CS-AST-02121-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02122">BCN-NB-00172</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02122-SW-M365APPS">CS-AST-02122-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02123">BCN-NB-00173</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02123-SW-M365APPS">CS-AST-02123-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02124">BCN-NB-00174</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02124-SW-M365APPS">CS-AST-02124-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02125">BCN-NB-00175</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02125-SW-M365APPS">CS-AST-02125-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02126">BCN-NB-00176</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02126-SW-M365APPS">CS-AST-02126-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02127">BCN-NB-00177</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02127-SW-M365APPS">CS-AST-02127-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02128">BCN-NB-00178</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02128-SW-M365APPS">CS-AST-02128-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02129">BCN-NB-00179</a></td>
@@ -454,10 +656,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02130-SW-M365APPS">CS-AST-02130-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02131">BCN-NB-00181</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02131-SW-M365APPS">CS-AST-02131-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02133">BCN-NB-00183</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02131-SW-M365APPS">CS-AST-02131-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02132">BCN-NB-00182</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02132-SW-M365APPS">CS-AST-02132-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02133">BCN-NB-00183</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02133-SW-M365APPS">CS-AST-02133-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02135">BCN-NB-00185</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02133-SW-M365APPS">CS-AST-02133-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02134">BCN-NB-00184</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02134-SW-M365APPS">CS-AST-02134-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02135">BCN-NB-00185</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02135-SW-M365APPS">CS-AST-02135-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02136">BCN-NB-00186</a></td>
@@ -487,19 +695,34 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02144-SW-M365APPS">CS-AST-02144-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02145">BCN-NB-00195</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02145-SW-M365APPS">CS-AST-02145-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02147">BCN-NB-00197</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02145-SW-M365APPS">CS-AST-02145-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02146">BCN-NB-00196</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02147-SW-M365APPS">CS-AST-02147-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02150">BCN-NB-00200</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02146-SW-M365APPS">CS-AST-02146-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02147">BCN-NB-00197</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02150-SW-M365APPS">CS-AST-02150-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02153">BCN-NB-00203</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02147-SW-M365APPS">CS-AST-02147-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02148">BCN-NB-00198</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02148-SW-M365APPS">CS-AST-02148-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02150">BCN-NB-00200</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02150-SW-M365APPS">CS-AST-02150-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02151">BCN-NB-00201</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02151-SW-M365APPS">CS-AST-02151-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02152">BCN-NB-00202</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02152-SW-M365APPS">CS-AST-02152-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02153">BCN-NB-00203</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02153-SW-M365APPS">CS-AST-02153-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02154">BCN-NB-00204</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02154-SW-M365APPS">CS-AST-02154-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02156">BCN-NB-00206</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02154-SW-M365APPS">CS-AST-02154-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02155">BCN-NB-00205</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02155-SW-M365APPS">CS-AST-02155-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02156">BCN-NB-00206</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02156-SW-M365APPS">CS-AST-02156-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02157">BCN-NB-00207</a></td>
@@ -520,13 +743,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02161-SW-M365APPS">CS-AST-02161-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02162">BCN-NB-00212</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02162-SW-M365APPS">CS-AST-02162-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02165">BCN-NB-00215</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02162-SW-M365APPS">CS-AST-02162-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02163">BCN-NB-00213</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02165-SW-M365APPS">CS-AST-02165-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02167">BCN-NB-00217</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02163-SW-M365APPS">CS-AST-02163-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02164">BCN-NB-00214</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02164-SW-M365APPS">CS-AST-02164-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02165">BCN-NB-00215</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02167-SW-M365APPS">CS-AST-02167-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02169">BCN-NB-00219</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02165-SW-M365APPS">CS-AST-02165-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02166">BCN-NB-00216</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02166-SW-M365APPS">CS-AST-02166-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02167">BCN-NB-00217</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02167-SW-M365APPS">CS-AST-02167-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02168">BCN-NB-00218</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02168-SW-M365APPS">CS-AST-02168-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02169">BCN-NB-00219</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02169-SW-M365APPS">CS-AST-02169-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02170">BCN-NB-00220</a></td>
@@ -538,19 +773,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02171-SW-M365APPS">CS-AST-02171-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02172">BCN-NB-00222</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02172-SW-M365APPS">CS-AST-02172-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02174">BCN-NB-00224</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02172-SW-M365APPS">CS-AST-02172-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02173">BCN-NB-00223</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02174-SW-M365APPS">CS-AST-02174-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02176">BCN-NB-00226</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02173-SW-M365APPS">CS-AST-02173-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02174">BCN-NB-00224</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02174-SW-M365APPS">CS-AST-02174-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02175">BCN-NB-00225</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02175-SW-M365APPS">CS-AST-02175-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02176">BCN-NB-00226</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02176-SW-M365APPS">CS-AST-02176-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02177">BCN-NB-00227</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02177-SW-M365APPS">CS-AST-02177-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02180">BCN-NB-00230</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02177-SW-M365APPS">CS-AST-02177-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02178">BCN-NB-00228</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02180-SW-M365APPS">CS-AST-02180-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02182">BCN-NB-00232</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02178-SW-M365APPS">CS-AST-02178-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02180">BCN-NB-00230</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02180-SW-M365APPS">CS-AST-02180-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02181">BCN-NB-00231</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02181-SW-M365APPS">CS-AST-02181-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02182">BCN-NB-00232</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02182-SW-M365APPS">CS-AST-02182-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02183">BCN-NB-00233</a></td>
@@ -565,7 +812,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02187-SW-M365APPS">CS-AST-02187-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02188">BCN-NB-00238</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02188-SW-M365APPS">CS-AST-02188-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02190">BCN-NB-00240</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02188-SW-M365APPS">CS-AST-02188-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02189">BCN-NB-00239</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02189-SW-M365APPS">CS-AST-02189-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02190">BCN-NB-00240</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02190-SW-M365APPS">CS-AST-02190-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02191">BCN-NB-00241</a></td>
@@ -580,7 +830,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02193-SW-M365APPS">CS-AST-02193-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02194">BCN-NB-00244</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02194-SW-M365APPS">CS-AST-02194-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02196">BCN-NB-00246</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02194-SW-M365APPS">CS-AST-02194-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02195">BCN-NB-00245</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02195-SW-M365APPS">CS-AST-02195-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02196">BCN-NB-00246</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02196-SW-M365APPS">CS-AST-02196-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02197">BCN-NB-00247</a></td>
@@ -589,10 +842,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02197-SW-M365APPS">CS-AST-02197-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02198">BCN-NB-00248</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02198-SW-M365APPS">CS-AST-02198-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02200">BCN-NB-00250</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02198-SW-M365APPS">CS-AST-02198-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02199">BCN-NB-00249</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02200-SW-M365APPS">CS-AST-02200-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02206">BCN-NB-00256</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02199-SW-M365APPS">CS-AST-02199-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02200">BCN-NB-00250</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02200-SW-M365APPS">CS-AST-02200-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02202">BCN-NB-00252</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02202-SW-M365APPS">CS-AST-02202-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02203">BCN-NB-00253</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02203-SW-M365APPS">CS-AST-02203-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02204">BCN-NB-00254</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02204-SW-M365APPS">CS-AST-02204-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02205">BCN-NB-00255</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02205-SW-M365APPS">CS-AST-02205-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02206">BCN-NB-00256</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02206-SW-M365APPS">CS-AST-02206-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02207">BCN-NB-00257</a></td>
@@ -604,7 +872,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02208-SW-M365APPS">CS-AST-02208-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02209">BCN-NB-00259</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02209-SW-M365APPS">CS-AST-02209-SW-M365APPS</a></td></tr></tbody></table>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02209-SW-M365APPS">CS-AST-02209-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02210">BCN-NB-00260</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02210-SW-M365APPS">CS-AST-02210-SW-M365APPS</a></td></tr></tbody></table>
 </section>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

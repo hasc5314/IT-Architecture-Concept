@@ -86,8 +86,9 @@ compliance come from the configurable rules below.</p>
 
 <div class="funnel">
   <a class="fstep" href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;net=1"><b>0</b><span>Devices on the network</span>
-    <small>of which 0 not in Asset Management</small></a>
-  <a class="fstep" href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;win=1"><b>0</b><span>with Windows client OS</span></a>
+    <small>of which 0 unknown (shadow IT)</small></a>
+  <a class="fstep" href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;win=1"><b>0</b><span>Windows clients</span>
+    <small>Windows client OS with an asset, on or off the network: the client population of every view</small></a>
   <div class="fstep split"><span>by class (OU)</span>
     </div>
   <a class="fstep" href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;win=1&amp;cls=Office-Client&amp;std=1"><b>0</b><span>Standard office clients</span>
@@ -112,9 +113,11 @@ compliance come from the configurable rules below.</p>
 <table class="grid"><tbody>
 <tr><td>Devices from all sources</td><td class="num">0</td></tr>
 <tr><td><a href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;net=1&amp;am=0">On the network, but not in Asset Management</a></td><td class="num">0</td></tr>
+<tr><td>&nbsp;&nbsp;of which virtual machines and other CIs without an asset (known, N:0)</td><td class="num">0</td></tr>
+<tr><td>&nbsp;&nbsp;of which <a href="../../d/2026-12-05/discovery/devices.html?loc=ZRH-OF&amp;net=1&amp;shadow=1">neither asset nor CI: shadow IT, report to the site IT</a></td><td class="num">0</td></tr>
 <tr><td>Assets "Deployed" not seen in any source</td><td class="num">0</td></tr>
 </tbody></table>
-<p class="muted small">Calculated in 1 ms over the merged device view.</p>
+<p class="muted small">Calculated in 2 ms over the merged device view.</p>
 </section>
 </div>
 

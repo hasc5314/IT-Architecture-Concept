@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>470</b><span>Installations</span></div>
-  <div class="kpi bad"><b>10</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>235</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>740</b><span>Installations</span></div>
+  <div class="kpi bad"><b>65</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>320</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MIL-PL&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">14</td>
+<td class="small"><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=MIL-PL&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">10</td>
+<td class="num">15</td>
 <td class="small"><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=MIL-PL&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">36</td>
+<td class="small"><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">235</td>
+<td class="num">320</td>
 <td class="small"><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">225</td>
+<td class="num">355</td>
 <td class="small"><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,37 +158,58 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">225</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">355</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02672">MIL-NB-00003</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02672-SW-M365APPS">CS-AST-02672-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02677">MIL-NB-00008</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02672-SW-M365APPS">CS-AST-02672-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02675">MIL-NB-00006</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02675-SW-M365APPS">CS-AST-02675-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02677">MIL-NB-00008</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02677-SW-M365APPS">CS-AST-02677-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02682">MIL-NB-00013</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02677-SW-M365APPS">CS-AST-02677-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02678">MIL-NB-00009</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02678-SW-M365APPS">CS-AST-02678-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02682">MIL-NB-00013</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02682-SW-M365APPS">CS-AST-02682-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02685">MIL-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02685-SW-M365APPS">CS-AST-02685-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02693">MIL-NB-00024</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02685-SW-M365APPS">CS-AST-02685-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02690">MIL-NB-00021</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02693-SW-M365APPS">CS-AST-02693-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02695">MIL-NB-00026</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02690-SW-M365APPS">CS-AST-02690-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02693">MIL-NB-00024</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02693-SW-M365APPS">CS-AST-02693-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02694">MIL-NB-00025</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02694-SW-M365APPS">CS-AST-02694-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02695">MIL-NB-00026</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02695-SW-M365APPS">CS-AST-02695-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02696">MIL-NB-00027</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02696-SW-M365APPS">CS-AST-02696-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02700">MIL-NB-00031</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02696-SW-M365APPS">CS-AST-02696-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02697">MIL-NB-00028</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02697-SW-M365APPS">CS-AST-02697-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02700">MIL-NB-00031</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02700-SW-M365APPS">CS-AST-02700-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02703">MIL-NB-00034</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02703-SW-M365APPS">CS-AST-02703-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02709">MIL-NB-00040</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02703-SW-M365APPS">CS-AST-02703-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02704">MIL-NB-00035</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02704-SW-M365APPS">CS-AST-02704-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02708">MIL-NB-00039</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02708-SW-M365APPS">CS-AST-02708-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02709">MIL-NB-00040</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02709-SW-M365APPS">CS-AST-02709-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02711">MIL-NB-00042</a></td>
@@ -184,10 +227,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02722-SW-M365APPS">CS-AST-02722-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02727">MIL-NB-00058</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02727-SW-M365APPS">CS-AST-02727-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02735">MIL-NB-00066</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02727-SW-M365APPS">CS-AST-02727-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02730">MIL-NB-00061</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02735-SW-M365APPS">CS-AST-02735-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02739">MIL-NB-00070</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02730-SW-M365APPS">CS-AST-02730-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02735">MIL-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02735-SW-M365APPS">CS-AST-02735-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02736">MIL-NB-00067</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02736-SW-M365APPS">CS-AST-02736-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02739">MIL-NB-00070</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02739-SW-M365APPS">CS-AST-02739-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02740">MIL-NB-00071</a></td>
@@ -202,7 +251,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02745-SW-M365APPS">CS-AST-02745-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02749">MIL-NB-00080</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02749-SW-M365APPS">CS-AST-02749-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02757">MIL-NB-00088</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02749-SW-M365APPS">CS-AST-02749-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02753">MIL-NB-00084</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02753-SW-M365APPS">CS-AST-02753-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02757">MIL-NB-00088</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02757-SW-M365APPS">CS-AST-02757-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02758">MIL-NB-00089</a></td>
@@ -211,13 +263,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02758-SW-M365APPS">CS-AST-02758-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02759">MIL-NB-00090</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02759-SW-M365APPS">CS-AST-02759-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02762">MIL-NB-00093</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02759-SW-M365APPS">CS-AST-02759-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02760">MIL-NB-00091</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02760-SW-M365APPS">CS-AST-02760-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02761">MIL-NB-00092</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02762-SW-M365APPS">CS-AST-02762-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02773">MIL-NB-00104</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02761-SW-M365APPS">CS-AST-02761-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02762">MIL-NB-00093</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02773-SW-M365APPS">CS-AST-02773-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02781">MIL-NB-00112</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02762-SW-M365APPS">CS-AST-02762-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02772">MIL-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02772-SW-M365APPS">CS-AST-02772-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02773">MIL-NB-00104</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02773-SW-M365APPS">CS-AST-02773-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02775">MIL-NB-00106</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02775-SW-M365APPS">CS-AST-02775-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02778">MIL-NB-00109</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02778-SW-M365APPS">CS-AST-02778-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02780">MIL-NB-00111</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02780-SW-M365APPS">CS-AST-02780-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02781">MIL-NB-00112</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02781-SW-M365APPS">CS-AST-02781-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02782">MIL-NB-00113</a></td>
@@ -226,7 +296,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02782-SW-M365APPS">CS-AST-02782-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02784">MIL-NB-00115</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02784-SW-M365APPS">CS-AST-02784-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02787">MIL-NB-00118</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02784-SW-M365APPS">CS-AST-02784-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02785">MIL-NB-00116</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02785-SW-M365APPS">CS-AST-02785-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02787">MIL-NB-00118</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02787-SW-M365APPS">CS-AST-02787-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02788">MIL-NB-00119</a></td>
@@ -235,16 +308,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02788-SW-M365APPS">CS-AST-02788-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02792">MIL-NB-00123</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02792-SW-M365APPS">CS-AST-02792-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02798">MIL-NB-00129</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02792-SW-M365APPS">CS-AST-02792-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02794">MIL-NB-00125</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02798-SW-M365APPS">CS-AST-02798-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02804">MIL-NB-00135</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02794-SW-M365APPS">CS-AST-02794-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02798">MIL-NB-00129</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02798-SW-M365APPS">CS-AST-02798-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02799">MIL-NB-00130</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02799-SW-M365APPS">CS-AST-02799-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02801">MIL-NB-00132</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02801-SW-M365APPS">CS-AST-02801-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02804">MIL-NB-00135</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02804-SW-M365APPS">CS-AST-02804-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02815">MIL-NB-00146</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02815-SW-M365APPS">CS-AST-02815-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02819">MIL-NB-00150</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02815-SW-M365APPS">CS-AST-02815-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02817">MIL-NB-00148</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02817-SW-M365APPS">CS-AST-02817-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02818">MIL-NB-00149</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02818-SW-M365APPS">CS-AST-02818-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02819">MIL-NB-00150</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02819-SW-M365APPS">CS-AST-02819-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02821">MIL-NB-00152</a></td>
@@ -253,7 +341,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02821-SW-M365APPS">CS-AST-02821-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02822">MIL-NB-00153</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02822-SW-M365APPS">CS-AST-02822-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02825">MIL-NB-00156</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02822-SW-M365APPS">CS-AST-02822-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02824">MIL-NB-00155</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02824-SW-M365APPS">CS-AST-02824-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02825">MIL-NB-00156</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02825-SW-M365APPS">CS-AST-02825-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02826">MIL-NB-00157</a></td>
@@ -262,7 +353,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02826-SW-M365APPS">CS-AST-02826-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02828">MIL-NB-00159</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02828-SW-M365APPS">CS-AST-02828-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02830">MIL-NB-00161</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02828-SW-M365APPS">CS-AST-02828-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02829">MIL-NB-00160</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02829-SW-M365APPS">CS-AST-02829-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02830">MIL-NB-00161</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02830-SW-M365APPS">CS-AST-02830-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02833">MIL-NB-00164</a></td>
@@ -271,10 +365,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02833-SW-M365APPS">CS-AST-02833-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02837">MIL-NB-00168</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02837-SW-M365APPS">CS-AST-02837-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02840">MIL-NB-00171</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02837-SW-M365APPS">CS-AST-02837-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02838">MIL-NB-00169</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02840-SW-M365APPS">CS-AST-02840-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02845">MIL-NB-00176</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02838-SW-M365APPS">CS-AST-02838-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02840">MIL-NB-00171</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02840-SW-M365APPS">CS-AST-02840-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02841">MIL-NB-00172</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02841-SW-M365APPS">CS-AST-02841-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02845">MIL-NB-00176</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02845-SW-M365APPS">CS-AST-02845-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02846">MIL-NB-00177</a></td>
@@ -292,22 +392,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02853-SW-M365APPS">CS-AST-02853-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02861">MIL-NB-00192</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02861-SW-M365APPS">CS-AST-02861-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02872">MIL-NB-00203</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02861-SW-M365APPS">CS-AST-02861-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02870">MIL-NB-00201</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02870-SW-M365APPS">CS-AST-02870-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02872">MIL-NB-00203</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02872-SW-M365APPS">CS-AST-02872-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02876">MIL-NB-00207</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02872-SW-M365APPS">CS-AST-02872-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02874">MIL-NB-00205</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02876-SW-M365APPS">CS-AST-02876-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02878">MIL-NB-00209</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02874-SW-M365APPS">CS-AST-02874-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02876">MIL-NB-00207</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02878-SW-M365APPS">CS-AST-02878-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02885">MIL-NB-00216</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02876-SW-M365APPS">CS-AST-02876-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02877">MIL-NB-00208</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02877-SW-M365APPS">CS-AST-02877-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02878">MIL-NB-00209</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02878-SW-M365APPS">CS-AST-02878-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02880">MIL-NB-00211</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02880-SW-M365APPS">CS-AST-02880-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02884">MIL-NB-00215</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02884-SW-M365APPS">CS-AST-02884-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02885">MIL-NB-00216</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02885-SW-M365APPS">CS-AST-02885-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02886">MIL-NB-00217</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02886-SW-M365APPS">CS-AST-02886-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02891">MIL-NB-00222</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02886-SW-M365APPS">CS-AST-02886-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02888">MIL-NB-00219</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02888-SW-M365APPS">CS-AST-02888-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02889">MIL-NB-00220</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02889-SW-M365APPS">CS-AST-02889-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02891">MIL-NB-00222</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02891-SW-M365APPS">CS-AST-02891-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02896">MIL-NB-00227</a></td>
@@ -316,7 +437,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02896-SW-M365APPS">CS-AST-02896-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02897">MIL-NB-00228</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02897-SW-M365APPS">CS-AST-02897-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02899">MIL-NB-00230</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02897-SW-M365APPS">CS-AST-02897-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02898">MIL-NB-00229</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02898-SW-M365APPS">CS-AST-02898-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02899">MIL-NB-00230</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02899-SW-M365APPS">CS-AST-02899-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02900">MIL-NB-00231</a></td>
@@ -328,7 +452,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02910-SW-M365APPS">CS-AST-02910-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02918">MIL-NB-00249</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02918-SW-M365APPS">CS-AST-02918-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02924">MIL-NB-00255</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02918-SW-M365APPS">CS-AST-02918-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02919">MIL-NB-00250</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02919-SW-M365APPS">CS-AST-02919-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02922">MIL-NB-00253</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02922-SW-M365APPS">CS-AST-02922-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02923">MIL-NB-00254</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02923-SW-M365APPS">CS-AST-02923-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02924">MIL-NB-00255</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02924-SW-M365APPS">CS-AST-02924-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02925">MIL-NB-00256</a></td>
@@ -337,16 +470,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02925-SW-M365APPS">CS-AST-02925-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02926">MIL-NB-00257</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02926-SW-M365APPS">CS-AST-02926-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02938">MIL-NB-00269</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02926-SW-M365APPS">CS-AST-02926-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02931">MIL-NB-00262</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02938-SW-M365APPS">CS-AST-02938-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02945">MIL-NB-00276</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02931-SW-M365APPS">CS-AST-02931-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02938">MIL-NB-00269</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02938-SW-M365APPS">CS-AST-02938-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02939">MIL-NB-00270</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02939-SW-M365APPS">CS-AST-02939-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02945">MIL-NB-00276</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02945-SW-M365APPS">CS-AST-02945-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02947">MIL-NB-00278</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02947-SW-M365APPS">CS-AST-02947-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02956">MIL-NB-00287</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02947-SW-M365APPS">CS-AST-02947-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02949">MIL-NB-00280</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02949-SW-M365APPS">CS-AST-02949-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02956">MIL-NB-00287</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02956-SW-M365APPS">CS-AST-02956-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02957">MIL-NB-00288</a></td>
@@ -358,7 +500,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02960-SW-M365APPS">CS-AST-02960-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02961">MIL-NB-00292</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02961-SW-M365APPS">CS-AST-02961-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02964">MIL-NB-00295</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02961-SW-M365APPS">CS-AST-02961-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02963">MIL-NB-00294</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02963-SW-M365APPS">CS-AST-02963-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02964">MIL-NB-00295</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02964-SW-M365APPS">CS-AST-02964-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02966">MIL-NB-00297</a></td>
@@ -367,7 +512,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02966-SW-M365APPS">CS-AST-02966-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02967">MIL-NB-00298</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02967-SW-M365APPS">CS-AST-02967-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02974">MIL-NB-00305</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02967-SW-M365APPS">CS-AST-02967-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02968">MIL-NB-00299</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02968-SW-M365APPS">CS-AST-02968-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02974">MIL-NB-00305</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02974-SW-M365APPS">CS-AST-02974-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02977">MIL-NB-00308</a></td>
@@ -382,10 +530,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02985-SW-M365APPS">CS-AST-02985-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02986">MIL-NB-00317</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02986-SW-M365APPS">CS-AST-02986-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02990">MIL-NB-00321</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02986-SW-M365APPS">CS-AST-02986-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02987">MIL-NB-00318</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02990-SW-M365APPS">CS-AST-02990-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02993">MIL-NB-00324</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02987-SW-M365APPS">CS-AST-02987-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02989">MIL-NB-00320</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02989-SW-M365APPS">CS-AST-02989-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02990">MIL-NB-00321</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02990-SW-M365APPS">CS-AST-02990-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02991">MIL-NB-00322</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02991-SW-M365APPS">CS-AST-02991-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02993">MIL-NB-00324</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02993-SW-M365APPS">CS-AST-02993-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02995">MIL-NB-00326</a></td>
@@ -394,19 +551,40 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02995-SW-M365APPS">CS-AST-02995-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03001">MIL-NB-00332</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03001-SW-M365APPS">CS-AST-03001-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03016">MIL-NB-00347</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03001-SW-M365APPS">CS-AST-03001-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03010">MIL-NB-00341</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03010-SW-M365APPS">CS-AST-03010-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03011">MIL-NB-00342</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03011-SW-M365APPS">CS-AST-03011-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03012">MIL-NB-00343</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03012-SW-M365APPS">CS-AST-03012-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03016">MIL-NB-00347</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03016-SW-M365APPS">CS-AST-03016-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03018">MIL-NB-00349</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03018-SW-M365APPS">CS-AST-03018-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03024">MIL-NB-00355</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03018-SW-M365APPS">CS-AST-03018-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03019">MIL-NB-00350</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03019-SW-M365APPS">CS-AST-03019-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03022">MIL-NB-00353</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03022-SW-M365APPS">CS-AST-03022-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03024">MIL-NB-00355</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03024-SW-M365APPS">CS-AST-03024-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03025">MIL-NB-00356</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03025-SW-M365APPS">CS-AST-03025-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03029">MIL-NB-00360</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03025-SW-M365APPS">CS-AST-03025-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03026">MIL-NB-00357</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03026-SW-M365APPS">CS-AST-03026-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03027">MIL-NB-00358</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03027-SW-M365APPS">CS-AST-03027-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03029">MIL-NB-00360</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03029-SW-M365APPS">CS-AST-03029-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03031">MIL-NB-00362</a></td>
@@ -421,16 +599,34 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03036-SW-M365APPS">CS-AST-03036-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03037">MIL-NB-00368</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03037-SW-M365APPS">CS-AST-03037-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03042">MIL-NB-00373</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03037-SW-M365APPS">CS-AST-03037-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03039">MIL-NB-00370</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03042-SW-M365APPS">CS-AST-03042-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03049">MIL-NB-00380</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03039-SW-M365APPS">CS-AST-03039-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03041">MIL-NB-00372</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03041-SW-M365APPS">CS-AST-03041-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03042">MIL-NB-00373</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03042-SW-M365APPS">CS-AST-03042-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03044">MIL-NB-00375</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03044-SW-M365APPS">CS-AST-03044-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03047">MIL-NB-00378</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03047-SW-M365APPS">CS-AST-03047-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03049">MIL-NB-00380</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03049-SW-M365APPS">CS-AST-03049-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03053">MIL-NB-00384</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03053-SW-M365APPS">CS-AST-03053-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03059">MIL-NB-00390</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03053-SW-M365APPS">CS-AST-03053-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03057">MIL-NB-00388</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03057-SW-M365APPS">CS-AST-03057-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03058">MIL-NB-00389</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03058-SW-M365APPS">CS-AST-03058-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03059">MIL-NB-00390</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03059-SW-M365APPS">CS-AST-03059-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03071">MIL-NB-00402</a></td>
@@ -442,7 +638,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03073-SW-M365APPS">CS-AST-03073-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03075">MIL-NB-00406</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03075-SW-M365APPS">CS-AST-03075-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03078">MIL-NB-00409</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03075-SW-M365APPS">CS-AST-03075-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03076">MIL-NB-00407</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03076-SW-M365APPS">CS-AST-03076-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03078">MIL-NB-00409</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03078-SW-M365APPS">CS-AST-03078-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03079">MIL-NB-00410</a></td>
@@ -451,16 +650,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03079-SW-M365APPS">CS-AST-03079-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03080">MIL-NB-00411</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03080-SW-M365APPS">CS-AST-03080-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03088">MIL-NB-00419</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03080-SW-M365APPS">CS-AST-03080-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03081">MIL-NB-00412</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03088-SW-M365APPS">CS-AST-03088-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03091">MIL-NB-00422</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03081-SW-M365APPS">CS-AST-03081-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03084">MIL-NB-00415</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03084-SW-M365APPS">CS-AST-03084-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03088">MIL-NB-00419</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03088-SW-M365APPS">CS-AST-03088-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03090">MIL-NB-00421</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03090-SW-M365APPS">CS-AST-03090-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03091">MIL-NB-00422</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03091-SW-M365APPS">CS-AST-03091-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03092">MIL-NB-00423</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03092-SW-M365APPS">CS-AST-03092-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03099">MIL-NB-00430</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03092-SW-M365APPS">CS-AST-03092-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03093">MIL-NB-00424</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03093-SW-M365APPS">CS-AST-03093-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03099">MIL-NB-00430</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03099-SW-M365APPS">CS-AST-03099-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03100">MIL-NB-00431</a></td>
@@ -475,7 +686,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03104-SW-M365APPS">CS-AST-03104-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03105">MIL-NB-00436</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03105-SW-M365APPS">CS-AST-03105-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03109">MIL-NB-00440</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03105-SW-M365APPS">CS-AST-03105-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03107">MIL-NB-00438</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03107-SW-M365APPS">CS-AST-03107-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03109">MIL-NB-00440</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03109-SW-M365APPS">CS-AST-03109-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03111">MIL-NB-00442</a></td>
@@ -487,7 +701,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03112-SW-M365APPS">CS-AST-03112-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03113">MIL-NB-00444</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03113-SW-M365APPS">CS-AST-03113-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03120">MIL-NB-00451</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03113-SW-M365APPS">CS-AST-03113-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03116">MIL-NB-00447</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03116-SW-M365APPS">CS-AST-03116-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03118">MIL-NB-00449</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03118-SW-M365APPS">CS-AST-03118-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03120">MIL-NB-00451</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03120-SW-M365APPS">CS-AST-03120-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03122">MIL-NB-00453</a></td>
@@ -499,19 +719,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03124-SW-M365APPS">CS-AST-03124-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03127">MIL-NB-00458</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03127-SW-M365APPS">CS-AST-03127-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03129">MIL-NB-00460</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03127-SW-M365APPS">CS-AST-03127-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03128">MIL-NB-00459</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03128-SW-M365APPS">CS-AST-03128-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03129">MIL-NB-00460</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03129-SW-M365APPS">CS-AST-03129-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03130">MIL-NB-00461</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03130-SW-M365APPS">CS-AST-03130-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03133">MIL-NB-00464</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03130-SW-M365APPS">CS-AST-03130-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03131">MIL-NB-00462</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03131-SW-M365APPS">CS-AST-03131-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03133">MIL-NB-00464</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03133-SW-M365APPS">CS-AST-03133-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03135">MIL-NB-00466</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03135-SW-M365APPS">CS-AST-03135-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03141">MIL-NB-00472</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03135-SW-M365APPS">CS-AST-03135-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03140">MIL-NB-00471</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03140-SW-M365APPS">CS-AST-03140-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03141">MIL-NB-00472</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03141-SW-M365APPS">CS-AST-03141-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03144">MIL-NB-00475</a></td>
@@ -523,7 +752,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03151-SW-M365APPS">CS-AST-03151-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03155">MIL-NB-00486</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03155-SW-M365APPS">CS-AST-03155-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03161">MIL-NB-00492</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03155-SW-M365APPS">CS-AST-03155-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03156">MIL-NB-00487</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03156-SW-M365APPS">CS-AST-03156-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03160">MIL-NB-00491</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03160-SW-M365APPS">CS-AST-03160-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03161">MIL-NB-00492</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03161-SW-M365APPS">CS-AST-03161-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03162">MIL-NB-00493</a></td>
@@ -532,16 +767,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03162-SW-M365APPS">CS-AST-03162-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03169">MIL-NB-00500</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03169-SW-M365APPS">CS-AST-03169-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03173">MIL-NB-00504</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03169-SW-M365APPS">CS-AST-03169-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03170">MIL-NB-00501</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03173-SW-M365APPS">CS-AST-03173-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03178">MIL-NB-00509</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03170-SW-M365APPS">CS-AST-03170-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03173">MIL-NB-00504</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03178-SW-M365APPS">CS-AST-03178-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03182">MIL-NB-00513</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03173-SW-M365APPS">CS-AST-03173-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03174">MIL-NB-00505</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03182-SW-M365APPS">CS-AST-03182-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03184">MIL-NB-00515</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03174-SW-M365APPS">CS-AST-03174-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03177">MIL-NB-00508</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03177-SW-M365APPS">CS-AST-03177-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03178">MIL-NB-00509</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03178-SW-M365APPS">CS-AST-03178-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03179">MIL-NB-00510</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03179-SW-M365APPS">CS-AST-03179-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03182">MIL-NB-00513</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03182-SW-M365APPS">CS-AST-03182-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03183">MIL-NB-00514</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03183-SW-M365APPS">CS-AST-03183-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03184">MIL-NB-00515</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03184-SW-M365APPS">CS-AST-03184-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03189">MIL-NB-00520</a></td>
@@ -559,7 +809,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03201-SW-M365APPS">CS-AST-03201-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03207">MIL-NB-00538</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03207-SW-M365APPS">CS-AST-03207-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03210">MIL-NB-00541</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03207-SW-M365APPS">CS-AST-03207-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03209">MIL-NB-00540</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03209-SW-M365APPS">CS-AST-03209-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03210">MIL-NB-00541</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03210-SW-M365APPS">CS-AST-03210-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03211">MIL-NB-00542</a></td>
@@ -568,13 +821,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03211-SW-M365APPS">CS-AST-03211-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03213">MIL-NB-00544</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03213-SW-M365APPS">CS-AST-03213-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03217">MIL-NB-00548</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03213-SW-M365APPS">CS-AST-03213-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03214">MIL-NB-00545</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03214-SW-M365APPS">CS-AST-03214-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03217">MIL-NB-00548</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03217-SW-M365APPS">CS-AST-03217-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03218">MIL-NB-00549</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03218-SW-M365APPS">CS-AST-03218-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03222">MIL-NB-00553</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03218-SW-M365APPS">CS-AST-03218-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03219">MIL-NB-00550</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03219-SW-M365APPS">CS-AST-03219-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03222">MIL-NB-00553</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03222-SW-M365APPS">CS-AST-03222-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03223">MIL-NB-00554</a></td>
@@ -586,7 +845,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03226-SW-M365APPS">CS-AST-03226-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03227">MIL-NB-00558</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03227-SW-M365APPS">CS-AST-03227-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03230">MIL-NB-00561</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03227-SW-M365APPS">CS-AST-03227-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03229">MIL-NB-00560</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03229-SW-M365APPS">CS-AST-03229-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03230">MIL-NB-00561</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03230-SW-M365APPS">CS-AST-03230-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03235">MIL-NB-00566</a></td>
@@ -601,7 +863,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03239-SW-M365APPS">CS-AST-03239-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03240">MIL-NB-00571</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03240-SW-M365APPS">CS-AST-03240-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03246">MIL-NB-00577</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03240-SW-M365APPS">CS-AST-03240-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03242">MIL-NB-00573</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03242-SW-M365APPS">CS-AST-03242-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03246">MIL-NB-00577</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03246-SW-M365APPS">CS-AST-03246-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03248">MIL-NB-00579</a></td>
@@ -613,7 +878,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03249-SW-M365APPS">CS-AST-03249-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03251">MIL-NB-00582</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03251-SW-M365APPS">CS-AST-03251-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03254">MIL-NB-00585</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03251-SW-M365APPS">CS-AST-03251-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03252">MIL-NB-00583</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03252-SW-M365APPS">CS-AST-03252-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03254">MIL-NB-00585</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03254-SW-M365APPS">CS-AST-03254-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03256">MIL-NB-00587</a></td>
@@ -622,34 +890,67 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03256-SW-M365APPS">CS-AST-03256-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03257">MIL-NB-00588</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03257-SW-M365APPS">CS-AST-03257-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03264">MIL-NB-00595</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03257-SW-M365APPS">CS-AST-03257-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03260">MIL-NB-00591</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03264-SW-M365APPS">CS-AST-03264-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03273">MIL-NB-00604</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03260-SW-M365APPS">CS-AST-03260-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03262">MIL-NB-00593</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03273-SW-M365APPS">CS-AST-03273-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03278">MIL-NB-00609</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03262-SW-M365APPS">CS-AST-03262-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03264">MIL-NB-00595</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03264-SW-M365APPS">CS-AST-03264-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03267">MIL-NB-00598</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03267-SW-M365APPS">CS-AST-03267-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03270">MIL-NB-00601</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03270-SW-M365APPS">CS-AST-03270-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03273">MIL-NB-00604</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03273-SW-M365APPS">CS-AST-03273-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03274">MIL-NB-00605</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03274-SW-M365APPS">CS-AST-03274-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03278">MIL-NB-00609</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03278-SW-M365APPS">CS-AST-03278-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03279">MIL-NB-00610</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03279-SW-M365APPS">CS-AST-03279-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03286">MIL-NB-00617</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03279-SW-M365APPS">CS-AST-03279-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03281">MIL-NB-00612</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03281-SW-M365APPS">CS-AST-03281-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03282">MIL-NB-00613</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03282-SW-M365APPS">CS-AST-03282-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03285">MIL-NB-00616</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03285-SW-M365APPS">CS-AST-03285-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03286">MIL-NB-00617</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03286-SW-M365APPS">CS-AST-03286-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03287">MIL-NB-00618</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03287-SW-M365APPS">CS-AST-03287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03290">MIL-NB-00621</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03287-SW-M365APPS">CS-AST-03287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03289">MIL-NB-00620</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03289-SW-M365APPS">CS-AST-03289-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03290">MIL-NB-00621</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03290-SW-M365APPS">CS-AST-03290-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03291">MIL-NB-00622</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03291-SW-M365APPS">CS-AST-03291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03294">MIL-NB-00625</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03291-SW-M365APPS">CS-AST-03291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03293">MIL-NB-00624</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03294-SW-M365APPS">CS-AST-03294-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03301">MIL-NB-00632</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03293-SW-M365APPS">CS-AST-03293-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03294">MIL-NB-00625</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03294-SW-M365APPS">CS-AST-03294-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03297">MIL-NB-00628</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03297-SW-M365APPS">CS-AST-03297-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03301">MIL-NB-00632</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03301-SW-M365APPS">CS-AST-03301-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03308">MIL-NB-00639</a></td>
@@ -661,10 +962,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03309-SW-M365APPS">CS-AST-03309-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03310">MIL-NB-00641</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03310-SW-M365APPS">CS-AST-03310-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03314">MIL-NB-00645</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03310-SW-M365APPS">CS-AST-03310-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03313">MIL-NB-00644</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03313-SW-M365APPS">CS-AST-03313-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03314">MIL-NB-00645</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03314-SW-M365APPS">CS-AST-03314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03330">MIL-NB-00661</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03314-SW-M365APPS">CS-AST-03314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03315">MIL-NB-00646</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03315-SW-M365APPS">CS-AST-03315-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03316">MIL-NB-00647</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03316-SW-M365APPS">CS-AST-03316-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03325">MIL-NB-00656</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03325-SW-M365APPS">CS-AST-03325-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03330">MIL-NB-00661</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03330-SW-M365APPS">CS-AST-03330-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03335">MIL-NB-00666</a></td>
@@ -673,13 +986,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03335-SW-M365APPS">CS-AST-03335-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03338">MIL-NB-00669</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03338-SW-M365APPS">CS-AST-03338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03341">MIL-NB-00672</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03338-SW-M365APPS">CS-AST-03338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03340">MIL-NB-00671</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03341-SW-M365APPS">CS-AST-03341-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03348">MIL-NB-00679</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03340-SW-M365APPS">CS-AST-03340-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03341">MIL-NB-00672</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03348-SW-M365APPS">CS-AST-03348-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03358">MIL-NB-00689</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03341-SW-M365APPS">CS-AST-03341-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03343">MIL-NB-00674</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03343-SW-M365APPS">CS-AST-03343-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03348">MIL-NB-00679</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03348-SW-M365APPS">CS-AST-03348-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03350">MIL-NB-00681</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03350-SW-M365APPS">CS-AST-03350-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03351">MIL-NB-00682</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03351-SW-M365APPS">CS-AST-03351-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03356">MIL-NB-00687</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03356-SW-M365APPS">CS-AST-03356-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03357">MIL-NB-00688</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03357-SW-M365APPS">CS-AST-03357-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03358">MIL-NB-00689</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03358-SW-M365APPS">CS-AST-03358-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03359">MIL-NB-00690</a></td>
@@ -700,7 +1031,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03371-SW-M365APPS">CS-AST-03371-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03372">MIL-NB-00703</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03372-SW-M365APPS">CS-AST-03372-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03376">MIL-NB-00707</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03372-SW-M365APPS">CS-AST-03372-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03374">MIL-NB-00705</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03374-SW-M365APPS">CS-AST-03374-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03376">MIL-NB-00707</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03376-SW-M365APPS">CS-AST-03376-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03378">MIL-NB-00709</a></td>
@@ -709,22 +1043,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03378-SW-M365APPS">CS-AST-03378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03379">MIL-NB-00710</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03379-SW-M365APPS">CS-AST-03379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03388">MIL-NB-00719</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03379-SW-M365APPS">CS-AST-03379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03381">MIL-NB-00712</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03388-SW-M365APPS">CS-AST-03388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03393">MIL-NB-00724</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03381-SW-M365APPS">CS-AST-03381-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03386">MIL-NB-00717</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03386-SW-M365APPS">CS-AST-03386-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03388">MIL-NB-00719</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03388-SW-M365APPS">CS-AST-03388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03391">MIL-NB-00722</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03391-SW-M365APPS">CS-AST-03391-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03393">MIL-NB-00724</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03393-SW-M365APPS">CS-AST-03393-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03396">MIL-NB-00727</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03396-SW-M365APPS">CS-AST-03396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03402">MIL-NB-00733</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03396-SW-M365APPS">CS-AST-03396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03401">MIL-NB-00732</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03401-SW-M365APPS">CS-AST-03401-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03402">MIL-NB-00733</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03402-SW-M365APPS">CS-AST-03402-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03404">MIL-NB-00735</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03404-SW-M365APPS">CS-AST-03404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03416">MIL-NB-00747</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03404-SW-M365APPS">CS-AST-03404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03410">MIL-NB-00741</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03410-SW-M365APPS">CS-AST-03410-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03412">MIL-NB-00743</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03412-SW-M365APPS">CS-AST-03412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03414">MIL-NB-00745</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03414-SW-M365APPS">CS-AST-03414-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03416">MIL-NB-00747</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03416-SW-M365APPS">CS-AST-03416-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03417">MIL-NB-00748</a></td>
@@ -733,19 +1088,37 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03417-SW-M365APPS">CS-AST-03417-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03418">MIL-NB-00749</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03418-SW-M365APPS">CS-AST-03418-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03428">MIL-NB-00759</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03418-SW-M365APPS">CS-AST-03418-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03419">MIL-NB-00750</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03428-SW-M365APPS">CS-AST-03428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03438">MIL-NB-00769</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03419-SW-M365APPS">CS-AST-03419-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03428">MIL-NB-00759</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03438-SW-M365APPS">CS-AST-03438-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03455">MIL-NB-00786</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03428-SW-M365APPS">CS-AST-03428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03432">MIL-NB-00763</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03432-SW-M365APPS">CS-AST-03432-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03438">MIL-NB-00769</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03438-SW-M365APPS">CS-AST-03438-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03449">MIL-NB-00780</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03449-SW-M365APPS">CS-AST-03449-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03450">MIL-NB-00781</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03450-SW-M365APPS">CS-AST-03450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03452">MIL-NB-00783</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03452-SW-M365APPS">CS-AST-03452-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03455">MIL-NB-00786</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03455-SW-M365APPS">CS-AST-03455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03467">MIL-NB-00798</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03467-SW-M365APPS">CS-AST-03467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03472">MIL-NB-00803</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03467-SW-M365APPS">CS-AST-03467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03469">MIL-NB-00800</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03469-SW-M365APPS">CS-AST-03469-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03472">MIL-NB-00803</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03472-SW-M365APPS">CS-AST-03472-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03474">MIL-NB-00805</a></td>
@@ -769,7 +1142,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03483-SW-M365APPS">CS-AST-03483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03484">MIL-NB-00815</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03484-SW-M365APPS">CS-AST-03484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03494">MIL-NB-00825</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03484-SW-M365APPS">CS-AST-03484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03486">MIL-NB-00817</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03486-SW-M365APPS">CS-AST-03486-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03488">MIL-NB-00819</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03488-SW-M365APPS">CS-AST-03488-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03494">MIL-NB-00825</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03494-SW-M365APPS">CS-AST-03494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03495">MIL-NB-00826</a></td>
@@ -778,28 +1157,49 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03495-SW-M365APPS">CS-AST-03495-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03503">MIL-NB-00834</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03503-SW-M365APPS">CS-AST-03503-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03511">MIL-NB-00842</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03503-SW-M365APPS">CS-AST-03503-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03506">MIL-NB-00837</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03506-SW-M365APPS">CS-AST-03506-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03507">MIL-NB-00838</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03507-SW-M365APPS">CS-AST-03507-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03509">MIL-NB-00840</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03509-SW-M365APPS">CS-AST-03509-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03511">MIL-NB-00842</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03511-SW-M365APPS">CS-AST-03511-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03518">MIL-NB-00849</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03518-SW-M365APPS">CS-AST-03518-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03525">MIL-NB-00856</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03518-SW-M365APPS">CS-AST-03518-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03520">MIL-NB-00851</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03525-SW-M365APPS">CS-AST-03525-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03531">MIL-NB-00862</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03520-SW-M365APPS">CS-AST-03520-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03525">MIL-NB-00856</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03525-SW-M365APPS">CS-AST-03525-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03530">MIL-NB-00861</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03530-SW-M365APPS">CS-AST-03530-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03531">MIL-NB-00862</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03531-SW-M365APPS">CS-AST-03531-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03535">MIL-NB-00866</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03535-SW-M365APPS">CS-AST-03535-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03539">MIL-NB-00870</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03535-SW-M365APPS">CS-AST-03535-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03536">MIL-NB-00867</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03536-SW-M365APPS">CS-AST-03536-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03539">MIL-NB-00870</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03539-SW-M365APPS">CS-AST-03539-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03540">MIL-NB-00871</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03540-SW-M365APPS">CS-AST-03540-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03546">MIL-NB-00877</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03540-SW-M365APPS">CS-AST-03540-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03543">MIL-NB-00874</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03543-SW-M365APPS">CS-AST-03543-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03546">MIL-NB-00877</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03546-SW-M365APPS">CS-AST-03546-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03548">MIL-NB-00879</a></td>
@@ -811,10 +1211,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03549-SW-M365APPS">CS-AST-03549-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03552">MIL-NB-00883</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03552-SW-M365APPS">CS-AST-03552-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03559">MIL-NB-00890</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03552-SW-M365APPS">CS-AST-03552-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03557">MIL-NB-00888</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03559-SW-M365APPS">CS-AST-03559-SW-M365APPS</a></td></tr></tbody></table>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03557-SW-M365APPS">CS-AST-03557-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03559">MIL-NB-00890</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03559-SW-M365APPS">CS-AST-03559-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03561">MIL-NB-00892</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03561-SW-M365APPS">CS-AST-03561-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03563">MIL-NB-00894</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03563-SW-M365APPS">CS-AST-03563-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-03565">MIL-NB-00896</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-03565-SW-M365APPS">CS-AST-03565-SW-M365APPS</a></td></tr></tbody></table>
 </section>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

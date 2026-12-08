@@ -75,9 +75,9 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "soon" = EoL by 2028-12-30.</p>
 <div class="kpis">
-  <div class="kpi"><b>13</b><span>Products / versions</span></div>
+  <div class="kpi"><b>15</b><span>Products / versions</span></div>
   <div class="kpi"><b>852</b><span>Installations</span></div>
-  <div class="kpi bad"><b>457</b><span>Installations EoL</span></div>
+  <div class="kpi bad"><b>460</b><span>Installations EoL</span></div>
   <div class="kpi warn"><b>0</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
@@ -101,11 +101,33 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=GOT-RD&itc=ITC-WS2012R2#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2012R2">Windows Server 2012 R2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Server</span> </td>
+<td class="num">1</td>
+<td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2018-10-09</td>
+<td><b>2023-10-10</b></td><td class="num">-1543</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=GOT-RD&itc=ITC-PANOS102#detail'" >
+<td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td>
+<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
+<td><span class="chip">Network</span> </td>
+<td class="num">1</td>
+<td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-08-27</td>
+<td><b>2025-08-27</b></td><td class="num">-856</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=GOT-RD&itc=ITC-W10-22H2#detail'" >
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">26</td>
+<td class="num">14</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
 <td><b>2025-10-14</b></td><td class="num">-808</td>
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
 <td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
 <td><span class="chip">Network</span> </td>
-<td class="num">8</td>
+<td class="num">1</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-03-30</td>
 <td><b>2026-09-30</b></td><td class="num">-457</td>
@@ -138,7 +160,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">37</td>
+<td class="num">24</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
 <td><b>2026-11-10</b></td><td class="num">-416</td>
@@ -149,7 +171,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Server</span> </td>
-<td class="num">2</td>
+<td class="num">4</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2022-01-11</td>
 <td><b>2027-01-12</b></td><td class="num">-353</td>
@@ -160,7 +182,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
 <td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
 <td><span class="chip">Network</span> </td>
-<td class="num">2</td>
+<td class="num">1</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-03</td>
 <td><b>2027-05-03</b></td><td class="num">-242</td>
@@ -182,7 +204,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
 <td>OS</td><td>Network Operating Systems</td><td>Cisco</td>
 <td><span class="chip">Network</span> </td>
-<td class="num">7</td>
+<td class="num">14</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-03-30</td>
 <td><b>2027-09-30</b></td><td class="num">-92</td>
@@ -193,7 +215,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">332</td>
+<td class="num">357</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">-80</td>
@@ -204,7 +226,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Server</span> </td>
-<td class="num">6</td>
+<td class="num">8</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-phaseOut">phaseOut</span></td><td>2024-01-09</td>
 <td><b>2029-01-09</b></td><td class="num">375</td>
@@ -215,7 +237,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Server</span> </td>
-<td class="num">5</td>
+<td class="num">4</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-10-13</td>
 <td><b>2031-10-14</b></td><td class="num">1383</td>
@@ -226,7 +248,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 <td><a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Server</span> </td>
-<td class="num">7</td>
+<td class="num">3</td>
 <td class="small"><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip ph-active">active</span></td><td>2029-11-13</td>
 <td><b>2034-11-14</b></td><td class="num">2510</td>
@@ -247,63 +269,63 @@ linked to the lifecycle of the IT component in EA. Reference date 2027-12-31, "s
 
 <section id="detail" style="margin-top:16px">
 <h2>Office LTSC 2021 <span class="count">18</span> <span class="chip bad">EoL</span></h2>
-<p class="muted">Source: https://endoflife.date/office (release 2021, refreshed 2026-12-05)</p>
+<p class="muted">Source: https://endoflife.date/office (release 2021, snapshot 2026-12-05)</p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
-<tbody><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05324">GOT-NB-00026</a></td>
+<tbody><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05341">GOT-NB-00043</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05324-SW-OFFLTSC21">CS-AST-05324-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05355">GOT-NB-00057</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05341-SW-OFFLTSC21">CS-AST-05341-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05345">GOT-NB-00047</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05355-SW-OFFLTSC21">CS-AST-05355-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05359">GOT-NB-00061</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05345-SW-OFFLTSC21">CS-AST-05345-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05481">GOT-NB-00183</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05359-SW-OFFLTSC21">CS-AST-05359-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05495">GOT-NB-00197</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05481-SW-OFFLTSC21">CS-AST-05481-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05595">GOT-NB-00297</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05495-SW-OFFLTSC21">CS-AST-05495-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05609">GOT-NB-00311</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05595-SW-OFFLTSC21">CS-AST-05595-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05598">GOT-NB-00300</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05609-SW-OFFLTSC21">CS-AST-05609-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05612">GOT-NB-00314</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05598-SW-OFFLTSC21">CS-AST-05598-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05617">GOT-NB-00319</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05612-SW-OFFLTSC21">CS-AST-05612-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05631">GOT-NB-00333</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05617-SW-OFFLTSC21">CS-AST-05617-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05680">GOT-NB-00382</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05631-SW-OFFLTSC21">CS-AST-05631-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05694">GOT-NB-00396</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05680-SW-OFFLTSC21">CS-AST-05680-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05711">GOT-NB-00413</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05694-SW-OFFLTSC21">CS-AST-05694-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05302">GOT-RD-WS-00004</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05711-SW-OFFLTSC21">CS-AST-05711-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05712">GOT-NB-00414</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05712-SW-OFFLTSC21">CS-AST-05712-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05340">GOT-RD-WS-00042</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05302-SW-OFFLTSC21">CS-AST-05302-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05354">GOT-RD-WS-00056</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05340-SW-OFFLTSC21">CS-AST-05340-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05350">GOT-RD-WS-00052</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05354-SW-OFFLTSC21">CS-AST-05354-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05364">GOT-RD-WS-00066</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05350-SW-OFFLTSC21">CS-AST-05350-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05428">GOT-RD-WS-00130</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05364-SW-OFFLTSC21">CS-AST-05364-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05442">GOT-RD-WS-00144</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05428-SW-OFFLTSC21">CS-AST-05428-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05429">GOT-RD-WS-00131</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05442-SW-OFFLTSC21">CS-AST-05442-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05443">GOT-RD-WS-00145</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05429-SW-OFFLTSC21">CS-AST-05429-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05440">GOT-RD-WS-00142</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05443-SW-OFFLTSC21">CS-AST-05443-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05454">GOT-RD-WS-00156</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05440-SW-OFFLTSC21">CS-AST-05440-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05449">GOT-RD-WS-00151</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05454-SW-OFFLTSC21">CS-AST-05454-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05463">GOT-RD-WS-00165</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05449-SW-OFFLTSC21">CS-AST-05449-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05546">GOT-RD-WS-00248</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05463-SW-OFFLTSC21">CS-AST-05463-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05560">GOT-RD-WS-00262</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05546-SW-OFFLTSC21">CS-AST-05546-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05572">GOT-RD-WS-00274</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05560-SW-OFFLTSC21">CS-AST-05560-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05586">GOT-RD-WS-00288</a></td>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05572-SW-OFFLTSC21">CS-AST-05572-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05584">GOT-RD-WS-00286</a></td>
 <td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05586-SW-OFFLTSC21">CS-AST-05586-SW-OFFLTSC21</a></td></tr><tr><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-05598">GOT-RD-WS-00300</a></td>
-<td>Workstation</td><td>CAD / Simulation Workstation</td><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05598-SW-OFFLTSC21">CS-AST-05598-SW-OFFLTSC21</a></td></tr></tbody></table>
+<td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-05584-SW-OFFLTSC21">CS-AST-05584-SW-OFFLTSC21</a></td></tr></tbody></table>
 </section>
 </main>
 <footer>v0.4.0 · as of Target 2027-12-31 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

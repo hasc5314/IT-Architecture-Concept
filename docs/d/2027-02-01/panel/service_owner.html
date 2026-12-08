@@ -75,7 +75,7 @@
 <div class="panelhead">
   <div><p class="eyebrow">Control panel · as of 2027-02-01</p><h1>Service Owner</h1>
   <p class="concern">Which technology services are compliant, and what drops out because of end of life?</p></div>
-  <div class="verdict bad"><b>0 / 4</b><span>checks met</span></div>
+  <div class="verdict bad"><b>2 / 5</b><span>checks met</span></div>
 </div>
 <nav class="paneltabs"><a href="../../../d/2027-02-01/panel/ceo.html" class="">CEO</a><a href="../../../d/2027-02-01/panel/cio.html" class="">CIO</a><a href="../../../d/2027-02-01/panel/it_manager.html" class="">IT Manager</a><a href="../../../d/2027-02-01/panel/service_owner.html" class="on">Service Owner</a><a href="../../../d/2027-02-01/panel/site_it.html" class="">Site IT lead</a></nav>
 
@@ -83,27 +83,33 @@
 <div class="checks">
   <a class="check bad" href="../../../d/2027-02-01/services.html">
     <span class="chip bad">not compliant</span>
-    <b>32 %</b><span class="clabel">Technology services compliant</span>
-    <span class="muted small">11 of 34 · 23 not</span>
-    <span class="bar"><i style="width:32%"></i></span>
-  </a>
-  <a class="check warn" href="../../../d/2027-02-01/services.html">
-    <span class="chip warn">close</span>
-    <b>99 %</b><span class="clabel">Devices that meet their service rule</span>
-    <span class="muted small">7,577 of 7,667 · 90 not · excluded = drops out because of end-of-life software</span>
-    <span class="bar"><i style="width:99%"></i></span>
-  </a>
-  <a class="check bad" href="../../../d/2027-02-01/services.html">
-    <span class="chip bad">not compliant</span>
-    <b>0 %</b><span class="clabel">Services with an accountable owner group</span>
-    <span class="muted small">0 of 34 · 34 not</span>
-    <span class="bar"><i style="width:0%"></i></span>
+    <b>53 %</b><span class="clabel">Technology services compliant (drift at most 10 %)</span>
+    <span class="muted small">18 of 34 · 16 not · 7 of them at risk</span>
+    <span class="bar"><i style="width:53%"></i></span>
   </a>
   <a class="check bad" href="../../../d/2027-02-01/vci.html">
     <span class="chip bad">not compliant</span>
-    <b>56 %</b><span class="clabel">Services delivered from CI collections</span>
-    <span class="muted small">19 of 34 · 15 not</span>
-    <span class="bar"><i style="width:56%"></i></span>
+    <b>50 %</b><span class="clabel">Service instances (service × site) compliant (drift at most 10 %)</span>
+    <span class="muted small">99 of 200 · 101 not</span>
+    <span class="bar"><i style="width:50%"></i></span>
+  </a>
+  <a class="check bad" href="../../../d/2027-02-01/vci.html">
+    <span class="chip bad">not compliant</span>
+    <b>13 %</b><span class="clabel">Systems (CIs) that meet their service rule</span>
+    <span class="muted small">1,538 of 11,656 · 10,118 not · the rest dropped out because of end of life (each CI counted once)</span>
+    <span class="bar"><i style="width:13%"></i></span>
+  </a>
+  <a class="check ok" href="../../../d/2027-02-01/services.html">
+    <span class="chip ok">compliant</span>
+    <b>100 %</b><span class="clabel">Services with an accountable service owner</span>
+    <span class="muted small">34 of 34</span>
+    <span class="bar"><i style="width:100%"></i></span>
+  </a>
+  <a class="check ok" href="../../../d/2027-02-01/system-rules.html">
+    <span class="chip ok">compliant</span>
+    <b>100 %</b><span class="clabel">Service instances accountable to the service owner</span>
+    <span class="muted small">200 of 200 · accountable group of the CI collection = owner group of the service</span>
+    <span class="bar"><i style="width:100%"></i></span>
   </a>
 </div>
 <p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
@@ -113,123 +119,245 @@
 <div class="cols">
 <section><h2>Top risks</h2>
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
-<tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
-<td class="small">83 device(s) excluded; VMware vSphere ESXi 8, Windows Server 2016</td><td class="small">no owner group</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
-<td class="small">6 device(s) excluded; Microsoft SQL Server 2016</td><td class="small">no owner group</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a></td>
-<td class="small">1 device(s) excluded; ClickHouse 25.8 LTS, ClickHouse 26.3 LTS</td><td class="small">no owner group</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
-<td class="small">NetApp ONTAP 9.14.1, Veeam Backup &amp; Replication 12</td><td class="small">no owner group</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td>
-<td class="small">NetApp ONTAP 9.14.1, Veeam Backup &amp; Replication 12</td><td class="small">no owner group</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
-<td class="small">Cisco IOS XE 17.12, Cisco IOS XE 17.9</td><td class="small">no owner group</td></tr></tbody></table></section>
+<tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="small">6139 of 6139 device(s) dropped out: Management contact &lt; 30 days (4880), Windows 11 Enterprise 23H2 (615), Windows 10 22H2 (344)</td><td class="small">Workplace Services</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="small">3385 of 3385 device(s) dropped out: Management contact &lt; 30 days (3231), Defender onboarded (226), Windows Embedded Standard 7 (109)</td><td class="small">OT Support Plant</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td>
+<td class="small">911 of 6220 device(s) dropped out: Windows 11 Enterprise 23H2 (588), Windows 10 22H2 (323)</td><td class="small">Workplace Services</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td>
+<td class="small">409 of 409 device(s) dropped out: Management contact &lt; 30 days (388), Defender onboarded (31), Office LTSC 2021 (17)</td><td class="small">Workplace Services</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td class="small">83 of 552 device(s) dropped out: Windows Server 2016 (65), Windows Server 2012 R2 (18), Microsoft SQL Server 2016 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
+<td class="small">48 of 332 device(s) dropped out: Cisco IOS XE 17.9 (48), Cisco IOS XE 17.12 (284, EoL 2027-09-30)</td><td class="small">Network Ops</td></tr></tbody></table>
+</section>
 
 </div>
 
 
 
+
+
 <h2>Technology services</h2>
-<table class="grid"><thead><tr><th>Service</th><th>Compliance</th><th class="num">Devices</th><th class="num">EoL excl.</th><th>At risk</th><th>Owner</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<table class="grid"><thead><tr><th>Service</th><th>Compliance</th><th class="num">Instances</th><th class="num">Devices</th><th class="num">Dropped out</th><th>Cause (CIs)</th><th>Service owner</th></tr></thead><tbody>
+<tr><td><a href="../../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">469</td><td class="num bad">83</td>
-<td class="small">VMware vSphere ESXi 8, Windows Server 2016</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
+<td class="num">24</td><td class="num">0</td><td class="num bad">6139</td>
+<td class="small">Management contact &lt; 30 days (4880), Windows 11 Enterprise 23H2 (615), Windows 10 22H2 (344)</td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">58</td><td class="num bad">6</td>
-<td class="small">Microsoft SQL Server 2016</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a></td>
+<td class="num">7</td><td class="num">0</td><td class="num bad">3385</td>
+<td class="small">Management contact &lt; 30 days (3231), Defender onboarded (226), Windows Embedded Standard 7 (109)</td><td class="small">OT Support Plant</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">3</td><td class="num bad">1</td>
-<td class="small">ClickHouse 25.8 LTS, ClickHouse 26.3 LTS, Ubuntu Server 22.04 LTS</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
+<td class="num">25</td><td class="num">5,309</td><td class="num bad">911</td>
+<td class="small">Windows 11 Enterprise 23H2 (588), Windows 10 22H2 (323)</td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">NetApp ONTAP 9.14.1, Veeam Backup &amp; Replication 12</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td>
+<td class="num">3</td><td class="num">0</td><td class="num bad">409</td>
+<td class="small">Management contact &lt; 30 days (388), Defender onboarded (31), Office LTSC 2021 (17)</td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">NetApp ONTAP 9.14.1, Veeam Backup &amp; Replication 12</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
+<td class="num">4</td><td class="num">469</td><td class="num bad">83</td>
+<td class="small">Windows Server 2016 (65), Windows Server 2012 R2 (18), Microsoft SQL Server 2016 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">332</td><td class="num "></td>
-<td class="small">Cisco IOS XE 17.12, Cisco IOS XE 17.9</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
+<td class="num">30</td><td class="num">284</td><td class="num bad">48</td>
+<td class="small">Cisco IOS XE 17.9 (48), Cisco IOS XE 17.12 (284, EoL 2027-09-30)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">2</td><td class="num "></td>
-<td class="small">NetApp ONTAP 9.14.1</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a></td>
+<td class="num">7</td><td class="num">115</td><td class="num bad">24</td>
+<td class="small">Cisco IOS XE 17.9 (24), Cisco IOS XE 17.12 (115, EoL 2027-09-30)</td><td class="small">OT Support Plant</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">12</td><td class="num "></td>
-<td class="small">PAN-OS 10.2, PAN-OS 11.1</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
+<td class="num">30</td><td class="num">38</td><td class="num bad">14</td>
+<td class="small">Cisco IOS XE 17.9 (14), Cisco IOS XE 17.12 (38, EoL 2027-09-30)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">1</td><td class="num "></td>
-<td class="small">Veeam Backup for Microsoft 365 8</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="num">4</td><td class="num">9</td><td class="num bad">3</td>
+<td class="small">PAN-OS 10.2 (3), PAN-OS 11.1 (9, EoL 2027-05-03)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">Windows 10 22H2, Windows 11 Enterprise 23H2, Windows 11 Enterprise 24H2</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td>
+<td class="num">2</td><td class="num">0</td><td class="num bad">2</td>
+<td class="small">NetApp ONTAP 9.14.1 (2)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">140</td><td class="num "></td>
-<td class="small">Cisco IOS XE 17.9</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td class="num">2</td><td class="num">3</td><td class="num bad">1</td>
+<td class="small">Veeam Backup for Microsoft 365 8 (1), Ubuntu Server 22.04 LTS (2, EoL 2027-06-01), Veeam Backup &amp; Replication 12 (2, EoL 2027-02-28)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">NetApp ONTAP 9.14.1</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="num">2</td><td class="num">3</td><td class="num bad">1</td>
+<td class="small">ClickHouse 25.8 LTS (1), ClickHouse 26.3 LTS (3, EoL 2027-03-26), Ubuntu Server 22.04 LTS (1, EoL 2027-06-01)</td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">Office LTSC 2021</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a></td>
+<td class="num">1</td><td class="num">0</td><td class="num bad">1</td>
+<td class="small">Veeam Backup for Microsoft 365 8 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">52</td><td class="num "></td>
-<td class="small">Cisco IOS XE 17.12, Cisco IOS XE 17.9</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">Veeam Backup &amp; Replication 12</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">4</td><td class="num "></td>
-<td class="small">Ubuntu Server 22.04 LTS, Veeam Backup &amp; Replication 12</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">222</td><td class="num "></td>
-<td class="small">VMware vSphere ESXi 8, Ubuntu Server 22.04 LTS</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">1</td><td class="num "></td>
-<td class="small">Ubuntu Server 22.04 LTS</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">PAN-OS 11.1</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">Ubuntu Server 22.04 LTS, Windows 11 Enterprise 24H2</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">PAN-OS 11.1</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">34</td><td class="num "></td>
-<td class="small">VMware vSphere ESXi 8</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></td>
-<td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small">Cisco IOS XE 17.12</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31), Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31), Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">4</td><td class="num">58</td><td class="num bad">6</td>
+<td class="small">Microsoft SQL Server 2016 (6), Windows Server 2016 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">20</td><td class="num">36</td><td class="num bad">4</td>
+<td class="small">PAN-OS 10.2 (4), PAN-OS 11.1 (36, EoL 2027-05-03)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">4</td><td class="num">222</td><td class="num "></td>
+<td class="small">Ubuntu Server 22.04 LTS (43, EoL 2027-06-01)</td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">1</td><td class="num">1</td><td class="num "></td>
+<td class="small">Ubuntu Server 22.04 LTS (1, EoL 2027-06-01)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">PAN-OS 11.1 (90, EoL 2027-05-03)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">4</td><td class="num">34</td><td class="num "></td>
+<td class="small">VMware vSphere ESXi 8 (34, EoL 2027-10-11)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Network Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">4</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a></td>
+<td class="num">2</td><td class="num">4</td><td class="num "></td>
+<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Security Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Security Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">11</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td>
+<td class="num">4</td><td class="num">11</td><td class="num "></td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-PP.html">Power Platform</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">6,232</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-PP.html">Power Platform</a></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></td>
 <td><span class="chip ok">compliant</span></td>
-<td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small"></td></tr></tbody></table>
+<td class="num">20</td><td class="num">336</td><td class="num "></td>
+<td class="small"></td><td class="small">Network Ops</td></tr></tbody></table>
+<p class="muted small">Not compliant = more than 10 % of the CIs dropped out of the service rule (compliance drift, mostly end of life), or a component the service runs is past end of life. At risk = some drift within 10 %, or a component ends within 12 months.</p>
+
+<h2>Drift by service instance (service × site)</h2>
+<table class="grid"><thead><tr><th>Service instance</th><th>Service</th><th class="num">Members</th><th class="num">Dropped out</th><th>Cause (CIs)</th></tr></thead><tbody>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-26522A3CC8.html">SHA-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">725</td><td class="small">Management contact &lt; 30 days (695), Defender onboarded (44)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-8F3F14A0E5.html">DET-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">691</td><td class="small">Management contact &lt; 30 days (664), Defender onboarded (53)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-6A00B3AD18.html">MTY-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">560</td><td class="small">Management contact &lt; 30 days (536), Defender onboarded (43)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A1F3CDF8DE.html">MIL-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">530</td><td class="small">Management contact &lt; 30 days (508), Defender onboarded (32)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-BC337F7451.html">WAW-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">521</td><td class="small">Management contact &lt; 30 days (496), Defender onboarded (35)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-2F5811E8FB.html">LON-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">520</td><td class="small">Management contact &lt; 30 days (418), Windows 11 Enterprise 23H2 (43)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-8A7E8DEF59.html">CHI-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">480</td><td class="small">Management contact &lt; 30 days (380), Windows 11 Enterprise 23H2 (50)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-E5751F445A.html">SHA-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">475</td><td class="small">Management contact &lt; 30 days (391), Windows 11 Enterprise 23H2 (38)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-2C90B59C43.html">PAR-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">420</td><td class="small">Management contact &lt; 30 days (342), Windows 11 Enterprise 23H2 (41)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-347CA3431C.html">DET-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">409</td><td class="small">Management contact &lt; 30 days (333), Windows 11 Enterprise 23H2 (39)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-1359399CA3.html">MTY-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">390</td><td class="small">Management contact &lt; 30 days (302), Windows 11 Enterprise 23H2 (47)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B62039AB65.html">MIL-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">370</td><td class="small">Management contact &lt; 30 days (303), Windows 11 Enterprise 23H2 (36)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B0F37FE5A7.html">TYO-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">360</td><td class="small">Management contact &lt; 30 days (283), Windows 11 Enterprise 23H2 (45)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-57ABA704CA.html">JNB-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">348</td><td class="small">Management contact &lt; 30 days (327), Defender onboarded (19)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-7AFEF14AF9.html">WAW-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">329</td><td class="small">Management contact &lt; 30 days (271), Windows 10 22H2 (21)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-20BEB29650.html">SAO-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">300</td><td class="small">Management contact &lt; 30 days (228), Windows 11 Enterprise 23H2 (34)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-0C56392ABB.html">BCN-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">260</td><td class="small">Management contact &lt; 30 days (197), Windows 11 Enterprise 23H2 (28)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-7D8AB9DD3B.html">BLR-RD-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">256</td><td class="small">Management contact &lt; 30 days (195), Windows 11 Enterprise 23H2 (35)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-32F9E6C209.html">JNB-PL-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">252</td><td class="small">Management contact &lt; 30 days (200), Windows 11 Enterprise 23H2 (20)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-9F6004C20F.html">SEL-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">240</td><td class="small">Management contact &lt; 30 days (185), Windows 11 Enterprise 23H2 (31)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-5DC8ACC9B1.html">BLR-RD-RDW-RD</a></td>
+<td>R&amp;D Workstation</td><td class="num">0</td><td class="num bad">224</td><td class="small">Management contact &lt; 30 days (214), Defender onboarded (14)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-456A179B0F.html">TOR-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">220</td><td class="small">Management contact &lt; 30 days (173), Windows 11 Enterprise 23H2 (20)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A7012D1A7F.html">GOT-RD-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">214</td><td class="small">Management contact &lt; 30 days (165), Windows 11 Enterprise 23H2 (24)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-4FAD15E872.html">SYD-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">200</td><td class="small">Management contact &lt; 30 days (171), Windows 11 Enterprise 23H2 (15)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-0CA8C770FE.html">GOT-RD-RDW-RD</a></td>
+<td>R&amp;D Workstation</td><td class="num">0</td><td class="num bad">181</td><td class="small">Management contact &lt; 30 days (170), Defender onboarded (17)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-093D223FD7.html">VIE-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">180</td><td class="small">Management contact &lt; 30 days (142), Windows 11 Enterprise 23H2 (20)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-BD699D9DDF.html">ZRH-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">160</td><td class="small">Management contact &lt; 30 days (121), Windows 11 Enterprise 23H2 (15)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-39C952780D.html">DXB-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">54</td><td class="small">Management contact &lt; 30 days (47), Defender onboarded (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-24FC854F00.html">MUC-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">14</td><td class="small">Management contact &lt; 30 days (13), Windows 10 22H2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B5533ED954.html">BER-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">12</td><td class="small">Management contact &lt; 30 days (9), Windows 11 Enterprise 23H2 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-D25F68C3FD.html">FRA-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">12</td><td class="small">Windows 11 Enterprise 23H2 (5), Management contact &lt; 30 days (5)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-D344F6C7BE.html">HAM-OF-MWC-OFFICE</a></td>
+<td>Managed Windows Client</td><td class="num">0</td><td class="num bad">12</td><td class="small">Management contact &lt; 30 days (6), Windows 10 22H2 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-64062E69A3.html">ING-PL-SHOP-PROD</a></td>
+<td>Shopfloor Client (LTSC)</td><td class="num">0</td><td class="num bad">10</td><td class="small">Management contact &lt; 30 days (5), Office LTSC 2021 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F6DF4B4EDD.html">MUC-RD-RDW-RD</a></td>
+<td>R&amp;D Workstation</td><td class="num">0</td><td class="num bad">4</td><td class="small">Management contact &lt; 30 days (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-302BF75BED.html">FRA-DC-DSW</a></td>
+<td>Distribution Switching</td><td class="num">0</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B7219564C9.html">ING-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">0</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A80EB3CBF2.html">DXB-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">0</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-9867D766C4.html">WAW-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">0</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-20F6BBFDB6.html">FRA-DC-IFW</a></td>
+<td>Internet Firewall</td><td class="num">0</td><td class="num bad">2</td><td class="small">PAN-OS 10.2 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-C8AAF57242.html">BER-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">0</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-CF99FB19D1.html">HAM-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">0</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-14FA51F5A8.html">BER-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">0</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-BD015B6B0E.html">ING-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">0</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F74C860C08.html">FRA-DC-STO</a></td>
+<td>Enterprise Storage (NetApp AFF)</td><td class="num">0</td><td class="num bad">1</td><td class="small">NetApp ONTAP 9.14.1 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-E5473F3125.html">MUC-DC-STO</a></td>
+<td>Enterprise Storage (NetApp AFF)</td><td class="num">0</td><td class="num bad">1</td><td class="small">NetApp ONTAP 9.14.1 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-9F34FAA9AE.html">FRA-DC-CH</a></td>
+<td>ClickHouse Analytics Cluster</td><td class="num">0</td><td class="num bad">1</td><td class="small">ClickHouse 25.8 LTS (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-18C15CB7B0.html">FRA-DC-M365BKP</a></td>
+<td>M365 Backup (Veeam)</td><td class="num">0</td><td class="num bad">1</td><td class="small">Veeam Backup for Microsoft 365 8 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-54D6B254CF.html">FRA-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">6</td><td class="num bad">6</td><td class="small">Windows 11 Enterprise 23H2 (5), Windows 10 22H2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-1130F35765.html">HAM-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">6</td><td class="num bad">6</td><td class="small">Windows 10 22H2 (4), Windows 11 Enterprise 23H2 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-44E4E28DE7.html">DET-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-D126FF2463.html">JNB-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-C5916A983D.html">MTY-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-781EF4ADF2.html">SAO-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-61C8702F48.html">SHA-PL-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-16DD6C73FC.html">TOR-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-33577BF357.html">TYO-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-ACADC8049D.html">ZRH-OF-WAN</a></td>
+<td>WAN Routing</td><td class="num">1</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-3110A2A152.html">FRA-DC-BKP</a></td>
+<td>Backup Service</td><td class="num">1</td><td class="num bad">1</td><td class="small">Veeam Backup for Microsoft 365 8 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-1FBA536850.html">BLR-RD-SEG</a></td>
+<td>Network Segmentation</td><td class="num">1</td><td class="num bad">1</td><td class="small">PAN-OS 10.2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-9898E0FB49.html">GOT-RD-SEG</a></td>
+<td>Network Segmentation</td><td class="num">1</td><td class="num bad">1</td><td class="small">PAN-OS 10.2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-EDE4E1E1A0.html">PAR-OF-SEG</a></td>
+<td>Network Segmentation</td><td class="num">1</td><td class="num bad">1</td><td class="small">PAN-OS 10.2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-28D4BF85D8.html">ZRH-OF-SEG</a></td>
+<td>Network Segmentation</td><td class="num">1</td><td class="num bad">1</td><td class="small">PAN-OS 10.2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F06668CFD5.html">MTY-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">16</td><td class="num bad">7</td><td class="small">Cisco IOS XE 17.9 (7)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-690832BB35.html">VIE-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">5</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-FC905706F3.html">TYO-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">8</td><td class="num bad">3</td><td class="small">Cisco IOS XE 17.9 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-DD2C8F775B.html">MUC-DC-MWS</a></td>
+<td>Managed Windows Server (VM)</td><td class="num">12</td><td class="num bad">4</td><td class="small">Windows Server 2012 R2 (2), Windows Server 2016 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-CC40CCA473.html">BER-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">9</td><td class="num bad">3</td><td class="small">Windows 11 Enterprise 23H2 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-28DC79040E.html">SIN-DC-IFW</a></td>
+<td>Internet Firewall</td><td class="num">3</td><td class="num bad">1</td><td class="small">PAN-OS 10.2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-197446C9FF.html">MUC-DC-MSSQL</a></td>
+<td>Managed MS SQL Server</td><td class="num">3</td><td class="num bad">1</td><td class="small">Microsoft SQL Server 2016 (1), Windows Server 2016 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-3F234CB1E7.html">JNB-PL-DSW</a></td>
+<td>Distribution Switching</td><td class="num">13</td><td class="num bad">4</td><td class="small">Cisco IOS XE 17.9 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-073A8A6198.html">PAR-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">10</td><td class="num bad">3</td><td class="small">Cisco IOS XE 17.9 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-42722A60A2.html">SIN-DC-DSW</a></td>
+<td>Distribution Switching</td><td class="num">10</td><td class="num bad">3</td><td class="small">Cisco IOS XE 17.9 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B59FBD941F.html">BCN-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">7</td><td class="num bad">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-84F861C44C.html">SHA-PL-DSW</a></td>
+<td>Distribution Switching</td><td class="num">25</td><td class="num bad">7</td><td class="small">Cisco IOS XE 17.9 (7)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-667B242BEE.html">MIL-PL-DSW</a></td>
+<td>Distribution Switching</td><td class="num">20</td><td class="num bad">5</td><td class="small">Cisco IOS XE 17.9 (5)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F5148D9912.html">SEL-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">187</td><td class="num bad">45</td><td class="small">Windows 11 Enterprise 23H2 (31), Windows 10 22H2 (14)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-21DF2EE2CD.html">VIE-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">143</td><td class="num bad">33</td><td class="small">Windows 11 Enterprise 23H2 (20), Windows 10 22H2 (13)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F808B5D5EA.html">MIL-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">18</td><td class="num bad">4</td><td class="small">Cisco IOS XE 17.9 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-335B41EDDF.html">ZRH-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">122</td><td class="num bad">26</td><td class="small">Windows 11 Enterprise 23H2 (15), Windows 10 22H2 (11)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-DE12819103.html">SAO-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">230</td><td class="num bad">48</td><td class="small">Windows 11 Enterprise 23H2 (34), Windows 10 22H2 (14)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F797E1C66E.html">SHA-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">24</td><td class="num bad">5</td><td class="small">Cisco IOS XE 17.9 (5)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A403C5EB06.html">BCN-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">197</td><td class="num bad">41</td><td class="small">Windows 11 Enterprise 23H2 (27), Windows 10 22H2 (14)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-0258207B2F.html">MTY-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">304</td><td class="num bad">62</td><td class="small">Windows 11 Enterprise 23H2 (44), Windows 10 22H2 (18)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-2E7479E8AE.html">TYO-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">285</td><td class="num bad">58</td><td class="small">Windows 11 Enterprise 23H2 (41), Windows 10 22H2 (17)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-8FC5E6DB21.html">CHI-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">381</td><td class="num bad">77</td><td class="small">Windows 11 Enterprise 23H2 (48), Windows 10 22H2 (29)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-E1D86DE9B9.html">SIN-DC-MWS</a></td>
+<td>Managed Windows Server (VM)</td><td class="num">195</td><td class="num bad">39</td><td class="small">Windows Server 2016 (29), Windows Server 2012 R2 (10)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-075235166D.html">DET-PL-DSW</a></td>
+<td>Distribution Switching</td><td class="num">25</td><td class="num bad">5</td><td class="small">Cisco IOS XE 17.9 (5)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-C119BA4B0F.html">WAW-PL-DSW</a></td>
+<td>Distribution Switching</td><td class="num">20</td><td class="num bad">4</td><td class="small">Cisco IOS XE 17.9 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A0CB54BEBB.html">ZRH-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">5</td><td class="num bad">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F82EC3C8F1.html">JNB-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">200</td><td class="num bad">35</td><td class="small">Windows 11 Enterprise 23H2 (18), Windows 10 22H2 (17)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-CA53F7E590.html">TOR-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">174</td><td class="num bad">30</td><td class="small">Windows 11 Enterprise 23H2 (19), Windows 10 22H2 (11)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-95CCDD7303.html">SHA-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">395</td><td class="num bad">66</td><td class="small">Windows 11 Enterprise 23H2 (37), Windows 10 22H2 (29)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-E48ED854AD.html">WAW-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">18</td><td class="num bad">3</td><td class="small">Cisco IOS XE 17.9 (3)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-2767D5A878.html">PAR-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">344</td><td class="num bad">57</td><td class="small">Windows 11 Enterprise 23H2 (38), Windows 10 22H2 (19)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-8C8D0A5FF6.html">DET-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">336</td><td class="num bad">55</td><td class="small">Windows 11 Enterprise 23H2 (38), Windows 10 22H2 (17)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-6640DE7936.html">MIL-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">307</td><td class="num bad">48</td><td class="small">Windows 11 Enterprise 23H2 (35), Windows 10 22H2 (13)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-BD618E6F2F.html">LON-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">424</td><td class="num bad">66</td><td class="small">Windows 11 Enterprise 23H2 (42), Windows 10 22H2 (24)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-1E021E358D.html">ASH-DC-MWS</a></td>
+<td>Managed Windows Server (VM)</td><td class="num">251</td><td class="num bad">39</td><td class="small">Windows Server 2016 (33), Windows Server 2012 R2 (6)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-066B22F38D.html">SIN-DC-MSSQL</a></td>
+<td>Managed MS SQL Server</td><td class="num">26</td><td class="num bad">4</td><td class="small">Microsoft SQL Server 2016 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-4DE8431A81.html">WAW-PL-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">273</td><td class="num bad">39</td><td class="small">Windows 10 22H2 (20), Windows 11 Enterprise 23H2 (19)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F93B94C6EB.html">SYD-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">171</td><td class="num bad">23</td><td class="small">Windows 11 Enterprise 23H2 (15), Windows 10 22H2 (8)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-595DCFD018.html">SAO-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">9</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-211656514E.html">BLR-RD-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">411</td><td class="num warn">45</td><td class="small">Windows 11 Enterprise 23H2 (30), Windows 10 22H2 (15)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-A29F1785D3.html">GOT-RD-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">340</td><td class="num warn">37</td><td class="small">Windows 11 Enterprise 23H2 (23), Windows 10 22H2 (14)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-42C4A170B4.html">FRA-DC-MWS</a></td>
+<td>Managed Windows Server (VM)</td><td class="num">11</td><td class="num warn">1</td><td class="small">Windows Server 2016 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-F32027FD3E.html">DXB-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">47</td><td class="num warn">4</td><td class="small">Windows 11 Enterprise 23H2 (4)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-3D5B46FF2F.html">GOT-RD-DSW</a></td>
+<td>Distribution Switching</td><td class="num">12</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-5B6FBE6E6C.html">DET-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">26</td><td class="num warn">2</td><td class="small">Cisco IOS XE 17.9 (2)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-86C65DBF1B.html">MUC-OF-M365A</a></td>
+<td>Microsoft 365 Apps (Office)</td><td class="num">13</td><td class="num warn">1</td><td class="small">Windows 10 22H2 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-D6AF57A16A.html">CHI-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">13</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-79C555F57F.html">JNB-PL-OT</a></td>
+<td>OT Network (Shopfloor)</td><td class="num">13</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-B0942BC590.html">ASH-DC-DSW</a></td>
+<td>Distribution Switching</td><td class="num">14</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-E8942C34DD.html">LON-OF-DSW</a></td>
+<td>Distribution Switching</td><td class="num">14</td><td class="num warn">1</td><td class="small">Cisco IOS XE 17.9 (1)</td></tr><tr><td><a href="../../../d/2027-02-01/vci/VCI-71EBA2F01B.html">ASH-DC-MSSQL</a></td>
+<td>Managed MS SQL Server</td><td class="num">27</td><td class="num warn">1</td><td class="small">Microsoft SQL Server 2016 (1)</td></tr></tbody></table>
 
 
 </main>

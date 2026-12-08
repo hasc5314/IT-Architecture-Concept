@@ -220,7 +220,7 @@ the chain breaks. Table-level detail is in the <a href="../../d/2026-12-05/dicti
   <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
   <tr><td>Name &lt;LOC&gt;-&lt;CODE&gt;</td><td><span class="chip ok">required</span></td><td>readable and unique</td></tr><tr><td>Technology service, location</td><td><span class="chip ok">required</span></td><td>service instance at the site</td></tr><tr><td>Rule (conditions on CI attributes)</td><td><span class="chip ok">required</span></td><td>decides membership; members are computed, not maintained</td></tr><tr><td>Accountable group</td><td><span class="chip">optional</span></td><td>who acts when members drop out</td></tr>
   </tbody></table>
-  <div class="drchecks"><div class="drcheck warn"><b>99 %</b> collections with at least one member <span class="muted">(185 of 186)</span></div></div>
+  <div class="drchecks"><div class="drcheck warn"><b>95 %</b> collections with at least one member <span class="muted">(215 of 226)</span></div></div>
 </section>
 
 <section class="card dr cfg" id="ci">
@@ -230,7 +230,7 @@ the chain breaks. Table-level detail is in the <a href="../../d/2026-12-05/dicti
   <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
   <tr><td>Instance ID, reconciliation ID, class</td><td><span class="chip ok">required</span></td><td>matches the asset and the discovery records</td></tr><tr><td>Physical or virtual, primary capability, host name</td><td><span class="chip ok">required</span></td><td>what the rules select on</td></tr><tr><td>Location (hardware)</td><td><span class="chip ok">required</span></td><td>where it stands; a virtual machine stands where its host stands</td></tr><tr><td>Operating system and products, each linked to its SBB</td><td><span class="chip ok">required</span></td><td>the bridge to lifecycle and standards</td></tr><tr><td>System role, compliance level</td><td><span class="chip">optional</span></td><td>e.g. domain controller; conformance to the architecture</td></tr>
   </tbody></table>
-  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> systems with a location <span class="muted">(11,914 of 11,914)</span></div><div class="drcheck warn"><b>97 %</b> systems with an operating system CI <span class="muted">(11,000 of 11,336)</span></div><div class="drcheck ok"><b>100 %</b> OS and product CIs linked to an SBB <span class="muted">(18,211 of 18,211)</span></div></div>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> systems with a location <span class="muted">(11,913 of 11,913)</span></div><div class="drcheck warn"><b>97 %</b> systems with an operating system CI <span class="muted">(11,000 of 11,336)</span></div><div class="drcheck ok"><b>100 %</b> OS and product CIs linked to an SBB <span class="muted">(18,212 of 18,212)</span></div></div>
 </section>
 
 <section class="card dr itam" id="asset">
@@ -240,7 +240,7 @@ the chain breaks. Table-level detail is in the <a href="../../d/2026-12-05/dicti
   <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
   <tr><td>Asset ID, type, status (incl. in stock)</td><td><span class="chip ok">required</span></td><td></td></tr><tr><td>Reconciliation ID of the CI (hardware)</td><td><span class="chip ok">required</span></td><td>1:1 link to the CI</td></tr><tr><td>Serial number, location (hardware)</td><td><span class="chip ok">required</span></td><td>physical identity; how discovery finds it</td></tr><tr><td>Purchase cost, cost center</td><td><span class="chip ok">required</span></td><td>depreciation and cost per service</td></tr><tr><td>Support group, owner, user</td><td><span class="chip ok">required</span></td><td>who supports it and who uses it</td></tr><tr><td>Contracts</td><td><span class="chip ok">required</span></td><td>warranty, maintenance, licence</td></tr>
   </tbody></table>
-  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> hardware assets with a CI <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a serial number <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a purchase cost <span class="muted">(11,140 of 11,140)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a support group <span class="muted">(11,140 of 11,140)</span></div></div>
+  <div class="drchecks"><div class="drcheck ok"><b>100 %</b> hardware assets with a CI <span class="muted">(11,139 of 11,139)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a serial number <span class="muted">(11,139 of 11,139)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a purchase cost <span class="muted">(11,139 of 11,139)</span></div><div class="drcheck ok"><b>100 %</b> hardware assets with a support group <span class="muted">(11,139 of 11,139)</span></div></div>
 </section>
 
 <section class="card dr itam" id="contract">
@@ -260,7 +260,7 @@ the chain breaks. Table-level detail is in the <a href="../../d/2026-12-05/dicti
   <table class="grid small"><thead><tr><th>Information</th><th></th><th>Why it is needed</th></tr></thead><tbody>
   <tr><td>Host name, serial number, MAC address</td><td><span class="chip ok">required</span></td><td>match keys, tried in this order: serial, host name, MAC</td></tr><tr><td>Operating system, last seen, location or subnet</td><td><span class="chip ok">required</span></td><td>currency, compliance and the site of an unknown device</td></tr><tr><td>Management and protection state</td><td><span class="chip">optional</span></td><td>e.g. onboarded to endpoint protection</td></tr>
   </tbody></table>
-  <div class="drchecks"><div class="drcheck warn"><b>99 %</b> records matched to an asset or a CI <span class="muted">(49,578 of 49,989)</span></div></div>
+  <div class="drchecks"><div class="drcheck warn"><b>99 %</b> records matched to an asset or a CI <span class="muted">(49,728 of 50,357)</span></div></div>
 </section>
 
 </main>

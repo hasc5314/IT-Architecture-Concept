@@ -72,7 +72,7 @@
 <div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
 <main>
 <div class="crumbs"><a href="../../../d/2027-02-01/roles.html">Views by role</a> / <a href="../../../d/2027-02-01/services.html">Service catalog</a> / BB-BKP</div>
-<h1>Backup Service <span class="chip" title="Regional (from the datacenter of the region)">regional</span> <span class="chip warn">EoL &lt; 12 months</span> <a class="chip" href="../../../d/2027-02-01/deps/BB-BKP.html">Dependency view</a></h1>
+<h1>Backup Service <span class="chip" title="Regional (from the datacenter of the region)">regional</span> <span class="chip bad">EoL</span> <a class="chip" href="../../../d/2027-02-01/deps/BB-BKP.html">Dependency view</a></h1>
 <p class="muted">Backup and restore for servers and VMs. Veeam proxies on Windows, hardened Linux repository (immutable). RPO 24 h, RTO 4 h, copy to the other datacenter.</p>
 <p class="chain small">Capability: Backup &amp; Recovery, Operating Systems, Virtualization · Platform: <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-HDC">Hybrid Datacenter Platform</a>
  · Hosting: onPremise · <a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=BB-BKP">Architecture element</a></p>
@@ -80,31 +80,31 @@
   <div class="kpi"><b>30</b><span>sites served</span></div>
   <div class="kpi"><b>2</b><span>sites with hardware</span></div>
   <div class="kpi"><b>2</b><span>CI collections</span></div>
-  <div class="kpi"><b>4</b><span>CIs</span></div>
-  <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
+  <div class="kpi"><b>3</b><span>CIs</span></div>
+  <div class="kpi bad"><b>1</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>3</b><span>applications use the service</span></div>
 </div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-9B1715F34D.html">FRA-DC-BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
-<td class="num">2</td><td class="num "></td><td class="small"></td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-BB1B88FC84.html">MUC-DC-BKP</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
-<td class="num">2</td><td class="num "></td><td class="small"></td></tr>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-3110A2A152.html">FRA-DC-BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<td class="num">1</td><td class="num bad">1</td><td class="small">Datacenter Ops</td></tr>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-4EA78FED0E.html">MUC-DC-BKP</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
+<td class="num">2</td><td class="num "></td><td class="small">Datacenter Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>
 <table class="grid"><thead><tr><th>Component</th><th>Status</th><th>EoL</th><th>Work package</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td><td><span class="chip ok">supported</span></td>
-<td>2031-02-01</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td><td><span class="chip warn">EoL &lt; 12 months</span></td>
+<tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td><td><span class="chip warn">EoL &lt; 12 months</span></td>
 <td>2027-06-01</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td><td><span class="chip warn">EoL &lt; 12 months</span></td>
-<td>2027-02-28</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td><td><span class="chip ok">supported</span></td>
+<td>2027-02-28</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td><td><span class="chip ok">supported</span></td>
+<td>2031-02-01</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td><td><span class="chip ok">supported</span></td>
 <td>2031-10-14</td><td class="small"></td></tr></tbody></table>
 <h2>Applications on the service</h2>
 <ul><li><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a> <span class="muted small">Business operational</span></li><li><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-ERP">ERP (SAP S/4HANA)</a> <span class="muted small">Mission critical</span></li><li><a href="../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a> <span class="muted small">Business operational</span></li></ul>
 </section>
 <section><h2>What runs in the service</h2>
-<h3>Operating systems</h3><table class="grid"><tbody><tr><td>Ubuntu Server 22.04 LTS</td><td class="num">2</td><td><span class="muted small">EoL 2027-06-01</span></td></tr><tr><td>Windows Server 2022</td><td class="num">2</td><td><span class="muted small">EoL 2031-10-14</span></td></tr></tbody></table>
-<h3>Software (product CIs)</h3><table class="grid"><tbody><tr><td>Veeam Backup &amp; Replication 12</td><td class="num">2</td><td></td></tr><tr><td>Veeam Backup for Microsoft 365 8</td><td class="num">1</td><td><span class="chip bad">EoL 2026-09-03</span></td></tr></tbody></table>
+<h3>Operating systems</h3><table class="grid"><tbody><tr><td>Ubuntu Server 22.04 LTS</td><td class="num">2</td><td><span class="muted small">EoL 2027-06-01</span></td></tr><tr><td>Windows Server 2022</td><td class="num">1</td><td><span class="muted small">EoL 2031-10-14</span></td></tr></tbody></table>
+<h3>Software (product CIs)</h3><table class="grid"><tbody><tr><td>Veeam Backup &amp; Replication 12</td><td class="num">1</td><td></td></tr></tbody></table>
 
 <h3>Supported by</h3><table class="grid"><tbody><tr><td>Datacenter Ops</td><td class="num">2</td></tr></tbody></table>
 <h2>Delivered to <span class="count">30</span></h2>

@@ -75,47 +75,53 @@
 <div class="panelhead">
   <div><p class="eyebrow">Control panel · as of 2026-12-05</p><h1>IT Manager</h1>
   <p class="concern">Is the estate under control: compliant, protected, supported and inventoried?</p></div>
-  <div class="verdict warn"><b>6 / 7</b><span>checks met</span></div>
+  <div class="verdict bad"><b>4 / 8</b><span>checks met</span></div>
 </div>
 <nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="">CEO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/it_manager.html" class="on">IT Manager</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="">Service Owner</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT lead</a></nav>
 
 <h2>Compliant or not</h2>
 <div class="checks">
-  <a class="check ok" href="../../../d/2026-12-05/discovery.html">
-    <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Clients compliant</span>
-    <span class="muted small">3,610 of 3,610</span>
-    <span class="bar"><i style="width:100%"></i></span>
+  <a class="check bad" href="../../../d/2026-12-05/discovery.html">
+    <span class="chip bad">not compliant</span>
+    <b>77 %</b><span class="clabel">Clients compliant</span>
+    <span class="muted small">4,746 of 6,139 · 1,393 not</span>
+    <span class="bar"><i style="width:77%"></i></span>
   </a>
-  <a class="check ok" href="../../../d/2026-12-05/ops.html#sec">
-    <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Clients with endpoint protection</span>
-    <span class="muted small">3,610 of 3,610</span>
-    <span class="bar"><i style="width:100%"></i></span>
+  <a class="check warn" href="../../../d/2026-12-05/ops.html#sec">
+    <span class="chip warn">close</span>
+    <b>93 %</b><span class="clabel">Clients with endpoint protection</span>
+    <span class="muted small">5,716 of 6,139 · 423 not</span>
+    <span class="bar"><i style="width:93%"></i></span>
   </a>
-  <a class="check ok" href="../../../d/2026-12-05/software__2afb71a842.html">
-    <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Systems on a supported operating system</span>
-    <span class="muted small">3,918 of 3,918</span>
-    <span class="bar"><i style="width:100%"></i></span>
+  <a class="check bad" href="../../../d/2026-12-05/software__2afb71a842.html">
+    <span class="chip bad">not compliant</span>
+    <b>84 %</b><span class="clabel">Systems on a supported operating system</span>
+    <span class="muted small">5,180 of 6,139 · 959 not</span>
+    <span class="bar"><i style="width:84%"></i></span>
   </a>
   <a class="check ok" href="../../../d/2026-12-05/discovery/devices.html">
     <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Devices on the network that are known assets</span>
-    <span class="muted small">3,918 of 3,918 · the rest is shadow IT</span>
+    <b>100 %</b><span class="clabel">Devices on the network that are known (asset or CI)</span>
+    <span class="muted small">5,454 of 5,454 · the rest is shadow IT</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
   <a class="check ok" href="../../../d/2026-12-05/ops.html#am">
     <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Deployed assets seen in the last 30 days</span>
-    <span class="muted small">3,850 of 3,850</span>
+    <b>100 %</b><span class="clabel">Deployed hardware assets seen in the last 30 days</span>
+    <span class="muted small">5,787 of 5,787</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
   <a class="check warn" href="../../../d/2026-12-05/ops.html#sam">
     <span class="chip warn">close</span>
     <b>96 %</b><span class="clabel">Installed software normalized to a product</span>
-    <span class="muted small">32,929 of 34,377 · 1,448 not · unmapped software is shadow IT or a mapping gap</span>
+    <span class="muted small">48,212 of 50,236 · 2,024 not · unmapped software is shadow IT or a mapping gap</span>
     <span class="bar"><i style="width:96%"></i></span>
+  </a>
+  <a class="check ok" href="../../../d/2026-12-05/vci.html">
+    <span class="chip ok">compliant</span>
+    <b>100 %</b><span class="clabel">Systems (CIs) that belong to a service instance</span>
+    <span class="muted small">6,139 of 6,139 · every CI belongs to a technology service at its site</span>
+    <span class="bar"><i style="width:100%"></i></span>
   </a>
   <a class="check ok" href="../../../d/2026-12-05/vci.html">
     <span class="chip ok">compliant</span>
@@ -126,22 +132,31 @@
 </div>
 <p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
 
-<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/discovery.html"><b>3,918</b><span>Devices</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#am"><b>3,918</b><span>Assets</span></a><a class="kpi" href="../../../d/2026-12-05/discovery/devices.html"><b>0</b><span>Devices on the network without an asset</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#sec"><b>0</b><span>Clients without endpoint protection</span></a></div>
+<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/discovery.html"><b>5,454</b><span>Devices on the network</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#am"><b>6,139</b><span>Hardware assets</span></a><a class="kpi" href="../../../d/2026-12-05/discovery/devices.html?net=1&amp;shadow=1"><b>0</b><span>Unknown devices on the network (shadow IT)</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#sec"><b>423</b><span>Clients without endpoint protection</span></a></div>
 
 <div class="cols">
 <section><h2>Top risks</h2>
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
-<tr><td><span class="chip bad">high</span> <a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
-<td class="small">component past end of life</td><td class="small">Office LTSC 2021</td></tr></tbody></table></section>
+<tr><td><span class="chip bad">high</span> <a href="../../../d/2026-12-05/discovery/devices.html?win=1&amp;nc=1">Clients failing: OS supported</a></td>
+<td class="small">959 clients</td><td class="small">site IT (&lt;LOC&gt;-CLIENT-NC)</td></tr><tr><td><span class="chip warn">medium</span> <a href="../../../d/2026-12-05/discovery/devices.html?win=1&amp;nc=1">Clients failing: Defender onboarded</a></td>
+<td class="small">423 clients</td><td class="small">site IT (&lt;LOC&gt;-CLIENT-NC)</td></tr><tr><td><span class="chip warn">medium</span> <a href="../../../d/2026-12-05/discovery/devices.html?win=1&amp;nc=1">Clients failing: Management contact &lt; 30 days</a></td>
+<td class="small">295 clients</td><td class="small">site IT (&lt;LOC&gt;-CLIENT-NC)</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a></td>
+<td class="small">1393 of 6139 device(s) dropped out (compliance drift): Windows 11 Enterprise 23H2 (615), Windows 10 22H2 (344)</td><td class="small">service owner Workplace Services</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td class="small">past end of life: Office LTSC 2021 (622, EoL 2026-10-13)</td><td class="small">service owner OT Support Plant</td></tr></tbody></table>
+</section>
 <section><h2>What is being done</h2>
 <table class="grid"><thead><tr><th>Work package</th><th>Due</th></tr></thead><tbody>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-WS2016">Replace Windows Server 2012 R2 and 2016</a></td>
-<td class="warn">2027-01-12</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a></td>
-<td class="warn">2027-01-31</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a></td>
+<td class="warn">2026-12-31</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a></td>
+<td class="warn">2027-01-15</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to a supported LTS</a></td>
 <td class="warn">2027-01-31</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a></td>
-<td class="warn">2027-03-31</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a></td>
+<td class="warn">2027-03-31</td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh to current releases</a></td>
 <td class="warn">2027-03-31</td></tr></tbody></table></section>
 </div>
+
+
+
+
 
 
 

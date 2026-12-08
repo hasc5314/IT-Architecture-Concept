@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>9</b><span>Products / versions</span></div>
+  <div class="kpi"><b>8</b><span>Products / versions</span></div>
   <div class="kpi"><b>1059</b><span>Installations</span></div>
-  <div class="kpi bad"><b>181</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>388</b><span>EoL within 12 months</span></div>
+  <div class="kpi bad"><b>101</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>468</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,22 +101,11 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
-<tr onclick="if(event.target.tagName!=='A')location.href='?loc=LON-OF&itc=ITC-PANOS102#detail'" >
-<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td>
-<td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
-<td><span class="chip">Network</span> </td>
-<td class="num">1</td>
-<td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
-<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-08-27</td>
-<td><b>2025-08-27</b></td><td class="num">-465</td>
-<td><span class="chip bad">EoL</span></td>
-<td class="muted small">EoL from endoflife.date</td></tr>
-
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=LON-OF&itc=ITC-W10-22H2#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">44</td>
+<td class="num">27</td>
 <td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
 <td><b>2025-10-14</b></td><td class="num">-417</td>
@@ -149,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">105</td>
+<td class="num">43</td>
 <td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
 <td><b>2026-11-10</b></td><td class="num">-25</td>
@@ -160,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
 <td>OS</td><td>Network Operating Systems</td><td>Palo Alto Networks</td>
 <td><span class="chip">Network</span> </td>
-<td class="num">1</td>
+<td class="num">2</td>
 <td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip ph-phaseOut">phaseOut</span></td><td>2026-11-03</td>
 <td><b>2027-05-03</b></td><td class="num">149</td>
@@ -182,7 +171,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">371</td>
+<td class="num">450</td>
 <td class="small"><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -202,13 +191,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Windows 11 Enterprise 24H2 <span class="count">371</span> <span class="chip warn">EoL &lt; 12 months</span></h2>
-<p class="muted">Source: https://endoflife.date/windows (release 11-24h2-e, refreshed 2026-12-05)</p>
+<h2>Windows 11 Enterprise 24H2 <span class="count">450</span> <span class="chip warn">EoL &lt; 12 months</span></h2>
+<p class="muted">Source: https://endoflife.date/windows (release 11-24h2-e, snapshot 2026-12-05)</p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
-<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01396">LON-NB-00003</a></td>
+<tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01395">LON-NB-00002</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01395-OS">CS-AST-01395-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01396">LON-NB-00003</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01396-OS">CS-AST-01396-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01398">LON-NB-00005</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01396-OS">CS-AST-01396-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01397">LON-NB-00004</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01397-OS">CS-AST-01397-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01398">LON-NB-00005</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01398-OS">CS-AST-01398-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01400">LON-NB-00007</a></td>
@@ -232,7 +227,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01405-OS">CS-AST-01405-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01406">LON-NB-00013</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01406-OS">CS-AST-01406-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01408">LON-NB-00015</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01406-OS">CS-AST-01406-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01407">LON-NB-00014</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01407-OS">CS-AST-01407-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01408">LON-NB-00015</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01408-OS">CS-AST-01408-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01409">LON-NB-00016</a></td>
@@ -250,7 +248,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01412-OS">CS-AST-01412-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01413">LON-NB-00020</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01413-OS">CS-AST-01413-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01415">LON-NB-00022</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01413-OS">CS-AST-01413-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01414">LON-NB-00021</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01414-OS">CS-AST-01414-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01415">LON-NB-00022</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-end-of-life">End of Life</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01415-OS">CS-AST-01415-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01416">LON-NB-00023</a></td>
@@ -259,10 +260,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01416-OS">CS-AST-01416-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01417">LON-NB-00024</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01417-OS">CS-AST-01417-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01422">LON-NB-00029</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01417-OS">CS-AST-01417-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01419">LON-NB-00026</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01422-OS">CS-AST-01422-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01425">LON-NB-00032</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01419-OS">CS-AST-01419-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01420">LON-NB-00027</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01420-OS">CS-AST-01420-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01421">LON-NB-00028</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01421-OS">CS-AST-01421-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01422">LON-NB-00029</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01422-OS">CS-AST-01422-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01423">LON-NB-00030</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01423-OS">CS-AST-01423-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01424">LON-NB-00031</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01424-OS">CS-AST-01424-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01425">LON-NB-00032</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01425-OS">CS-AST-01425-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01426">LON-NB-00033</a></td>
@@ -271,7 +287,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01426-OS">CS-AST-01426-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01427">LON-NB-00034</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01427-OS">CS-AST-01427-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01429">LON-NB-00036</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01427-OS">CS-AST-01427-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01428">LON-NB-00035</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01428-OS">CS-AST-01428-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01429">LON-NB-00036</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01429-OS">CS-AST-01429-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01430">LON-NB-00037</a></td>
@@ -289,13 +308,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01436-OS">CS-AST-01436-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01438">LON-NB-00045</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01438-OS">CS-AST-01438-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01440">LON-NB-00047</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01438-OS">CS-AST-01438-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01439">LON-NB-00046</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01439-OS">CS-AST-01439-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01440">LON-NB-00047</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01440-OS">CS-AST-01440-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01441">LON-NB-00048</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01441-OS">CS-AST-01441-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01444">LON-NB-00051</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01441-OS">CS-AST-01441-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01442">LON-NB-00049</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01442-OS">CS-AST-01442-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01443">LON-NB-00050</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01443-OS">CS-AST-01443-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01444">LON-NB-00051</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01444-OS">CS-AST-01444-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01445">LON-NB-00052</a></td>
@@ -304,7 +332,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01445-OS">CS-AST-01445-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01446">LON-NB-00053</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01446-OS">CS-AST-01446-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01448">LON-NB-00055</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01446-OS">CS-AST-01446-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01447">LON-NB-00054</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01447-OS">CS-AST-01447-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01448">LON-NB-00055</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01448-OS">CS-AST-01448-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01449">LON-NB-00056</a></td>
@@ -337,7 +368,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01461-OS">CS-AST-01461-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01462">LON-NB-00069</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01462-OS">CS-AST-01462-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01464">LON-NB-00071</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01462-OS">CS-AST-01462-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01463">LON-NB-00070</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01463-OS">CS-AST-01463-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01464">LON-NB-00071</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01464-OS">CS-AST-01464-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01465">LON-NB-00072</a></td>
@@ -388,7 +422,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01481-OS">CS-AST-01481-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01482">LON-NB-00089</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01482-OS">CS-AST-01482-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01484">LON-NB-00091</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01482-OS">CS-AST-01482-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01483">LON-NB-00090</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01483-OS">CS-AST-01483-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01484">LON-NB-00091</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01484-OS">CS-AST-01484-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01485">LON-NB-00092</a></td>
@@ -430,7 +467,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01496-OS">CS-AST-01496-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01497">LON-NB-00104</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01497-OS">CS-AST-01497-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01499">LON-NB-00106</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01497-OS">CS-AST-01497-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01498">LON-NB-00105</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01498-OS">CS-AST-01498-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01499">LON-NB-00106</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01499-OS">CS-AST-01499-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01500">LON-NB-00107</a></td>
@@ -454,7 +494,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01505-OS">CS-AST-01505-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01506">LON-NB-00113</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01506-OS">CS-AST-01506-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01509">LON-NB-00116</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01506-OS">CS-AST-01506-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01507">LON-NB-00114</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01507-OS">CS-AST-01507-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01508">LON-NB-00115</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01508-OS">CS-AST-01508-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01509">LON-NB-00116</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01509-OS">CS-AST-01509-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01510">LON-NB-00117</a></td>
@@ -469,13 +515,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01512-OS">CS-AST-01512-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01513">LON-NB-00120</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01513-OS">CS-AST-01513-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01515">LON-NB-00122</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01513-OS">CS-AST-01513-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01514">LON-NB-00121</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01514-OS">CS-AST-01514-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01515">LON-NB-00122</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01515-OS">CS-AST-01515-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01516">LON-NB-00123</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01516-OS">CS-AST-01516-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01518">LON-NB-00125</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01516-OS">CS-AST-01516-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01517">LON-NB-00124</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01517-OS">CS-AST-01517-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01518">LON-NB-00125</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01518-OS">CS-AST-01518-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01519">LON-NB-00126</a></td>
@@ -496,7 +548,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01523-OS">CS-AST-01523-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01524">LON-NB-00131</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01524-OS">CS-AST-01524-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01528">LON-NB-00135</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01524-OS">CS-AST-01524-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01525">LON-NB-00132</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01525-OS">CS-AST-01525-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01527">LON-NB-00134</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01527-OS">CS-AST-01527-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01528">LON-NB-00135</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01528-OS">CS-AST-01528-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01529">LON-NB-00136</a></td>
@@ -514,10 +572,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01533-OS">CS-AST-01533-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01534">LON-NB-00141</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01534-OS">CS-AST-01534-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01536">LON-NB-00143</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01534-OS">CS-AST-01534-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01535">LON-NB-00142</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01535-OS">CS-AST-01535-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01536">LON-NB-00143</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-in-inventory">In Inventory</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01536-OS">CS-AST-01536-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01539">LON-NB-00146</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01536-OS">CS-AST-01536-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01538">LON-NB-00145</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01538-OS">CS-AST-01538-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01539">LON-NB-00146</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01539-OS">CS-AST-01539-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01540">LON-NB-00147</a></td>
@@ -526,7 +590,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01540-OS">CS-AST-01540-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01541">LON-NB-00148</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01541-OS">CS-AST-01541-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01544">LON-NB-00151</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01541-OS">CS-AST-01541-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01543">LON-NB-00150</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01543-OS">CS-AST-01543-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01544">LON-NB-00151</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01544-OS">CS-AST-01544-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01545">LON-NB-00152</a></td>
@@ -538,13 +605,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01547-OS">CS-AST-01547-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01548">LON-NB-00155</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01548-OS">CS-AST-01548-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01550">LON-NB-00157</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01548-OS">CS-AST-01548-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01549">LON-NB-00156</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01549-OS">CS-AST-01549-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01550">LON-NB-00157</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01550-OS">CS-AST-01550-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01551">LON-NB-00158</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01551-OS">CS-AST-01551-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01555">LON-NB-00162</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01551-OS">CS-AST-01551-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01554">LON-NB-00161</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01554-OS">CS-AST-01554-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01555">LON-NB-00162</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01555-OS">CS-AST-01555-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01556">LON-NB-00163</a></td>
@@ -556,10 +629,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01557-OS">CS-AST-01557-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01558">LON-NB-00165</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01558-OS">CS-AST-01558-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01560">LON-NB-00167</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01558-OS">CS-AST-01558-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01559">LON-NB-00166</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01560-OS">CS-AST-01560-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01562">LON-NB-00169</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01559-OS">CS-AST-01559-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01560">LON-NB-00167</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01560-OS">CS-AST-01560-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01561">LON-NB-00168</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01561-OS">CS-AST-01561-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01562">LON-NB-00169</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01562-OS">CS-AST-01562-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01563">LON-NB-00170</a></td>
@@ -568,7 +647,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01563-OS">CS-AST-01563-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01564">LON-NB-00171</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01564-OS">CS-AST-01564-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01567">LON-NB-00174</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01564-OS">CS-AST-01564-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01565">LON-NB-00172</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01565-OS">CS-AST-01565-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01567">LON-NB-00174</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01567-OS">CS-AST-01567-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01568">LON-NB-00175</a></td>
@@ -616,7 +698,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01582-OS">CS-AST-01582-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01583">LON-NB-00190</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01583-OS">CS-AST-01583-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01585">LON-NB-00192</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01583-OS">CS-AST-01583-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01584">LON-NB-00191</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01584-OS">CS-AST-01584-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01585">LON-NB-00192</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01585-OS">CS-AST-01585-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01586">LON-NB-00193</a></td>
@@ -625,7 +710,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01586-OS">CS-AST-01586-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01587">LON-NB-00194</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01587-OS">CS-AST-01587-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01590">LON-NB-00197</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01587-OS">CS-AST-01587-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01589">LON-NB-00196</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01589-OS">CS-AST-01589-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01590">LON-NB-00197</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01590-OS">CS-AST-01590-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01591">LON-NB-00198</a></td>
@@ -673,7 +761,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01606-OS">CS-AST-01606-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01607">LON-NB-00214</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01607-OS">CS-AST-01607-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01610">LON-NB-00217</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01607-OS">CS-AST-01607-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01609">LON-NB-00216</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01609-OS">CS-AST-01609-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01610">LON-NB-00217</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01610-OS">CS-AST-01610-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01611">LON-NB-00218</a></td>
@@ -682,7 +773,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01611-OS">CS-AST-01611-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01612">LON-NB-00219</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01612-OS">CS-AST-01612-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01614">LON-NB-00221</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01612-OS">CS-AST-01612-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01613">LON-NB-00220</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01613-OS">CS-AST-01613-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01614">LON-NB-00221</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01614-OS">CS-AST-01614-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01615">LON-NB-00222</a></td>
@@ -697,13 +791,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01617-OS">CS-AST-01617-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01618">LON-NB-00225</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01618-OS">CS-AST-01618-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01620">LON-NB-00227</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01618-OS">CS-AST-01618-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01619">LON-NB-00226</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01620-OS">CS-AST-01620-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01622">LON-NB-00229</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01619-OS">CS-AST-01619-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01620">LON-NB-00227</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01622-OS">CS-AST-01622-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01624">LON-NB-00231</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01620-OS">CS-AST-01620-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01621">LON-NB-00228</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01621-OS">CS-AST-01621-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01622">LON-NB-00229</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01622-OS">CS-AST-01622-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01623">LON-NB-00230</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01623-OS">CS-AST-01623-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01624">LON-NB-00231</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01624-OS">CS-AST-01624-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01625">LON-NB-00232</a></td>
@@ -718,7 +821,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01627-OS">CS-AST-01627-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01629">LON-NB-00236</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01629-OS">CS-AST-01629-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01631">LON-NB-00238</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01629-OS">CS-AST-01629-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01630">LON-NB-00237</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01630-OS">CS-AST-01630-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01631">LON-NB-00238</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01631-OS">CS-AST-01631-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01632">LON-NB-00239</a></td>
@@ -730,13 +836,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01633-OS">CS-AST-01633-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01634">LON-NB-00241</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01634-OS">CS-AST-01634-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01637">LON-NB-00244</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01634-OS">CS-AST-01634-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01635">LON-NB-00242</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01637-OS">CS-AST-01637-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01639">LON-NB-00246</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01635-OS">CS-AST-01635-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01637">LON-NB-00244</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01639-OS">CS-AST-01639-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01641">LON-NB-00248</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01637-OS">CS-AST-01637-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01638">LON-NB-00245</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01638-OS">CS-AST-01638-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01639">LON-NB-00246</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01639-OS">CS-AST-01639-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01640">LON-NB-00247</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01640-OS">CS-AST-01640-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01641">LON-NB-00248</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01641-OS">CS-AST-01641-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01642">LON-NB-00249</a></td>
@@ -751,22 +866,34 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01645-OS">CS-AST-01645-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01648">LON-NB-00255</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01648-OS">CS-AST-01648-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01650">LON-NB-00257</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01648-OS">CS-AST-01648-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01649">LON-NB-00256</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01649-OS">CS-AST-01649-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01650">LON-NB-00257</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01650-OS">CS-AST-01650-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01651">LON-NB-00258</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01651-OS">CS-AST-01651-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01653">LON-NB-00260</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01651-OS">CS-AST-01651-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01652">LON-NB-00259</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01652-OS">CS-AST-01652-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01653">LON-NB-00260</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01653-OS">CS-AST-01653-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01655">LON-NB-00262</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01655-OS">CS-AST-01655-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01658">LON-NB-00265</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01655-OS">CS-AST-01655-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01656">LON-NB-00263</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01658-OS">CS-AST-01658-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01662">LON-NB-00269</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01656-OS">CS-AST-01656-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01658">LON-NB-00265</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01658-OS">CS-AST-01658-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01661">LON-NB-00268</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01661-OS">CS-AST-01661-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01662">LON-NB-00269</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01662-OS">CS-AST-01662-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01663">LON-NB-00270</a></td>
@@ -790,7 +917,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01668-OS">CS-AST-01668-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01669">LON-NB-00276</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01669-OS">CS-AST-01669-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01671">LON-NB-00278</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01669-OS">CS-AST-01669-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01670">LON-NB-00277</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01670-OS">CS-AST-01670-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01671">LON-NB-00278</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01671-OS">CS-AST-01671-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01672">LON-NB-00279</a></td>
@@ -811,7 +941,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01676-OS">CS-AST-01676-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01677">LON-NB-00284</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01677-OS">CS-AST-01677-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01679">LON-NB-00286</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01677-OS">CS-AST-01677-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01678">LON-NB-00285</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01678-OS">CS-AST-01678-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01679">LON-NB-00286</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01679-OS">CS-AST-01679-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01680">LON-NB-00287</a></td>
@@ -829,13 +962,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01683-OS">CS-AST-01683-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01686">LON-NB-00293</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-in-inventory">In Inventory</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01686-OS">CS-AST-01686-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01688">LON-NB-00295</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01686-OS">CS-AST-01686-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01687">LON-NB-00294</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01688-OS">CS-AST-01688-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01692">LON-NB-00299</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01687-OS">CS-AST-01687-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01688">LON-NB-00295</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01692-OS">CS-AST-01692-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01694">LON-NB-00301</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01688-OS">CS-AST-01688-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01690">LON-NB-00297</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01690-OS">CS-AST-01690-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01692">LON-NB-00299</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01692-OS">CS-AST-01692-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01693">LON-NB-00300</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01693-OS">CS-AST-01693-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01694">LON-NB-00301</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01694-OS">CS-AST-01694-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01695">LON-NB-00302</a></td>
@@ -877,7 +1019,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01707-OS">CS-AST-01707-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01708">LON-NB-00315</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01708-OS">CS-AST-01708-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01712">LON-NB-00319</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01708-OS">CS-AST-01708-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01709">LON-NB-00316</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01709-OS">CS-AST-01709-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01711">LON-NB-00318</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01711-OS">CS-AST-01711-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01712">LON-NB-00319</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01712-OS">CS-AST-01712-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01713">LON-NB-00320</a></td>
@@ -907,7 +1055,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01721-OS">CS-AST-01721-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01722">LON-NB-00329</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01722-OS">CS-AST-01722-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01724">LON-NB-00331</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01722-OS">CS-AST-01722-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01723">LON-NB-00330</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01723-OS">CS-AST-01723-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01724">LON-NB-00331</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01724-OS">CS-AST-01724-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01725">LON-NB-00332</a></td>
@@ -946,7 +1097,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01737-OS">CS-AST-01737-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01738">LON-NB-00345</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01738-OS">CS-AST-01738-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01741">LON-NB-00348</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01738-OS">CS-AST-01738-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01739">LON-NB-00346</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01739-OS">CS-AST-01739-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01741">LON-NB-00348</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01741-OS">CS-AST-01741-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01742">LON-NB-00349</a></td>
@@ -958,7 +1112,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01743-OS">CS-AST-01743-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01744">LON-NB-00351</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01744-OS">CS-AST-01744-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01746">LON-NB-00353</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01744-OS">CS-AST-01744-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01745">LON-NB-00352</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01745-OS">CS-AST-01745-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01746">LON-NB-00353</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01746-OS">CS-AST-01746-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01747">LON-NB-00354</a></td>
@@ -970,7 +1127,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01748-OS">CS-AST-01748-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01749">LON-NB-00356</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01749-OS">CS-AST-01749-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01751">LON-NB-00358</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01749-OS">CS-AST-01749-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01750">LON-NB-00357</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01750-OS">CS-AST-01750-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01751">LON-NB-00358</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01751-OS">CS-AST-01751-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01752">LON-NB-00359</a></td>
@@ -997,13 +1157,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01758-OS">CS-AST-01758-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01760">LON-NB-00367</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01760-OS">CS-AST-01760-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01762">LON-NB-00369</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01760-OS">CS-AST-01760-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01761">LON-NB-00368</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01762-OS">CS-AST-01762-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01765">LON-NB-00372</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01761-OS">CS-AST-01761-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01762">LON-NB-00369</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01765-OS">CS-AST-01765-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01767">LON-NB-00374</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01762-OS">CS-AST-01762-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01763">LON-NB-00370</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01763-OS">CS-AST-01763-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01764">LON-NB-00371</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01764-OS">CS-AST-01764-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01765">LON-NB-00372</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01765-OS">CS-AST-01765-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01766">LON-NB-00373</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01766-OS">CS-AST-01766-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01767">LON-NB-00374</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01767-OS">CS-AST-01767-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01768">LON-NB-00375</a></td>
@@ -1021,7 +1193,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01772-OS">CS-AST-01772-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01773">LON-NB-00380</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01773-OS">CS-AST-01773-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01775">LON-NB-00382</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01773-OS">CS-AST-01773-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01774">LON-NB-00381</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01774-OS">CS-AST-01774-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01775">LON-NB-00382</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01775-OS">CS-AST-01775-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01776">LON-NB-00383</a></td>
@@ -1063,7 +1238,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01789-OS">CS-AST-01789-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01791">LON-NB-00398</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01791-OS">CS-AST-01791-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01793">LON-NB-00400</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01791-OS">CS-AST-01791-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01792">LON-NB-00399</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01792-OS">CS-AST-01792-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01793">LON-NB-00400</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01793-OS">CS-AST-01793-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01794">LON-NB-00401</a></td>
@@ -1090,7 +1268,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01800-OS">CS-AST-01800-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01801">LON-NB-00408</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01801-OS">CS-AST-01801-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01803">LON-NB-00410</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01801-OS">CS-AST-01801-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01802">LON-NB-00409</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01802-OS">CS-AST-01802-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01803">LON-NB-00410</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01803-OS">CS-AST-01803-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01804">LON-NB-00411</a></td>
@@ -1114,7 +1295,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01809-OS">CS-AST-01809-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01810">LON-NB-00417</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01810-OS">CS-AST-01810-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01813">LON-NB-00420</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01810-OS">CS-AST-01810-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01812">LON-NB-00419</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01812-OS">CS-AST-01812-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01813">LON-NB-00420</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01813-OS">CS-AST-01813-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01814">LON-NB-00421</a></td>
@@ -1153,10 +1337,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01824-OS">CS-AST-01824-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01825">LON-NB-00432</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01825-OS">CS-AST-01825-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01828">LON-NB-00435</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01825-OS">CS-AST-01825-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01826">LON-NB-00433</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01828-OS">CS-AST-01828-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01830">LON-NB-00437</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01826-OS">CS-AST-01826-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01828">LON-NB-00435</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01828-OS">CS-AST-01828-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01829">LON-NB-00436</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01829-OS">CS-AST-01829-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01830">LON-NB-00437</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01830-OS">CS-AST-01830-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01831">LON-NB-00438</a></td>
@@ -1171,7 +1361,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01833-OS">CS-AST-01833-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01835">LON-NB-00442</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01835-OS">CS-AST-01835-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01837">LON-NB-00444</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01835-OS">CS-AST-01835-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01836">LON-NB-00443</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01836-OS">CS-AST-01836-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01837">LON-NB-00444</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01837-OS">CS-AST-01837-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01838">LON-NB-00445</a></td>
@@ -1186,7 +1379,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01840-OS">CS-AST-01840-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01841">LON-NB-00448</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01841-OS">CS-AST-01841-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01843">LON-NB-00450</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01841-OS">CS-AST-01841-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01842">LON-NB-00449</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01842-OS">CS-AST-01842-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01843">LON-NB-00450</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01843-OS">CS-AST-01843-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01844">LON-NB-00451</a></td>
@@ -1204,7 +1400,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01847-OS">CS-AST-01847-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01848">LON-NB-00455</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01848-OS">CS-AST-01848-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01851">LON-NB-00458</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01848-OS">CS-AST-01848-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01850">LON-NB-00457</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01850-OS">CS-AST-01850-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01851">LON-NB-00458</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01851-OS">CS-AST-01851-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01852">LON-NB-00459</a></td>
@@ -1213,34 +1412,52 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01852-OS">CS-AST-01852-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01853">LON-NB-00460</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01853-OS">CS-AST-01853-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01855">LON-NB-00462</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01853-OS">CS-AST-01853-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01854">LON-NB-00461</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01854-OS">CS-AST-01854-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01855">LON-NB-00462</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01855-OS">CS-AST-01855-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01856">LON-NB-00463</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01856-OS">CS-AST-01856-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01858">LON-NB-00465</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01856-OS">CS-AST-01856-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01857">LON-NB-00464</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01857-OS">CS-AST-01857-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01858">LON-NB-00465</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01858-OS">CS-AST-01858-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01859">LON-NB-00466</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01859-OS">CS-AST-01859-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01863">LON-NB-00470</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01859-OS">CS-AST-01859-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01861">LON-NB-00468</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01861-OS">CS-AST-01861-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01863">LON-NB-00470</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01863-OS">CS-AST-01863-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01864">LON-NB-00471</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01864-OS">CS-AST-01864-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01866">LON-NB-00473</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01864-OS">CS-AST-01864-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01865">LON-NB-00472</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01865-OS">CS-AST-01865-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01866">LON-NB-00473</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01866-OS">CS-AST-01866-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01867">LON-NB-00474</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-end-of-life">End of Life</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01867-OS">CS-AST-01867-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01869">LON-NB-00476</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01867-OS">CS-AST-01867-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01868">LON-NB-00475</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01868-OS">CS-AST-01868-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01869">LON-NB-00476</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-in-inventory">In Inventory</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01869-OS">CS-AST-01869-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01871">LON-NB-00478</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01869-OS">CS-AST-01869-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01870">LON-NB-00477</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01870-OS">CS-AST-01870-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01871">LON-NB-00478</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01871-OS">CS-AST-01871-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01872">LON-NB-00479</a></td>
@@ -1249,10 +1466,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01872-OS">CS-AST-01872-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01873">LON-NB-00480</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01873-OS">CS-AST-01873-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01875">LON-NB-00482</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01873-OS">CS-AST-01873-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01874">LON-NB-00481</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01875-OS">CS-AST-01875-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01878">LON-NB-00485</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01874-OS">CS-AST-01874-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01875">LON-NB-00482</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01875-OS">CS-AST-01875-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01876">LON-NB-00483</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01876-OS">CS-AST-01876-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01878">LON-NB-00485</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01878-OS">CS-AST-01878-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01879">LON-NB-00486</a></td>
@@ -1288,7 +1511,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01893-OS">CS-AST-01893-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01897">LON-NB-00504</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01897-OS">CS-AST-01897-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01899">LON-NB-00506</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01897-OS">CS-AST-01897-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01898">LON-NB-00505</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01898-OS">CS-AST-01898-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01899">LON-NB-00506</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/LON-OF.html">LON-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-01899-OS">CS-AST-01899-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-01900">LON-NB-00507</a></td>

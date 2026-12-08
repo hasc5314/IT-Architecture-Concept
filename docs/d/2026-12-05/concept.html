@@ -248,7 +248,7 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   <a href="../../d/2026-12-05/work-packages.html#operational"><g class="node cmdb">
     <rect x="20" y="640" width="170" height="64" rx="7"/>
     <text x="30" y="660" class="ntitle">Operational changes</text>
-    <text x="180" y="660" text-anchor="end" class="ncount">565</text>
+    <text x="180" y="660" text-anchor="end" class="ncount">328</text>
     <text x="30" y="676" class="nsub">ITSM, on single CIs</text>
   </g></a>
   <a href="../../d/2026-12-05/governance.html#dispensations"><g class="node ea">
@@ -260,14 +260,14 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   <a href="../../d/2026-12-05/vci.html"><g class="node cmdb">
     <rect x="260" y="530" width="260" height="64" rx="7"/>
     <text x="270" y="550" class="ntitle">CI collection (service × site)</text>
-    <text x="510" y="550" text-anchor="end" class="ncount">186</text>
+    <text x="510" y="550" text-anchor="end" class="ncount">226</text>
     <text x="270" y="566" class="nsub">the service instance, members by rule</text>
   </g></a>
   <a href="../../d/2026-12-05/system-rules.html#vci"><g class="rtag"><title>System rule</title><rect x="268" y="573" width="171" height="15" rx="7"/>
     <text x="353.5" y="584" text-anchor="middle">&lt;LOC&gt;-&lt;CODE&gt;[-&lt;QUALIFIER&gt;]</text></g></a><a href="../../d/2026-12-05/t/cmdb/ci.html?class_id=ComputerSystem"><g class="node cmdb">
     <rect x="260" y="640" width="260" height="64" rx="7"/>
     <text x="270" y="660" class="ntitle">Configuration items</text>
-    <text x="510" y="660" text-anchor="end" class="ncount">11914</text>
+    <text x="510" y="660" text-anchor="end" class="ncount">11913</text>
     <text x="270" y="676" class="nsub">physical, virtual, software</text>
   </g></a>
   <a href="../../d/2026-12-05/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="268" y="683" width="91" height="15" rx="7"/>
@@ -280,14 +280,14 @@ click one for the full rule. Which page belongs to which phase of the Architectu
   <a href="../../d/2026-12-05/t/asset/asset.html"><g class="node am">
     <rect x="260" y="750" width="260" height="64" rx="7"/>
     <text x="270" y="770" class="ntitle">IT assets</text>
-    <text x="510" y="770" text-anchor="end" class="ncount">11145</text>
+    <text x="510" y="770" text-anchor="end" class="ncount">11144</text>
     <text x="270" y="786" class="nsub">hardware, licences; VM: no asset</text>
   </g></a>
   <a href="../../d/2026-12-05/system-rules.html#naming"><g class="rtag"><title>System rule</title><rect x="268" y="793" width="97" height="15" rx="7"/>
     <text x="316.5" y="804" text-anchor="middle">AST-&lt;5 digits&gt;</text></g></a><a href="../../d/2026-12-05/discovery/sources.html"><g class="node ops">
     <rect x="600" y="530" width="460" height="64" rx="7"/>
     <text x="610" y="550" class="ntitle">Measured data from the systems</text>
-    <text x="1050" y="550" text-anchor="end" class="ncount">12281</text>
+    <text x="1050" y="550" text-anchor="end" class="ncount">12389</text>
     <text x="610" y="566" class="nsub">endpoint protection · DHCP · directory · endpoint mgmt · network · virtualization</text>
   </g></a>
   <a href="../../d/2026-12-05/discovery.html"><g class="node ops">
@@ -300,7 +300,7 @@ click one for the full rule. Which page belongs to which phase of the Architectu
     <text x="653.5" y="694" text-anchor="middle">mapping rules</text></g></a><a href="../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0"><g class="node warn">
     <rect x="870" y="640" width="190" height="64" rx="7"/>
     <text x="880" y="660" class="ntitle">Unmatched hardware</text>
-    <text x="1050" y="660" text-anchor="end" class="ncount">371</text>
+    <text x="1050" y="660" text-anchor="end" class="ncount">481</text>
     <text x="880" y="676" class="nsub">no asset, no CI: site IT</text>
   </g></a>
   <a href="../../d/2026-12-05/map.html"><g class="node ea">
@@ -562,7 +562,7 @@ hardware CI, with contract, cost and owner, and it stands at the same location. 
 <h3>Servers: what runs in the technology service?</h3>
 <p>A technology service such as "Managed Server (VM)" is a CI collection at a location. Its members have operating systems in
 different versions, and the software running on them hangs off them. The detail page shows this as a distribution with lifecycle.</p>
-<ul><li><a href="../../d/2026-12-05/vci/VCI-370CBF309C.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-0E739BB9C9.html">Database service in a data center</a> · 3 CIs</li></ul>
+<ul><li><a href="../../d/2026-12-05/vci/VCI-DD2C8F775B.html">Server service in a data center</a> · 14 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-197446C9FF.html">Database service in a data center</a> · 3 CIs</li></ul>
 </section>
 <section>
 <h3>Clients: classes per location</h3>
@@ -571,12 +571,12 @@ Each location has one CI collection per class on the matching technology service
 <p>Non-compliant clients do not belong to any technology service yet. The <b>site IT of the location</b> is accountable for them at first:
 Each location has a "Non-compliant clients" CI collection with the site IT as accountable, and the assets
 carry the role "Owned by" for this group. Once the devices become compliant, they move to the CI collection of their technology service.</p>
-<ul><li><a href="../../d/2026-12-05/vci/VCI-FDCC0B900A.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-670CE93C00.html">Production clients at a plant</a> · 464 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-8561727F30.html">Non-compliant clients at a plant</a> · 201 CIs</li></ul>
+<ul><li><a href="../../d/2026-12-05/vci/VCI-24FC854F00.html">Office clients at an office location</a> · 13 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-A1F3CDF8DE.html">Production clients at a plant</a> · 474 CIs</li><li><a href="../../d/2026-12-05/vci/VCI-C8D8315E83.html">Non-compliant clients at a plant</a> · 135 CIs</li></ul>
 <table class="grid"><tbody>
-<tr><td>Office Clients</td><td class="num">24 locations</td><td class="num">3918 CIs</td></tr>
-<tr><td>Production Clients</td><td class="num">7 locations</td><td class="num">2924 CIs</td></tr>
-<tr><td>R&amp;D Clients</td><td class="num">3 locations</td><td class="num">374 CIs</td></tr>
-<tr><td>Non-compliant Clients</td><td class="num">26 locations</td><td class="num">2717 CIs</td></tr></tbody></table>
+<tr><td>Office Clients</td><td class="num">24 locations</td><td class="num">4746 CIs</td></tr>
+<tr><td>Production Clients</td><td class="num">7 locations</td><td class="num">2986 CIs</td></tr>
+<tr><td>R&amp;D Clients</td><td class="num">3 locations</td><td class="num">371 CIs</td></tr>
+<tr><td>Non-compliant Clients</td><td class="num">26 locations</td><td class="num">1830 CIs</td></tr></tbody></table>
 </section>
 </div>
 

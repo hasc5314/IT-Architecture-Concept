@@ -87,13 +87,13 @@
   </a>
   <a class="check bad" href="#">
     <span class="chip bad">not compliant</span>
-    <b>12 %</b><span class="clabel">Business-critical applications on supported technology</span>
-    <span class="muted small">1 of 8 · 7 not</span>
-    <span class="bar"><i style="width:12%"></i></span>
+    <b>50 %</b><span class="clabel">Business-critical applications on supported technology</span>
+    <span class="muted small">4 of 8 · 4 not · 3 more reach end of life within 12 months</span>
+    <span class="bar"><i style="width:50%"></i></span>
   </a>
   <a class="check warn" href="#">
     <span class="chip warn">close</span>
-    <b>97 %</b><span class="clabel">Technology services compliant (no EoL, nothing excluded)</span>
+    <b>97 %</b><span class="clabel">Technology services compliant (drift at most 10 %)</span>
     <span class="muted small">33 of 34 · 1 not</span>
     <span class="bar"><i style="width:97%"></i></span>
   </a>
@@ -105,7 +105,7 @@
   </a>
   <a class="check ok" href="#">
     <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Work packages on schedule</span>
+    <b>100 %</b><span class="clabel">Work packages not overdue</span>
     <span class="muted small">10 of 10</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
@@ -118,19 +118,22 @@
 <section><h2>Top risks</h2>
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
 <tr><td><span class="chip bad">high</span> Collaboration &amp; Communication</td>
-<td class="small">EoL</td><td class="small">1 work package(s)</td></tr></tbody></table></section>
+<td class="small">EoL</td><td class="small">1 work package(s)</td></tr></tbody></table>
+</section>
 <section><h2>What is being done</h2>
 <table class="grid"><thead><tr><th>Work package</th><th>Due</th></tr></thead><tbody>
 <tr><td>Replace Windows Server 2012 R2 and 2016</td>
-<td class="warn">2027-01-12</td></tr><tr><td>Upgrade ClickHouse to 26.3 LTS</td>
-<td class="warn">2027-01-31</td></tr><tr><td>ONTAP upgrade before 2027-01-31</td>
+<td class="warn">2026-12-31</td></tr><tr><td>ONTAP upgrade before 2027-01-31</td>
+<td class="warn">2027-01-15</td></tr><tr><td>Upgrade ClickHouse to a supported LTS</td>
 <td class="warn">2027-01-31</td></tr><tr><td>Migrate SQL Server 2016 instances</td>
-<td class="warn">2027-03-31</td></tr><tr><td>Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</td>
+<td class="warn">2027-03-31</td></tr><tr><td>Network OS refresh to current releases</td>
 <td class="warn">2027-03-31</td></tr></tbody></table></section>
 </div>
 
+
+
 <h2>Domains</h2>
-<table class="grid"><thead><tr><th>Domain</th><th>Status</th><th class="num">Services</th><th class="num">Not compliant</th><th class="num">EoL &lt; 12 months</th></tr></thead><tbody>
+<table class="grid"><thead><tr><th>Domain</th><th>Status</th><th class="num">Services</th><th class="num">Not compliant</th><th class="num">At risk</th></tr></thead><tbody>
 <tr><td>Infrastructure</td><td><span class="chip bad">not compliant</span></td>
 <td class="num">23</td><td class="num bad">1</td><td class="num "></td></tr><tr><td>Cloud &amp; Collaboration</td><td><span class="chip ok">compliant</span></td>
 <td class="num">11</td><td class="num "></td><td class="num "></td></tr><tr><td>Data</td><td><span class="chip ok">compliant</span></td>
@@ -139,6 +142,9 @@
 <td class="num">5</td><td class="num "></td><td class="num "></td></tr><tr><td>Digital Workplace</td><td><span class="chip bad">not compliant</span></td>
 <td class="num">9</td><td class="num bad">1</td><td class="num "></td></tr><tr><td>Security &amp; Identity</td><td><span class="chip ok">compliant</span></td>
 <td class="num">6</td><td class="num "></td><td class="num "></td></tr></tbody></table>
+<p class="muted small">A technology service can serve several domains, so the domain rows add up to more than the number of services.</p>
+
+
 
 
 

@@ -72,7 +72,7 @@
 <div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
 <main>
 <div class="crumbs"><a href="../../../d/2027-12-31/roles.html">Views by role</a> / <a href="../../../d/2027-12-31/services.html">Service catalog</a> / BB-MSSQL</div>
-<h1>Managed MS SQL Server <span class="chip" title="Regional (from the datacenter of the region)">regional</span> <span class="chip bad">EoL</span> <a class="chip" href="../../../d/2027-12-31/deps/BB-MSSQL.html">Dependency view</a></h1>
+<h1>Managed MS SQL Server <span class="chip" title="Regional (from the datacenter of the region)">regional</span> <span class="chip warn">EoL &lt; 12 months</span> <a class="chip" href="../../../d/2027-12-31/deps/BB-MSSQL.html">Dependency view</a></h1>
 <p class="muted">SQL Server instances on managed Windows VMs, Always On for tier-1.</p>
 <p class="chain small">Capability: Relational Databases · Platform: <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=PLT-DATA">Data Platform</a>
  · Hosting: onPremise · <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-MSSQL">Architecture element</a></p>
@@ -87,23 +87,23 @@
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-10A897E84C.html">ASH-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
-<td class="num">27</td><td class="num bad">1</td><td class="small"></td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-5E61E773EA.html">FRA-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
-<td class="num">2</td><td class="num "></td><td class="small"></td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-0E739BB9C9.html">MUC-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
-<td class="num">3</td><td class="num bad">1</td><td class="small"></td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-FCB688B525.html">SIN-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
-<td class="num">26</td><td class="num bad">4</td><td class="small"></td></tr>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-71EBA2F01B.html">ASH-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<td class="num">27</td><td class="num bad">1</td><td class="small">Windows Server Ops</td></tr>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-AF69FC008F.html">FRA-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<td class="num">2</td><td class="num "></td><td class="small">Windows Server Ops</td></tr>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-197446C9FF.html">MUC-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
+<td class="num">3</td><td class="num bad">1</td><td class="small">Windows Server Ops</td></tr>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-066B22F38D.html">SIN-DC-MSSQL</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<td class="num">26</td><td class="num bad">4</td><td class="small">Windows Server Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>
 <table class="grid"><thead><tr><th>Component</th><th>Status</th><th>EoL</th><th>Work package</th></tr></thead><tbody>
 <tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SQL2016">Microsoft SQL Server 2016</a></td><td><span class="chip bad">EoL</span></td>
-<td>2026-07-14</td><td class="small"><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a> (until 2027-03-31)</td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SQL2019">Microsoft SQL Server 2019</a></td><td><span class="chip ok">supported</span></td>
-<td>2030-01-08</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SQL2022">Microsoft SQL Server 2022</a></td><td><span class="chip ok">supported</span></td>
-<td>2033-01-11</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td><td><span class="chip ok">supported</span></td>
-<td>2029-01-09</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td><td><span class="chip ok">supported</span></td>
-<td>2031-10-14</td><td class="small"></td></tr></tbody></table>
+<td>2026-07-14</td><td class="small"><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a> (until 2027-03-31)</td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SQL2022">Microsoft SQL Server 2022</a></td><td><span class="chip ok">supported</span></td>
+<td>2033-01-11</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td><td><span class="chip ok">supported</span></td>
+<td>2031-10-14</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td><td><span class="chip ok">supported</span></td>
+<td>2029-01-09</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-SQL2019">Microsoft SQL Server 2019</a></td><td><span class="chip ok">supported</span></td>
+<td>2030-01-08</td><td class="small"></td></tr></tbody></table>
 <h2>Applications on the service</h2>
 <ul><li><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a> <span class="muted small">Business critical</span></li><li><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=APP-TIME">Time &amp; Attendance</a> <span class="muted small">Business critical</span></li></ul>
 </section>
