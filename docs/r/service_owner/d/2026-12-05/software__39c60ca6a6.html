@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>208</b><span>Installations</span></div>
-  <div class="kpi bad"><b>10</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>104</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>320</b><span>Installations</span></div>
+  <div class="kpi bad"><b>39</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>133</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=ZRH-OF&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">12</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=ZRH-OF&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">10</td>
+<td class="num">12</td>
 <td class="small"><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=ZRH-OF&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">15</td>
+<td class="small"><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">104</td>
+<td class="num">133</td>
 <td class="small"><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">94</td>
+<td class="num">148</td>
 <td class="small"><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,7 +158,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">94</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">148</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02430">ZRH-NB-00001</a></td>
@@ -148,7 +170,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02431-SW-M365APPS">CS-AST-02431-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02432">ZRH-NB-00003</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02432-SW-M365APPS">CS-AST-02432-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02437">ZRH-NB-00008</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02432-SW-M365APPS">CS-AST-02432-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02433">ZRH-NB-00004</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02433-SW-M365APPS">CS-AST-02433-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02435">ZRH-NB-00006</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02435-SW-M365APPS">CS-AST-02435-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02436">ZRH-NB-00007</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02436-SW-M365APPS">CS-AST-02436-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02437">ZRH-NB-00008</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02437-SW-M365APPS">CS-AST-02437-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02438">ZRH-NB-00009</a></td>
@@ -169,7 +200,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02442-SW-M365APPS">CS-AST-02442-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02443">ZRH-NB-00014</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02443-SW-M365APPS">CS-AST-02443-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02445">ZRH-NB-00016</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02443-SW-M365APPS">CS-AST-02443-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02444">ZRH-NB-00015</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02444-SW-M365APPS">CS-AST-02444-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02445">ZRH-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02445-SW-M365APPS">CS-AST-02445-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02446">ZRH-NB-00017</a></td>
@@ -178,22 +212,34 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02446-SW-M365APPS">CS-AST-02446-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02447">ZRH-NB-00018</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02447-SW-M365APPS">CS-AST-02447-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02449">ZRH-NB-00020</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02447-SW-M365APPS">CS-AST-02447-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02448">ZRH-NB-00019</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02448-SW-M365APPS">CS-AST-02448-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02449">ZRH-NB-00020</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02449-SW-M365APPS">CS-AST-02449-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02450">ZRH-NB-00021</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02450-SW-M365APPS">CS-AST-02450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02452">ZRH-NB-00023</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02450-SW-M365APPS">CS-AST-02450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02451">ZRH-NB-00022</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02452-SW-M365APPS">CS-AST-02452-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02454">ZRH-NB-00025</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02451-SW-M365APPS">CS-AST-02451-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02452">ZRH-NB-00023</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02452-SW-M365APPS">CS-AST-02452-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02453">ZRH-NB-00024</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02453-SW-M365APPS">CS-AST-02453-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02454">ZRH-NB-00025</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02454-SW-M365APPS">CS-AST-02454-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02455">ZRH-NB-00026</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02455-SW-M365APPS">CS-AST-02455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02458">ZRH-NB-00029</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02455-SW-M365APPS">CS-AST-02455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02456">ZRH-NB-00027</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02456-SW-M365APPS">CS-AST-02456-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02458">ZRH-NB-00029</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02458-SW-M365APPS">CS-AST-02458-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02459">ZRH-NB-00030</a></td>
@@ -205,10 +251,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02460-SW-M365APPS">CS-AST-02460-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02461">ZRH-NB-00032</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02461-SW-M365APPS">CS-AST-02461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02467">ZRH-NB-00038</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02461-SW-M365APPS">CS-AST-02461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02462">ZRH-NB-00033</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02467-SW-M365APPS">CS-AST-02467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02470">ZRH-NB-00041</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02462-SW-M365APPS">CS-AST-02462-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02463">ZRH-NB-00034</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02463-SW-M365APPS">CS-AST-02463-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02464">ZRH-NB-00035</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02464-SW-M365APPS">CS-AST-02464-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02465">ZRH-NB-00036</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02465-SW-M365APPS">CS-AST-02465-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02466">ZRH-NB-00037</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02466-SW-M365APPS">CS-AST-02466-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02467">ZRH-NB-00038</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02467-SW-M365APPS">CS-AST-02467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02468">ZRH-NB-00039</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02468-SW-M365APPS">CS-AST-02468-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02469">ZRH-NB-00040</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02469-SW-M365APPS">CS-AST-02469-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02470">ZRH-NB-00041</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02470-SW-M365APPS">CS-AST-02470-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02472">ZRH-NB-00043</a></td>
@@ -217,25 +284,52 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02472-SW-M365APPS">CS-AST-02472-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02473">ZRH-NB-00044</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02473-SW-M365APPS">CS-AST-02473-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02476">ZRH-NB-00047</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02473-SW-M365APPS">CS-AST-02473-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02474">ZRH-NB-00045</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02476-SW-M365APPS">CS-AST-02476-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02478">ZRH-NB-00049</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02474-SW-M365APPS">CS-AST-02474-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02476">ZRH-NB-00047</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02476-SW-M365APPS">CS-AST-02476-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02477">ZRH-NB-00048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02477-SW-M365APPS">CS-AST-02477-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02478">ZRH-NB-00049</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02478-SW-M365APPS">CS-AST-02478-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02479">ZRH-NB-00050</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02479-SW-M365APPS">CS-AST-02479-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02481">ZRH-NB-00052</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02479-SW-M365APPS">CS-AST-02479-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02480">ZRH-NB-00051</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02481-SW-M365APPS">CS-AST-02481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02483">ZRH-NB-00054</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02480-SW-M365APPS">CS-AST-02480-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02481">ZRH-NB-00052</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02481-SW-M365APPS">CS-AST-02481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02482">ZRH-NB-00053</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02482-SW-M365APPS">CS-AST-02482-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02483">ZRH-NB-00054</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02483-SW-M365APPS">CS-AST-02483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02484">ZRH-NB-00055</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02484-SW-M365APPS">CS-AST-02484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02490">ZRH-NB-00061</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02484-SW-M365APPS">CS-AST-02484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02485">ZRH-NB-00056</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02485-SW-M365APPS">CS-AST-02485-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02486">ZRH-NB-00057</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02486-SW-M365APPS">CS-AST-02486-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02487">ZRH-NB-00058</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02487-SW-M365APPS">CS-AST-02487-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02488">ZRH-NB-00059</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02488-SW-M365APPS">CS-AST-02488-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02489">ZRH-NB-00060</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02489-SW-M365APPS">CS-AST-02489-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02490">ZRH-NB-00061</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02490-SW-M365APPS">CS-AST-02490-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02491">ZRH-NB-00062</a></td>
@@ -244,10 +338,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02491-SW-M365APPS">CS-AST-02491-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02492">ZRH-NB-00063</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02492-SW-M365APPS">CS-AST-02492-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02494">ZRH-NB-00065</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02492-SW-M365APPS">CS-AST-02492-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02493">ZRH-NB-00064</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02494-SW-M365APPS">CS-AST-02494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02496">ZRH-NB-00067</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02493-SW-M365APPS">CS-AST-02493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02494">ZRH-NB-00065</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02494-SW-M365APPS">CS-AST-02494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02495">ZRH-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02495-SW-M365APPS">CS-AST-02495-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02496">ZRH-NB-00067</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02496-SW-M365APPS">CS-AST-02496-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02497">ZRH-NB-00068</a></td>
@@ -271,22 +371,37 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02502-SW-M365APPS">CS-AST-02502-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02503">ZRH-NB-00074</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02503-SW-M365APPS">CS-AST-02503-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02507">ZRH-NB-00078</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02503-SW-M365APPS">CS-AST-02503-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02505">ZRH-NB-00076</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02505-SW-M365APPS">CS-AST-02505-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02507">ZRH-NB-00078</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02507-SW-M365APPS">CS-AST-02507-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02509">ZRH-NB-00080</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02507-SW-M365APPS">CS-AST-02507-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02508">ZRH-NB-00079</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02508-SW-M365APPS">CS-AST-02508-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02509">ZRH-NB-00080</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02509-SW-M365APPS">CS-AST-02509-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02511">ZRH-NB-00082</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02511-SW-M365APPS">CS-AST-02511-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02513">ZRH-NB-00084</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02511-SW-M365APPS">CS-AST-02511-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02512">ZRH-NB-00083</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02513-SW-M365APPS">CS-AST-02513-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02515">ZRH-NB-00086</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02512-SW-M365APPS">CS-AST-02512-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02513">ZRH-NB-00084</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02515-SW-M365APPS">CS-AST-02515-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02517">ZRH-NB-00088</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02513-SW-M365APPS">CS-AST-02513-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02514">ZRH-NB-00085</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02514-SW-M365APPS">CS-AST-02514-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02515">ZRH-NB-00086</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02515-SW-M365APPS">CS-AST-02515-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02516">ZRH-NB-00087</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02516-SW-M365APPS">CS-AST-02516-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02517">ZRH-NB-00088</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02517-SW-M365APPS">CS-AST-02517-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02518">ZRH-NB-00089</a></td>
@@ -295,10 +410,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02518-SW-M365APPS">CS-AST-02518-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02519">ZRH-NB-00090</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02519-SW-M365APPS">CS-AST-02519-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02521">ZRH-NB-00092</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02519-SW-M365APPS">CS-AST-02519-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02520">ZRH-NB-00091</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02521-SW-M365APPS">CS-AST-02521-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02525">ZRH-NB-00096</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02520-SW-M365APPS">CS-AST-02520-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02521">ZRH-NB-00092</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02521-SW-M365APPS">CS-AST-02521-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02523">ZRH-NB-00094</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02523-SW-M365APPS">CS-AST-02523-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02524">ZRH-NB-00095</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02524-SW-M365APPS">CS-AST-02524-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02525">ZRH-NB-00096</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02525-SW-M365APPS">CS-AST-02525-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02526">ZRH-NB-00097</a></td>
@@ -313,10 +437,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02528-SW-M365APPS">CS-AST-02528-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02529">ZRH-NB-00100</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02529-SW-M365APPS">CS-AST-02529-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02531">ZRH-NB-00102</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02529-SW-M365APPS">CS-AST-02529-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02530">ZRH-NB-00101</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02531-SW-M365APPS">CS-AST-02531-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02533">ZRH-NB-00104</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02530-SW-M365APPS">CS-AST-02530-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02531">ZRH-NB-00102</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02531-SW-M365APPS">CS-AST-02531-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02532">ZRH-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02532-SW-M365APPS">CS-AST-02532-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02533">ZRH-NB-00104</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02533-SW-M365APPS">CS-AST-02533-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02534">ZRH-NB-00105</a></td>
@@ -334,7 +464,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02537-SW-M365APPS">CS-AST-02537-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02538">ZRH-NB-00109</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02538-SW-M365APPS">CS-AST-02538-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02540">ZRH-NB-00111</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02538-SW-M365APPS">CS-AST-02538-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02539">ZRH-NB-00110</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02539-SW-M365APPS">CS-AST-02539-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02540">ZRH-NB-00111</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02540-SW-M365APPS">CS-AST-02540-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02541">ZRH-NB-00112</a></td>
@@ -346,10 +479,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02542-SW-M365APPS">CS-AST-02542-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02543">ZRH-NB-00114</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02543-SW-M365APPS">CS-AST-02543-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02545">ZRH-NB-00116</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02543-SW-M365APPS">CS-AST-02543-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02544">ZRH-NB-00115</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02545-SW-M365APPS">CS-AST-02545-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02547">ZRH-NB-00118</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02544-SW-M365APPS">CS-AST-02544-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02545">ZRH-NB-00116</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02545-SW-M365APPS">CS-AST-02545-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02546">ZRH-NB-00117</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02546-SW-M365APPS">CS-AST-02546-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02547">ZRH-NB-00118</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02547-SW-M365APPS">CS-AST-02547-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02548">ZRH-NB-00119</a></td>
@@ -367,19 +506,49 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02551-SW-M365APPS">CS-AST-02551-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02552">ZRH-NB-00123</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02552-SW-M365APPS">CS-AST-02552-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02554">ZRH-NB-00125</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02552-SW-M365APPS">CS-AST-02552-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02553">ZRH-NB-00124</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02554-SW-M365APPS">CS-AST-02554-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02559">ZRH-NB-00130</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02553-SW-M365APPS">CS-AST-02553-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02554">ZRH-NB-00125</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02559-SW-M365APPS">CS-AST-02559-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02564">ZRH-NB-00135</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02554-SW-M365APPS">CS-AST-02554-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02556">ZRH-NB-00127</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02564-SW-M365APPS">CS-AST-02564-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02567">ZRH-NB-00138</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02556-SW-M365APPS">CS-AST-02556-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02557">ZRH-NB-00128</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02567-SW-M365APPS">CS-AST-02567-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02569">ZRH-NB-00140</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02557-SW-M365APPS">CS-AST-02557-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02558">ZRH-NB-00129</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02558-SW-M365APPS">CS-AST-02558-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02559">ZRH-NB-00130</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02559-SW-M365APPS">CS-AST-02559-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02560">ZRH-NB-00131</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02560-SW-M365APPS">CS-AST-02560-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02561">ZRH-NB-00132</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02561-SW-M365APPS">CS-AST-02561-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02562">ZRH-NB-00133</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02562-SW-M365APPS">CS-AST-02562-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02564">ZRH-NB-00135</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02564-SW-M365APPS">CS-AST-02564-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02565">ZRH-NB-00136</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02565-SW-M365APPS">CS-AST-02565-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02566">ZRH-NB-00137</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02566-SW-M365APPS">CS-AST-02566-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02567">ZRH-NB-00138</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02567-SW-M365APPS">CS-AST-02567-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02568">ZRH-NB-00139</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02568-SW-M365APPS">CS-AST-02568-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02569">ZRH-NB-00140</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02569-SW-M365APPS">CS-AST-02569-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02570">ZRH-NB-00141</a></td>
@@ -391,7 +560,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02571-SW-M365APPS">CS-AST-02571-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02572">ZRH-NB-00143</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02572-SW-M365APPS">CS-AST-02572-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02574">ZRH-NB-00145</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02572-SW-M365APPS">CS-AST-02572-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02573">ZRH-NB-00144</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02573-SW-M365APPS">CS-AST-02573-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02574">ZRH-NB-00145</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02574-SW-M365APPS">CS-AST-02574-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02575">ZRH-NB-00146</a></td>
@@ -400,19 +572,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02575-SW-M365APPS">CS-AST-02575-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02576">ZRH-NB-00147</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02576-SW-M365APPS">CS-AST-02576-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02578">ZRH-NB-00149</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02576-SW-M365APPS">CS-AST-02576-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02577">ZRH-NB-00148</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02577-SW-M365APPS">CS-AST-02577-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02578">ZRH-NB-00149</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02578-SW-M365APPS">CS-AST-02578-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02579">ZRH-NB-00150</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02579-SW-M365APPS">CS-AST-02579-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02582">ZRH-NB-00153</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02579-SW-M365APPS">CS-AST-02579-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02580">ZRH-NB-00151</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02580-SW-M365APPS">CS-AST-02580-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02582">ZRH-NB-00153</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02582-SW-M365APPS">CS-AST-02582-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02584">ZRH-NB-00155</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02582-SW-M365APPS">CS-AST-02582-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02583">ZRH-NB-00154</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02584-SW-M365APPS">CS-AST-02584-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02586">ZRH-NB-00157</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02583-SW-M365APPS">CS-AST-02583-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02584">ZRH-NB-00155</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02584-SW-M365APPS">CS-AST-02584-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02585">ZRH-NB-00156</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02585-SW-M365APPS">CS-AST-02585-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02586">ZRH-NB-00157</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02586-SW-M365APPS">CS-AST-02586-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02587">ZRH-NB-00158</a></td>

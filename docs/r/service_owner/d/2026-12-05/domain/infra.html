@@ -79,8 +79,8 @@
   <div class="kpi"><b>23</b><span>technology services</span></div>
   <div class="kpi"><b>30</b><span>sites served</span></div>
   <div class="kpi"><b>24</b><span>CI collections</span></div>
-  <div class="kpi"><b>3,918</b><span>CIs in operation</span></div>
-  <div class="kpi bad"><b>2</b><span>components EoL or &lt; 12 months</span></div>
+  <div class="kpi"><b>4,746</b><span>CIs in operation</span></div>
+  <div class="kpi bad"><b>4</b><span>components EoL or &lt; 12 months</span></div>
   <div class="kpi"><b>4</b><span>Work packages</span></div>
 </div>
 <h2>technology services</h2>
@@ -122,9 +122,9 @@
 <td><span class="chip" title="Regional (from the datacenter of the region)">regional</span></td><td><span class="chip ok">supported</span></td>
 <td class="num">30</td><td class="small">–</td>
 <td class="num">0</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a><br><span class="muted small">Client Platforms, Client Hardware, Operating Systems</span></td>
-<td><span class="chip" title="Local (for the location where it is delivered)">local</span></td><td><span class="chip warn">EoL &lt; 12 months</span></td>
+<td><span class="chip" title="Local (for the location where it is delivered)">local</span></td><td><span class="chip bad">EoL</span></td>
 <td class="num">16</td><td class="small">BCN-OF, BER-OF, BLR-RD, CHI-OF, DET-PL, DXB-OF, FRA-OF, GOT-RD, HAM-OF, JNB-PL, LON-OF, MIL-PL, MTY-PL, MUC-OF, PAR-OF, SAO-OF, SEL-OF, SHA-PL, SYD-OF, TOR-OF, TYO-OF, VIE-OF, WAW-PL, ZRH-OF</td>
-<td class="num">3,918</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MWS.html">Managed Windows Server (VM)</a><br><span class="muted small">Operating Systems, Virtualization</span></td>
+<td class="num">4,746</td><td class="num bad">1393</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MWS.html">Managed Windows Server (VM)</a><br><span class="muted small">Operating Systems, Virtualization</span></td>
 <td><span class="chip" title="Regional (from the datacenter of the region)">regional</span></td><td><span class="chip ok">supported</span></td>
 <td class="num">30</td><td class="small">–</td>
 <td class="num">0</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-NCB.html">Network Config Backup</a><br><span class="muted small">Backup &amp; Recovery, Network Management</span></td>
@@ -162,7 +162,7 @@
 <td class="small">Mission critical</td><td><span class="chip bad">EoL</span>
 <br><span class="small">Office LTSC 2021 (2026-10-13)</span><br><span class="small">NetApp ONTAP 9.14.1 (2027-01-31)</span><br><span class="small">Veeam Backup &amp; Replication 12 (2027-02-28)</span></td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a> <span class="muted small">(uses services of the domain)</span></td>
 <td class="small">Business operational</td><td><span class="chip bad">EoL</span>
-<br><span class="small">ClickHouse 25.8 LTS (2026-08-29)</span><br><span class="small">Cisco IOS XE 17.9 (2026-09-30)</span><br><span class="small">ClickHouse 26.3 LTS (2027-03-26)</span><br><span class="small">Ubuntu Server 22.04 LTS (2027-06-01)</span></td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a> <span class="muted small">(uses services of the domain)</span></td>
+<br><span class="small">ClickHouse 25.8 LTS (2026-08-29)</span><br><span class="small">Cisco IOS XE 17.9 (2026-09-30)</span><br><span class="small">ClickHouse 26.3 LTS (2027-03-26)</span><br><span class="small">Ubuntu Server 22.04 LTS (2027-06-01)</span><br><span class="small">Cisco IOS XE 17.12 (2027-09-30)</span></td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a> <span class="muted small">(uses services of the domain)</span></td>
 <td class="small">Business critical</td><td><span class="chip bad">EoL</span>
 <br><span class="small">Veeam Backup for Microsoft 365 8 (2026-09-03)</span></td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-PLM">PLM (Product Lifecycle Management)</a> <span class="muted small">(uses services of the domain)</span></td>
 <td class="small">Business critical</td><td><span class="chip bad">EoL</span>
@@ -185,11 +185,13 @@
 </td></tr></tbody></table></section>
 <section><h2>Lifecycle risks</h2>
 <table class="grid"><thead><tr><th>Component</th><th>EoL</th><th>In services</th></tr></thead><tbody>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td><td class="bad">2025-10-14</td><td class="small">Managed Windows Client</td></tr>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td><td class="bad">2026-10-13</td><td class="small">Shopfloor Client (LTSC)</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td><td class="bad">2026-11-10</td><td class="small">Managed Windows Client</td></tr>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td><td class="warn">2027-10-12</td><td class="small">Managed Windows Client, R&amp;D Workstation</td></tr>
 </tbody></table>
 <h2>Work packages</h2>
-<ul><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a> <span class="muted small">until 2027-01-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a> <span class="muted small">until 2027-03-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a> <span class="muted small">until 2027-06-30</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a> <span class="muted small">until 2029-12-31</span></li></ul>
+<ul><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to a supported LTS</a> <span class="muted small">until 2027-01-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SQL2016">Migrate SQL Server 2016 instances</a> <span class="muted small">until 2027-03-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a> <span class="muted small">until 2027-06-30</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ERP">Move to a new ERP platform</a> <span class="muted small">until 2029-12-31</span></li></ul>
 </section></div>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

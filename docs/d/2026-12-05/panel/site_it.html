@@ -83,27 +83,27 @@
 <div class="checks">
   <a class="check bad" href="../../../d/2026-12-05/locations.html">
     <span class="chip bad">not compliant</span>
-    <b>0 %</b><span class="clabel">Sites without findings</span>
-    <span class="muted small">0 of 30 · 30 not</span>
-    <span class="bar"><i style="width:0%"></i></span>
+    <b>20 %</b><span class="clabel">Sites within tolerance (each finding at most 10 %)</span>
+    <span class="muted small">6 of 30 · 24 not</span>
+    <span class="bar"><i style="width:20%"></i></span>
   </a>
   <a class="check bad" href="../../../d/2026-12-05/discovery.html">
     <span class="chip bad">not compliant</span>
-    <b>73 %</b><span class="clabel">Clients compliant</span>
-    <span class="muted small">7,216 of 9,933 · 2,717 not</span>
-    <span class="bar"><i style="width:73%"></i></span>
+    <b>82 %</b><span class="clabel">Clients compliant</span>
+    <span class="muted small">8,103 of 9,933 · 1,830 not</span>
+    <span class="bar"><i style="width:82%"></i></span>
   </a>
   <a class="check warn" href="../../../d/2026-12-05/ops.html#sec">
     <span class="chip warn">close</span>
-    <b>91 %</b><span class="clabel">Clients with endpoint protection</span>
-    <span class="muted small">9,041 of 9,933 · 892 not</span>
-    <span class="bar"><i style="width:91%"></i></span>
+    <b>92 %</b><span class="clabel">Clients with endpoint protection</span>
+    <span class="muted small">9,144 of 9,933 · 789 not</span>
+    <span class="bar"><i style="width:92%"></i></span>
   </a>
   <a class="check warn" href="../../../d/2026-12-05/discovery/devices.html">
     <span class="chip warn">close</span>
-    <b>91 %</b><span class="clabel">Devices on the network that are known assets</span>
-    <span class="muted small">11,186 of 12,281 · 1,095 not · the rest is shadow IT</span>
-    <span class="bar"><i style="width:91%"></i></span>
+    <b>96 %</b><span class="clabel">Devices on the network that are known (asset or CI)</span>
+    <span class="muted small">11,021 of 11,452 · 431 not · the rest is shadow IT</span>
+    <span class="bar"><i style="width:96%"></i></span>
   </a>
 </div>
 <p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
@@ -119,99 +119,104 @@
 
 
 
+
+
+
+
 <h2>Sites</h2>
-<table class="grid"><thead><tr><th>Site</th><th>Status</th><th class="num">Clients</th><th class="num">Non-compliant</th><th class="num">No endpoint protection</th><th class="num">Unknown devices</th><th class="num">Unsupported OS</th></tr></thead><tbody>
+<table class="grid"><thead><tr><th>Site</th><th>Status</th><th>Accountable</th><th class="num">Clients</th><th class="num">Non-compliant (CLIENT-NC)</th><th class="num">No endpoint protection</th><th class="num">Shadow IT</th></tr></thead><tbody>
 <tr><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">1,200</td><td class="num warn">274</td><td class="num bad">120</td>
-<td class="num warn">47</td><td class="num bad">226</td></tr><tr><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
+<td class="small">Site IT Shanghai</td><td class="num">1,200</td><td class="num warn">182</td><td class="num bad">98</td>
+<td class="num warn">60</td></tr><tr><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">1,100</td><td class="num warn">235</td><td class="num bad">109</td>
-<td class="num warn">43</td><td class="num bad">191</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
+<td class="small">Site IT Detroit</td><td class="num">1,100</td><td class="num warn">173</td><td class="num bad">102</td>
+<td class="num warn">55</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">950</td><td class="num warn">227</td><td class="num bad">107</td>
-<td class="num warn">36</td><td class="num bad">184</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
+<td class="small">Site IT Monterrey</td><td class="num">950</td><td class="num warn">174</td><td class="num bad">92</td>
+<td class="num warn">47</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">900</td><td class="num warn">201</td><td class="num bad">86</td>
-<td class="num warn">35</td><td class="num bad">156</td></tr><tr><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
+<td class="small">Site IT Milan</td><td class="num">900</td><td class="num warn">135</td><td class="num bad">78</td>
+<td class="num warn">45</td></tr><tr><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">850</td><td class="num warn">171</td><td class="num bad">90</td>
-<td class="num warn">32</td><td class="num bad">138</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<td class="small">Site IT Warsaw</td><td class="num">850</td><td class="num warn">125</td><td class="num bad">73</td>
+<td class="num warn">43</td></tr><tr><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td><td class="num "></td>
-<td class="num warn">393</td><td class="num bad">9</td></tr><tr><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
+<td class="small">Site IT London</td><td class="num">520</td><td class="num warn">114</td><td class="num bad">44</td>
+<td class="num warn">18</td></tr><tr><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">520</td><td class="num warn">188</td><td class="num bad">44</td>
-<td class="num warn">12</td><td class="num bad">151</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<td class="small">Site IT Johannesburg</td><td class="num">600</td><td class="num warn">96</td><td class="num bad">47</td>
+<td class="num warn">29</td></tr><tr><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td><td class="num "></td>
-<td class="num warn">346</td><td class="num bad">15</td></tr><tr><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
+<td class="small">Site IT Chicago</td><td class="num">480</td><td class="num warn">101</td><td class="num bad">29</td>
+<td class="num warn">16</td></tr><tr><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">480</td><td class="num warn">169</td><td class="num bad">33</td>
-<td class="num warn">11</td><td class="num bad">144</td></tr><tr><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
+<td class="small">Site IT Paris</td><td class="num">420</td><td class="num warn">87</td><td class="num bad">28</td>
+<td class="num warn">14</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">600</td><td class="num warn">147</td><td class="num bad">60</td>
-<td class="num warn">22</td><td class="num bad">125</td></tr><tr><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
+<td class="small">Site IT Bangalore</td><td class="num">480</td><td class="num warn">80</td><td class="num bad">28</td>
+<td class="num warn">18</td></tr><tr><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">420</td><td class="num warn">144</td><td class="num bad">28</td>
-<td class="num warn">10</td><td class="num bad">127</td></tr><tr><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
+<td class="small">Site IT Gothenburg</td><td class="num">395</td><td class="num warn">77</td><td class="num bad">34</td>
+<td class="num warn">14</td></tr><tr><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">360</td><td class="num warn">127</td><td class="num bad">24</td>
-<td class="num warn">8</td><td class="num bad">109</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
+<td class="small">Site IT Tokyo</td><td class="num">360</td><td class="num warn">80</td><td class="num bad">19</td>
+<td class="num warn">12</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">480</td><td class="num warn">123</td><td class="num bad">33</td>
-<td class="num warn">12</td><td class="num bad">100</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
+<td class="small">Site IT Sao Paulo</td><td class="num">300</td><td class="num warn">71</td><td class="num bad">19</td>
+<td class="num warn">10</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">300</td><td class="num warn">119</td><td class="num bad">21</td>
-<td class="num warn">7</td><td class="num bad">102</td></tr><tr><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
+<td class="small">Site IT Seoul</td><td class="num">240</td><td class="num warn">65</td><td class="num bad">20</td>
+<td class="num warn">8</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">395</td><td class="num warn">96</td><td class="num bad">33</td>
-<td class="num warn">10</td><td class="num bad">71</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
+<td class="small">Site IT Barcelona</td><td class="num">260</td><td class="num warn">64</td><td class="num bad">18</td>
+<td class="num warn">9</td></tr><tr><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">260</td><td class="num warn">93</td><td class="num bad">18</td>
-<td class="num warn">6</td><td class="num bad">86</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
+<td class="small">Site IT Toronto</td><td class="num">220</td><td class="num warn">49</td><td class="num bad">14</td>
+<td class="num warn">7</td></tr><tr><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">240</td><td class="num warn">82</td><td class="num bad">22</td>
-<td class="num warn">5</td><td class="num bad">70</td></tr><tr><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
+<td class="small">Site IT Vienna</td><td class="num">180</td><td class="num warn">49</td><td class="num bad">14</td>
+<td class="num warn">6</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">220</td><td class="num warn">83</td><td class="num bad">17</td>
-<td class="num warn">5</td><td class="num bad">69</td></tr><tr><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
+<td class="small">Site IT Sydney</td><td class="num">200</td><td class="num warn">37</td><td class="num bad">12</td>
+<td class="num warn">7</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">200</td><td class="num warn">73</td><td class="num bad">13</td>
-<td class="num warn">5</td><td class="num bad">63</td></tr><tr><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
+<td class="small">Site IT Zurich</td><td class="num">160</td><td class="num warn">36</td><td class="num bad">8</td>
+<td class="num warn">5</td></tr><tr><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">180</td><td class="num warn">67</td><td class="num bad">14</td>
-<td class="num warn">4</td><td class="num bad">57</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
+<td class="small">Site IT Dubai</td><td class="num">54</td><td class="num warn">11</td><td class="num bad">4</td>
+<td class="num warn">2</td></tr><tr><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">160</td><td class="num warn">56</td><td class="num bad">8</td>
-<td class="num warn">4</td><td class="num bad">52</td></tr><tr><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
+<td class="small">Site IT Frankfurt</td><td class="num">12</td><td class="num warn">8</td><td class="num bad">2</td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">54</td><td class="num warn">18</td><td class="num bad">4</td>
-<td class="num warn">1</td><td class="num bad">15</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich</a></td>
+<td class="small">Site IT Berlin</td><td class="num">12</td><td class="num warn">6</td><td class="num bad">3</td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td><td class="num "></td>
-<td class="num warn">20</td><td class="num bad">2</td></tr><tr><td><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<td class="small">Site IT Hamburg</td><td class="num">12</td><td class="num warn">7</td><td class="num bad">2</td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
 <td><span class="chip bad">not compliant</span></td>
-<td class="num">0</td><td class="num "></td><td class="num "></td>
-<td class="num warn">15</td><td class="num bad">4</td></tr><tr><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">12</td><td class="num warn">8</td><td class="num bad">2</td>
-<td class="num warn">1</td><td class="num bad">6</td></tr><tr><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">12</td><td class="num warn">7</td><td class="num bad">2</td>
-<td class="num warn">1</td><td class="num bad">7</td></tr><tr><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">12</td><td class="num warn">6</td><td class="num bad">3</td>
-<td class="num warn">1</td><td class="num bad">5</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">10</td><td class="num warn">1</td><td class="num bad">1</td>
-<td class="num warn">1</td><td class="num bad">4</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">14</td><td class="num warn">1</td><td class="num "></td>
-<td class="num warn">1</td><td class="num bad">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
-<td><span class="chip bad">not compliant</span></td>
-<td class="num">4</td><td class="num warn">1</td><td class="num "></td>
-<td class="num warn">1</td><td class="num "></td></tr></tbody></table>
+<td class="small">Site IT Munich</td><td class="num">4</td><td class="num warn">1</td><td class="num "></td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt</a></td>
+<td><span class="chip warn">findings</span></td>
+<td class="small">Site IT Ingolstadt</td><td class="num">10</td><td class="num warn">1</td><td class="num bad">1</td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
+<td><span class="chip warn">findings</span></td>
+<td class="small">Site IT Munich</td><td class="num">14</td><td class="num warn">1</td><td class="num "></td>
+<td class="num warn">1</td></tr><tr><td><a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="small">Datacenter Ops</td><td class="num">0</td><td class="num "></td><td class="num "></td>
+<td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="small">Datacenter Ops</td><td class="num">0</td><td class="num "></td><td class="num "></td>
+<td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="small">Datacenter Ops</td><td class="num">0</td><td class="num "></td><td class="num "></td>
+<td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="small">Datacenter Ops</td><td class="num">0</td><td class="num "></td><td class="num "></td>
+<td class="num "></td></tr></tbody></table>
+<p class="muted small">Site IT is accountable for shadow IT and for the clients that fail the client rules (&lt;LOC&gt;-CLIENT-NC). Systems of a technology service past end of life are compliance drift of the service owner: see the <a href="../../../d/2026-12-05/panel/service_owner.html">Service Owner panel</a>. A status is not compliant when one finding exceeds 10 % of the clients or of the devices on the network.</p>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
 <script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "panel/site_it.html", "route": "/panel/site_it", "routeFile": "panel/site_it.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>

@@ -75,10 +75,10 @@
 <p class="muted">Which source delivers what, by which route, and how well it can be matched with Asset Management. The source data
 is simulated, at the size of the inventory. Matching: serial number, then hostname, then MAC address (network: MAC first).</p>
 <div class="kpis">
-  <div class="kpi"><b>3918</b><span>Devices from all sources</span></div>
-  <div class="kpi"><b>3918</b><span>matched to an asset</span></div>
+  <div class="kpi"><b>6139</b><span>Devices from all sources</span></div>
+  <div class="kpi"><b>6139</b><span>matched to an asset</span></div>
   <div class="kpi warn"><b>0</b><span>without asset (unknown)</span></div>
-  <div class="kpi"><b>3918</b><span>of 3918 assets enriched</span></div>
+  <div class="kpi"><b>6139</b><span>of 6139 assets enriched</span></div>
 </div>
 <table class="grid">
 <thead><tr><th>Source</th><th>Category</th><th>Owner</th><th>Retrieval</th><th>Frequency</th><th>Delivers</th><th>Key</th>
@@ -87,54 +87,54 @@ is simulated, at the size of the inventory. Matching: serial number, then hostna
 <td><b>Active Directory</b><br><span class="muted small">SRC-AD · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-IAM">Identity &amp; Access</a></span></td>
 <td>Directory</td><td class="small">Identity &amp; Directory team</td><td class="small">LDAP export of computer objects</td><td class="small">daily</td>
 <td class="small">Hostname, OU (organizational unit), operating system, last logon</td><td class="small"><code>dNSHostName, distinguishedName, objectGUID</code></td>
-<td class="num">3918</td>
+<td class="num">6139</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">hostname 3918</span> </td>
+<td class="small"><span class="chip ">hostname 6139</span> </td>
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
 <td><b>Microsoft Entra ID</b><br><span class="muted small">SRC-ENTRA · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-IAM">Identity &amp; Access</a></span></td>
 <td>Cloud identity</td><td class="small">Identity &amp; Directory team</td><td class="small">Microsoft Graph API /devices</td><td class="small">hourly</td>
 <td class="small">Hostname, join type, operating system, last sign-in</td><td class="small"><code>deviceId, displayName</code></td>
-<td class="num">3918</td>
+<td class="num">6139</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">hostname 3918</span> </td>
+<td class="small"><span class="chip ">hostname 6139</span> </td>
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
 <td><b>Microsoft Intune</b><br><span class="muted small">SRC-INTUNE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPMGMT">Endpoint Management</a></span></td>
 <td>Endpoint management</td><td class="small">Central Client Service</td><td class="small">Microsoft Graph API /deviceManagement/managedDevices</td><td class="small">hourly</td>
 <td class="small">Serial number, hostname, OS version, management owner, last sync</td><td class="small"><code>serialNumber, deviceName</code></td>
-<td class="num">3538</td>
+<td class="num">5485</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">hostname 40</span> <span class="chip ">serial 3498</span> </td>
+<td class="small"><span class="chip ">hostname 59</span> <span class="chip ">serial 5426</span> </td>
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
 <td><b>Microsoft Defender for Endpoint</b><br><span class="muted small">SRC-MDE · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPSEC">Endpoint Security</a></span></td>
 <td>Endpoint security</td><td class="small">Security Operations</td><td class="small">Defender API /api/machines and software inventory export</td><td class="small">hourly</td>
 <td class="small">Onboarding status, OS, MAC/IP, installed software, discovered unmanaged devices</td><td class="small"><code>machineId, computerDnsName, MAC</code></td>
-<td class="num">3918</td>
+<td class="num">5716</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">hostname 3918</span> </td>
-<td class="num">34377</td>
+<td class="small"><span class="chip ">hostname 5716</span> </td>
+<td class="num">50076</td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
 <td><b>Configuration Manager (software distribution)</b><br><span class="muted small">SRC-MECM · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-EPMGMT">Endpoint Management</a></span></td>
 <td>Software distribution</td><td class="small">Central Client Service and site IT</td><td class="small">SQL views v_R_System, v_GS_PC_BIOS, v_GS_INSTALLED_SOFTWARE</td><td class="small">daily</td>
 <td class="small">Serial number, collection (who operates the device), OS, installed software, last heartbeat</td><td class="small"><code>serial number, netbios name</code></td>
-<td class="num">380</td>
+<td class="num">601</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">serial 380</span> </td>
-<td class="num"></td>
+<td class="small"><span class="chip ">serial 601</span> </td>
+<td class="num">160</td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>
 <td><b>Network (switch MAC tables, DHCP leases)</b><br><span class="muted small">SRC-NET · <a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-SWITCH">Switching</a></span></td>
 <td>Network</td><td class="small">Network team</td><td class="small">SNMP polling and DHCP lease export</td><td class="small">every 4 hours</td>
 <td class="small">MAC, IP, switch site, DHCP hostname</td><td class="small"><code>MAC address, IP address</code></td>
-<td class="num">3610</td>
+<td class="num">5454</td>
 <td class="num">100.0 %</td>
-<td class="small"><span class="chip ">mac 3610</span> </td>
+<td class="small"><span class="chip ">mac 5454</span> </td>
 <td class="num"></td>
 <td class="small">2026-12-04 06:00<br><span class="muted">simulated</span></td>
 </tr><tr>

@@ -79,8 +79,8 @@
   <div class="kpi"><b>5</b><span>technology services</span></div>
   <div class="kpi"><b>30</b><span>sites served</span></div>
   <div class="kpi"><b>20</b><span>CI collections</span></div>
-  <div class="kpi"><b>3,078</b><span>CIs in operation</span></div>
-  <div class="kpi bad"><b>7</b><span>components EoL or &lt; 12 months</span></div>
+  <div class="kpi"><b>3,115</b><span>CIs in operation</span></div>
+  <div class="kpi bad"><b>8</b><span>components EoL or &lt; 12 months</span></div>
   <div class="kpi"><b>4</b><span>Work packages</span></div>
 </div>
 <h2>technology services</h2>
@@ -97,10 +97,10 @@
 <td class="num">11</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-OT.html">OT Network (Shopfloor)</a><br><span class="muted small">Industrial Networking</span></td>
 <td><span class="chip" title="Local (for the location where it is delivered)">local</span></td><td><span class="chip bad">EoL</span></td>
 <td class="num">7</td><td class="small">DET-PL, ING-PL, JNB-PL, MIL-PL, MTY-PL, SHA-PL, WAW-PL</td>
-<td class="num">140</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a><br><span class="muted small">Client Platforms, Client Hardware, Operating Systems</span></td>
+<td class="num">115</td><td class="num bad">24</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a><br><span class="muted small">Client Platforms, Client Hardware, Operating Systems</span></td>
 <td><span class="chip" title="Local (for the location where it is delivered)">local</span></td><td><span class="chip bad">EoL</span></td>
 <td class="num">7</td><td class="small">DET-PL, ING-PL, JNB-PL, MIL-PL, MTY-PL, SHA-PL, WAW-PL</td>
-<td class="num">2,924</td><td class="num "></td></tr></tbody></table>
+<td class="num">2,986</td><td class="num bad">399</td></tr></tbody></table>
 <div class="cols">
 <section><h2>Applications</h2>
 <table class="grid"><thead><tr><th>Application</th><th>Criticality</th><th>Lifecycle</th></tr></thead><tbody>
@@ -108,7 +108,7 @@
 <td class="small">Mission critical</td><td><span class="chip bad">EoL</span>
 <br><span class="small">Office LTSC 2021 (2026-10-13)</span><br><span class="small">NetApp ONTAP 9.14.1 (2027-01-31)</span><br><span class="small">Veeam Backup &amp; Replication 12 (2027-02-28)</span></td></tr><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-IOT">Machine Data Analytics</a></td>
 <td class="small">Business operational</td><td><span class="chip bad">EoL</span>
-<br><span class="small">ClickHouse 25.8 LTS (2026-08-29)</span><br><span class="small">Cisco IOS XE 17.9 (2026-09-30)</span><br><span class="small">ClickHouse 26.3 LTS (2027-03-26)</span><br><span class="small">Ubuntu Server 22.04 LTS (2027-06-01)</span></td></tr></tbody></table></section>
+<br><span class="small">ClickHouse 25.8 LTS (2026-08-29)</span><br><span class="small">Cisco IOS XE 17.9 (2026-09-30)</span><br><span class="small">ClickHouse 26.3 LTS (2027-03-26)</span><br><span class="small">Ubuntu Server 22.04 LTS (2027-06-01)</span><br><span class="small">Cisco IOS XE 17.12 (2027-09-30)</span></td></tr></tbody></table></section>
 <section><h2>Lifecycle risks</h2>
 <table class="grid"><thead><tr><th>Component</th><th>EoL</th><th>In services</th></tr></thead><tbody>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH258">ClickHouse 25.8 LTS</a></td><td class="bad">2026-08-29</td><td class="small">ClickHouse Analytics Cluster</td></tr>
@@ -118,9 +118,10 @@
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td><td class="warn">2027-02-28</td><td class="small">Database Backup</td></tr>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH263">ClickHouse 26.3 LTS</a></td><td class="warn">2027-03-26</td><td class="small">ClickHouse Analytics Cluster</td></tr>
 <tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td><td class="warn">2027-06-01</td><td class="small">ClickHouse Analytics Cluster</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td><td class="warn">2027-09-30</td><td class="small">OT Network (Shopfloor)</td></tr>
 </tbody></table>
 <h2>Work packages</h2>
-<ul><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to 26.3 LTS</a> <span class="muted small">until 2027-01-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a> <span class="muted small">until 2027-01-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</a> <span class="muted small">until 2027-03-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a> <span class="muted small">until 2027-06-30</span></li></ul>
+<ul><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-ONTAP">ONTAP upgrade before 2027-01-31</a> <span class="muted small">until 2027-01-15</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-CH263">Upgrade ClickHouse to a supported LTS</a> <span class="muted small">until 2027-01-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh to current releases</a> <span class="muted small">until 2027-03-31</span></li><li><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a> <span class="muted small">until 2027-06-30</span></li></ul>
 </section></div>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

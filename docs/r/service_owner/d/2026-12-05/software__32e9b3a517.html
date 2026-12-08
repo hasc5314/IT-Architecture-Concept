@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>526</b><span>Installations</span></div>
-  <div class="kpi bad"><b>13</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>263</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>818</b><span>Installations</span></div>
+  <div class="kpi bad"><b>76</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>351</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=DET-PL&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">19</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=DET-PL&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">13</td>
+<td class="num">18</td>
 <td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=DET-PL&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">39</td>
+<td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">263</td>
+<td class="num">351</td>
 <td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">250</td>
+<td class="num">391</td>
 <td class="small"><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,106 +158,145 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Windows 11 Enterprise 24H2 <span class="count">263</span> <span class="chip warn">EoL &lt; 12 months</span></h2>
-<p class="muted">Source: https://endoflife.date/windows (release 11-24h2-e, refreshed 2026-12-05)</p>
+<h2>Windows 11 Enterprise 24H2 <span class="count">351</span> <span class="chip warn">EoL &lt; 12 months</span></h2>
+<p class="muted">Source: https://endoflife.date/windows (release 11-24h2-e, snapshot 2026-12-05)</p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06849">DET-NB-00002</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06849-OS">CS-AST-06849-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06856">DET-NB-00009</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06849-OS">CS-AST-06849-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06854">DET-NB-00007</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06856-OS">CS-AST-06856-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06871">DET-NB-00024</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06854-OS">CS-AST-06854-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06856">DET-NB-00009</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06871-OS">CS-AST-06871-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06877">DET-NB-00030</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06856-OS">CS-AST-06856-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06860">DET-NB-00013</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06877-OS">CS-AST-06877-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06880">DET-NB-00033</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06860-OS">CS-AST-06860-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06863">DET-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06880-OS">CS-AST-06880-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06884">DET-NB-00037</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06863-OS">CS-AST-06863-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06864">DET-NB-00017</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06884-OS">CS-AST-06884-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06892">DET-NB-00045</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06864-OS">CS-AST-06864-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06867">DET-NB-00020</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06892-OS">CS-AST-06892-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06896">DET-NB-00049</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06867-OS">CS-AST-06867-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06875">DET-NB-00028</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06896-OS">CS-AST-06896-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06900">DET-NB-00053</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06875-OS">CS-AST-06875-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06879">DET-NB-00032</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06900-OS">CS-AST-06900-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06902">DET-NB-00055</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06879-OS">CS-AST-06879-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06883">DET-NB-00036</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06902-OS">CS-AST-06902-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06904">DET-NB-00057</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06883-OS">CS-AST-06883-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06885">DET-NB-00038</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06904-OS">CS-AST-06904-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06906">DET-NB-00059</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06885-OS">CS-AST-06885-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06886">DET-NB-00039</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06906-OS">CS-AST-06906-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06907">DET-NB-00060</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06886-OS">CS-AST-06886-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06887">DET-NB-00040</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06887-OS">CS-AST-06887-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06889">DET-NB-00042</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06889-OS">CS-AST-06889-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06890">DET-NB-00043</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06890-OS">CS-AST-06890-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06891">DET-NB-00044</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06891-OS">CS-AST-06891-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06895">DET-NB-00048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06895-OS">CS-AST-06895-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06899">DET-NB-00052</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06899-OS">CS-AST-06899-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06904">DET-NB-00057</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06904-OS">CS-AST-06904-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06907">DET-NB-00060</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06907-OS">CS-AST-06907-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06908">DET-NB-00061</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06908-OS">CS-AST-06908-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06912">DET-NB-00065</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06908-OS">CS-AST-06908-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06909">DET-NB-00062</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06912-OS">CS-AST-06912-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06916">DET-NB-00069</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06909-OS">CS-AST-06909-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06911">DET-NB-00064</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06916-OS">CS-AST-06916-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06921">DET-NB-00074</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06911-OS">CS-AST-06911-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06913">DET-NB-00066</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06921-OS">CS-AST-06921-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06924">DET-NB-00077</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06913-OS">CS-AST-06913-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06914">DET-NB-00067</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06924-OS">CS-AST-06924-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06925">DET-NB-00078</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06914-OS">CS-AST-06914-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06916">DET-NB-00069</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06925-OS">CS-AST-06925-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06926">DET-NB-00079</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06916-OS">CS-AST-06916-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06917">DET-NB-00070</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06926-OS">CS-AST-06926-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06928">DET-NB-00081</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06917-OS">CS-AST-06917-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06921">DET-NB-00074</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06928-OS">CS-AST-06928-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06930">DET-NB-00083</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06921-OS">CS-AST-06921-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06923">DET-NB-00076</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06930-OS">CS-AST-06930-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06931">DET-NB-00084</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06923-OS">CS-AST-06923-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06925">DET-NB-00078</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06931-OS">CS-AST-06931-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06933">DET-NB-00086</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06925-OS">CS-AST-06925-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06933">DET-NB-00086</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06933-OS">CS-AST-06933-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06934">DET-NB-00087</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06934-OS">CS-AST-06934-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06938">DET-NB-00091</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06934-OS">CS-AST-06934-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06937">DET-NB-00090</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06938-OS">CS-AST-06938-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06954">DET-NB-00107</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06937-OS">CS-AST-06937-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06942">DET-NB-00095</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06954-OS">CS-AST-06954-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06959">DET-NB-00112</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06942-OS">CS-AST-06942-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06945">DET-NB-00098</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06959-OS">CS-AST-06959-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06962">DET-NB-00115</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06945-OS">CS-AST-06945-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06949">DET-NB-00102</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06962-OS">CS-AST-06962-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06966">DET-NB-00119</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06949-OS">CS-AST-06949-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06951">DET-NB-00104</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06966-OS">CS-AST-06966-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06969">DET-NB-00122</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06951-OS">CS-AST-06951-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06952">DET-NB-00105</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06969-OS">CS-AST-06969-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06973">DET-NB-00126</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06952-OS">CS-AST-06952-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06956">DET-NB-00109</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06973-OS">CS-AST-06973-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06977">DET-NB-00130</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06956-OS">CS-AST-06956-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06959">DET-NB-00112</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06959-OS">CS-AST-06959-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06960">DET-NB-00113</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06960-OS">CS-AST-06960-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06963">DET-NB-00116</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06963-OS">CS-AST-06963-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06964">DET-NB-00117</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06964-OS">CS-AST-06964-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06969">DET-NB-00122</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06969-OS">CS-AST-06969-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06970">DET-NB-00123</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06970-OS">CS-AST-06970-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06977">DET-NB-00130</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06977-OS">CS-AST-06977-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06980">DET-NB-00133</a></td>
@@ -244,691 +305,916 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06980-OS">CS-AST-06980-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06981">DET-NB-00134</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06981-OS">CS-AST-06981-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06986">DET-NB-00139</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06981-OS">CS-AST-06981-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06984">DET-NB-00137</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06984-OS">CS-AST-06984-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06987">DET-NB-00140</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06987-OS">CS-AST-06987-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06988">DET-NB-00141</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06988-OS">CS-AST-06988-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06990">DET-NB-00143</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06990-OS">CS-AST-06990-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06991">DET-NB-00144</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06991-OS">CS-AST-06991-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06992">DET-NB-00145</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06992-OS">CS-AST-06992-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07001">DET-NB-00154</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07001-OS">CS-AST-07001-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07005">DET-NB-00158</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07005-OS">CS-AST-07005-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07011">DET-NB-00164</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07011-OS">CS-AST-07011-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07012">DET-NB-00165</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07012-OS">CS-AST-07012-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07014">DET-NB-00167</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07014-OS">CS-AST-07014-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07016">DET-NB-00169</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07016-OS">CS-AST-07016-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07018">DET-NB-00171</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07018-OS">CS-AST-07018-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07026">DET-NB-00179</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07026-OS">CS-AST-07026-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07033">DET-NB-00186</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07033-OS">CS-AST-07033-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07034">DET-NB-00187</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06986-OS">CS-AST-06986-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06987">DET-NB-00140</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07034-OS">CS-AST-07034-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07035">DET-NB-00188</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06987-OS">CS-AST-06987-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06994">DET-NB-00147</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07035-OS">CS-AST-07035-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07036">DET-NB-00189</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06994-OS">CS-AST-06994-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06997">DET-NB-00150</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07036-OS">CS-AST-07036-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07042">DET-NB-00195</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06997-OS">CS-AST-06997-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06998">DET-NB-00151</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07042-OS">CS-AST-07042-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07046">DET-NB-00199</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06998-OS">CS-AST-06998-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07004">DET-NB-00157</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07046-OS">CS-AST-07046-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07048">DET-NB-00201</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07004-OS">CS-AST-07004-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07007">DET-NB-00160</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07048-OS">CS-AST-07048-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07049">DET-NB-00202</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07007-OS">CS-AST-07007-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07008">DET-NB-00161</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07049-OS">CS-AST-07049-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07065">DET-NB-00218</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07008-OS">CS-AST-07008-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07009">DET-NB-00162</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07065-OS">CS-AST-07065-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07068">DET-NB-00221</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07009-OS">CS-AST-07009-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07028">DET-NB-00181</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07068-OS">CS-AST-07068-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07071">DET-NB-00224</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07028-OS">CS-AST-07028-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07029">DET-NB-00182</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07071-OS">CS-AST-07071-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07073">DET-NB-00226</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07029-OS">CS-AST-07029-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07033">DET-NB-00186</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07073-OS">CS-AST-07073-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07074">DET-NB-00227</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07033-OS">CS-AST-07033-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07035">DET-NB-00188</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07074-OS">CS-AST-07074-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07075">DET-NB-00228</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07035-OS">CS-AST-07035-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07051">DET-NB-00204</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07051-OS">CS-AST-07051-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07053">DET-NB-00206</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07075-OS">CS-AST-07075-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07076">DET-NB-00229</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07053-OS">CS-AST-07053-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07066">DET-NB-00219</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07076-OS">CS-AST-07076-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07078">DET-NB-00231</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07066-OS">CS-AST-07066-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07082">DET-NB-00235</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07078-OS">CS-AST-07078-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07081">DET-NB-00234</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07082-OS">CS-AST-07082-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07085">DET-NB-00238</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07081-OS">CS-AST-07081-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07085">DET-NB-00238</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07085-OS">CS-AST-07085-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07088">DET-NB-00241</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07088-OS">CS-AST-07088-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07090">DET-NB-00243</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07085-OS">CS-AST-07085-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07090">DET-NB-00243</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07090-OS">CS-AST-07090-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07091">DET-NB-00244</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07091-OS">CS-AST-07091-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07093">DET-NB-00246</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07091-OS">CS-AST-07091-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07092">DET-NB-00245</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07093-OS">CS-AST-07093-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07095">DET-NB-00248</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07092-OS">CS-AST-07092-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07099">DET-NB-00252</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07095-OS">CS-AST-07095-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07098">DET-NB-00251</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07099-OS">CS-AST-07099-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07102">DET-NB-00255</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07098-OS">CS-AST-07098-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07102">DET-NB-00255</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07102-OS">CS-AST-07102-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07103">DET-NB-00256</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07102-OS">CS-AST-07102-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07107">DET-NB-00260</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07103-OS">CS-AST-07103-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07104">DET-NB-00257</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07107-OS">CS-AST-07107-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07108">DET-NB-00261</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07104-OS">CS-AST-07104-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07106">DET-NB-00259</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07106-OS">CS-AST-07106-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07115">DET-NB-00268</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07115-OS">CS-AST-07115-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07117">DET-NB-00270</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07117-OS">CS-AST-07117-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07118">DET-NB-00271</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07118-OS">CS-AST-07118-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07122">DET-NB-00275</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07122-OS">CS-AST-07122-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07124">DET-NB-00277</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07124-OS">CS-AST-07124-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07126">DET-NB-00279</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07126-OS">CS-AST-07126-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07128">DET-NB-00281</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07128-OS">CS-AST-07128-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07134">DET-NB-00287</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07134-OS">CS-AST-07134-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07135">DET-NB-00288</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07135-OS">CS-AST-07135-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07137">DET-NB-00290</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07137-OS">CS-AST-07137-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07138">DET-NB-00291</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07138-OS">CS-AST-07138-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07139">DET-NB-00292</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07139-OS">CS-AST-07139-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07147">DET-NB-00300</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07147-OS">CS-AST-07147-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07148">DET-NB-00301</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07148-OS">CS-AST-07148-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07151">DET-NB-00304</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07151-OS">CS-AST-07151-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07157">DET-NB-00310</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07157-OS">CS-AST-07157-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07162">DET-NB-00315</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07162-OS">CS-AST-07162-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07166">DET-NB-00319</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07166-OS">CS-AST-07166-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07168">DET-NB-00321</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07168-OS">CS-AST-07168-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07177">DET-NB-00330</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07177-OS">CS-AST-07177-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07179">DET-NB-00332</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07179-OS">CS-AST-07179-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07182">DET-NB-00335</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07182-OS">CS-AST-07182-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07184">DET-NB-00337</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07184-OS">CS-AST-07184-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07185">DET-NB-00338</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07108-OS">CS-AST-07108-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07109">DET-NB-00262</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07185-OS">CS-AST-07185-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07186">DET-NB-00339</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07109-OS">CS-AST-07109-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07121">DET-NB-00274</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07186-OS">CS-AST-07186-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07187">DET-NB-00340</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07121-OS">CS-AST-07121-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07134">DET-NB-00287</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07187-OS">CS-AST-07187-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07188">DET-NB-00341</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07134-OS">CS-AST-07134-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07141">DET-NB-00294</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07188-OS">CS-AST-07188-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07189">DET-NB-00342</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07141-OS">CS-AST-07141-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07145">DET-NB-00298</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07189-OS">CS-AST-07189-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07191">DET-NB-00344</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07145-OS">CS-AST-07145-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07152">DET-NB-00305</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07191-OS">CS-AST-07191-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07193">DET-NB-00346</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07152-OS">CS-AST-07152-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07154">DET-NB-00307</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07193-OS">CS-AST-07193-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07195">DET-NB-00348</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07154-OS">CS-AST-07154-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07155">DET-NB-00308</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07195-OS">CS-AST-07195-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07196">DET-NB-00349</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07155-OS">CS-AST-07155-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07164">DET-NB-00317</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07196-OS">CS-AST-07196-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07198">DET-NB-00351</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07164-OS">CS-AST-07164-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07165">DET-NB-00318</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07198-OS">CS-AST-07198-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07200">DET-NB-00353</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07165-OS">CS-AST-07165-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07168">DET-NB-00321</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07200-OS">CS-AST-07200-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07201">DET-NB-00354</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07168-OS">CS-AST-07168-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07174">DET-NB-00327</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07201-OS">CS-AST-07201-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07204">DET-NB-00357</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07204-OS">CS-AST-07204-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07206">DET-NB-00359</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07174-OS">CS-AST-07174-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07179">DET-NB-00332</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07206-OS">CS-AST-07206-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07207">DET-NB-00360</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07179-OS">CS-AST-07179-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07183">DET-NB-00336</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07207-OS">CS-AST-07207-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07211">DET-NB-00364</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07183-OS">CS-AST-07183-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07185">DET-NB-00338</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07211-OS">CS-AST-07211-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07214">DET-NB-00367</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07185-OS">CS-AST-07185-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07194">DET-NB-00347</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07214-OS">CS-AST-07214-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07215">DET-NB-00368</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07194-OS">CS-AST-07194-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07196">DET-NB-00349</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07215-OS">CS-AST-07215-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07219">DET-NB-00372</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07196-OS">CS-AST-07196-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07199">DET-NB-00352</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07219-OS">CS-AST-07219-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07220">DET-NB-00373</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07199-OS">CS-AST-07199-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07201">DET-NB-00354</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07220-OS">CS-AST-07220-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07221">DET-NB-00374</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07201-OS">CS-AST-07201-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07202">DET-NB-00355</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07221-OS">CS-AST-07221-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07222">DET-NB-00375</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07202-OS">CS-AST-07202-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07203">DET-NB-00356</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07222-OS">CS-AST-07222-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07223">DET-NB-00376</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07223-OS">CS-AST-07223-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07224">DET-NB-00377</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07203-OS">CS-AST-07203-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07205">DET-NB-00358</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07224-OS">CS-AST-07224-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07227">DET-NB-00380</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07205-OS">CS-AST-07205-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07206">DET-NB-00359</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07227-OS">CS-AST-07227-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07229">DET-NB-00382</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07206-OS">CS-AST-07206-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07208">DET-NB-00361</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07229-OS">CS-AST-07229-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07233">DET-NB-00386</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07208-OS">CS-AST-07208-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07210">DET-NB-00363</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07233-OS">CS-AST-07233-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07234">DET-NB-00387</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07210-OS">CS-AST-07210-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07215">DET-NB-00368</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07234-OS">CS-AST-07234-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07237">DET-NB-00390</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07215-OS">CS-AST-07215-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07218">DET-NB-00371</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07237-OS">CS-AST-07237-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07239">DET-NB-00392</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07239-OS">CS-AST-07239-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07242">DET-NB-00395</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07218-OS">CS-AST-07218-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07224">DET-NB-00377</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07242-OS">CS-AST-07242-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07248">DET-NB-00401</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07224-OS">CS-AST-07224-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07232">DET-NB-00385</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07248-OS">CS-AST-07248-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07251">DET-NB-00404</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07232-OS">CS-AST-07232-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07236">DET-NB-00389</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07251-OS">CS-AST-07251-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07261">DET-NB-00414</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07236-OS">CS-AST-07236-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07237">DET-NB-00390</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07261-OS">CS-AST-07261-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07262">DET-NB-00415</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07237-OS">CS-AST-07237-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07238">DET-NB-00391</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07262-OS">CS-AST-07262-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07264">DET-NB-00417</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07238-OS">CS-AST-07238-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07239">DET-NB-00392</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07264-OS">CS-AST-07264-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07270">DET-NB-00423</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07239-OS">CS-AST-07239-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07246">DET-NB-00399</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07270-OS">CS-AST-07270-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07273">DET-NB-00426</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07246-OS">CS-AST-07246-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07250">DET-NB-00403</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07273-OS">CS-AST-07273-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07278">DET-NB-00431</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07250-OS">CS-AST-07250-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07251">DET-NB-00404</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07278-OS">CS-AST-07278-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07281">DET-NB-00434</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07251-OS">CS-AST-07251-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07254">DET-NB-00407</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07281-OS">CS-AST-07281-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07283">DET-NB-00436</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07254-OS">CS-AST-07254-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07259">DET-NB-00412</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07283-OS">CS-AST-07283-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07292">DET-NB-00445</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07259-OS">CS-AST-07259-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07265">DET-NB-00418</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07292-OS">CS-AST-07292-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07295">DET-NB-00448</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07265-OS">CS-AST-07265-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07278">DET-NB-00431</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07295-OS">CS-AST-07295-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07302">DET-NB-00455</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07278-OS">CS-AST-07278-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07279">DET-NB-00432</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07302-OS">CS-AST-07302-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07307">DET-NB-00460</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07279-OS">CS-AST-07279-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07281">DET-NB-00434</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07307-OS">CS-AST-07307-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07309">DET-NB-00462</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07281-OS">CS-AST-07281-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07287">DET-NB-00440</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07309-OS">CS-AST-07309-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07310">DET-NB-00463</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07287-OS">CS-AST-07287-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07290">DET-NB-00443</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07310-OS">CS-AST-07310-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07311">DET-NB-00464</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07290-OS">CS-AST-07290-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07298">DET-NB-00451</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07311-OS">CS-AST-07311-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07313">DET-NB-00466</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07298-OS">CS-AST-07298-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07309">DET-NB-00462</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07313-OS">CS-AST-07313-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07314">DET-NB-00467</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07309-OS">CS-AST-07309-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07312">DET-NB-00465</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07314-OS">CS-AST-07314-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07318">DET-NB-00471</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07312-OS">CS-AST-07312-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07324">DET-NB-00477</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07318-OS">CS-AST-07318-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07320">DET-NB-00473</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07320-OS">CS-AST-07320-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07321">DET-NB-00474</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07324-OS">CS-AST-07324-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07326">DET-NB-00479</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07321-OS">CS-AST-07321-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07322">DET-NB-00475</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07326-OS">CS-AST-07326-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07327">DET-NB-00480</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07322-OS">CS-AST-07322-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07328">DET-NB-00481</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07327-OS">CS-AST-07327-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07328">DET-NB-00481</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07328-OS">CS-AST-07328-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07335">DET-NB-00488</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07328-OS">CS-AST-07328-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07330">DET-NB-00483</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07335-OS">CS-AST-07335-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07341">DET-NB-00494</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07330-OS">CS-AST-07330-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07335">DET-NB-00488</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07341-OS">CS-AST-07341-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07342">DET-NB-00495</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07335-OS">CS-AST-07335-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07338">DET-NB-00491</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07342-OS">CS-AST-07342-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07343">DET-NB-00496</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07338-OS">CS-AST-07338-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07339">DET-NB-00492</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07343-OS">CS-AST-07343-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07344">DET-NB-00497</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07339-OS">CS-AST-07339-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07345">DET-NB-00498</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07344-OS">CS-AST-07344-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07345">DET-NB-00498</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07345-OS">CS-AST-07345-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07352">DET-NB-00505</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07345-OS">CS-AST-07345-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07349">DET-NB-00502</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07352-OS">CS-AST-07352-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07359">DET-NB-00512</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07349-OS">CS-AST-07349-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07350">DET-NB-00503</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07359-OS">CS-AST-07359-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07360">DET-NB-00513</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07350-OS">CS-AST-07350-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07353">DET-NB-00506</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07360-OS">CS-AST-07360-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07361">DET-NB-00514</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07353-OS">CS-AST-07353-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07354">DET-NB-00507</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07361-OS">CS-AST-07361-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07362">DET-NB-00515</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07354-OS">CS-AST-07354-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07355">DET-NB-00508</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07362-OS">CS-AST-07362-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07366">DET-NB-00519</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07355-OS">CS-AST-07355-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07366">DET-NB-00519</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07366-OS">CS-AST-07366-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07367">DET-NB-00520</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07367-OS">CS-AST-07367-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07370">DET-NB-00523</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07367-OS">CS-AST-07367-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07369">DET-NB-00522</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07369-OS">CS-AST-07369-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07370">DET-NB-00523</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07370-OS">CS-AST-07370-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07371">DET-NB-00524</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07371-OS">CS-AST-07371-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07372">DET-NB-00525</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07371-OS">CS-AST-07371-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07375">DET-NB-00528</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07372-OS">CS-AST-07372-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07383">DET-NB-00536</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07375-OS">CS-AST-07375-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07382">DET-NB-00535</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07383-OS">CS-AST-07383-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07384">DET-NB-00537</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07382-OS">CS-AST-07382-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07383">DET-NB-00536</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07384-OS">CS-AST-07384-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07386">DET-NB-00539</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07383-OS">CS-AST-07383-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07386">DET-NB-00539</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07386-OS">CS-AST-07386-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07388">DET-NB-00541</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07386-OS">CS-AST-07386-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07387">DET-NB-00540</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07388-OS">CS-AST-07388-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07392">DET-NB-00545</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07387-OS">CS-AST-07387-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07390">DET-NB-00543</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07392-OS">CS-AST-07392-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07400">DET-NB-00553</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07390-OS">CS-AST-07390-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07393">DET-NB-00546</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07400-OS">CS-AST-07400-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07403">DET-NB-00556</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07393-OS">CS-AST-07393-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07396">DET-NB-00549</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07403-OS">CS-AST-07403-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07404">DET-NB-00557</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07396-OS">CS-AST-07396-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07400">DET-NB-00553</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07404-OS">CS-AST-07404-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07407">DET-NB-00560</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07400-OS">CS-AST-07400-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07406">DET-NB-00559</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07407-OS">CS-AST-07407-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07410">DET-NB-00563</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07406-OS">CS-AST-07406-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07410">DET-NB-00563</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07410-OS">CS-AST-07410-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07423">DET-NB-00576</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07410-OS">CS-AST-07410-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07419">DET-NB-00572</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07423-OS">CS-AST-07423-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07427">DET-NB-00580</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07419-OS">CS-AST-07419-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07420">DET-NB-00573</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07427-OS">CS-AST-07427-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07436">DET-NB-00589</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07420-OS">CS-AST-07420-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07424">DET-NB-00577</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07436-OS">CS-AST-07436-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07437">DET-NB-00590</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07424-OS">CS-AST-07424-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07426">DET-NB-00579</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07437-OS">CS-AST-07437-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07443">DET-NB-00596</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07426-OS">CS-AST-07426-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07431">DET-NB-00584</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07443-OS">CS-AST-07443-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07448">DET-NB-00601</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07431-OS">CS-AST-07431-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07437">DET-NB-00590</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07448-OS">CS-AST-07448-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07454">DET-NB-00607</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07437-OS">CS-AST-07437-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07445">DET-NB-00598</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07454-OS">CS-AST-07454-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07462">DET-NB-00615</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07445-OS">CS-AST-07445-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07448">DET-NB-00601</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07462-OS">CS-AST-07462-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07465">DET-NB-00618</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07448-OS">CS-AST-07448-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07449">DET-NB-00602</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07465-OS">CS-AST-07465-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07466">DET-NB-00619</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07449-OS">CS-AST-07449-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07452">DET-NB-00605</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07452-OS">CS-AST-07452-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07460">DET-NB-00613</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07460-OS">CS-AST-07460-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07461">DET-NB-00614</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07461-OS">CS-AST-07461-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07463">DET-NB-00616</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07463-OS">CS-AST-07463-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07464">DET-NB-00617</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07464-OS">CS-AST-07464-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07466">DET-NB-00619</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07466-OS">CS-AST-07466-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07469">DET-NB-00622</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07469-OS">CS-AST-07469-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07477">DET-NB-00630</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07469-OS">CS-AST-07469-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07471">DET-NB-00624</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07477-OS">CS-AST-07477-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07478">DET-NB-00631</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07471-OS">CS-AST-07471-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07473">DET-NB-00626</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07478-OS">CS-AST-07478-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07483">DET-NB-00636</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07473-OS">CS-AST-07473-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07477">DET-NB-00630</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07483-OS">CS-AST-07483-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07486">DET-NB-00639</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07477-OS">CS-AST-07477-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07479">DET-NB-00632</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07486-OS">CS-AST-07486-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07488">DET-NB-00641</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07479-OS">CS-AST-07479-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07481">DET-NB-00634</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07488-OS">CS-AST-07488-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07490">DET-NB-00643</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07481-OS">CS-AST-07481-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07482">DET-NB-00635</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07490-OS">CS-AST-07490-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07494">DET-NB-00647</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07482-OS">CS-AST-07482-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07487">DET-NB-00640</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07487-OS">CS-AST-07487-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07488">DET-NB-00641</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07494-OS">CS-AST-07494-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07498">DET-NB-00651</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07488-OS">CS-AST-07488-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07491">DET-NB-00644</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07498-OS">CS-AST-07498-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07505">DET-NB-00658</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07491-OS">CS-AST-07491-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07495">DET-NB-00648</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07505-OS">CS-AST-07505-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07508">DET-NB-00661</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07495-OS">CS-AST-07495-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07496">DET-NB-00649</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07508-OS">CS-AST-07508-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07512">DET-NB-00665</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07496-OS">CS-AST-07496-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07502">DET-NB-00655</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07512-OS">CS-AST-07512-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07513">DET-NB-00666</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07502-OS">CS-AST-07502-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07504">DET-NB-00657</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07513-OS">CS-AST-07513-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07519">DET-NB-00672</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07504-OS">CS-AST-07504-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07507">DET-NB-00660</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07519-OS">CS-AST-07519-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07521">DET-NB-00674</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07507-OS">CS-AST-07507-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07510">DET-NB-00663</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07521-OS">CS-AST-07521-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07527">DET-NB-00680</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07510-OS">CS-AST-07510-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07513">DET-NB-00666</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07527-OS">CS-AST-07527-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07530">DET-NB-00683</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07513-OS">CS-AST-07513-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07514">DET-NB-00667</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07530-OS">CS-AST-07530-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07531">DET-NB-00684</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07514-OS">CS-AST-07514-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07520">DET-NB-00673</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07531-OS">CS-AST-07531-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07537">DET-NB-00690</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07520-OS">CS-AST-07520-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07522">DET-NB-00675</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07537-OS">CS-AST-07537-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07539">DET-NB-00692</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07522-OS">CS-AST-07522-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07525">DET-NB-00678</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07539-OS">CS-AST-07539-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07542">DET-NB-00695</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07525-OS">CS-AST-07525-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07527">DET-NB-00680</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07542-OS">CS-AST-07542-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07544">DET-NB-00697</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07544-OS">CS-AST-07544-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07553">DET-NB-00706</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07527-OS">CS-AST-07527-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07536">DET-NB-00689</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07553-OS">CS-AST-07553-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07554">DET-NB-00707</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07536-OS">CS-AST-07536-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07537">DET-NB-00690</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07554-OS">CS-AST-07554-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07558">DET-NB-00711</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07537-OS">CS-AST-07537-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07541">DET-NB-00694</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07558-OS">CS-AST-07558-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07564">DET-NB-00717</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07541-OS">CS-AST-07541-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07546">DET-NB-00699</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07564-OS">CS-AST-07564-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07569">DET-NB-00722</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07546-OS">CS-AST-07546-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07547">DET-NB-00700</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07569-OS">CS-AST-07569-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07577">DET-NB-00730</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07547-OS">CS-AST-07547-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07552">DET-NB-00705</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07577-OS">CS-AST-07577-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07578">DET-NB-00731</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07552-OS">CS-AST-07552-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07560">DET-NB-00713</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07578-OS">CS-AST-07578-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07582">DET-NB-00735</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07560-OS">CS-AST-07560-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07561">DET-NB-00714</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07582-OS">CS-AST-07582-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07586">DET-NB-00739</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07561-OS">CS-AST-07561-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07565">DET-NB-00718</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07586-OS">CS-AST-07586-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07587">DET-NB-00740</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07565-OS">CS-AST-07565-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07569">DET-NB-00722</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07587-OS">CS-AST-07587-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07589">DET-NB-00742</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07569-OS">CS-AST-07569-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07570">DET-NB-00723</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07589-OS">CS-AST-07589-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07594">DET-NB-00747</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07570-OS">CS-AST-07570-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07572">DET-NB-00725</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07594-OS">CS-AST-07594-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07601">DET-NB-00754</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07572-OS">CS-AST-07572-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07577">DET-NB-00730</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07601-OS">CS-AST-07601-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07602">DET-NB-00755</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07577-OS">CS-AST-07577-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07580">DET-NB-00733</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07602-OS">CS-AST-07602-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07613">DET-NB-00766</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07580-OS">CS-AST-07580-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07584">DET-NB-00737</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07613-OS">CS-AST-07613-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07614">DET-NB-00767</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07584-OS">CS-AST-07584-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07585">DET-NB-00738</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07614-OS">CS-AST-07614-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07616">DET-NB-00769</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07585-OS">CS-AST-07585-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07596">DET-NB-00749</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07616-OS">CS-AST-07616-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07617">DET-NB-00770</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07596-OS">CS-AST-07596-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07597">DET-NB-00750</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07617-OS">CS-AST-07617-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07618">DET-NB-00771</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07597-OS">CS-AST-07597-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07599">DET-NB-00752</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07618-OS">CS-AST-07618-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07623">DET-NB-00776</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07599-OS">CS-AST-07599-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07600">DET-NB-00753</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07623-OS">CS-AST-07623-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07625">DET-NB-00778</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07600-OS">CS-AST-07600-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07601">DET-NB-00754</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07625-OS">CS-AST-07625-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07633">DET-NB-00786</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07601-OS">CS-AST-07601-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07606">DET-NB-00759</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07633-OS">CS-AST-07633-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07636">DET-NB-00789</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07606-OS">CS-AST-07606-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07608">DET-NB-00761</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07636-OS">CS-AST-07636-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07640">DET-NB-00793</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07608-OS">CS-AST-07608-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07615">DET-NB-00768</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07615-OS">CS-AST-07615-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07616">DET-NB-00769</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07640-OS">CS-AST-07640-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07662">DET-NB-00815</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07616-OS">CS-AST-07616-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07619">DET-NB-00772</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07662-OS">CS-AST-07662-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07665">DET-NB-00818</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07619-OS">CS-AST-07619-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07622">DET-NB-00775</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07665-OS">CS-AST-07665-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07671">DET-NB-00824</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07622-OS">CS-AST-07622-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07623">DET-NB-00776</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07671-OS">CS-AST-07671-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07672">DET-NB-00825</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07623-OS">CS-AST-07623-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07643">DET-NB-00796</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07643-OS">CS-AST-07643-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07645">DET-NB-00798</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07672-OS">CS-AST-07672-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07683">DET-NB-00836</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07645-OS">CS-AST-07645-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07648">DET-NB-00801</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07683-OS">CS-AST-07683-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07686">DET-NB-00839</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07648-OS">CS-AST-07648-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07654">DET-NB-00807</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07686-OS">CS-AST-07686-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07692">DET-NB-00845</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07654-OS">CS-AST-07654-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07655">DET-NB-00808</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07692-OS">CS-AST-07692-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07694">DET-NB-00847</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07655-OS">CS-AST-07655-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07666">DET-NB-00819</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07694-OS">CS-AST-07694-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07696">DET-NB-00849</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07666-OS">CS-AST-07666-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07667">DET-NB-00820</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07696-OS">CS-AST-07696-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07697">DET-NB-00850</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07667-OS">CS-AST-07667-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07669">DET-NB-00822</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07697-OS">CS-AST-07697-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07706">DET-NB-00859</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07669-OS">CS-AST-07669-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07670">DET-NB-00823</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07706-OS">CS-AST-07706-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07707">DET-NB-00860</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07670-OS">CS-AST-07670-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07675">DET-NB-00828</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07707-OS">CS-AST-07707-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07709">DET-NB-00862</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07675-OS">CS-AST-07675-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07677">DET-NB-00830</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07709-OS">CS-AST-07709-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07713">DET-NB-00866</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07677-OS">CS-AST-07677-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07679">DET-NB-00832</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07713-OS">CS-AST-07713-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07717">DET-NB-00870</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07679-OS">CS-AST-07679-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07680">DET-NB-00833</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07717-OS">CS-AST-07717-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07719">DET-NB-00872</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07680-OS">CS-AST-07680-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07689">DET-NB-00842</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07719-OS">CS-AST-07719-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07728">DET-NB-00881</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07689-OS">CS-AST-07689-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07690">DET-NB-00843</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07728-OS">CS-AST-07728-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07734">DET-NB-00887</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07690-OS">CS-AST-07690-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07692">DET-NB-00845</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07734-OS">CS-AST-07734-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07738">DET-NB-00891</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07692-OS">CS-AST-07692-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07696">DET-NB-00849</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07738-OS">CS-AST-07738-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07743">DET-NB-00896</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07696-OS">CS-AST-07696-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07700">DET-NB-00853</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07743-OS">CS-AST-07743-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07746">DET-NB-00899</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07700-OS">CS-AST-07700-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07702">DET-NB-00855</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07746-OS">CS-AST-07746-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07749">DET-NB-00902</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07702-OS">CS-AST-07702-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07711">DET-NB-00864</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07749-OS">CS-AST-07749-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07751">DET-NB-00904</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07711-OS">CS-AST-07711-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07717">DET-NB-00870</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07751-OS">CS-AST-07751-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07753">DET-NB-00906</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07717-OS">CS-AST-07717-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07720">DET-NB-00873</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07753-OS">CS-AST-07753-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07754">DET-NB-00907</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07720-OS">CS-AST-07720-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07721">DET-NB-00874</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07754-OS">CS-AST-07754-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07761">DET-NB-00914</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07721-OS">CS-AST-07721-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07723">DET-NB-00876</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07761-OS">CS-AST-07761-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07767">DET-NB-00920</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07723-OS">CS-AST-07723-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07726">DET-NB-00879</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07767-OS">CS-AST-07767-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07768">DET-NB-00921</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07726-OS">CS-AST-07726-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07729">DET-NB-00882</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07729-OS">CS-AST-07729-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07732">DET-NB-00885</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07732-OS">CS-AST-07732-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07734">DET-NB-00887</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07734-OS">CS-AST-07734-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07736">DET-NB-00889</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07736-OS">CS-AST-07736-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07737">DET-NB-00890</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07737-OS">CS-AST-07737-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07740">DET-NB-00893</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07740-OS">CS-AST-07740-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07744">DET-NB-00897</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07744-OS">CS-AST-07744-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07747">DET-NB-00900</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07747-OS">CS-AST-07747-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07748">DET-NB-00901</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07748-OS">CS-AST-07748-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07749">DET-NB-00902</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07749-OS">CS-AST-07749-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07750">DET-NB-00903</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07750-OS">CS-AST-07750-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07751">DET-NB-00904</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07751-OS">CS-AST-07751-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07752">DET-NB-00905</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07752-OS">CS-AST-07752-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07754">DET-NB-00907</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07754-OS">CS-AST-07754-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07757">DET-NB-00910</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07757-OS">CS-AST-07757-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07758">DET-NB-00911</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07758-OS">CS-AST-07758-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07768">DET-NB-00921</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07768-OS">CS-AST-07768-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07771">DET-NB-00924</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07771-OS">CS-AST-07771-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07774">DET-NB-00927</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07771-OS">CS-AST-07771-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07772">DET-NB-00925</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07774-OS">CS-AST-07774-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07775">DET-NB-00928</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07772-OS">CS-AST-07772-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07779">DET-NB-00932</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07775-OS">CS-AST-07775-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07785">DET-NB-00938</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07779-OS">CS-AST-07779-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07782">DET-NB-00935</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07785-OS">CS-AST-07785-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07788">DET-NB-00941</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07782-OS">CS-AST-07782-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07783">DET-NB-00936</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07783-OS">CS-AST-07783-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07786">DET-NB-00939</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07786-OS">CS-AST-07786-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07788">DET-NB-00941</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07788-OS">CS-AST-07788-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07789">DET-NB-00942</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07789-OS">CS-AST-07789-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07796">DET-NB-00949</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07789-OS">CS-AST-07789-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07791">DET-NB-00944</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07796-OS">CS-AST-07796-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07799">DET-NB-00952</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07791-OS">CS-AST-07791-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07803">DET-NB-00956</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07799-OS">CS-AST-07799-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07800">DET-NB-00953</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07803-OS">CS-AST-07803-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07804">DET-NB-00957</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07800-OS">CS-AST-07800-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07806">DET-NB-00959</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07804-OS">CS-AST-07804-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07805">DET-NB-00958</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07806-OS">CS-AST-07806-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07808">DET-NB-00961</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07805-OS">CS-AST-07805-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07808">DET-NB-00961</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07808-OS">CS-AST-07808-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07820">DET-NB-00973</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07808-OS">CS-AST-07808-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07810">DET-NB-00963</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07810-OS">CS-AST-07810-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07814">DET-NB-00967</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07814-OS">CS-AST-07814-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07817">DET-NB-00970</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07817-OS">CS-AST-07817-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07820">DET-NB-00973</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07820-OS">CS-AST-07820-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07821">DET-NB-00974</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07821-OS">CS-AST-07821-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07822">DET-NB-00975</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07821-OS">CS-AST-07821-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07823">DET-NB-00976</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07822-OS">CS-AST-07822-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07825">DET-NB-00978</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07823-OS">CS-AST-07823-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07829">DET-NB-00982</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07825-OS">CS-AST-07825-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07827">DET-NB-00980</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07829-OS">CS-AST-07829-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07838">DET-NB-00991</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07827-OS">CS-AST-07827-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07831">DET-NB-00984</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07838-OS">CS-AST-07838-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07840">DET-NB-00993</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07831-OS">CS-AST-07831-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07834">DET-NB-00987</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07840-OS">CS-AST-07840-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07841">DET-NB-00994</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07834-OS">CS-AST-07834-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07837">DET-NB-00990</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07837-OS">CS-AST-07837-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07840">DET-NB-00993</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07840-OS">CS-AST-07840-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07846">DET-NB-00999</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07846-OS">CS-AST-07846-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07855">DET-NB-01008</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07855-OS">CS-AST-07855-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07857">DET-NB-01010</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07857-OS">CS-AST-07857-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07858">DET-NB-01011</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07858-OS">CS-AST-07858-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07860">DET-NB-01013</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07841-OS">CS-AST-07841-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07843">DET-NB-00996</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07860-OS">CS-AST-07860-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07862">DET-NB-01015</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07843-OS">CS-AST-07843-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07845">DET-NB-00998</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07862-OS">CS-AST-07862-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07881">DET-NB-01034</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07845-OS">CS-AST-07845-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07858">DET-NB-01011</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07858-OS">CS-AST-07858-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07864">DET-NB-01017</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07864-OS">CS-AST-07864-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07865">DET-NB-01018</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07865-OS">CS-AST-07865-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07870">DET-NB-01023</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07870-OS">CS-AST-07870-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07880">DET-NB-01033</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07880-OS">CS-AST-07880-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07881">DET-NB-01034</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07881-OS">CS-AST-07881-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07887">DET-NB-01040</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07887-OS">CS-AST-07887-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07897">DET-NB-01050</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07887-OS">CS-AST-07887-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07889">DET-NB-01042</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07897-OS">CS-AST-07897-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07898">DET-NB-01051</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07889-OS">CS-AST-07889-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07890">DET-NB-01043</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07898-OS">CS-AST-07898-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07904">DET-NB-01057</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07904-OS">CS-AST-07904-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07906">DET-NB-01059</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07906-OS">CS-AST-07906-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07907">DET-NB-01060</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07907-OS">CS-AST-07907-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07908">DET-NB-01061</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07890-OS">CS-AST-07890-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07891">DET-NB-01044</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07908-OS">CS-AST-07908-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07912">DET-NB-01065</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07912-OS">CS-AST-07912-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07915">DET-NB-01068</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07915-OS">CS-AST-07915-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07916">DET-NB-01069</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07916-OS">CS-AST-07916-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07925">DET-NB-01078</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07925-OS">CS-AST-07925-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07932">DET-NB-01085</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07932-OS">CS-AST-07932-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07937">DET-NB-01090</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07937-OS">CS-AST-07937-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07944">DET-NB-01097</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07891-OS">CS-AST-07891-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07894">DET-NB-01047</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
 <td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07944-OS">CS-AST-07944-OS</a></td></tr></tbody></table>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07894-OS">CS-AST-07894-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07895">DET-NB-01048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07895-OS">CS-AST-07895-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07898">DET-NB-01051</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07898-OS">CS-AST-07898-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07899">DET-NB-01052</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07899-OS">CS-AST-07899-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07908">DET-NB-01061</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07908-OS">CS-AST-07908-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07910">DET-NB-01063</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07910-OS">CS-AST-07910-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07915">DET-NB-01068</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07915-OS">CS-AST-07915-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07920">DET-NB-01073</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07920-OS">CS-AST-07920-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07926">DET-NB-01079</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07926-OS">CS-AST-07926-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07927">DET-NB-01080</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07927-OS">CS-AST-07927-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07929">DET-NB-01082</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07929-OS">CS-AST-07929-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07936">DET-NB-01089</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07936-OS">CS-AST-07936-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07939">DET-NB-01092</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07939-OS">CS-AST-07939-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07941">DET-NB-01094</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07941-OS">CS-AST-07941-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07942">DET-NB-01095</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07942-OS">CS-AST-07942-OS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-07946">DET-NB-01099</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/DET-PL.html">DET-PL</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-07946-OS">CS-AST-07946-OS</a></td></tr></tbody></table>
 </section>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>

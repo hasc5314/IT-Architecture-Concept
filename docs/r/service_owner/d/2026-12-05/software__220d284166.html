@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>274</b><span>Installations</span></div>
-  <div class="kpi bad"><b>8</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>137</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>440</b><span>Installations</span></div>
+  <div class="kpi bad"><b>49</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>187</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=TOR-OF&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">13</td>
+<td class="small"><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=TOR-OF&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">8</td>
+<td class="num">16</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=TOR-OF&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">20</td>
+<td class="small"><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">137</td>
+<td class="num">187</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">129</td>
+<td class="num">204</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,28 +158,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">129</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">204</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06284">TOR-NB-00001</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06284-SW-M365APPS">CS-AST-06284-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06286">TOR-NB-00003</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06284-SW-M365APPS">CS-AST-06284-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06285">TOR-NB-00002</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06286-SW-M365APPS">CS-AST-06286-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06287">TOR-NB-00004</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06285-SW-M365APPS">CS-AST-06285-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06286">TOR-NB-00003</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06287-SW-M365APPS">CS-AST-06287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06288">TOR-NB-00005</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06286-SW-M365APPS">CS-AST-06286-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06289">TOR-NB-00006</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06288-SW-M365APPS">CS-AST-06288-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06290">TOR-NB-00007</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06289-SW-M365APPS">CS-AST-06289-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06290">TOR-NB-00007</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06290-SW-M365APPS">CS-AST-06290-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06291">TOR-NB-00008</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06291-SW-M365APPS">CS-AST-06291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06293">TOR-NB-00010</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06291-SW-M365APPS">CS-AST-06291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06292">TOR-NB-00009</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06292-SW-M365APPS">CS-AST-06292-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06293">TOR-NB-00010</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06293-SW-M365APPS">CS-AST-06293-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06294">TOR-NB-00011</a></td>
@@ -169,7 +194,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06295-SW-M365APPS">CS-AST-06295-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06296">TOR-NB-00013</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06296-SW-M365APPS">CS-AST-06296-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06298">TOR-NB-00015</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06296-SW-M365APPS">CS-AST-06296-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06297">TOR-NB-00014</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06297-SW-M365APPS">CS-AST-06297-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06298">TOR-NB-00015</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06298-SW-M365APPS">CS-AST-06298-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06299">TOR-NB-00016</a></td>
@@ -178,16 +206,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06299-SW-M365APPS">CS-AST-06299-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06300">TOR-NB-00017</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06300-SW-M365APPS">CS-AST-06300-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06303">TOR-NB-00020</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06300-SW-M365APPS">CS-AST-06300-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06301">TOR-NB-00018</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06303-SW-M365APPS">CS-AST-06303-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06305">TOR-NB-00022</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06301-SW-M365APPS">CS-AST-06301-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06302">TOR-NB-00019</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06302-SW-M365APPS">CS-AST-06302-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06303">TOR-NB-00020</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06303-SW-M365APPS">CS-AST-06303-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06304">TOR-NB-00021</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06304-SW-M365APPS">CS-AST-06304-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06305">TOR-NB-00022</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06305-SW-M365APPS">CS-AST-06305-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06306">TOR-NB-00023</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06306-SW-M365APPS">CS-AST-06306-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06308">TOR-NB-00025</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06306-SW-M365APPS">CS-AST-06306-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06307">TOR-NB-00024</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06307-SW-M365APPS">CS-AST-06307-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06308">TOR-NB-00025</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06308-SW-M365APPS">CS-AST-06308-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06309">TOR-NB-00026</a></td>
@@ -202,85 +242,157 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06311-SW-M365APPS">CS-AST-06311-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06312">TOR-NB-00029</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06312-SW-M365APPS">CS-AST-06312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06314">TOR-NB-00031</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06312-SW-M365APPS">CS-AST-06312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06313">TOR-NB-00030</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06314-SW-M365APPS">CS-AST-06314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06318">TOR-NB-00035</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06313-SW-M365APPS">CS-AST-06313-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06314">TOR-NB-00031</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06314-SW-M365APPS">CS-AST-06314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06315">TOR-NB-00032</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06315-SW-M365APPS">CS-AST-06315-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06317">TOR-NB-00034</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06317-SW-M365APPS">CS-AST-06317-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06318">TOR-NB-00035</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06318-SW-M365APPS">CS-AST-06318-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06319">TOR-NB-00036</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06319-SW-M365APPS">CS-AST-06319-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06322">TOR-NB-00039</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06319-SW-M365APPS">CS-AST-06319-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06320">TOR-NB-00037</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06322-SW-M365APPS">CS-AST-06322-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06324">TOR-NB-00041</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06320-SW-M365APPS">CS-AST-06320-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06321">TOR-NB-00038</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06321-SW-M365APPS">CS-AST-06321-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06322">TOR-NB-00039</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06322-SW-M365APPS">CS-AST-06322-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06323">TOR-NB-00040</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06323-SW-M365APPS">CS-AST-06323-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06324">TOR-NB-00041</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06324-SW-M365APPS">CS-AST-06324-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06325">TOR-NB-00042</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06325-SW-M365APPS">CS-AST-06325-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06327">TOR-NB-00044</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06325-SW-M365APPS">CS-AST-06325-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06326">TOR-NB-00043</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06327-SW-M365APPS">CS-AST-06327-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06330">TOR-NB-00047</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06326-SW-M365APPS">CS-AST-06326-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06327">TOR-NB-00044</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06327-SW-M365APPS">CS-AST-06327-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06328">TOR-NB-00045</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06328-SW-M365APPS">CS-AST-06328-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06329">TOR-NB-00046</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06329-SW-M365APPS">CS-AST-06329-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06330">TOR-NB-00047</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06330-SW-M365APPS">CS-AST-06330-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06331">TOR-NB-00048</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06331-SW-M365APPS">CS-AST-06331-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06336">TOR-NB-00053</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06331-SW-M365APPS">CS-AST-06331-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06332">TOR-NB-00049</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06336-SW-M365APPS">CS-AST-06336-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06337">TOR-NB-00054</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06332-SW-M365APPS">CS-AST-06332-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06333">TOR-NB-00050</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06337-SW-M365APPS">CS-AST-06337-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06338">TOR-NB-00055</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06333-SW-M365APPS">CS-AST-06333-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06334">TOR-NB-00051</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06338-SW-M365APPS">CS-AST-06338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06340">TOR-NB-00057</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06334-SW-M365APPS">CS-AST-06334-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06335">TOR-NB-00052</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06335-SW-M365APPS">CS-AST-06335-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06336">TOR-NB-00053</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06340-SW-M365APPS">CS-AST-06340-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06345">TOR-NB-00062</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06336-SW-M365APPS">CS-AST-06336-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06338">TOR-NB-00055</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06338-SW-M365APPS">CS-AST-06338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06339">TOR-NB-00056</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06339-SW-M365APPS">CS-AST-06339-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06341">TOR-NB-00058</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06341-SW-M365APPS">CS-AST-06341-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06342">TOR-NB-00059</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06342-SW-M365APPS">CS-AST-06342-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06343">TOR-NB-00060</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06343-SW-M365APPS">CS-AST-06343-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06344">TOR-NB-00061</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06344-SW-M365APPS">CS-AST-06344-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06345">TOR-NB-00062</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06345-SW-M365APPS">CS-AST-06345-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06346">TOR-NB-00063</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06346-SW-M365APPS">CS-AST-06346-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06350">TOR-NB-00067</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06346-SW-M365APPS">CS-AST-06346-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06347">TOR-NB-00064</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06347-SW-M365APPS">CS-AST-06347-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06348">TOR-NB-00065</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06350-SW-M365APPS">CS-AST-06350-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06351">TOR-NB-00068</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06348-SW-M365APPS">CS-AST-06348-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06349">TOR-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06349-SW-M365APPS">CS-AST-06349-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06351">TOR-NB-00068</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06351-SW-M365APPS">CS-AST-06351-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06352">TOR-NB-00069</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06352-SW-M365APPS">CS-AST-06352-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06354">TOR-NB-00071</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06352-SW-M365APPS">CS-AST-06352-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06353">TOR-NB-00070</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06353-SW-M365APPS">CS-AST-06353-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06354">TOR-NB-00071</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06354-SW-M365APPS">CS-AST-06354-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06355">TOR-NB-00072</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06355-SW-M365APPS">CS-AST-06355-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06357">TOR-NB-00074</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06355-SW-M365APPS">CS-AST-06355-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06356">TOR-NB-00073</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06356-SW-M365APPS">CS-AST-06356-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06357">TOR-NB-00074</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06357-SW-M365APPS">CS-AST-06357-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06358">TOR-NB-00075</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06358-SW-M365APPS">CS-AST-06358-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06360">TOR-NB-00077</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06358-SW-M365APPS">CS-AST-06358-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06359">TOR-NB-00076</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06360-SW-M365APPS">CS-AST-06360-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06363">TOR-NB-00080</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06359-SW-M365APPS">CS-AST-06359-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06360">TOR-NB-00077</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06363-SW-M365APPS">CS-AST-06363-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06364">TOR-NB-00081</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06360-SW-M365APPS">CS-AST-06360-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06361">TOR-NB-00078</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06364-SW-M365APPS">CS-AST-06364-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06367">TOR-NB-00084</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06361-SW-M365APPS">CS-AST-06361-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06362">TOR-NB-00079</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06367-SW-M365APPS">CS-AST-06367-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06370">TOR-NB-00087</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06362-SW-M365APPS">CS-AST-06362-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06366">TOR-NB-00083</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06366-SW-M365APPS">CS-AST-06366-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06367">TOR-NB-00084</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06367-SW-M365APPS">CS-AST-06367-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06368">TOR-NB-00085</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06368-SW-M365APPS">CS-AST-06368-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06369">TOR-NB-00086</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06369-SW-M365APPS">CS-AST-06369-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06370">TOR-NB-00087</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06370-SW-M365APPS">CS-AST-06370-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06371">TOR-NB-00088</a></td>
@@ -288,7 +400,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06371-SW-M365APPS">CS-AST-06371-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06372">TOR-NB-00089</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06372-SW-M365APPS">CS-AST-06372-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06373">TOR-NB-00090</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
@@ -307,46 +419,91 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06377-SW-M365APPS">CS-AST-06377-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06378">TOR-NB-00095</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06378-SW-M365APPS">CS-AST-06378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06380">TOR-NB-00097</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06378-SW-M365APPS">CS-AST-06378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06379">TOR-NB-00096</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06379-SW-M365APPS">CS-AST-06379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06380">TOR-NB-00097</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06380-SW-M365APPS">CS-AST-06380-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06381">TOR-NB-00098</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06381-SW-M365APPS">CS-AST-06381-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06383">TOR-NB-00100</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06383-SW-M365APPS">CS-AST-06383-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06385">TOR-NB-00102</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06381-SW-M365APPS">CS-AST-06381-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06382">TOR-NB-00099</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06385-SW-M365APPS">CS-AST-06385-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06387">TOR-NB-00104</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06382-SW-M365APPS">CS-AST-06382-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06383">TOR-NB-00100</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06383-SW-M365APPS">CS-AST-06383-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06384">TOR-NB-00101</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06384-SW-M365APPS">CS-AST-06384-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06385">TOR-NB-00102</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06385-SW-M365APPS">CS-AST-06385-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06386">TOR-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06386-SW-M365APPS">CS-AST-06386-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06387">TOR-NB-00104</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06387-SW-M365APPS">CS-AST-06387-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06388">TOR-NB-00105</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06388-SW-M365APPS">CS-AST-06388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06392">TOR-NB-00109</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06388-SW-M365APPS">CS-AST-06388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06389">TOR-NB-00106</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06392-SW-M365APPS">CS-AST-06392-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06394">TOR-NB-00111</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06389-SW-M365APPS">CS-AST-06389-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06390">TOR-NB-00107</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06394-SW-M365APPS">CS-AST-06394-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06397">TOR-NB-00114</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06390-SW-M365APPS">CS-AST-06390-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06392">TOR-NB-00109</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06397-SW-M365APPS">CS-AST-06397-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06400">TOR-NB-00117</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06392-SW-M365APPS">CS-AST-06392-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06393">TOR-NB-00110</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06400-SW-M365APPS">CS-AST-06400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06402">TOR-NB-00119</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06393-SW-M365APPS">CS-AST-06393-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06394">TOR-NB-00111</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06394-SW-M365APPS">CS-AST-06394-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06395">TOR-NB-00112</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06395-SW-M365APPS">CS-AST-06395-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06396">TOR-NB-00113</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06396-SW-M365APPS">CS-AST-06396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06397">TOR-NB-00114</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06397-SW-M365APPS">CS-AST-06397-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06398">TOR-NB-00115</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06398-SW-M365APPS">CS-AST-06398-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06399">TOR-NB-00116</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06399-SW-M365APPS">CS-AST-06399-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06400">TOR-NB-00117</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06400-SW-M365APPS">CS-AST-06400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06401">TOR-NB-00118</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06401-SW-M365APPS">CS-AST-06401-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06402">TOR-NB-00119</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06402-SW-M365APPS">CS-AST-06402-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06403">TOR-NB-00120</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06403-SW-M365APPS">CS-AST-06403-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06406">TOR-NB-00123</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06403-SW-M365APPS">CS-AST-06403-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06404">TOR-NB-00121</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06406-SW-M365APPS">CS-AST-06406-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06408">TOR-NB-00125</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06404-SW-M365APPS">CS-AST-06404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06405">TOR-NB-00122</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06405-SW-M365APPS">CS-AST-06405-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06406">TOR-NB-00123</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06406-SW-M365APPS">CS-AST-06406-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06407">TOR-NB-00124</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06407-SW-M365APPS">CS-AST-06407-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06408">TOR-NB-00125</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06408-SW-M365APPS">CS-AST-06408-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06409">TOR-NB-00126</a></td>
@@ -354,17 +511,23 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06409-SW-M365APPS">CS-AST-06409-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06410">TOR-NB-00127</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
+<td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06410-SW-M365APPS">CS-AST-06410-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06411">TOR-NB-00128</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06411-SW-M365APPS">CS-AST-06411-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06412">TOR-NB-00129</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06412-SW-M365APPS">CS-AST-06412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06414">TOR-NB-00131</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06412-SW-M365APPS">CS-AST-06412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06413">TOR-NB-00130</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06414-SW-M365APPS">CS-AST-06414-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06416">TOR-NB-00133</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06413-SW-M365APPS">CS-AST-06413-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06414">TOR-NB-00131</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06414-SW-M365APPS">CS-AST-06414-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06415">TOR-NB-00132</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06415-SW-M365APPS">CS-AST-06415-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06416">TOR-NB-00133</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06416-SW-M365APPS">CS-AST-06416-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06417">TOR-NB-00134</a></td>
@@ -379,28 +542,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06419-SW-M365APPS">CS-AST-06419-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06420">TOR-NB-00137</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06420-SW-M365APPS">CS-AST-06420-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06422">TOR-NB-00139</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06420-SW-M365APPS">CS-AST-06420-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06421">TOR-NB-00138</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06421-SW-M365APPS">CS-AST-06421-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06422">TOR-NB-00139</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06422-SW-M365APPS">CS-AST-06422-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06423">TOR-NB-00140</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06423-SW-M365APPS">CS-AST-06423-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06425">TOR-NB-00142</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06423-SW-M365APPS">CS-AST-06423-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06424">TOR-NB-00141</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06424-SW-M365APPS">CS-AST-06424-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06425">TOR-NB-00142</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06425-SW-M365APPS">CS-AST-06425-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06426">TOR-NB-00143</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06426-SW-M365APPS">CS-AST-06426-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06428">TOR-NB-00145</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06426-SW-M365APPS">CS-AST-06426-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06427">TOR-NB-00144</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06428-SW-M365APPS">CS-AST-06428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06430">TOR-NB-00147</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06427-SW-M365APPS">CS-AST-06427-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06428">TOR-NB-00145</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06428-SW-M365APPS">CS-AST-06428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06429">TOR-NB-00146</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06429-SW-M365APPS">CS-AST-06429-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06430">TOR-NB-00147</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06430-SW-M365APPS">CS-AST-06430-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06431">TOR-NB-00148</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06431-SW-M365APPS">CS-AST-06431-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06433">TOR-NB-00150</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06431-SW-M365APPS">CS-AST-06431-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06432">TOR-NB-00149</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06432-SW-M365APPS">CS-AST-06432-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06433">TOR-NB-00150</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06433-SW-M365APPS">CS-AST-06433-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06434">TOR-NB-00151</a></td>
@@ -430,16 +608,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06442-SW-M365APPS">CS-AST-06442-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06443">TOR-NB-00160</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06443-SW-M365APPS">CS-AST-06443-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06445">TOR-NB-00162</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06443-SW-M365APPS">CS-AST-06443-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06444">TOR-NB-00161</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06444-SW-M365APPS">CS-AST-06444-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06445">TOR-NB-00162</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06445-SW-M365APPS">CS-AST-06445-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06446">TOR-NB-00163</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06446-SW-M365APPS">CS-AST-06446-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06448">TOR-NB-00165</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06446-SW-M365APPS">CS-AST-06446-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06447">TOR-NB-00164</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06448-SW-M365APPS">CS-AST-06448-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06451">TOR-NB-00168</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06447-SW-M365APPS">CS-AST-06447-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06448">TOR-NB-00165</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06448-SW-M365APPS">CS-AST-06448-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06449">TOR-NB-00166</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06449-SW-M365APPS">CS-AST-06449-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06450">TOR-NB-00167</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06450-SW-M365APPS">CS-AST-06450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06451">TOR-NB-00168</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06451-SW-M365APPS">CS-AST-06451-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06452">TOR-NB-00169</a></td>
@@ -454,52 +644,82 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06454-SW-M365APPS">CS-AST-06454-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06455">TOR-NB-00172</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06455-SW-M365APPS">CS-AST-06455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06458">TOR-NB-00175</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06455-SW-M365APPS">CS-AST-06455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06456">TOR-NB-00173</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06456-SW-M365APPS">CS-AST-06456-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06457">TOR-NB-00174</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06457-SW-M365APPS">CS-AST-06457-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06458">TOR-NB-00175</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06458-SW-M365APPS">CS-AST-06458-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06459">TOR-NB-00176</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06459-SW-M365APPS">CS-AST-06459-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06463">TOR-NB-00180</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06459-SW-M365APPS">CS-AST-06459-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06461">TOR-NB-00178</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06463-SW-M365APPS">CS-AST-06463-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06464">TOR-NB-00181</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06461-SW-M365APPS">CS-AST-06461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06462">TOR-NB-00179</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06464-SW-M365APPS">CS-AST-06464-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06465">TOR-NB-00182</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06462-SW-M365APPS">CS-AST-06462-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06464">TOR-NB-00181</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06465-SW-M365APPS">CS-AST-06465-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06466">TOR-NB-00183</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06464-SW-M365APPS">CS-AST-06464-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06467">TOR-NB-00184</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06466-SW-M365APPS">CS-AST-06466-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06470">TOR-NB-00187</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06467-SW-M365APPS">CS-AST-06467-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06468">TOR-NB-00185</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06468-SW-M365APPS">CS-AST-06468-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06469">TOR-NB-00186</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06469-SW-M365APPS">CS-AST-06469-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06470">TOR-NB-00187</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06470-SW-M365APPS">CS-AST-06470-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06471">TOR-NB-00188</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06471-SW-M365APPS">CS-AST-06471-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06474">TOR-NB-00191</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06471-SW-M365APPS">CS-AST-06471-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06472">TOR-NB-00189</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06474-SW-M365APPS">CS-AST-06474-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06476">TOR-NB-00193</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06472-SW-M365APPS">CS-AST-06472-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06474">TOR-NB-00191</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06474-SW-M365APPS">CS-AST-06474-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06475">TOR-NB-00192</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06475-SW-M365APPS">CS-AST-06475-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06476">TOR-NB-00193</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06476-SW-M365APPS">CS-AST-06476-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06477">TOR-NB-00194</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06477-SW-M365APPS">CS-AST-06477-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06479">TOR-NB-00196</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06477-SW-M365APPS">CS-AST-06477-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06478">TOR-NB-00195</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06478-SW-M365APPS">CS-AST-06478-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06479">TOR-NB-00196</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06479-SW-M365APPS">CS-AST-06479-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06480">TOR-NB-00197</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06480-SW-M365APPS">CS-AST-06480-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06481">TOR-NB-00198</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06481-SW-M365APPS">CS-AST-06481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06483">TOR-NB-00200</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06481-SW-M365APPS">CS-AST-06481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06482">TOR-NB-00199</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06483-SW-M365APPS">CS-AST-06483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06486">TOR-NB-00203</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06482-SW-M365APPS">CS-AST-06482-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06483">TOR-NB-00200</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06483-SW-M365APPS">CS-AST-06483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06484">TOR-NB-00201</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06484-SW-M365APPS">CS-AST-06484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06485">TOR-NB-00202</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06485-SW-M365APPS">CS-AST-06485-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06486">TOR-NB-00203</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06486-SW-M365APPS">CS-AST-06486-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06487">TOR-NB-00204</a></td>
@@ -508,10 +728,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06487-SW-M365APPS">CS-AST-06487-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06488">TOR-NB-00205</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06488-SW-M365APPS">CS-AST-06488-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06493">TOR-NB-00210</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06488-SW-M365APPS">CS-AST-06488-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06489">TOR-NB-00206</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06493-SW-M365APPS">CS-AST-06493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06495">TOR-NB-00212</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06489-SW-M365APPS">CS-AST-06489-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06490">TOR-NB-00207</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06490-SW-M365APPS">CS-AST-06490-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06491">TOR-NB-00208</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06491-SW-M365APPS">CS-AST-06491-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06492">TOR-NB-00209</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06492-SW-M365APPS">CS-AST-06492-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06493">TOR-NB-00210</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06493-SW-M365APPS">CS-AST-06493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06494">TOR-NB-00211</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06494-SW-M365APPS">CS-AST-06494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06495">TOR-NB-00212</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06495-SW-M365APPS">CS-AST-06495-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06496">TOR-NB-00213</a></td>
@@ -523,7 +758,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06497-SW-M365APPS">CS-AST-06497-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06498">TOR-NB-00215</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06498-SW-M365APPS">CS-AST-06498-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06503">TOR-NB-00220</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06498-SW-M365APPS">CS-AST-06498-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06499">TOR-NB-00216</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06499-SW-M365APPS">CS-AST-06499-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06500">TOR-NB-00217</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06500-SW-M365APPS">CS-AST-06500-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06501">TOR-NB-00218</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06501-SW-M365APPS">CS-AST-06501-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06502">TOR-NB-00219</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06502-SW-M365APPS">CS-AST-06502-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-06503">TOR-NB-00220</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-06503-SW-M365APPS">CS-AST-06503-SW-M365APPS</a></td></tr></tbody></table>

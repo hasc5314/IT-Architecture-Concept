@@ -96,13 +96,14 @@
     if (p.loc && d.location_code !== p.loc) return false;
     if (p.region && d.region !== p.region) return false;
     if (p.net === '1' && !d.in_network) return false;
-    if (p.win === '1' && !(d.in_network && d.scope)) return false;
+    if (p.win === '1' && !(d.scope && d.asset_id)) return false;
     if (p.cls && d.cls !== p.cls) return false;
     if ((p.std === '0' || p.std === '1') && d.standard !== (p.std === '1')) return false;
     if (p.op && d.operator !== p.op) return false;
     if (p.nc === '1' && !d.failed.length) return false;
     if (p.fail && d.failed.indexOf(p.fail) < 0) return false;
     if ((p.am === '0' || p.am === '1') && d.in_am !== (p.am === '1')) return false;
+    if (p.shadow === '1' && (d.in_am || d.ci_instance_id)) return false;
     if (p.q) { const q = p.q.toLowerCase();
       if (!['hostname', 'asset_id', 'mac_address', 'os_name', 'ou_path'].some((k) => String(d[k] || '').toLowerCase().includes(q))) return false; }
     return true;

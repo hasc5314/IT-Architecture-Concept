@@ -73,7 +73,7 @@
 <div class="panelhead">
   <div><p class="eyebrow">Control panel · as of 2026-12-05</p><h1>IT Manager</h1>
   <p class="concern">Is the estate under control: compliant, protected, supported and inventoried?</p></div>
-  <div class="verdict bad"><b>5 / 7</b><span>checks met</span></div>
+  <div class="verdict bad"><b>5 / 8</b><span>checks met</span></div>
 </div>
 <nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="">CEO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/it_manager.html" class="on">IT Manager</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="">Service Owner</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT lead</a></nav>
 
@@ -99,13 +99,13 @@
   </a>
   <a class="check ok" href="../../../d/2026-12-05/discovery/devices.html">
     <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Devices on the network that are known assets</span>
+    <b>100 %</b><span class="clabel">Devices on the network that are known (asset or CI)</span>
     <span class="muted small">1 of 1 · the rest is shadow IT</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
   <a class="check ok" href="../../../d/2026-12-05/ops.html#am">
     <span class="chip ok">compliant</span>
-    <b>100 %</b><span class="clabel">Deployed assets seen in the last 30 days</span>
+    <b>100 %</b><span class="clabel">Deployed hardware assets seen in the last 30 days</span>
     <span class="muted small">1 of 1</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
@@ -115,32 +115,43 @@
     <span class="muted small">9 of 9 · unmapped software is shadow IT or a mapping gap</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
+  <a class="check bad" href="#">
+    <span class="chip bad">not compliant</span>
+    <b>0 %</b><span class="clabel">Systems (CIs) that belong to a service instance</span>
+    <span class="muted small">0 of 1 · 1 not · every CI belongs to a technology service at its site</span>
+    <span class="bar"><i style="width:0%"></i></span>
+  </a>
   <a class="check ok" href="#">
     <span class="chip ok">compliant</span>
     <b>100 %</b><span class="clabel">CI collections with members</span>
-    <span class="muted small">2 of 2</span>
+    <span class="muted small">1 of 1</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
 </div>
 <p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
 
-<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/discovery.html"><b>1</b><span>Devices</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#am"><b>1</b><span>Assets</span></a><a class="kpi" href="../../../d/2026-12-05/discovery/devices.html"><b>0</b><span>Devices on the network without an asset</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#sec"><b>0</b><span>Clients without endpoint protection</span></a></div>
+<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/discovery.html"><b>1</b><span>Devices on the network</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#am"><b>1</b><span>Hardware assets</span></a><a class="kpi" href="../../../d/2026-12-05/discovery/devices.html?net=1&amp;shadow=1"><b>0</b><span>Unknown devices on the network (shadow IT)</span></a><a class="kpi" href="../../../d/2026-12-05/ops.html#sec"><b>0</b><span>Clients without endpoint protection</span></a></div>
 
 <div class="cols">
 <section><h2>Top risks</h2>
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
 <tr><td><span class="chip bad">high</span> <a href="../../../d/2026-12-05/discovery/devices.html?win=1&amp;nc=1">Clients failing: OS supported</a></td>
-<td class="small">1 clients</td><td class="small">client rules and site IT</td></tr><tr><td><span class="chip bad">high</span> Managed Windows Client</td>
-<td class="small">component past end of life</td><td class="small">Windows 11 Enterprise 23H2</td></tr></tbody></table></section>
+<td class="small">1 clients</td><td class="small">site IT (&lt;LOC&gt;-CLIENT-NC)</td></tr><tr><td><span class="chip bad">high</span> Managed Windows Client</td>
+<td class="small">past end of life: Windows 11 Enterprise 23H2 (2, EoL 2026-11-10)</td><td class="small">service owner Workplace Services</td></tr></tbody></table>
+</section>
 <section><h2>What is being done</h2>
 <table class="grid"><thead><tr><th>Work package</th><th>Due</th></tr></thead><tbody>
 <tr><td>Replace Windows Server 2012 R2 and 2016</td>
-<td class="warn">2027-01-12</td></tr><tr><td>Upgrade ClickHouse to 26.3 LTS</td>
-<td class="warn">2027-01-31</td></tr><tr><td>ONTAP upgrade before 2027-01-31</td>
+<td class="warn">2026-12-31</td></tr><tr><td>ONTAP upgrade before 2027-01-31</td>
+<td class="warn">2027-01-15</td></tr><tr><td>Upgrade ClickHouse to a supported LTS</td>
 <td class="warn">2027-01-31</td></tr><tr><td>Migrate SQL Server 2016 instances</td>
-<td class="warn">2027-03-31</td></tr><tr><td>Network OS refresh (IOS XE 17.12, PAN-OS 11.1)</td>
+<td class="warn">2027-03-31</td></tr><tr><td>Network OS refresh to current releases</td>
 <td class="warn">2027-03-31</td></tr></tbody></table></section>
 </div>
+
+
+
+
 
 
 

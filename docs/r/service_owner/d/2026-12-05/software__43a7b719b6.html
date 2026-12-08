@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>466</b><span>Installations</span></div>
-  <div class="kpi bad"><b>10</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>233</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>720</b><span>Installations</span></div>
+  <div class="kpi bad"><b>79</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>298</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=TYO-OF&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">17</td>
+<td class="small"><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=TYO-OF&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">10</td>
+<td class="num">17</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=TYO-OF&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">45</td>
+<td class="small"><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">233</td>
+<td class="num">298</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">223</td>
+<td class="num">343</td>
 <td class="small"><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,7 +158,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">223</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">343</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09137">TYO-NB-00001</a></td>
@@ -148,7 +170,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09139-SW-M365APPS">CS-AST-09139-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09140">TYO-NB-00004</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09140-SW-M365APPS">CS-AST-09140-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09142">TYO-NB-00006</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09140-SW-M365APPS">CS-AST-09140-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09141">TYO-NB-00005</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09141-SW-M365APPS">CS-AST-09141-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09142">TYO-NB-00006</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09142-SW-M365APPS">CS-AST-09142-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09143">TYO-NB-00007</a></td>
@@ -171,14 +196,20 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09148-SW-M365APPS">CS-AST-09148-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09149">TYO-NB-00013</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09149-SW-M365APPS">CS-AST-09149-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09150">TYO-NB-00014</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09149-SW-M365APPS">CS-AST-09149-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09151">TYO-NB-00015</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09150-SW-M365APPS">CS-AST-09150-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09151">TYO-NB-00015</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09151-SW-M365APPS">CS-AST-09151-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09152">TYO-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09152-SW-M365APPS">CS-AST-09152-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09154">TYO-NB-00018</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09152-SW-M365APPS">CS-AST-09152-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09153">TYO-NB-00017</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09153-SW-M365APPS">CS-AST-09153-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09154">TYO-NB-00018</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09154-SW-M365APPS">CS-AST-09154-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09155">TYO-NB-00019</a></td>
@@ -190,28 +221,52 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09156-SW-M365APPS">CS-AST-09156-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09157">TYO-NB-00021</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09157-SW-M365APPS">CS-AST-09157-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09159">TYO-NB-00023</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09157-SW-M365APPS">CS-AST-09157-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09158">TYO-NB-00022</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09158-SW-M365APPS">CS-AST-09158-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09159">TYO-NB-00023</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09159-SW-M365APPS">CS-AST-09159-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09160">TYO-NB-00024</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09160-SW-M365APPS">CS-AST-09160-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09162">TYO-NB-00026</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09160-SW-M365APPS">CS-AST-09160-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09161">TYO-NB-00025</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09161-SW-M365APPS">CS-AST-09161-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09162">TYO-NB-00026</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09162-SW-M365APPS">CS-AST-09162-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09163">TYO-NB-00027</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09163-SW-M365APPS">CS-AST-09163-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09166">TYO-NB-00030</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09163-SW-M365APPS">CS-AST-09163-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09164">TYO-NB-00028</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09166-SW-M365APPS">CS-AST-09166-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09171">TYO-NB-00035</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09164-SW-M365APPS">CS-AST-09164-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09165">TYO-NB-00029</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09165-SW-M365APPS">CS-AST-09165-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09166">TYO-NB-00030</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09166-SW-M365APPS">CS-AST-09166-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09167">TYO-NB-00031</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09167-SW-M365APPS">CS-AST-09167-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09169">TYO-NB-00033</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09169-SW-M365APPS">CS-AST-09169-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09170">TYO-NB-00034</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09170-SW-M365APPS">CS-AST-09170-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09171">TYO-NB-00035</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09171-SW-M365APPS">CS-AST-09171-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09172">TYO-NB-00036</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09172-SW-M365APPS">CS-AST-09172-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09174">TYO-NB-00038</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09172-SW-M365APPS">CS-AST-09172-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09173">TYO-NB-00037</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09173-SW-M365APPS">CS-AST-09173-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09174">TYO-NB-00038</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09174-SW-M365APPS">CS-AST-09174-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09175">TYO-NB-00039</a></td>
@@ -223,13 +278,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09176-SW-M365APPS">CS-AST-09176-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09177">TYO-NB-00041</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09177-SW-M365APPS">CS-AST-09177-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09180">TYO-NB-00044</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09177-SW-M365APPS">CS-AST-09177-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09178">TYO-NB-00042</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09178-SW-M365APPS">CS-AST-09178-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09179">TYO-NB-00043</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09179-SW-M365APPS">CS-AST-09179-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09180">TYO-NB-00044</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09180-SW-M365APPS">CS-AST-09180-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09181">TYO-NB-00045</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09181-SW-M365APPS">CS-AST-09181-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09184">TYO-NB-00048</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09181-SW-M365APPS">CS-AST-09181-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09182">TYO-NB-00046</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09182-SW-M365APPS">CS-AST-09182-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09183">TYO-NB-00047</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09183-SW-M365APPS">CS-AST-09183-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09184">TYO-NB-00048</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09184-SW-M365APPS">CS-AST-09184-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09185">TYO-NB-00049</a></td>
@@ -243,8 +310,11 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09187-SW-M365APPS">CS-AST-09187-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09188">TYO-NB-00052</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09188-SW-M365APPS">CS-AST-09188-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09190">TYO-NB-00054</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09188-SW-M365APPS">CS-AST-09188-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09189">TYO-NB-00053</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09189-SW-M365APPS">CS-AST-09189-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09190">TYO-NB-00054</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09190-SW-M365APPS">CS-AST-09190-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09191">TYO-NB-00055</a></td>
@@ -255,44 +325,80 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09192-SW-M365APPS">CS-AST-09192-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09193">TYO-NB-00057</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09193-SW-M365APPS">CS-AST-09193-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09195">TYO-NB-00059</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09193-SW-M365APPS">CS-AST-09193-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09194">TYO-NB-00058</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09195-SW-M365APPS">CS-AST-09195-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09199">TYO-NB-00063</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09194-SW-M365APPS">CS-AST-09194-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09195">TYO-NB-00059</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09199-SW-M365APPS">CS-AST-09199-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09202">TYO-NB-00066</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09195-SW-M365APPS">CS-AST-09195-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09196">TYO-NB-00060</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09202-SW-M365APPS">CS-AST-09202-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09205">TYO-NB-00069</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09196-SW-M365APPS">CS-AST-09196-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09197">TYO-NB-00061</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09205-SW-M365APPS">CS-AST-09205-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09208">TYO-NB-00072</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09197-SW-M365APPS">CS-AST-09197-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09198">TYO-NB-00062</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09198-SW-M365APPS">CS-AST-09198-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09199">TYO-NB-00063</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09199-SW-M365APPS">CS-AST-09199-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09201">TYO-NB-00065</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09201-SW-M365APPS">CS-AST-09201-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09202">TYO-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09202-SW-M365APPS">CS-AST-09202-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09203">TYO-NB-00067</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09203-SW-M365APPS">CS-AST-09203-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09204">TYO-NB-00068</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09204-SW-M365APPS">CS-AST-09204-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09205">TYO-NB-00069</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09205-SW-M365APPS">CS-AST-09205-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09206">TYO-NB-00070</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09206-SW-M365APPS">CS-AST-09206-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09207">TYO-NB-00071</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09207-SW-M365APPS">CS-AST-09207-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09208">TYO-NB-00072</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09208-SW-M365APPS">CS-AST-09208-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09209">TYO-NB-00073</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09209-SW-M365APPS">CS-AST-09209-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09210">TYO-NB-00074</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09210-SW-M365APPS">CS-AST-09210-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09211">TYO-NB-00075</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
+<td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09211-SW-M365APPS">CS-AST-09211-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09212">TYO-NB-00076</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09212-SW-M365APPS">CS-AST-09212-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09213">TYO-NB-00077</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09213-SW-M365APPS">CS-AST-09213-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09215">TYO-NB-00079</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09213-SW-M365APPS">CS-AST-09213-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09214">TYO-NB-00078</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09215-SW-M365APPS">CS-AST-09215-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09218">TYO-NB-00082</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09214-SW-M365APPS">CS-AST-09214-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09215">TYO-NB-00079</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09218-SW-M365APPS">CS-AST-09218-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09220">TYO-NB-00084</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09215-SW-M365APPS">CS-AST-09215-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09216">TYO-NB-00080</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09216-SW-M365APPS">CS-AST-09216-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09218">TYO-NB-00082</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09218-SW-M365APPS">CS-AST-09218-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09219">TYO-NB-00083</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09219-SW-M365APPS">CS-AST-09219-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09220">TYO-NB-00084</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09220-SW-M365APPS">CS-AST-09220-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09221">TYO-NB-00085</a></td>
@@ -307,10 +413,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09223-SW-M365APPS">CS-AST-09223-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09224">TYO-NB-00088</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09224-SW-M365APPS">CS-AST-09224-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09226">TYO-NB-00090</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09224-SW-M365APPS">CS-AST-09224-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09225">TYO-NB-00089</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09226-SW-M365APPS">CS-AST-09226-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09228">TYO-NB-00092</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09225-SW-M365APPS">CS-AST-09225-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09226">TYO-NB-00090</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09226-SW-M365APPS">CS-AST-09226-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09227">TYO-NB-00091</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09227-SW-M365APPS">CS-AST-09227-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09228">TYO-NB-00092</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09228-SW-M365APPS">CS-AST-09228-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09229">TYO-NB-00093</a></td>
@@ -321,11 +433,20 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09230-SW-M365APPS">CS-AST-09230-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09231">TYO-NB-00095</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09231-SW-M365APPS">CS-AST-09231-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09233">TYO-NB-00097</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09231-SW-M365APPS">CS-AST-09231-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09232">TYO-NB-00096</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09233-SW-M365APPS">CS-AST-09233-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09236">TYO-NB-00100</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09232-SW-M365APPS">CS-AST-09232-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09233">TYO-NB-00097</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09233-SW-M365APPS">CS-AST-09233-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09234">TYO-NB-00098</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09234-SW-M365APPS">CS-AST-09234-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09235">TYO-NB-00099</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09235-SW-M365APPS">CS-AST-09235-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09236">TYO-NB-00100</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09236-SW-M365APPS">CS-AST-09236-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09237">TYO-NB-00101</a></td>
@@ -343,7 +464,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09240-SW-M365APPS">CS-AST-09240-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09241">TYO-NB-00105</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09241-SW-M365APPS">CS-AST-09241-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09247">TYO-NB-00111</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09241-SW-M365APPS">CS-AST-09241-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09242">TYO-NB-00106</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09242-SW-M365APPS">CS-AST-09242-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09243">TYO-NB-00107</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09243-SW-M365APPS">CS-AST-09243-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09244">TYO-NB-00108</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09244-SW-M365APPS">CS-AST-09244-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09245">TYO-NB-00109</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09245-SW-M365APPS">CS-AST-09245-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09247">TYO-NB-00111</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09247-SW-M365APPS">CS-AST-09247-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09248">TYO-NB-00112</a></td>
@@ -352,28 +485,37 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09248-SW-M365APPS">CS-AST-09248-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09249">TYO-NB-00113</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09249-SW-M365APPS">CS-AST-09249-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09251">TYO-NB-00115</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09249-SW-M365APPS">CS-AST-09249-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09250">TYO-NB-00114</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09251-SW-M365APPS">CS-AST-09251-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09253">TYO-NB-00117</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09250-SW-M365APPS">CS-AST-09250-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09251">TYO-NB-00115</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09251-SW-M365APPS">CS-AST-09251-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09252">TYO-NB-00116</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09252-SW-M365APPS">CS-AST-09252-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09253">TYO-NB-00117</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09253-SW-M365APPS">CS-AST-09253-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09254">TYO-NB-00118</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09254-SW-M365APPS">CS-AST-09254-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09255">TYO-NB-00119</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09255-SW-M365APPS">CS-AST-09255-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09256">TYO-NB-00120</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09254-SW-M365APPS">CS-AST-09254-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09256">TYO-NB-00120</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09256-SW-M365APPS">CS-AST-09256-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09257">TYO-NB-00121</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09257-SW-M365APPS">CS-AST-09257-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09259">TYO-NB-00123</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09257-SW-M365APPS">CS-AST-09257-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09258">TYO-NB-00122</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09259-SW-M365APPS">CS-AST-09259-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09262">TYO-NB-00126</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09258-SW-M365APPS">CS-AST-09258-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09259">TYO-NB-00123</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09259-SW-M365APPS">CS-AST-09259-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09260">TYO-NB-00124</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09260-SW-M365APPS">CS-AST-09260-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09262">TYO-NB-00126</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09262-SW-M365APPS">CS-AST-09262-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09263">TYO-NB-00127</a></td>
@@ -382,10 +524,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09263-SW-M365APPS">CS-AST-09263-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09264">TYO-NB-00128</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09264-SW-M365APPS">CS-AST-09264-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09266">TYO-NB-00130</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09264-SW-M365APPS">CS-AST-09264-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09265">TYO-NB-00129</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09266-SW-M365APPS">CS-AST-09266-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09268">TYO-NB-00132</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09265-SW-M365APPS">CS-AST-09265-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09266">TYO-NB-00130</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09266-SW-M365APPS">CS-AST-09266-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09267">TYO-NB-00131</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09267-SW-M365APPS">CS-AST-09267-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09268">TYO-NB-00132</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09268-SW-M365APPS">CS-AST-09268-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09269">TYO-NB-00133</a></td>
@@ -394,48 +542,93 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09269-SW-M365APPS">CS-AST-09269-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09270">TYO-NB-00134</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09270-SW-M365APPS">CS-AST-09270-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09272">TYO-NB-00136</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09270-SW-M365APPS">CS-AST-09270-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09271">TYO-NB-00135</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09271-SW-M365APPS">CS-AST-09271-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09272">TYO-NB-00136</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09272-SW-M365APPS">CS-AST-09272-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09273">TYO-NB-00137</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09273-SW-M365APPS">CS-AST-09273-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09275">TYO-NB-00139</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09273-SW-M365APPS">CS-AST-09273-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09274">TYO-NB-00138</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09275-SW-M365APPS">CS-AST-09275-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09278">TYO-NB-00142</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09274-SW-M365APPS">CS-AST-09274-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09275">TYO-NB-00139</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09275-SW-M365APPS">CS-AST-09275-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09276">TYO-NB-00140</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09276-SW-M365APPS">CS-AST-09276-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09277">TYO-NB-00141</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09277-SW-M365APPS">CS-AST-09277-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09278">TYO-NB-00142</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09278-SW-M365APPS">CS-AST-09278-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09279">TYO-NB-00143</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09279-SW-M365APPS">CS-AST-09279-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09280">TYO-NB-00144</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09279-SW-M365APPS">CS-AST-09279-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09283">TYO-NB-00147</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09280-SW-M365APPS">CS-AST-09280-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09281">TYO-NB-00145</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09281-SW-M365APPS">CS-AST-09281-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09282">TYO-NB-00146</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09282-SW-M365APPS">CS-AST-09282-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09283">TYO-NB-00147</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09283-SW-M365APPS">CS-AST-09283-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09284">TYO-NB-00148</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09284-SW-M365APPS">CS-AST-09284-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09287">TYO-NB-00151</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09284-SW-M365APPS">CS-AST-09284-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09285">TYO-NB-00149</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09285-SW-M365APPS">CS-AST-09285-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09286">TYO-NB-00150</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09286-SW-M365APPS">CS-AST-09286-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09287">TYO-NB-00151</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09287-SW-M365APPS">CS-AST-09287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09288">TYO-NB-00152</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09288-SW-M365APPS">CS-AST-09288-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09291">TYO-NB-00155</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09288-SW-M365APPS">CS-AST-09288-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09289">TYO-NB-00153</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09291-SW-M365APPS">CS-AST-09291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09295">TYO-NB-00159</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09289-SW-M365APPS">CS-AST-09289-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09290">TYO-NB-00154</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09295-SW-M365APPS">CS-AST-09295-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09298">TYO-NB-00162</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09290-SW-M365APPS">CS-AST-09290-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09291">TYO-NB-00155</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09298-SW-M365APPS">CS-AST-09298-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09299">TYO-NB-00163</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09291-SW-M365APPS">CS-AST-09291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09292">TYO-NB-00156</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09292-SW-M365APPS">CS-AST-09292-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09293">TYO-NB-00157</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09293-SW-M365APPS">CS-AST-09293-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09294">TYO-NB-00158</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09294-SW-M365APPS">CS-AST-09294-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09295">TYO-NB-00159</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09295-SW-M365APPS">CS-AST-09295-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09296">TYO-NB-00160</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09296-SW-M365APPS">CS-AST-09296-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09297">TYO-NB-00161</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09297-SW-M365APPS">CS-AST-09297-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09299">TYO-NB-00163</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09299-SW-M365APPS">CS-AST-09299-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09300">TYO-NB-00164</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09300-SW-M365APPS">CS-AST-09300-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09301">TYO-NB-00165</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
@@ -445,7 +638,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09302-SW-M365APPS">CS-AST-09302-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09303">TYO-NB-00167</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09303-SW-M365APPS">CS-AST-09303-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09305">TYO-NB-00169</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09303-SW-M365APPS">CS-AST-09303-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09304">TYO-NB-00168</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09304-SW-M365APPS">CS-AST-09304-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09305">TYO-NB-00169</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09305-SW-M365APPS">CS-AST-09305-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09306">TYO-NB-00170</a></td>
@@ -457,16 +653,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09307-SW-M365APPS">CS-AST-09307-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09308">TYO-NB-00172</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09308-SW-M365APPS">CS-AST-09308-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09310">TYO-NB-00174</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09308-SW-M365APPS">CS-AST-09308-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09309">TYO-NB-00173</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09310-SW-M365APPS">CS-AST-09310-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09311">TYO-NB-00175</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09309-SW-M365APPS">CS-AST-09309-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09311">TYO-NB-00175</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09311-SW-M365APPS">CS-AST-09311-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09312">TYO-NB-00176</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09312-SW-M365APPS">CS-AST-09312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09318">TYO-NB-00182</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09312-SW-M365APPS">CS-AST-09312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09313">TYO-NB-00177</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09313-SW-M365APPS">CS-AST-09313-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09314">TYO-NB-00178</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09314-SW-M365APPS">CS-AST-09314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09315">TYO-NB-00179</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09315-SW-M365APPS">CS-AST-09315-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09316">TYO-NB-00180</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09316-SW-M365APPS">CS-AST-09316-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09317">TYO-NB-00181</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09317-SW-M365APPS">CS-AST-09317-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09318">TYO-NB-00182</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09318-SW-M365APPS">CS-AST-09318-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09319">TYO-NB-00183</a></td>
@@ -484,7 +695,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09323-SW-M365APPS">CS-AST-09323-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09324">TYO-NB-00188</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09324-SW-M365APPS">CS-AST-09324-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09326">TYO-NB-00190</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09324-SW-M365APPS">CS-AST-09324-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09325">TYO-NB-00189</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09325-SW-M365APPS">CS-AST-09325-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09326">TYO-NB-00190</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09326-SW-M365APPS">CS-AST-09326-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09327">TYO-NB-00191</a></td>
@@ -492,26 +706,47 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09327-SW-M365APPS">CS-AST-09327-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09328">TYO-NB-00192</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09328-SW-M365APPS">CS-AST-09328-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09329">TYO-NB-00193</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09329-SW-M365APPS">CS-AST-09329-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09332">TYO-NB-00196</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09329-SW-M365APPS">CS-AST-09329-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09331">TYO-NB-00195</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09332-SW-M365APPS">CS-AST-09332-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09335">TYO-NB-00199</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09331-SW-M365APPS">CS-AST-09331-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09332">TYO-NB-00196</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09332-SW-M365APPS">CS-AST-09332-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09333">TYO-NB-00197</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09333-SW-M365APPS">CS-AST-09333-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09334">TYO-NB-00198</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09334-SW-M365APPS">CS-AST-09334-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09335">TYO-NB-00199</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09335-SW-M365APPS">CS-AST-09335-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09336">TYO-NB-00200</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09336-SW-M365APPS">CS-AST-09336-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09338">TYO-NB-00202</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09336-SW-M365APPS">CS-AST-09336-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09337">TYO-NB-00201</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09337-SW-M365APPS">CS-AST-09337-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09338">TYO-NB-00202</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09338-SW-M365APPS">CS-AST-09338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09339">TYO-NB-00203</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09339-SW-M365APPS">CS-AST-09339-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09343">TYO-NB-00207</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09339-SW-M365APPS">CS-AST-09339-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09340">TYO-NB-00204</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09340-SW-M365APPS">CS-AST-09340-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09341">TYO-NB-00205</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09341-SW-M365APPS">CS-AST-09341-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09342">TYO-NB-00206</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09342-SW-M365APPS">CS-AST-09342-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09343">TYO-NB-00207</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09343-SW-M365APPS">CS-AST-09343-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09344">TYO-NB-00208</a></td>
@@ -541,22 +776,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09353-SW-M365APPS">CS-AST-09353-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09354">TYO-NB-00218</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09354-SW-M365APPS">CS-AST-09354-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09356">TYO-NB-00220</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09354-SW-M365APPS">CS-AST-09354-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09355">TYO-NB-00219</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09355-SW-M365APPS">CS-AST-09355-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09356">TYO-NB-00220</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09356-SW-M365APPS">CS-AST-09356-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09357">TYO-NB-00221</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09357-SW-M365APPS">CS-AST-09357-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09359">TYO-NB-00223</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09357-SW-M365APPS">CS-AST-09357-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09358">TYO-NB-00222</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09359-SW-M365APPS">CS-AST-09359-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09363">TYO-NB-00227</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09358-SW-M365APPS">CS-AST-09358-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09359">TYO-NB-00223</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09359-SW-M365APPS">CS-AST-09359-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09360">TYO-NB-00224</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09360-SW-M365APPS">CS-AST-09360-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09361">TYO-NB-00225</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09361-SW-M365APPS">CS-AST-09361-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09362">TYO-NB-00226</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09362-SW-M365APPS">CS-AST-09362-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09363">TYO-NB-00227</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09363-SW-M365APPS">CS-AST-09363-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09364">TYO-NB-00228</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09364-SW-M365APPS">CS-AST-09364-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09367">TYO-NB-00231</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09364-SW-M365APPS">CS-AST-09364-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09365">TYO-NB-00229</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09365-SW-M365APPS">CS-AST-09365-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09366">TYO-NB-00230</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09366-SW-M365APPS">CS-AST-09366-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09367">TYO-NB-00231</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09367-SW-M365APPS">CS-AST-09367-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09368">TYO-NB-00232</a></td>
@@ -570,7 +826,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09370-SW-M365APPS">CS-AST-09370-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09371">TYO-NB-00235</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09371-SW-M365APPS">CS-AST-09371-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09372">TYO-NB-00236</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
@@ -586,28 +842,55 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09375-SW-M365APPS">CS-AST-09375-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09376">TYO-NB-00240</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09376-SW-M365APPS">CS-AST-09376-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09379">TYO-NB-00243</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09376-SW-M365APPS">CS-AST-09376-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09377">TYO-NB-00241</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09379-SW-M365APPS">CS-AST-09379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09381">TYO-NB-00245</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09377-SW-M365APPS">CS-AST-09377-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09378">TYO-NB-00242</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09378-SW-M365APPS">CS-AST-09378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09379">TYO-NB-00243</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09379-SW-M365APPS">CS-AST-09379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09380">TYO-NB-00244</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09380-SW-M365APPS">CS-AST-09380-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09381">TYO-NB-00245</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09381-SW-M365APPS">CS-AST-09381-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09382">TYO-NB-00246</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09382-SW-M365APPS">CS-AST-09382-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09385">TYO-NB-00249</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09382-SW-M365APPS">CS-AST-09382-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09383">TYO-NB-00247</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09385-SW-M365APPS">CS-AST-09385-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09387">TYO-NB-00251</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09383-SW-M365APPS">CS-AST-09383-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09384">TYO-NB-00248</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09387-SW-M365APPS">CS-AST-09387-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09391">TYO-NB-00255</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09384-SW-M365APPS">CS-AST-09384-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09385">TYO-NB-00249</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09385-SW-M365APPS">CS-AST-09385-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09386">TYO-NB-00250</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09386-SW-M365APPS">CS-AST-09386-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09387">TYO-NB-00251</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09387-SW-M365APPS">CS-AST-09387-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09388">TYO-NB-00252</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09388-SW-M365APPS">CS-AST-09388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09389">TYO-NB-00253</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09389-SW-M365APPS">CS-AST-09389-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09391">TYO-NB-00255</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09391-SW-M365APPS">CS-AST-09391-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09392">TYO-NB-00256</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09392-SW-M365APPS">CS-AST-09392-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09394">TYO-NB-00258</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09392-SW-M365APPS">CS-AST-09392-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09393">TYO-NB-00257</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09393-SW-M365APPS">CS-AST-09393-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09394">TYO-NB-00258</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09394-SW-M365APPS">CS-AST-09394-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09395">TYO-NB-00259</a></td>
@@ -628,13 +911,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09399-SW-M365APPS">CS-AST-09399-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09400">TYO-NB-00264</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09400-SW-M365APPS">CS-AST-09400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09403">TYO-NB-00267</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09400-SW-M365APPS">CS-AST-09400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09401">TYO-NB-00265</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09403-SW-M365APPS">CS-AST-09403-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09406">TYO-NB-00270</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09401-SW-M365APPS">CS-AST-09401-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09402">TYO-NB-00266</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09406-SW-M365APPS">CS-AST-09406-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09408">TYO-NB-00272</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09402-SW-M365APPS">CS-AST-09402-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09403">TYO-NB-00267</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09403-SW-M365APPS">CS-AST-09403-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09404">TYO-NB-00268</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09404-SW-M365APPS">CS-AST-09404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09405">TYO-NB-00269</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09405-SW-M365APPS">CS-AST-09405-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09406">TYO-NB-00270</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09406-SW-M365APPS">CS-AST-09406-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09407">TYO-NB-00271</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09407-SW-M365APPS">CS-AST-09407-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09408">TYO-NB-00272</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09408-SW-M365APPS">CS-AST-09408-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09409">TYO-NB-00273</a></td>
@@ -649,34 +947,61 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09411-SW-M365APPS">CS-AST-09411-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09412">TYO-NB-00276</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09412-SW-M365APPS">CS-AST-09412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09416">TYO-NB-00280</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09412-SW-M365APPS">CS-AST-09412-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09413">TYO-NB-00277</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09413-SW-M365APPS">CS-AST-09413-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09414">TYO-NB-00278</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09414-SW-M365APPS">CS-AST-09414-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09415">TYO-NB-00279</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09415-SW-M365APPS">CS-AST-09415-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09416">TYO-NB-00280</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09416-SW-M365APPS">CS-AST-09416-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09417">TYO-NB-00281</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09417-SW-M365APPS">CS-AST-09417-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09419">TYO-NB-00283</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09417-SW-M365APPS">CS-AST-09417-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09418">TYO-NB-00282</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09418-SW-M365APPS">CS-AST-09418-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09419">TYO-NB-00283</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09419-SW-M365APPS">CS-AST-09419-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09420">TYO-NB-00284</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09420-SW-M365APPS">CS-AST-09420-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09421">TYO-NB-00285</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09421-SW-M365APPS">CS-AST-09421-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09422">TYO-NB-00286</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09422-SW-M365APPS">CS-AST-09422-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09427">TYO-NB-00291</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09422-SW-M365APPS">CS-AST-09422-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09423">TYO-NB-00287</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09427-SW-M365APPS">CS-AST-09427-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09428">TYO-NB-00292</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09423-SW-M365APPS">CS-AST-09423-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09424">TYO-NB-00288</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09428-SW-M365APPS">CS-AST-09428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09430">TYO-NB-00294</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09424-SW-M365APPS">CS-AST-09424-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09425">TYO-NB-00289</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09430-SW-M365APPS">CS-AST-09430-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09432">TYO-NB-00296</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09425-SW-M365APPS">CS-AST-09425-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09426">TYO-NB-00290</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09426-SW-M365APPS">CS-AST-09426-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09428">TYO-NB-00292</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09428-SW-M365APPS">CS-AST-09428-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09429">TYO-NB-00293</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09429-SW-M365APPS">CS-AST-09429-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09430">TYO-NB-00294</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09430-SW-M365APPS">CS-AST-09430-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09431">TYO-NB-00295</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09431-SW-M365APPS">CS-AST-09431-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09432">TYO-NB-00296</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09432-SW-M365APPS">CS-AST-09432-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09433">TYO-NB-00297</a></td>
@@ -688,19 +1013,31 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09434-SW-M365APPS">CS-AST-09434-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09435">TYO-NB-00299</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09435-SW-M365APPS">CS-AST-09435-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09437">TYO-NB-00301</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09435-SW-M365APPS">CS-AST-09435-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09436">TYO-NB-00300</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09437-SW-M365APPS">CS-AST-09437-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09439">TYO-NB-00303</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09436-SW-M365APPS">CS-AST-09436-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09437">TYO-NB-00301</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09439-SW-M365APPS">CS-AST-09439-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09441">TYO-NB-00305</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09437-SW-M365APPS">CS-AST-09437-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09438">TYO-NB-00302</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09438-SW-M365APPS">CS-AST-09438-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09439">TYO-NB-00303</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09439-SW-M365APPS">CS-AST-09439-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09440">TYO-NB-00304</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09440-SW-M365APPS">CS-AST-09440-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09441">TYO-NB-00305</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09441-SW-M365APPS">CS-AST-09441-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09442">TYO-NB-00306</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09442-SW-M365APPS">CS-AST-09442-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09444">TYO-NB-00308</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09442-SW-M365APPS">CS-AST-09442-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09443">TYO-NB-00307</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09443-SW-M365APPS">CS-AST-09443-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09444">TYO-NB-00308</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09444-SW-M365APPS">CS-AST-09444-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09445">TYO-NB-00309</a></td>
@@ -712,39 +1049,54 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09446-SW-M365APPS">CS-AST-09446-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09447">TYO-NB-00311</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09447-SW-M365APPS">CS-AST-09447-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09450">TYO-NB-00314</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09447-SW-M365APPS">CS-AST-09447-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09448">TYO-NB-00312</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09450-SW-M365APPS">CS-AST-09450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09451">TYO-NB-00315</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09448-SW-M365APPS">CS-AST-09448-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09449">TYO-NB-00313</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09451-SW-M365APPS">CS-AST-09451-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09452">TYO-NB-00316</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09449-SW-M365APPS">CS-AST-09449-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09450">TYO-NB-00314</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09450-SW-M365APPS">CS-AST-09450-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09452">TYO-NB-00316</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09452-SW-M365APPS">CS-AST-09452-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09453">TYO-NB-00317</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09453-SW-M365APPS">CS-AST-09453-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09455">TYO-NB-00319</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09453-SW-M365APPS">CS-AST-09453-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09454">TYO-NB-00318</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09455-SW-M365APPS">CS-AST-09455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09458">TYO-NB-00322</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09454-SW-M365APPS">CS-AST-09454-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09455">TYO-NB-00319</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09455-SW-M365APPS">CS-AST-09455-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09456">TYO-NB-00320</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09456-SW-M365APPS">CS-AST-09456-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09457">TYO-NB-00321</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09457-SW-M365APPS">CS-AST-09457-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09458">TYO-NB-00322</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09458-SW-M365APPS">CS-AST-09458-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09460">TYO-NB-00324</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09460-SW-M365APPS">CS-AST-09460-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09461">TYO-NB-00325</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09461-SW-M365APPS">CS-AST-09461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09463">TYO-NB-00327</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09461-SW-M365APPS">CS-AST-09461-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09462">TYO-NB-00326</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09462-SW-M365APPS">CS-AST-09462-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09463">TYO-NB-00327</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09463-SW-M365APPS">CS-AST-09463-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09464">TYO-NB-00328</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-deployed">Deployed</span></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09464-SW-M365APPS">CS-AST-09464-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09465">TYO-NB-00329</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
+<td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09465-SW-M365APPS">CS-AST-09465-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09466">TYO-NB-00330</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
@@ -760,7 +1112,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09469-SW-M365APPS">CS-AST-09469-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09470">TYO-NB-00334</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09470-SW-M365APPS">CS-AST-09470-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09474">TYO-NB-00338</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09470-SW-M365APPS">CS-AST-09470-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09471">TYO-NB-00335</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09471-SW-M365APPS">CS-AST-09471-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09472">TYO-NB-00336</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09472-SW-M365APPS">CS-AST-09472-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09473">TYO-NB-00337</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09473-SW-M365APPS">CS-AST-09473-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09474">TYO-NB-00338</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09474-SW-M365APPS">CS-AST-09474-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09475">TYO-NB-00339</a></td>
@@ -769,7 +1130,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09475-SW-M365APPS">CS-AST-09475-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09476">TYO-NB-00340</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09476-SW-M365APPS">CS-AST-09476-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09479">TYO-NB-00343</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09476-SW-M365APPS">CS-AST-09476-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09477">TYO-NB-00341</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09477-SW-M365APPS">CS-AST-09477-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09478">TYO-NB-00342</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09478-SW-M365APPS">CS-AST-09478-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09479">TYO-NB-00343</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09479-SW-M365APPS">CS-AST-09479-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09480">TYO-NB-00344</a></td>
@@ -778,13 +1145,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09480-SW-M365APPS">CS-AST-09480-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09481">TYO-NB-00345</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09481-SW-M365APPS">CS-AST-09481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09483">TYO-NB-00347</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09481-SW-M365APPS">CS-AST-09481-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09482">TYO-NB-00346</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09483-SW-M365APPS">CS-AST-09483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09485">TYO-NB-00349</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09482-SW-M365APPS">CS-AST-09482-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09483">TYO-NB-00347</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09485-SW-M365APPS">CS-AST-09485-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09487">TYO-NB-00351</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09483-SW-M365APPS">CS-AST-09483-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09484">TYO-NB-00348</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09484-SW-M365APPS">CS-AST-09484-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09485">TYO-NB-00349</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09485-SW-M365APPS">CS-AST-09485-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09486">TYO-NB-00350</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09486-SW-M365APPS">CS-AST-09486-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09487">TYO-NB-00351</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09487-SW-M365APPS">CS-AST-09487-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09488">TYO-NB-00352</a></td>
@@ -796,15 +1172,21 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09489-SW-M365APPS">CS-AST-09489-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09490">TYO-NB-00354</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09490-SW-M365APPS">CS-AST-09490-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09492">TYO-NB-00356</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09490-SW-M365APPS">CS-AST-09490-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09491">TYO-NB-00355</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09491-SW-M365APPS">CS-AST-09491-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09492">TYO-NB-00356</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09492-SW-M365APPS">CS-AST-09492-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09493">TYO-NB-00357</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09493-SW-M365APPS">CS-AST-09493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09495">TYO-NB-00359</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09493-SW-M365APPS">CS-AST-09493-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09494">TYO-NB-00358</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09494-SW-M365APPS">CS-AST-09494-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09495">TYO-NB-00359</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-09495-SW-M365APPS">CS-AST-09495-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-09496">TYO-NB-00360</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>

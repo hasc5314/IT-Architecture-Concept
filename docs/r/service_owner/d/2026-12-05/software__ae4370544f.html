@@ -75,10 +75,10 @@
 <p class="muted">All operating systems (servers, clients, switches, routers, firewalls, storage) and installed products from the CMDB,
 linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "soon" = EoL by 2027-12-05.</p>
 <div class="kpis">
-  <div class="kpi"><b>3</b><span>Products / versions</span></div>
-  <div class="kpi"><b>226</b><span>Installations</span></div>
-  <div class="kpi bad"><b>2</b><span>Installations EoL</span></div>
-  <div class="kpi warn"><b>113</b><span>EoL within 12 months</span></div>
+  <div class="kpi"><b>5</b><span>Products / versions</span></div>
+  <div class="kpi"><b>360</b><span>Installations</span></div>
+  <div class="kpi bad"><b>37</b><span>Installations EoL</span></div>
+  <div class="kpi warn"><b>147</b><span>EoL within 12 months</span></div>
 </div>
 <form class="toolbar" method="get">
   <input type="search" name="q" value="" placeholder="Product or vendor …">
@@ -101,14 +101,36 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <thead><tr><th>Product / version</th><th>Type</th><th>Category</th><th>Vendor</th><th>Platform</th><th class="num">Installations</th>
 <th>Locations</th><th>Phase</th><th>Phase out</th><th>End of life</th><th class="num">Days</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=VIE-OF&itc=ITC-W10-22H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">13</td>
+<td class="small"><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2025-10-14</td>
+<td><b>2025-10-14</b></td><td class="num">-417</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
 <tr onclick="if(event.target.tagName!=='A')location.href='?loc=VIE-OF&itc=ITC-OFFLTSC21#detail'" >
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">2</td>
+<td class="num">4</td>
 <td class="small"><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-10-13</td>
 <td><b>2026-10-13</b></td><td class="num">-53</td>
+<td><span class="chip bad">EoL</span></td>
+<td class="muted small">EoL from endoflife.date</td></tr>
+
+<tr onclick="if(event.target.tagName!=='A')location.href='?loc=VIE-OF&itc=ITC-W11-23H2#detail'" >
+<td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td>OS</td><td>Operating Systems</td><td>Microsoft</td>
+<td><span class="chip">Client</span> </td>
+<td class="num">20</td>
+<td class="small"><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip ph-endOfLife">endOfLife</span></td><td>2026-11-10</td>
+<td><b>2026-11-10</b></td><td class="num">-25</td>
 <td><span class="chip bad">EoL</span></td>
 <td class="muted small">EoL from endoflife.date</td></tr>
 
@@ -116,7 +138,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td>OS</td><td>Operating Systems</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">113</td>
+<td class="num">147</td>
 <td class="small"><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td>2027-10-12</td>
 <td><b>2027-10-12</b></td><td class="num">311</td>
@@ -127,7 +149,7 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
 <td>Product</td><td>Productivity &amp; Collaboration Suites</td><td>Microsoft</td>
 <td><span class="chip">Client</span> </td>
-<td class="num">111</td>
+<td class="num">176</td>
 <td class="small"><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip ph-active">active</span></td><td></td>
 <td><b>–</b></td><td class="num"></td>
@@ -136,13 +158,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 </tbody></table></div>
 
 <section id="detail" style="margin-top:16px">
-<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">111</span> <span class="chip none">no EoL date</span></h2>
+<h2>Microsoft 365 Apps for enterprise Monthly Enterprise Channel <span class="count">176</span> <span class="chip none">no EoL date</span></h2>
 <p class="muted"></p>
 <table class="grid"><thead><tr><th>Asset</th><th>Device</th><th>Role</th><th>Location</th><th>Asset status</th><th>CI</th></tr></thead>
 <tbody><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02233">VIE-NB-00001</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02233-SW-M365APPS">CS-AST-02233-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02236">VIE-NB-00004</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02233-SW-M365APPS">CS-AST-02233-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02234">VIE-NB-00002</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02234-SW-M365APPS">CS-AST-02234-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02235">VIE-NB-00003</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02235-SW-M365APPS">CS-AST-02235-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02236">VIE-NB-00004</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02236-SW-M365APPS">CS-AST-02236-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02237">VIE-NB-00005</a></td>
@@ -151,19 +179,37 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02237-SW-M365APPS">CS-AST-02237-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02238">VIE-NB-00006</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02238-SW-M365APPS">CS-AST-02238-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02243">VIE-NB-00011</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02238-SW-M365APPS">CS-AST-02238-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02240">VIE-NB-00008</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02240-SW-M365APPS">CS-AST-02240-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02241">VIE-NB-00009</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02241-SW-M365APPS">CS-AST-02241-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02242">VIE-NB-00010</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02242-SW-M365APPS">CS-AST-02242-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02243">VIE-NB-00011</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02243-SW-M365APPS">CS-AST-02243-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02244">VIE-NB-00012</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02244-SW-M365APPS">CS-AST-02244-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02246">VIE-NB-00014</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02244-SW-M365APPS">CS-AST-02244-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02245">VIE-NB-00013</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02245-SW-M365APPS">CS-AST-02245-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02246">VIE-NB-00014</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02246-SW-M365APPS">CS-AST-02246-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02248">VIE-NB-00016</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02246-SW-M365APPS">CS-AST-02246-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02247">VIE-NB-00015</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02247-SW-M365APPS">CS-AST-02247-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02248">VIE-NB-00016</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02248-SW-M365APPS">CS-AST-02248-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02250">VIE-NB-00018</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02248-SW-M365APPS">CS-AST-02248-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02249">VIE-NB-00017</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02249-SW-M365APPS">CS-AST-02249-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02250">VIE-NB-00018</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02250-SW-M365APPS">CS-AST-02250-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02251">VIE-NB-00019</a></td>
@@ -175,13 +221,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02252-SW-M365APPS">CS-AST-02252-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02253">VIE-NB-00021</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02253-SW-M365APPS">CS-AST-02253-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02256">VIE-NB-00024</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02253-SW-M365APPS">CS-AST-02253-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02254">VIE-NB-00022</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02256-SW-M365APPS">CS-AST-02256-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02259">VIE-NB-00027</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02254-SW-M365APPS">CS-AST-02254-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02255">VIE-NB-00023</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02255-SW-M365APPS">CS-AST-02255-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02256">VIE-NB-00024</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02259-SW-M365APPS">CS-AST-02259-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02261">VIE-NB-00029</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02256-SW-M365APPS">CS-AST-02256-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02257">VIE-NB-00025</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02257-SW-M365APPS">CS-AST-02257-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02258">VIE-NB-00026</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02258-SW-M365APPS">CS-AST-02258-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02259">VIE-NB-00027</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02259-SW-M365APPS">CS-AST-02259-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02260">VIE-NB-00028</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02260-SW-M365APPS">CS-AST-02260-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02261">VIE-NB-00029</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02261-SW-M365APPS">CS-AST-02261-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02262">VIE-NB-00030</a></td>
@@ -199,13 +260,22 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02265-SW-M365APPS">CS-AST-02265-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02266">VIE-NB-00034</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02266-SW-M365APPS">CS-AST-02266-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02268">VIE-NB-00036</a></td>
-<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
-<td><span class="chip st-in-repair">In Repair</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02268-SW-M365APPS">CS-AST-02268-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02270">VIE-NB-00038</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02266-SW-M365APPS">CS-AST-02266-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02267">VIE-NB-00035</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02270-SW-M365APPS">CS-AST-02270-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02272">VIE-NB-00040</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02267-SW-M365APPS">CS-AST-02267-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02268">VIE-NB-00036</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02268-SW-M365APPS">CS-AST-02268-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02269">VIE-NB-00037</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02269-SW-M365APPS">CS-AST-02269-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02270">VIE-NB-00038</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02270-SW-M365APPS">CS-AST-02270-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02271">VIE-NB-00039</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02271-SW-M365APPS">CS-AST-02271-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02272">VIE-NB-00040</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02272-SW-M365APPS">CS-AST-02272-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02273">VIE-NB-00041</a></td>
@@ -220,25 +290,43 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02275-SW-M365APPS">CS-AST-02275-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02276">VIE-NB-00044</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02276-SW-M365APPS">CS-AST-02276-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02278">VIE-NB-00046</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02276-SW-M365APPS">CS-AST-02276-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02277">VIE-NB-00045</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02278-SW-M365APPS">CS-AST-02278-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02280">VIE-NB-00048</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02277-SW-M365APPS">CS-AST-02277-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02278">VIE-NB-00046</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02280-SW-M365APPS">CS-AST-02280-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02282">VIE-NB-00050</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02278-SW-M365APPS">CS-AST-02278-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02279">VIE-NB-00047</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02282-SW-M365APPS">CS-AST-02282-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02284">VIE-NB-00052</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02279-SW-M365APPS">CS-AST-02279-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02280">VIE-NB-00048</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02280-SW-M365APPS">CS-AST-02280-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02281">VIE-NB-00049</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02281-SW-M365APPS">CS-AST-02281-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02282">VIE-NB-00050</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02282-SW-M365APPS">CS-AST-02282-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02283">VIE-NB-00051</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02283-SW-M365APPS">CS-AST-02283-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02284">VIE-NB-00052</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02284-SW-M365APPS">CS-AST-02284-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02285">VIE-NB-00053</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02285-SW-M365APPS">CS-AST-02285-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02287">VIE-NB-00055</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02285-SW-M365APPS">CS-AST-02285-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02286">VIE-NB-00054</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02287-SW-M365APPS">CS-AST-02287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02289">VIE-NB-00057</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02286-SW-M365APPS">CS-AST-02286-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02287">VIE-NB-00055</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02287-SW-M365APPS">CS-AST-02287-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02288">VIE-NB-00056</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02288-SW-M365APPS">CS-AST-02288-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02289">VIE-NB-00057</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02289-SW-M365APPS">CS-AST-02289-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02290">VIE-NB-00058</a></td>
@@ -247,22 +335,49 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02290-SW-M365APPS">CS-AST-02290-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02291">VIE-NB-00059</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02291-SW-M365APPS">CS-AST-02291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02293">VIE-NB-00061</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02291-SW-M365APPS">CS-AST-02291-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02292">VIE-NB-00060</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02292-SW-M365APPS">CS-AST-02292-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02293">VIE-NB-00061</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02293-SW-M365APPS">CS-AST-02293-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02295">VIE-NB-00063</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02293-SW-M365APPS">CS-AST-02293-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02294">VIE-NB-00062</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02295-SW-M365APPS">CS-AST-02295-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02300">VIE-NB-00068</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02294-SW-M365APPS">CS-AST-02294-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02295">VIE-NB-00063</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02300-SW-M365APPS">CS-AST-02300-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02302">VIE-NB-00070</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02295-SW-M365APPS">CS-AST-02295-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02296">VIE-NB-00064</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02302-SW-M365APPS">CS-AST-02302-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02304">VIE-NB-00072</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02296-SW-M365APPS">CS-AST-02296-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02297">VIE-NB-00065</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02304-SW-M365APPS">CS-AST-02304-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02306">VIE-NB-00074</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02297-SW-M365APPS">CS-AST-02297-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02298">VIE-NB-00066</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02298-SW-M365APPS">CS-AST-02298-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02299">VIE-NB-00067</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02299-SW-M365APPS">CS-AST-02299-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02300">VIE-NB-00068</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02300-SW-M365APPS">CS-AST-02300-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02301">VIE-NB-00069</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02301-SW-M365APPS">CS-AST-02301-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02302">VIE-NB-00070</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02302-SW-M365APPS">CS-AST-02302-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02303">VIE-NB-00071</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02303-SW-M365APPS">CS-AST-02303-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02304">VIE-NB-00072</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02304-SW-M365APPS">CS-AST-02304-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02305">VIE-NB-00073</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02305-SW-M365APPS">CS-AST-02305-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02306">VIE-NB-00074</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02306-SW-M365APPS">CS-AST-02306-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02308">VIE-NB-00076</a></td>
@@ -271,10 +386,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02308-SW-M365APPS">CS-AST-02308-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02309">VIE-NB-00077</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02309-SW-M365APPS">CS-AST-02309-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02312">VIE-NB-00080</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02309-SW-M365APPS">CS-AST-02309-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02310">VIE-NB-00078</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02312-SW-M365APPS">CS-AST-02312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02314">VIE-NB-00082</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02310-SW-M365APPS">CS-AST-02310-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02312">VIE-NB-00080</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02312-SW-M365APPS">CS-AST-02312-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02313">VIE-NB-00081</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02313-SW-M365APPS">CS-AST-02313-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02314">VIE-NB-00082</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02314-SW-M365APPS">CS-AST-02314-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02315">VIE-NB-00083</a></td>
@@ -295,7 +416,13 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02319-SW-M365APPS">CS-AST-02319-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02320">VIE-NB-00088</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02320-SW-M365APPS">CS-AST-02320-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02323">VIE-NB-00091</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02320-SW-M365APPS">CS-AST-02320-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02321">VIE-NB-00089</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02321-SW-M365APPS">CS-AST-02321-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02322">VIE-NB-00090</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02322-SW-M365APPS">CS-AST-02322-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02323">VIE-NB-00091</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02323-SW-M365APPS">CS-AST-02323-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02324">VIE-NB-00092</a></td>
@@ -307,7 +434,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02325-SW-M365APPS">CS-AST-02325-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02326">VIE-NB-00094</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02326-SW-M365APPS">CS-AST-02326-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02328">VIE-NB-00096</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02326-SW-M365APPS">CS-AST-02326-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02327">VIE-NB-00095</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02327-SW-M365APPS">CS-AST-02327-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02328">VIE-NB-00096</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02328-SW-M365APPS">CS-AST-02328-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02329">VIE-NB-00097</a></td>
@@ -322,10 +452,25 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02331-SW-M365APPS">CS-AST-02331-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02332">VIE-NB-00100</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02332-SW-M365APPS">CS-AST-02332-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02335">VIE-NB-00103</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02332-SW-M365APPS">CS-AST-02332-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02333">VIE-NB-00101</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02335-SW-M365APPS">CS-AST-02335-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02339">VIE-NB-00107</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02333-SW-M365APPS">CS-AST-02333-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02334">VIE-NB-00102</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02334-SW-M365APPS">CS-AST-02334-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02335">VIE-NB-00103</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02335-SW-M365APPS">CS-AST-02335-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02336">VIE-NB-00104</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02336-SW-M365APPS">CS-AST-02336-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02337">VIE-NB-00105</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02337-SW-M365APPS">CS-AST-02337-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02338">VIE-NB-00106</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02338-SW-M365APPS">CS-AST-02338-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02339">VIE-NB-00107</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02339-SW-M365APPS">CS-AST-02339-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02340">VIE-NB-00108</a></td>
@@ -340,7 +485,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02342-SW-M365APPS">CS-AST-02342-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02343">VIE-NB-00111</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02343-SW-M365APPS">CS-AST-02343-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02345">VIE-NB-00113</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02343-SW-M365APPS">CS-AST-02343-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02344">VIE-NB-00112</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02344-SW-M365APPS">CS-AST-02344-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02345">VIE-NB-00113</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02345-SW-M365APPS">CS-AST-02345-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02346">VIE-NB-00114</a></td>
@@ -352,13 +500,34 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02347-SW-M365APPS">CS-AST-02347-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02348">VIE-NB-00116</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02348-SW-M365APPS">CS-AST-02348-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02355">VIE-NB-00123</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02348-SW-M365APPS">CS-AST-02348-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02349">VIE-NB-00117</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02349-SW-M365APPS">CS-AST-02349-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02350">VIE-NB-00118</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02350-SW-M365APPS">CS-AST-02350-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02351">VIE-NB-00119</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02351-SW-M365APPS">CS-AST-02351-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02352">VIE-NB-00120</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02352-SW-M365APPS">CS-AST-02352-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02353">VIE-NB-00121</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02353-SW-M365APPS">CS-AST-02353-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02354">VIE-NB-00122</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02354-SW-M365APPS">CS-AST-02354-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02355">VIE-NB-00123</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02355-SW-M365APPS">CS-AST-02355-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02356">VIE-NB-00124</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02356-SW-M365APPS">CS-AST-02356-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02358">VIE-NB-00126</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02356-SW-M365APPS">CS-AST-02356-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02357">VIE-NB-00125</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02357-SW-M365APPS">CS-AST-02357-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02358">VIE-NB-00126</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02358-SW-M365APPS">CS-AST-02358-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02359">VIE-NB-00127</a></td>
@@ -376,16 +545,28 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02362-SW-M365APPS">CS-AST-02362-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02363">VIE-NB-00131</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02363-SW-M365APPS">CS-AST-02363-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02365">VIE-NB-00133</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02363-SW-M365APPS">CS-AST-02363-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02364">VIE-NB-00132</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02365-SW-M365APPS">CS-AST-02365-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02367">VIE-NB-00135</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02364-SW-M365APPS">CS-AST-02364-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02365">VIE-NB-00133</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02367-SW-M365APPS">CS-AST-02367-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02369">VIE-NB-00137</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02365-SW-M365APPS">CS-AST-02365-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02366">VIE-NB-00134</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02369-SW-M365APPS">CS-AST-02369-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02371">VIE-NB-00139</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02366-SW-M365APPS">CS-AST-02366-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02367">VIE-NB-00135</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02367-SW-M365APPS">CS-AST-02367-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02368">VIE-NB-00136</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02368-SW-M365APPS">CS-AST-02368-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02369">VIE-NB-00137</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02369-SW-M365APPS">CS-AST-02369-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02370">VIE-NB-00138</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02370-SW-M365APPS">CS-AST-02370-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02371">VIE-NB-00139</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02371-SW-M365APPS">CS-AST-02371-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02372">VIE-NB-00140</a></td>
@@ -397,7 +578,10 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02373-SW-M365APPS">CS-AST-02373-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02374">VIE-NB-00142</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02374-SW-M365APPS">CS-AST-02374-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02376">VIE-NB-00144</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02374-SW-M365APPS">CS-AST-02374-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02375">VIE-NB-00143</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02375-SW-M365APPS">CS-AST-02375-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02376">VIE-NB-00144</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02376-SW-M365APPS">CS-AST-02376-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02377">VIE-NB-00145</a></td>
@@ -406,10 +590,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02377-SW-M365APPS">CS-AST-02377-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02378">VIE-NB-00146</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02378-SW-M365APPS">CS-AST-02378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02380">VIE-NB-00148</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02378-SW-M365APPS">CS-AST-02378-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02379">VIE-NB-00147</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-inventory">In Inventory</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02379-SW-M365APPS">CS-AST-02379-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02380">VIE-NB-00148</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02380-SW-M365APPS">CS-AST-02380-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02382">VIE-NB-00150</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02380-SW-M365APPS">CS-AST-02380-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02381">VIE-NB-00149</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02381-SW-M365APPS">CS-AST-02381-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02382">VIE-NB-00150</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02382-SW-M365APPS">CS-AST-02382-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02383">VIE-NB-00151</a></td>
@@ -418,10 +608,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02383-SW-M365APPS">CS-AST-02383-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02384">VIE-NB-00152</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02384-SW-M365APPS">CS-AST-02384-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02386">VIE-NB-00154</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02384-SW-M365APPS">CS-AST-02384-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02385">VIE-NB-00153</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02386-SW-M365APPS">CS-AST-02386-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02389">VIE-NB-00157</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02385-SW-M365APPS">CS-AST-02385-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02386">VIE-NB-00154</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02386-SW-M365APPS">CS-AST-02386-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02387">VIE-NB-00155</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02387-SW-M365APPS">CS-AST-02387-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02388">VIE-NB-00156</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02388-SW-M365APPS">CS-AST-02388-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02389">VIE-NB-00157</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02389-SW-M365APPS">CS-AST-02389-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02390">VIE-NB-00158</a></td>
@@ -445,7 +644,16 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02395-SW-M365APPS">CS-AST-02395-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02396">VIE-NB-00164</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02396-SW-M365APPS">CS-AST-02396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02400">VIE-NB-00168</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02396-SW-M365APPS">CS-AST-02396-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02397">VIE-NB-00165</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02397-SW-M365APPS">CS-AST-02397-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02398">VIE-NB-00166</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-in-repair">In Repair</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02398-SW-M365APPS">CS-AST-02398-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02399">VIE-NB-00167</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02399-SW-M365APPS">CS-AST-02399-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02400">VIE-NB-00168</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02400-SW-M365APPS">CS-AST-02400-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02402">VIE-NB-00170</a></td>
@@ -460,10 +668,19 @@ linked to the lifecycle of the IT component in EA. Reference date 2026-12-05, "s
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02404-SW-M365APPS">CS-AST-02404-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02405">VIE-NB-00173</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02405-SW-M365APPS">CS-AST-02405-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02408">VIE-NB-00176</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02405-SW-M365APPS">CS-AST-02405-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02406">VIE-NB-00174</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02406-SW-M365APPS">CS-AST-02406-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02407">VIE-NB-00175</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
-<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02408-SW-M365APPS">CS-AST-02408-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02410">VIE-NB-00178</a></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02407-SW-M365APPS">CS-AST-02407-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02408">VIE-NB-00176</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-deployed">Deployed</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02408-SW-M365APPS">CS-AST-02408-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02409">VIE-NB-00177</a></td>
+<td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
+<td><span class="chip st-end-of-life">End of Life</span></td>
+<td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02409-SW-M365APPS">CS-AST-02409-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02410">VIE-NB-00178</a></td>
 <td>Laptop</td><td></td><td><a href="../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td>
 <td><span class="chip st-deployed">Deployed</span></td>
 <td><a href="../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02410-SW-M365APPS">CS-AST-02410-SW-M365APPS</a></td></tr><tr><td><a href="../../d/2026-12-05/t/asset/asset/row.html?id=AST-02411">VIE-NB-00179</a></td>
