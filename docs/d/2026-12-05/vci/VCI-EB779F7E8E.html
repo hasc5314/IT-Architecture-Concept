@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Configuration: VIE-OF-CLIENT-NC (CI collection) · From Architecture to Asset</title>
+<meta property="og:title" content="Configuration: VIE-OF-CLIENT-NC (CI collection)">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../d/2026-12-05/roles.html"><b>Views by role</b></a><a href="../../../d/2026-12-05/panel.html"><b>Control panels</b></a><hr><a href="../../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../../d/2026-12-05/org.html">Organization and departments</a><a href="../../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../../d/2026-12-05/t/asset/person.html">People</a><a href="../../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../../d/2026-12-05/vci.html">CI collections</a>
+    <a href="../../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../r/ceo/index.html" >CEO</option><option value="../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../r/user/index.html" >a user</option><option value="../../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<div class="crumbs"><a href="../../../d/2026-12-05/vci.html">CI collections</a></div>
+<h1>VIE-OF-CLIENT-NC</h1>
+<p class="chain">
+<span class="chip warn">no technology service yet</span>
+→ <b>VIE-OF-CLIENT-NC</b> at <a href="../../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a>
+→ 49 CIs → Assets · accountable: <a href="../../../d/2026-12-05/t/asset/support_group/row/GRP-SIT-VIE-OF.html">Site IT Vienna</a> · <a class="small" href="../../../d/2026-12-05/concept.html">Concept</a></p>
+
+<div class="cols detail">
+<section>
+
+<table class="grid kv"><tbody>
+<tr><th>Technology service</th><td></td></tr>
+<tr><th>Accountable</th><td><a href="../../../d/2026-12-05/t/asset/support_group/row/GRP-SIT-VIE-OF.html">Site IT Vienna</a>
+  <span class="muted small">local IT of the location, until the devices are compliant</span></td></tr>
+<tr><th>Location</th><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a></td></tr>
+<tr><th>Combination</th><td>all conditions (AND)</td></tr>
+</tbody></table>
+<h3>Conditions</h3>
+<table class="grid"><thead><tr><th>Field</th><th>Operator</th><th>Value</th></tr></thead>
+<tbody><tr><td>Windows client by the scope rules (discovery) <span class="muted small">disc.windows_client</span></td><td><code>eq</code></td><td>True</td></tr><tr><td>Meets all compliance rules (discovery) <span class="muted small">disc.compliant</span></td><td><code>eq</code></td><td>False</td></tr><tr><td>Location (asset, else CI) <span class="muted small">asset.location_code</span></td><td><code>eq</code></td><td>{location_code}</td></tr></tbody></table>
+<details><summary>Rule as JSON</summary><pre>{
+  &#34;match&#34;: &#34;all&#34;,
+  &#34;conditions&#34;: [
+    {
+      &#34;field&#34;: &#34;disc.windows_client&#34;,
+      &#34;op&#34;: &#34;eq&#34;,
+      &#34;value&#34;: true
+    },
+    {
+      &#34;field&#34;: &#34;disc.compliant&#34;,
+      &#34;op&#34;: &#34;eq&#34;,
+      &#34;value&#34;: false
+    },
+    {
+      &#34;field&#34;: &#34;asset.location_code&#34;,
+      &#34;op&#34;: &#34;eq&#34;,
+      &#34;value&#34;: &#34;{location_code}&#34;
+    }
+  ]
+}</pre></details>
+<p><a class="btn ghost" href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=VCI-EB779F7E8E">view as CI</a></p>
+
+<p class="muted small">Materialized: 49 members (as of 2026-12-09T05:04:37, reference date 2026-12-09).</p>
+</section>
+<section>
+<h3>Preview on reference date 2026-12-05: <span id="pcount" class="count">49</span></h3>
+<div id="perror" class="alert bad" hidden></div>
+<div class="scroll short"><table class="grid"><thead><tr><th>Asset</th><th>CI</th><th>Status</th><th>OS</th><th>OS EoL</th><th>Loc</th></tr></thead>
+<tbody id="pbody"><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02234">AST-02234</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02234">VIE-NB-00002</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02235">AST-02235</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02235">VIE-NB-00003</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02239">AST-02239</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02239">VIE-NB-00007</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02240">AST-02240</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02240">VIE-NB-00008</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02241">AST-02241</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02241">VIE-NB-00009</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02242">AST-02242</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02242">VIE-NB-00010</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02245">AST-02245</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02245">VIE-NB-00013</a></td><td>In Inventory</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02247">AST-02247</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02247">VIE-NB-00015</a></td><td>In Repair</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02254">AST-02254</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02254">VIE-NB-00022</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02255">AST-02255</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02255">VIE-NB-00023</a></td><td>End of Life</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02258">AST-02258</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02258">VIE-NB-00026</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02260">AST-02260</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02260">VIE-NB-00028</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02267">AST-02267</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02267">VIE-NB-00035</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02269">AST-02269</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02269">VIE-NB-00037</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02271">AST-02271</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02271">VIE-NB-00039</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02277">AST-02277</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02277">VIE-NB-00045</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02281">AST-02281</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02281">VIE-NB-00049</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02283">AST-02283</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02283">VIE-NB-00051</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02296">AST-02296</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02296">VIE-NB-00064</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02298">AST-02298</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02298">VIE-NB-00066</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02299">AST-02299</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02299">VIE-NB-00067</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02301">AST-02301</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02301">VIE-NB-00069</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02305">AST-02305</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02305">VIE-NB-00073</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02310">AST-02310</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02310">VIE-NB-00078</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02321">AST-02321</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02321">VIE-NB-00089</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02322">AST-02322</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02322">VIE-NB-00090</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02333">AST-02333</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02333">VIE-NB-00101</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02334">AST-02334</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02334">VIE-NB-00102</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02336">AST-02336</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02336">VIE-NB-00104</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02337">AST-02337</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02337">VIE-NB-00105</a></td><td>In Inventory</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02338">AST-02338</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02338">VIE-NB-00106</a></td><td>In Inventory</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02344">AST-02344</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02344">VIE-NB-00112</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02349">AST-02349</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02349">VIE-NB-00117</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02350">AST-02350</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02350">VIE-NB-00118</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02351">AST-02351</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02351">VIE-NB-00119</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02353">AST-02353</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02353">VIE-NB-00121</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02357">AST-02357</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02357">VIE-NB-00125</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02364">AST-02364</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02364">VIE-NB-00132</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02368">AST-02368</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02368">VIE-NB-00136</a></td><td>In Inventory</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02370">AST-02370</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02370">VIE-NB-00138</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02375">AST-02375</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02375">VIE-NB-00143</a></td><td>Deployed</td><td>Windows 10 22H2</td><td>2025-10-14</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02379">AST-02379</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02379">VIE-NB-00147</a></td><td>In Inventory</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02381">AST-02381</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02381">VIE-NB-00149</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02385">AST-02385</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02385">VIE-NB-00153</a></td><td>Deployed</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02388">AST-02388</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02388">VIE-NB-00156</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02398">AST-02398</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02398">VIE-NB-00166</a></td><td>In Repair</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02399">AST-02399</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02399">VIE-NB-00167</a></td><td>Deployed</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02406">AST-02406</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02406">VIE-NB-00174</a></td><td>End of Life</td><td>Windows 11 Enterprise 23H2</td><td>2026-11-10</td><td>VIE-OF</td></tr><tr><td><a href="../../../d/2026-12-05/t/asset/asset/row.html?id=AST-02409">AST-02409</a></td><td><a href="../../../d/2026-12-05/t/cmdb/ci/row.html?id=CS-AST-02409">VIE-NB-00177</a></td><td>End of Life</td><td>Windows 11 Enterprise 24H2</td><td>2027-10-12</td><td>VIE-OF</td></tr></tbody></table></div>
+<details open><summary>Generiertes SQL</summary><pre id="psql">SELECT a.asset_id, COALESCE(a.name, ci.name) AS asset_name, COALESCE(a.status, ci.asset_lifecycle_status) AS asset_status,
+       COALESCE(a.location_code, ci.location_code) AS location_code,
+       ci.instance_id, ci.name AS ci_name, ci.class_id,
+       cs.primary_capability, cs.is_virtual,
+       os.market_version AS os_name, itc.id AS itc_id, COALESCE(itc.lifecycle_end_of_life, itc.vendor_end_of_life) AS os_eol_date,
+       (CASE WHEN COALESCE(itc.lifecycle_end_of_life, itc.vendor_end_of_life) IS NOT NULL AND :eval_date &gt;= COALESCE(itc.lifecycle_end_of_life, itc.vendor_end_of_life) THEN 1 ELSE 0 END) AS os_is_eol
+FROM cmdb.ci ci
+JOIN cmdb.ci_computer_system cs ON cs.instance_id = ci.instance_id
+LEFT JOIN am.asset a ON a.ci_reconciliation_id = ci.reconciliation_identity
+LEFT JOIN am.site st ON st.location_code = ci.location_code
+LEFT JOIN cmdb.ci_relationship r_os ON r_os.source_instance_id = ci.instance_id AND r_os.name = &#39;SYSTEMOS&#39;
+LEFT JOIN cmdb.ci_operating_system os ON os.instance_id = r_os.destination_instance_id
+LEFT JOIN ea.fact_sheet itc ON itc.id = os.ea_it_component_id
+LEFT JOIN temp.disc_cls dc ON dc.asset_id = a.asset_id
+WHERE (COALESCE(dc.windows_client, 0) = :p0) AND (COALESCE(dc.compliant, 0) = :p1) AND (COALESCE(a.location_code, ci.location_code) = :p2)
+ORDER BY ci.instance_id;
+-- params: :eval_date = &#39;2026-12-05&#39;, :p0 = 1, :p1 = 0, :p2 = &#39;VIE-OF&#39;</pre></details>
+</section>
+</div>
+
+<h2>What runs in this CI collection</h2>
+<p class="muted small">Via the member CIs in the CMDB: operating system (SYSTEMOS), installed products (HOSTEDSYSTEMCOMPONENTS) and the
+normalized software from the discovery sources of the related assets. Lifecycle from the IT components on reference date 2026-12-05.</p>
+<div class="cols">
+
+<section><h3>Operating systems <span class="count">3</span></h3>
+<table class="grid"><thead><tr><th>Product / version</th><th>EoL</th><th class="num">CIs</th></tr></thead>
+<tbody><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+
+<td class="small"><span class="chip bad">2026-11-10</span></td><td class="num">20</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+
+<td class="small"><span class="chip ok">2027-10-12</span></td><td class="num">16</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+
+<td class="small"><span class="chip bad">2025-10-14</span></td><td class="num">13</td></tr>
+</tbody></table></section>
+
+<section><h3>Software (CMDB, product CIs) <span class="count">2</span></h3>
+<table class="grid"><thead><tr><th>Product / version</th><th>EoL</th><th class="num">CIs</th></tr></thead>
+<tbody><tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+
+<td class="small"></td><td class="num">48</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+
+<td class="small"><span class="chip bad">2026-10-13</span></td><td class="num">1</td></tr>
+</tbody></table></section>
+
+<section><h3>Software (discovery, normalized) <span class="count">10</span></h3>
+<table class="grid"><thead><tr><th>Product / version</th><th>Capability</th><th>EoL</th><th class="num">CIs</th></tr></thead>
+<tbody><tr><td>7-Zip</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td>Adobe Acrobat Reader</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td>Cisco Secure Client (VPN)</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-RA">Remote Access</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td>Google Chrome</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td>Microsoft Edge</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-TEAMS">Microsoft Teams</a></td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-PROD">Productivity &amp; Collaboration Suites</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td>SAP GUI</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">35</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps</a></td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-PROD">Productivity &amp; Collaboration Suites</a></td>
+<td class="small"></td><td class="num">34</td></tr>
+<tr><td>Notepad++</td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-CLIENTSW">Standard Client Software</a></td>
+<td class="small"></td><td class="num">14</td></tr>
+<tr><td><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+<td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=TRM-PROD">Productivity &amp; Collaboration Suites</a></td>
+<td class="small"><span class="chip bad">2026-10-13</span></td><td class="num">1</td></tr>
+</tbody></table></section>
+
+</div>
+
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "vci/VCI-EB779F7E8E.html", "route": "/vci/VCI-EB779F7E8E", "routeFile": "vci/VCI-EB779F7E8E.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
+
+<script>window.VCI_FIELDS = [{"key": "asset.asset_id", "kind": "text", "label": "Asset ID"}, {"key": "asset.name", "kind": "text", "label": "Asset name"}, {"key": "asset.status", "kind": "text", "label": "Status (asset, else CI)"}, {"key": "asset.asset_type", "kind": "text", "label": "Asset type"}, {"key": "asset.tier3", "kind": "text", "label": "Product tier 3"}, {"key": "asset.system_role", "kind": "text", "label": "System role"}, {"key": "asset.location_code", "kind": "text", "label": "Location (asset, else CI)"}, {"key": "asset.site_region", "kind": "text", "label": "Site region"}, {"key": "asset.site_group", "kind": "text", "label": "Site group (Datacenters, Offices, Plants, R\u0026D)"}, {"key": "asset.cost_center", "kind": "text", "label": "Cost center (assets only)"}, {"key": "asset.manufacturer", "kind": "text", "label": "Manufacturer"}, {"key": "ci.name", "kind": "text", "label": "CI name"}, {"key": "ci.class_id", "kind": "text", "label": "CI class"}, {"key": "ci.location_code", "kind": "text", "label": "CI location"}, {"key": "ci.model", "kind": "text", "label": "CI model"}, {"key": "cs.primary_capability", "kind": "text", "label": "Primary capability"}, {"key": "cs.is_virtual", "kind": "bool", "label": "Is virtual"}, {"key": "cs.host_name", "kind": "text", "label": "Host name"}, {"key": "os.market_version", "kind": "text", "label": "OS market version"}, {"key": "os.version_number", "kind": "text", "label": "OS version number"}, {"key": "os.os_type", "kind": "text", "label": "OS type"}, {"key": "os.is_eol", "kind": "bool", "label": "OS is end of life (from EA IT component)"}, {"key": "itc.name", "kind": "text", "label": "EA IT component of OS"}, {"key": "sw.products", "kind": "text", "label": "Installed products (list, use like %\u2026%)"}, {"key": "sw.has_eol_product", "kind": "bool", "label": "Any installed product is end of life"}, {"key": "itc.lifecycle_end_of_life", "kind": "date", "label": "EA end of life date"}, {"key": "disc.windows_client", "kind": "bool", "label": "Windows client by the scope rules (discovery)"}, {"key": "disc.client_class", "kind": "text", "label": "Client class: Office-Client, Shopfloor-Client, R\u0026D-Client (discovery)"}, {"key": "disc.operator", "kind": "text", "label": "Operated by: central service or site IT (discovery)"}, {"key": "disc.standard", "kind": "bool", "label": "Meets the standard office client criteria (discovery)"}, {"key": "disc.compliant", "kind": "bool", "label": "Meets all compliance rules (discovery)"}, {"key": "disc.failed", "kind": "text", "label": "Failed compliance rules (list, use like %\u2026%)"}]; window.VCI_OPS = ["eq", "ne", "like", "not_like", "lt", "lte", "gt", "gte", "in", "not_in", "is_null", "not_null"];</script>
+
+
+</body>
+</html>
