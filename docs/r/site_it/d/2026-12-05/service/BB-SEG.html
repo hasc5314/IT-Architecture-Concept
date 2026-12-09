@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -84,10 +84,13 @@
   <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Bundled</span> into <a href="../../../d/2026-12-05/service/BB-DSW.html">BB-DSW</a>
+ · <b>Billing unit:</b> No unit of its own: part of the site network rate · <b>Cost driver:</b> Inspection throughput between the zones (firewall licences) and engineering effort per zone</p>
+<p class="small">Counted from: Zones and VLANs per site. Levers: Number of zones. Nobody orders segmentation, it is a security obligation. It is priced into the site network. <a href="../../../d/2026-12-05/chargeback.html#BB-SEG">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-00EF331671.html">SHA-PL-SEG</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-3CA228BCB3.html">SHA-PL-SEG</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

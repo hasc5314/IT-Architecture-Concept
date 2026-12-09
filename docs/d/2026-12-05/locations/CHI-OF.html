@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -86,7 +86,7 @@ or M365 supply all locations. Regional services come from the region's data cent
 <h2>Site IT: what needs to be done?</h2>
 <p class="muted small">For the local IT lead (Site IT Chicago): non-compliant clients are in their responsibility first (accountable).</p>
 <div class="kpis">
-  <a class="kpi warn" href="../../../d/2026-12-05/vci/VCI-6456184324.html"><b>101 / 480</b><span>non-compliant clients</span></a>
+  <a class="kpi warn" href="../../../d/2026-12-05/vci/VCI-5B3A905F5B.html"><b>101 / 480</b><span>non-compliant clients</span></a>
   <a class="kpi warn" href="../../../d/2026-12-05/discovery/devices.html?net=1&amp;am=0&amp;loc=CHI-OF"><b>16</b><span>devices on the network without an asset</span></a>
   <a class="kpi bad" href="../../../d/2026-12-05/software__4cd5b45d37.html"><b>82</b><span>assets with an unsupported operating system</span></a>
   <a class="kpi bad" href="../../../d/2026-12-05/discovery/devices.html?win=1&amp;fail=Defender%20onboarded&amp;loc=CHI-OF"><b>29</b><span>without endpoint protection</span></a>
@@ -254,7 +254,7 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-DIR.html">Directory Service</a><br><span class="muted small">Identity &amp; Access</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a> <a href="../../../d/2026-12-05/locations/MUC-DC.html">MUC-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-A8DC408BEA.html">FRA-DC-DIR</a><br><a href="../../../d/2026-12-05/vci/VCI-D7ECF0DB29.html">MUC-DC-DIR</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-8EB31A495B.html">FRA-DC-DIR</a><br><a href="../../../d/2026-12-05/vci/VCI-90932E0089.html">MUC-DC-DIR</a><br></td>
 <td class="num">4</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MDM.html">Endpoint Management (Intune)</a><br><span class="muted small">Endpoint Management</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small">Cloud (SaaS)</td>
@@ -270,7 +270,7 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-M365BKP.html">M365 Backup (Veeam)</a><br><span class="muted small">Backup &amp; Recovery, Productivity &amp; Collaboration Suites</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-B9FD688EBC.html">FRA-DC-M365BKP</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-16B1E34AD0.html">FRA-DC-M365BKP</a><br></td>
 <td class="num"></td><td class="num bad">1</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a><br><span class="muted small">Productivity &amp; Collaboration Suites</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small">Cloud (SaaS)</td>
@@ -278,11 +278,11 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-NCB.html">Network Config Backup</a><br><span class="muted small">Backup &amp; Recovery, Network Management</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/FRA-DC.html">FRA-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-7001787343.html">FRA-DC-NCB</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-F70C3B358F.html">FRA-DC-NCB</a><br></td>
 <td class="num">1</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-SEG.html">Network Segmentation</a><br><span class="muted small">Network Segmentation</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/BCN-OF.html">BCN-OF</a> <a href="../../../d/2026-12-05/locations/BLR-RD.html">BLR-RD</a> <a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) <a href="../../../d/2026-12-05/locations/DET-PL.html">DET-PL</a> <a href="../../../d/2026-12-05/locations/DXB-OF.html">DXB-OF</a> <a href="../../../d/2026-12-05/locations/GOT-RD.html">GOT-RD</a> <a href="../../../d/2026-12-05/locations/JNB-PL.html">JNB-PL</a> <a href="../../../d/2026-12-05/locations/LON-OF.html">LON-OF</a> <a href="../../../d/2026-12-05/locations/MIL-PL.html">MIL-PL</a> <a href="../../../d/2026-12-05/locations/MTY-PL.html">MTY-PL</a> <a href="../../../d/2026-12-05/locations/PAR-OF.html">PAR-OF</a> <a href="../../../d/2026-12-05/locations/SAO-OF.html">SAO-OF</a> <a href="../../../d/2026-12-05/locations/SEL-OF.html">SEL-OF</a> <a href="../../../d/2026-12-05/locations/SHA-PL.html">SHA-PL</a> <a href="../../../d/2026-12-05/locations/SYD-OF.html">SYD-OF</a> <a href="../../../d/2026-12-05/locations/TOR-OF.html">TOR-OF</a> <a href="../../../d/2026-12-05/locations/TYO-OF.html">TYO-OF</a> <a href="../../../d/2026-12-05/locations/VIE-OF.html">VIE-OF</a> <a href="../../../d/2026-12-05/locations/WAW-PL.html">WAW-PL</a> <a href="../../../d/2026-12-05/locations/ZRH-OF.html">ZRH-OF</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-63AADB21B4.html">BCN-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-60A419926F.html">BLR-RD-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-876C693960.html">CHI-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-F376A95FF2.html">DET-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-47C0CD2054.html">DXB-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-041544E497.html">GOT-RD-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-829421687F.html">JNB-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-6ED56C552F.html">LON-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-5B4ACEE9CD.html">MIL-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-35F50D410C.html">MTY-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-269EA44315.html">PAR-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-5D5E76313C.html">SAO-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-2EE8239DEC.html">SEL-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-00EF331671.html">SHA-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-84A3106D0E.html">SYD-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-4E31B43B2A.html">TOR-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-164B0A7ED0.html">TYO-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-B5C1A5509D.html">VIE-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-03E9509847.html">WAW-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-AF8B2F1CE4.html">ZRH-OF-SEG</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-779261E896.html">BCN-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-113A9E0F2F.html">BLR-RD-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-9A06D35259.html">CHI-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-926F89C79F.html">DET-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-705BBD8825.html">DXB-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-A20FEBA6F7.html">GOT-RD-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-C8BF10635F.html">JNB-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-B65752320B.html">LON-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-0415C304F4.html">MIL-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-98115ADF00.html">MTY-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-D29BD4E75F.html">PAR-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-2DD4B9F6B9.html">SAO-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-DEB86C5E1F.html">SEL-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-3CA228BCB3.html">SHA-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-A86D435A34.html">SYD-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-B2D1C44C64.html">TOR-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-2F4C5A1650.html">TYO-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-E9EE57C52F.html">VIE-OF-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-958CA1ABC4.html">WAW-PL-SEG</a><br><a href="../../../d/2026-12-05/vci/VCI-ED0C94BE57.html">ZRH-OF-SEG</a><br></td>
 <td class="num">36</td><td class="num bad">4</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-PP.html">Power Platform</a><br><span class="muted small">Workflow Automation</span></td>
 <td class="small"><span class="chip">global</span></td>
 <td class="small">Cloud (SaaS)</td>
@@ -294,23 +294,23 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-DSW.html">Distribution Switching</a><br><span class="muted small">Switching, Network Operating Systems</span></td>
 <td class="small"><span class="chip">local</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-62507A7CCA.html">CHI-OF-DSW</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-D6550ABCA7.html">CHI-OF-DSW</a><br></td>
 <td class="num">13</td><td class="num bad">1</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a><br><span class="muted small">Client Platforms, Client Hardware, Operating Systems</span></td>
 <td class="small"><span class="chip">local</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-7CF8FD28B3.html">CHI-OF-MWC-OFFICE</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-E5EF88B8EE.html">CHI-OF-MWC-OFFICE</a><br></td>
 <td class="num">379</td><td class="num bad">101</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-M365A.html">Microsoft 365 Apps (Office)</a><br><span class="muted small">Productivity &amp; Collaboration Suites</span></td>
 <td class="small"><span class="chip">local</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-6310D94C82.html">CHI-OF-M365A</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-DE2D243518.html">CHI-OF-M365A</a><br></td>
 <td class="num">381</td><td class="num bad">77</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-WAN.html">WAN Routing</a><br><span class="muted small">Routing &amp; WAN, Network Operating Systems</span></td>
 <td class="small"><span class="chip">local</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-2743302601.html">CHI-OF-WAN</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-09D27A4371.html">CHI-OF-WAN</a><br></td>
 <td class="num">2</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-WLAN.html">Wireless LAN</a><br><span class="muted small">Wireless</span></td>
 <td class="small"><span class="chip">local</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/CHI-OF.html">CHI-OF</a> (here) </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-D939B131B5.html">CHI-OF-WLAN</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-D21D729E14.html">CHI-OF-WLAN</a><br></td>
 <td class="num">16</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-BKP.html">Backup Service</a><br><span class="muted small">Backup &amp; Recovery, Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><span class="muted">no CI collection</span></td>
@@ -330,23 +330,23 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-IFW.html">Internet Firewall</a><br><span class="muted small">Firewalls &amp; Internet Access, Network Operating Systems</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-C0DA27AA86.html">ASH-DC-IFW</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-6A77FA255B.html">ASH-DC-IFW</a><br></td>
 <td class="num">4</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MLS.html">Managed Linux Server (VM)</a><br><span class="muted small">Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-9A2F2AA6D1.html">ASH-DC-MLS</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-43B04FD00F.html">ASH-DC-MLS</a><br></td>
 <td class="num">103</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MSSQL.html">Managed MS SQL Server</a><br><span class="muted small">Relational Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-6BBB0192AE.html">ASH-DC-MSSQL</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-D483595D45.html">ASH-DC-MSSQL</a><br></td>
 <td class="num">27</td><td class="num bad">1</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-ORA.html">Managed Oracle Database</a><br><span class="muted small">Relational Databases</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-4D87A97E28.html">ASH-DC-ORA</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-D00262D2E3.html">ASH-DC-ORA</a><br></td>
 <td class="num">5</td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-MWS.html">Managed Windows Server (VM)</a><br><span class="muted small">Operating Systems, Virtualization</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-33B13B29BB.html">ASH-DC-MWS</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-3E37C79BBD.html">ASH-DC-MWS</a><br></td>
 <td class="num">284</td><td class="num bad">6</td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-OBJ.html">S3 Object Storage (immutable)</a><br><span class="muted small">Object Storage</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><span class="muted">no CI collection</span></td>
@@ -354,26 +354,26 @@ or M365 supply all locations. Regional services come from the region's data cent
 <td class="num"></td><td class="num "></td></tr><tr><td><a href="../../../d/2026-12-05/service/BB-VIRT.html">Virtualization Platform</a><br><span class="muted small">Virtualization, Server Hardware</span></td>
 <td class="small"><span class="chip">regional</span></td>
 <td class="small"><a href="../../../d/2026-12-05/locations/ASH-DC.html">ASH-DC</a> </td>
-<td class="small"><a href="../../../d/2026-12-05/vci/VCI-C9A7121C2D.html">ASH-DC-VIRT</a><br></td>
+<td class="small"><a href="../../../d/2026-12-05/vci/VCI-ECD200B680.html">ASH-DC-VIRT</a><br></td>
 <td class="num">16</td><td class="num "></td></tr></tbody></table>
 </section>
 <section>
 <h2>Hardware here</h2>
 <h3>CI collections at this location</h3>
 <table class="grid"><thead><tr><th>CI collection</th><th>technology service / accountable</th><th class="num">CIs</th></tr></thead>
-<tbody><tr><td><a href="../../../d/2026-12-05/vci/VCI-6456184324.html">CHI-OF-CLIENT-NC</a></td>
+<tbody><tr><td><a href="../../../d/2026-12-05/vci/VCI-5B3A905F5B.html">CHI-OF-CLIENT-NC</a></td>
 <td class="small">accountable: Site IT Chicago</td>
-<td class="num">101</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-62507A7CCA.html">CHI-OF-DSW</a></td>
+<td class="num">101</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-D6550ABCA7.html">CHI-OF-DSW</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-DSW">Distribution Switching</a></td>
-<td class="num">13</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-7CF8FD28B3.html">CHI-OF-MWC-OFFICE</a></td>
+<td class="num">13</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-E5EF88B8EE.html">CHI-OF-MWC-OFFICE</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-MWC">Managed Windows Client</a></td>
-<td class="num">379</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-6310D94C82.html">CHI-OF-M365A</a></td>
+<td class="num">379</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-DE2D243518.html">CHI-OF-M365A</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-M365A">Microsoft 365 Apps (Office)</a></td>
-<td class="num">381</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-876C693960.html">CHI-OF-SEG</a></td>
+<td class="num">381</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-9A06D35259.html">CHI-OF-SEG</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-SEG">Network Segmentation</a></td>
-<td class="num">2</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-2743302601.html">CHI-OF-WAN</a></td>
+<td class="num">2</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-09D27A4371.html">CHI-OF-WAN</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-WAN">WAN Routing</a></td>
-<td class="num">2</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-D939B131B5.html">CHI-OF-WLAN</a></td>
+<td class="num">2</td></tr><tr><td><a href="../../../d/2026-12-05/vci/VCI-D21D729E14.html">CHI-OF-WLAN</a></td>
 <td class="small"><a href="../../../d/2026-12-05/t/ea/fact_sheet/row.html?id=BB-WLAN">Wireless LAN</a></td>
 <td class="num">16</td></tr></tbody></table>
 <h3>Assets by type</h3>

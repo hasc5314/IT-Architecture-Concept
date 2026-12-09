@@ -15,7 +15,7 @@
   <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -92,7 +92,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 <tr><td><a href="../../d/2026-12-05/graph__a9ada4047c.html#CAP-COL">Collaboration &amp; Communication</a></td>
 <td><span class="chip bad">EoL</span></td><td class="num">6</td><td class="num">4,746</td>
 <td class="num bad">1393</td>
-<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a> <span class="chip bad">EoL</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a> <span class="chip warn">EoL &lt; 12 months</span></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-M365">Microsoft 365</a> <span class="chip bad">EoL</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-INTRA">Intranet Portal</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-FS">File Services</a> <span class="chip warn">EoL &lt; 12 months</span></td>
 <td class="small">1</td></tr><tr><td><a href="../../d/2026-12-05/graph__a9ada4047c.html#CAP-FIN">Finance</a></td>
 <td><span class="chip ok">supported</span></td><td class="num">3</td><td class="num">0</td>
 <td class="num "></td>
@@ -100,7 +100,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 <td class="small">1</td></tr><tr><td><a href="../../d/2026-12-05/graph__a9ada4047c.html#CAP-GRC">Governance, Risk &amp; Compliance</a></td>
 <td><span class="chip ok">supported</span></td><td class="num">6</td><td class="num">0</td>
 <td class="num "></td>
-<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td>
+<td class="small"><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-BKPC">Backup Console</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-MON">Monitoring</a> <span class="chip warn">EoL &lt; 12 months</span>, <a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=APP-AD">Active Directory</a></td>
 <td class="small">2</td></tr><tr><td><a href="../../d/2026-12-05/graph__a9ada4047c.html#CAP-HR">Human Resources</a></td>
 <td><span class="chip ok">supported</span></td><td class="num">3</td><td class="num">0</td>
 <td class="num "></td>
@@ -136,7 +136,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-03-31</td>
 <td class="small">Microsoft SQL Server 2016 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-NETOS">Network OS refresh to current releases</a><br><span class="muted small">Upgrade switches and routers from IOS XE 17.9 and firewalls from PAN-OS 10.2. Target the current recommended releases: IOS XE 17.12 ends 2027-09-30 and PAN-OS 11.1 ends 2027-05-03, so they are only a stopgap.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-03-31</td>
-<td class="small">Cisco IOS XE 17.9 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br>PAN-OS 10.2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
+<td class="small">PAN-OS 10.2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br>Cisco IOS XE 17.9 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-SHOP">Replace Windows Embedded 7 line PCs</a><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31, Digitize the shopfloor</td><td class="">2027-06-30</td>
 <td class="small">Windows Embedded Standard 7 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=INI-DWH">Introduce a cloud data warehouse</a><br><span class="muted small">Bring production, machine and finance data together in one analytical store as a cloud service; first source is MES.</span></td>
 <td class="small">Digitize the shopfloor</td><td class="">2027-09-30</td>

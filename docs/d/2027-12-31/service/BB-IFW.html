@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-12-31/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -84,16 +84,19 @@
   <div class="kpi bad"><b>12</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Allocated</span> into <a href="../../../d/2027-12-31/service/BB-WAN.html">BB-WAN</a>, <a href="../../../d/2027-12-31/service/BB-RA.html">BB-RA</a>
+ · <b>Billing unit:</b> Named user per month (central internet breakout) · <b>Cost driver:</b> Throughput class of the firewall pair and the threat prevention subscriptions</p>
+<p class="small">Counted from: Users per site (user groups, directory). Levers: Traffic volume, TLS inspection. Internet traffic grows with people, not with sites. The firewall is shared, so its cost goes to the sites by users. <a href="../../../d/2027-12-31/chargeback.html#BB-IFW">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-C0DA27AA86.html">ASH-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-6A77FA255B.html">ASH-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
 <td class="num">0</td><td class="num bad">4</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-7718B5FC94.html">FRA-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-FC636E6D61.html">FRA-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-5880FE6BA5.html">MUC-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-4F822BD431.html">MUC-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-64AB33B439.html">SIN-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-0F4E1EB131.html">SIN-DC-IFW</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
 <td class="num">0</td><td class="num bad">4</td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

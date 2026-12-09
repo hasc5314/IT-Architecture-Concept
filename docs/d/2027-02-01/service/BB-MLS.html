@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -84,16 +84,19 @@
   <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Direct charge</span>
+ · <b>Billing unit:</b> Virtual server per month, size class S/M/L (vCPU, RAM) · <b>Cost driver:</b> Linux subscription per VM (or per socket pair of the host with unlimited guests) plus the host capacity</p>
+<p class="small">Counted from: Members of the collections &lt;LOC&gt;-MLS; vCPU and RAM from the CI. Levers: Number and size of VMs; Ubuntu instead of RHEL where support is not needed. Same logic as Windows servers. With a host subscription, density pays off, so the size class is the fair unit. <a href="../../../d/2027-02-01/chargeback.html#BB-MLS">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-9A2F2AA6D1.html">ASH-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-43B04FD00F.html">ASH-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn</a></td>
 <td class="num">103</td><td class="num "></td><td class="small">Linux &amp; Database Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-A79FD6D9FA.html">FRA-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-ABA56C983C.html">FRA-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">3</td><td class="num "></td><td class="small">Linux &amp; Database Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-C699E8D4D7.html">MUC-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-9EE4D957D3.html">MUC-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">4</td><td class="num "></td><td class="small">Linux &amp; Database Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-AAA5E60B79.html">SIN-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-43C68BF726.html">SIN-DC-MLS</a></td><td><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore</a></td>
 <td class="num">112</td><td class="num "></td><td class="small">Linux &amp; Database Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>
