@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -84,6 +84,9 @@
   <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Allocated</span> into <a href="../../../d/2027-02-01/service/BB-BKP.html">BB-BKP</a>, <a href="../../../d/2027-02-01/service/BB-DBBKP.html">BB-DBBKP</a>, <a href="../../../d/2027-02-01/service/BB-M365BKP.html">BB-M365BKP</a>, <a href="../../../d/2027-02-01/service/BB-CH.html">BB-CH</a>
+ · <b>Billing unit:</b> TB stored per month · <b>Cost driver:</b> Raw capacity including the overhead of object lock (retention cannot be shortened)</p>
+<p class="small">Counted from: Bucket size per consuming service (report of the storage system). Levers: Retention period set by the consuming service. Its consumers are other services, not people. The retention they set decides the volume. <a href="../../../d/2027-02-01/chargeback.html#BB-OBJ">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>

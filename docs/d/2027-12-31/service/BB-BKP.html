@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-12-31/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -84,12 +84,15 @@
   <div class="kpi bad"><b>4</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>3</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Direct charge</span>
+ · <b>Billing unit:</b> Protected server per month, plus backend TB above a base quota · <b>Cost driver:</b> Backup capacity in TB: retention period, copy to the second datacenter, immutable repository</p>
+<p class="small">Counted from: Servers in the backup jobs (members of &lt;LOC&gt;-MWS and &lt;LOC&gt;-MLS with a backup policy); repository TB. Levers: Retention, change rate of the data. The licence counts per server, but the real money is the repository. Retention is what the consumer chooses, so TB above a base quota is charged separately. <a href="../../../d/2027-12-31/chargeback.html#BB-BKP">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-0CEC48B359.html">FRA-DC-BKP</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-FEB280996B.html">FRA-DC-BKP</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Datacenter Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-A5683ED92A.html">MUC-DC-BKP</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-5CCD438486.html">MUC-DC-BKP</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Datacenter Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

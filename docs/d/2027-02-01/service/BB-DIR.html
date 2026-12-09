@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -84,12 +84,15 @@
   <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>2</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Bundled</span> into <a href="../../../d/2027-02-01/service/BB-MWC.html">BB-MWC</a>, <a href="../../../d/2027-02-01/service/BB-SHOP.html">BB-SHOP</a>, <a href="../../../d/2027-02-01/service/BB-RDW.html">BB-RDW</a>
+ · <b>Billing unit:</b> User account (part of the workplace package) · <b>Cost driver:</b> Domain controller VMs (Windows licence and VM rate) and administration effort</p>
+<p class="small">Counted from: Active user accounts in the directory. Levers: Number of domains and sites with their own DCs. Every user needs an account; charging it separately creates more bookings than it saves. Small and stable cost. <a href="../../../d/2027-02-01/chargeback.html#BB-DIR">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-A8DC408BEA.html">FRA-DC-DIR</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-8EB31A495B.html">FRA-DC-DIR</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Windows Server Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-D7ECF0DB29.html">MUC-DC-DIR</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-90932E0089.html">MUC-DC-DIR</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Windows Server Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

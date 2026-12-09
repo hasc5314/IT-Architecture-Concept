@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -84,14 +84,17 @@
   <div class="kpi bad"><b>409</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>1</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Direct charge</span>
+ · <b>Billing unit:</b> Workstation per month, by class (CAD, simulation) · <b>Cost driver:</b> Workstation hardware (GPU, memory), depreciation</p>
+<p class="small">Counted from: Members of the collections &lt;LOC&gt;-RDW-RD. Levers: Hardware class. The device price varies by a factor of three. A class per profile keeps it fair. <a href="../../../d/2027-02-01/chargeback.html#BB-RDW">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-BD9F483039.html">BLR-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-843F425EF7.html">BLR-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
 <td class="num">0</td><td class="num bad">224</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-F5D9A2BC7A.html">GOT-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-0DA29B27B6.html">GOT-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
 <td class="num">0</td><td class="num bad">181</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-A78F2E7032.html">MUC-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-689DD016A8.html">MUC-RD-RDW-RD</a></td><td><a href="../../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
 <td class="num">0</td><td class="num bad">4</td><td class="small">Workplace Services</td></tr>
 </tbody></table>
 <h2>Required components</h2>

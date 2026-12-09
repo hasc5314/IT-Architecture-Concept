@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-12-31/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -84,10 +84,13 @@
   <div class="kpi bad"><b>1</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Allocated</span> into <a href="../../../d/2027-12-31/service/BB-DSW.html">BB-DSW</a>, <a href="../../../d/2027-12-31/service/BB-WAN.html">BB-WAN</a>, <a href="../../../d/2027-12-31/service/BB-IFW.html">BB-IFW</a>, <a href="../../../d/2027-12-31/service/BB-WLAN.html">BB-WLAN</a>, <a href="../../../d/2027-12-31/service/BB-OT.html">BB-OT</a>
+ · <b>Billing unit:</b> Managed network device · <b>Cost driver:</b> Small VM and effort</p>
+<p class="small">Counted from: Network CIs in the configuration backup. Levers: Number of devices. An IT tool for the network services; its cost goes to them by device count. <a href="../../../d/2027-12-31/chargeback.html#BB-NCB">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-7001787343.html">FRA-DC-NCB</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-F70C3B358F.html">FRA-DC-NCB</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">0</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

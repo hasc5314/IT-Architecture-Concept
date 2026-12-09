@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -84,10 +84,13 @@
   <div class="kpi bad"><b>1</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>1</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Bundled</span> into <a href="../../../d/2027-02-01/service/BB-M365C.html">BB-M365C</a>
+ · <b>Billing unit:</b> Protected user · <b>Cost driver:</b> Backup licence per user and object storage in TB</p>
+<p class="small">Counted from: Users in the backup jobs. Levers: Retention. Every user of the collaboration service is protected; it is priced into the user rate. <a href="../../../d/2027-02-01/chargeback.html#BB-M365BKP">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-B9FD688EBC.html">FRA-DC-M365BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-16B1E34AD0.html">FRA-DC-M365BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">0</td><td class="num bad">1</td><td class="small">Windows Server Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

@@ -15,7 +15,7 @@
   <a class="brand" href="../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2027-02-01/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../d/2027-02-01/faq.html">FAQ</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../d/2027-02-01/faq.html">FAQ</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-02-01/roles.html">Roles ▾</a>
@@ -185,57 +185,57 @@ standard status of their operating system (worst wins).</p>
 <p class="muted">Every <code>-CLIENT-NC</code> CI collection is a non-conformant scope. Instead of a parking lot it gets a time-limited dispensation:
 owner is the site IT, approver the Architecture Board, expiry after 180 days.</p>
 <table class="grid"><thead><tr><th>Dispensation</th><th>Scope</th><th class="num">Clients</th><th>Owner</th><th>Principle</th><th>Granted</th><th>Expires</th><th>Status</th></tr></thead><tbody>
-<tr><td>DSP-BCN-OF</td><td><a href="../../d/2027-02-01/vci/VCI-37853A6A5D.html">BCN-OF-CLIENT-NC</a></td><td class="num">64</td>
+<tr><td>DSP-BCN-OF</td><td><a href="../../d/2027-02-01/vci/VCI-C2524DABE6.html">BCN-OF-CLIENT-NC</a></td><td class="num">64</td>
 <td>Site IT Barcelona</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BER-OF</td><td><a href="../../d/2027-02-01/vci/VCI-DC7A398B44.html">BER-OF-CLIENT-NC</a></td><td class="num">6</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BER-OF</td><td><a href="../../d/2027-02-01/vci/VCI-026731825B.html">BER-OF-CLIENT-NC</a></td><td class="num">6</td>
 <td>Site IT Berlin</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BLR-RD</td><td><a href="../../d/2027-02-01/vci/VCI-9B2A780793.html">BLR-RD-CLIENT-NC</a></td><td class="num">80</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-BLR-RD</td><td><a href="../../d/2027-02-01/vci/VCI-10E7686DF6.html">BLR-RD-CLIENT-NC</a></td><td class="num">80</td>
 <td>Site IT Bangalore</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-CHI-OF</td><td><a href="../../d/2027-02-01/vci/VCI-6456184324.html">CHI-OF-CLIENT-NC</a></td><td class="num">101</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-CHI-OF</td><td><a href="../../d/2027-02-01/vci/VCI-5B3A905F5B.html">CHI-OF-CLIENT-NC</a></td><td class="num">101</td>
 <td>Site IT Chicago</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DET-PL</td><td><a href="../../d/2027-02-01/vci/VCI-30F752076F.html">DET-PL-CLIENT-NC</a></td><td class="num">173</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DET-PL</td><td><a href="../../d/2027-02-01/vci/VCI-28A54E6D02.html">DET-PL-CLIENT-NC</a></td><td class="num">173</td>
 <td>Site IT Detroit</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DXB-OF</td><td><a href="../../d/2027-02-01/vci/VCI-70E539C454.html">DXB-OF-CLIENT-NC</a></td><td class="num">11</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-DXB-OF</td><td><a href="../../d/2027-02-01/vci/VCI-62E85E8628.html">DXB-OF-CLIENT-NC</a></td><td class="num">11</td>
 <td>Site IT Dubai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-FRA-OF</td><td><a href="../../d/2027-02-01/vci/VCI-53F535ACE9.html">FRA-OF-CLIENT-NC</a></td><td class="num">8</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-FRA-OF</td><td><a href="../../d/2027-02-01/vci/VCI-A7D41FEB07.html">FRA-OF-CLIENT-NC</a></td><td class="num">8</td>
 <td>Site IT Frankfurt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-GOT-RD</td><td><a href="../../d/2027-02-01/vci/VCI-2D6135C66A.html">GOT-RD-CLIENT-NC</a></td><td class="num">77</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-GOT-RD</td><td><a href="../../d/2027-02-01/vci/VCI-DAD870A106.html">GOT-RD-CLIENT-NC</a></td><td class="num">77</td>
 <td>Site IT Gothenburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-HAM-OF</td><td><a href="../../d/2027-02-01/vci/VCI-F5C79FB1C7.html">HAM-OF-CLIENT-NC</a></td><td class="num">7</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-HAM-OF</td><td><a href="../../d/2027-02-01/vci/VCI-9F906F3682.html">HAM-OF-CLIENT-NC</a></td><td class="num">7</td>
 <td>Site IT Hamburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ING-PL</td><td><a href="../../d/2027-02-01/vci/VCI-B15E221AD7.html">ING-PL-CLIENT-NC</a></td><td class="num">1</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ING-PL</td><td><a href="../../d/2027-02-01/vci/VCI-888934FB56.html">ING-PL-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Ingolstadt</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-JNB-PL</td><td><a href="../../d/2027-02-01/vci/VCI-A5B64945DE.html">JNB-PL-CLIENT-NC</a></td><td class="num">96</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-JNB-PL</td><td><a href="../../d/2027-02-01/vci/VCI-FC5F6AE988.html">JNB-PL-CLIENT-NC</a></td><td class="num">96</td>
 <td>Site IT Johannesburg</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-LON-OF</td><td><a href="../../d/2027-02-01/vci/VCI-6CBA021CFE.html">LON-OF-CLIENT-NC</a></td><td class="num">114</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-LON-OF</td><td><a href="../../d/2027-02-01/vci/VCI-1217741103.html">LON-OF-CLIENT-NC</a></td><td class="num">114</td>
 <td>Site IT London</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MIL-PL</td><td><a href="../../d/2027-02-01/vci/VCI-0E4B7EC1D2.html">MIL-PL-CLIENT-NC</a></td><td class="num">135</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MIL-PL</td><td><a href="../../d/2027-02-01/vci/VCI-F26E1CD42D.html">MIL-PL-CLIENT-NC</a></td><td class="num">135</td>
 <td>Site IT Milan</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MTY-PL</td><td><a href="../../d/2027-02-01/vci/VCI-220F330944.html">MTY-PL-CLIENT-NC</a></td><td class="num">174</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MTY-PL</td><td><a href="../../d/2027-02-01/vci/VCI-FD36CC416E.html">MTY-PL-CLIENT-NC</a></td><td class="num">174</td>
 <td>Site IT Monterrey</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-OF</td><td><a href="../../d/2027-02-01/vci/VCI-38323EC137.html">MUC-OF-CLIENT-NC</a></td><td class="num">1</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-OF</td><td><a href="../../d/2027-02-01/vci/VCI-1D113D0392.html">MUC-OF-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-RD</td><td><a href="../../d/2027-02-01/vci/VCI-EA1480EB8F.html">MUC-RD-CLIENT-NC</a></td><td class="num">1</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-MUC-RD</td><td><a href="../../d/2027-02-01/vci/VCI-B665BEB556.html">MUC-RD-CLIENT-NC</a></td><td class="num">1</td>
 <td>Site IT Munich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-PAR-OF</td><td><a href="../../d/2027-02-01/vci/VCI-7229CAC41A.html">PAR-OF-CLIENT-NC</a></td><td class="num">87</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-PAR-OF</td><td><a href="../../d/2027-02-01/vci/VCI-3A55727272.html">PAR-OF-CLIENT-NC</a></td><td class="num">87</td>
 <td>Site IT Paris</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SAO-OF</td><td><a href="../../d/2027-02-01/vci/VCI-53081DC374.html">SAO-OF-CLIENT-NC</a></td><td class="num">71</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SAO-OF</td><td><a href="../../d/2027-02-01/vci/VCI-429F6CD8AB.html">SAO-OF-CLIENT-NC</a></td><td class="num">71</td>
 <td>Site IT Sao Paulo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SEL-OF</td><td><a href="../../d/2027-02-01/vci/VCI-4808BE0FA9.html">SEL-OF-CLIENT-NC</a></td><td class="num">65</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SEL-OF</td><td><a href="../../d/2027-02-01/vci/VCI-A02E4ACCA0.html">SEL-OF-CLIENT-NC</a></td><td class="num">65</td>
 <td>Site IT Seoul</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SHA-PL</td><td><a href="../../d/2027-02-01/vci/VCI-BA32EEACE5.html">SHA-PL-CLIENT-NC</a></td><td class="num">182</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SHA-PL</td><td><a href="../../d/2027-02-01/vci/VCI-548DB879A8.html">SHA-PL-CLIENT-NC</a></td><td class="num">182</td>
 <td>Site IT Shanghai</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SYD-OF</td><td><a href="../../d/2027-02-01/vci/VCI-CF265157C8.html">SYD-OF-CLIENT-NC</a></td><td class="num">37</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-SYD-OF</td><td><a href="../../d/2027-02-01/vci/VCI-1BD34A11D4.html">SYD-OF-CLIENT-NC</a></td><td class="num">37</td>
 <td>Site IT Sydney</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TOR-OF</td><td><a href="../../d/2027-02-01/vci/VCI-2CCE6DEF06.html">TOR-OF-CLIENT-NC</a></td><td class="num">49</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TOR-OF</td><td><a href="../../d/2027-02-01/vci/VCI-8BE58B7E1B.html">TOR-OF-CLIENT-NC</a></td><td class="num">49</td>
 <td>Site IT Toronto</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TYO-OF</td><td><a href="../../d/2027-02-01/vci/VCI-AC7A08C435.html">TYO-OF-CLIENT-NC</a></td><td class="num">80</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-TYO-OF</td><td><a href="../../d/2027-02-01/vci/VCI-D55B342301.html">TYO-OF-CLIENT-NC</a></td><td class="num">80</td>
 <td>Site IT Tokyo</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-VIE-OF</td><td><a href="../../d/2027-02-01/vci/VCI-EB779F7E8E.html">VIE-OF-CLIENT-NC</a></td><td class="num">49</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-VIE-OF</td><td><a href="../../d/2027-02-01/vci/VCI-C403CB8ACD.html">VIE-OF-CLIENT-NC</a></td><td class="num">49</td>
 <td>Site IT Vienna</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-WAW-PL</td><td><a href="../../d/2027-02-01/vci/VCI-9868EB9B24.html">WAW-PL-CLIENT-NC</a></td><td class="num">125</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-WAW-PL</td><td><a href="../../d/2027-02-01/vci/VCI-6DD8E311F6.html">WAW-PL-CLIENT-NC</a></td><td class="num">125</td>
 <td>Site IT Warsaw</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
-<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ZRH-OF</td><td><a href="../../d/2027-02-01/vci/VCI-4813C4E812.html">ZRH-OF-CLIENT-NC</a></td><td class="num">36</td>
+<td>2027-06-03</td><td>granted · Architecture Board</td></tr><tr><td>DSP-ZRH-OF</td><td><a href="../../d/2027-02-01/vci/VCI-5BB94ED552.html">ZRH-OF-CLIENT-NC</a></td><td class="num">36</td>
 <td>Site IT Zurich</td><td><a href="#PRN-03">PRN-03</a></td><td>2026-12-05</td>
 <td>2027-06-03</td><td>granted · Architecture Board</td></tr>
 </tbody></table>

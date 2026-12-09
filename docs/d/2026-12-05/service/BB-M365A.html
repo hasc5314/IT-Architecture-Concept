@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -84,58 +84,61 @@
   <div class="kpi bad"><b>911</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>1</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Bundled</span> into <a href="../../../d/2026-12-05/service/BB-M365C.html">BB-M365C</a>
+ · <b>Billing unit:</b> Licensed user (part of the plan) · <b>Cost driver:</b> Included in the user licence</p>
+<p class="small">Counted from: Office product CIs on the client collections &lt;LOC&gt;-M365A (for compliance, not for the charge). Levers: None at the margin. Paid with the plan. The installations are counted to find old versions, not to charge. <a href="../../../d/2026-12-05/chargeback.html#BB-M365A">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-1A76411E26.html">BCN-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-23F12DB9C4.html">BCN-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
 <td class="num">197</td><td class="num bad">41</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-34D1965BD3.html">BER-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-D140FF95EF.html">BER-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
 <td class="num">9</td><td class="num bad">3</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-7A8097AEE6.html">BLR-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-935031BDFB.html">BLR-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
 <td class="num">411</td><td class="num bad">45</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-6310D94C82.html">CHI-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-DE2D243518.html">CHI-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
 <td class="num">381</td><td class="num bad">77</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-EF8ECA54DA.html">DET-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-51C5D2C2E7.html">DET-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
 <td class="num">336</td><td class="num bad">55</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-565B96199D.html">DXB-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-C24C401F73.html">DXB-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
 <td class="num">47</td><td class="num bad">4</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-A9AE2A1677.html">FRA-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-AFAB14E21A.html">FRA-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
 <td class="num">6</td><td class="num bad">6</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-4F0945A711.html">GOT-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-329AFA0395.html">GOT-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
 <td class="num">340</td><td class="num bad">37</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-514490D745.html">HAM-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-F84E8A5E37.html">HAM-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
 <td class="num">6</td><td class="num bad">6</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-0238F6A913.html">JNB-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-C146FA4C94.html">JNB-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
 <td class="num">200</td><td class="num bad">35</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-67A3570C06.html">LON-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-DD3FF7ACB7.html">LON-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
 <td class="num">424</td><td class="num bad">66</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-60685CAC56.html">MIL-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-8C6A6158A6.html">MIL-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
 <td class="num">307</td><td class="num bad">48</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-45E64D0922.html">MTY-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-FEB0FE50FE.html">MTY-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
 <td class="num">304</td><td class="num bad">62</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-EE0458D0C1.html">MUC-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-5C5378FEF5.html">MUC-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
 <td class="num">13</td><td class="num bad">1</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-4DADAED7F3.html">MUC-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-D41B1F2C5C.html">MUC-RD-M365A</a></td><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
 <td class="num">4</td><td class="num "></td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-98BBFA44B4.html">PAR-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-78DBB0A676.html">PAR-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
 <td class="num">344</td><td class="num bad">57</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-72267E6D04.html">SAO-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-4D41E773DD.html">SAO-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
 <td class="num">230</td><td class="num bad">48</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-7D3C167869.html">SEL-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-97E87E1688.html">SEL-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
 <td class="num">187</td><td class="num bad">45</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-CF5876060A.html">SHA-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-BA32B115D0.html">SHA-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td class="num">395</td><td class="num bad">66</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-786759CB14.html">SYD-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-EF27A9DE01.html">SYD-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
 <td class="num">171</td><td class="num bad">23</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-0B94B65178.html">TOR-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-FAF6043F16.html">TOR-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
 <td class="num">174</td><td class="num bad">30</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-C441920CD6.html">TYO-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-8BCA7A7A3C.html">TYO-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
 <td class="num">285</td><td class="num bad">58</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-5CC4BF82F8.html">VIE-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-190551AE96.html">VIE-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
 <td class="num">143</td><td class="num bad">33</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-5756E3775A.html">WAW-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-C2B50D5355.html">WAW-PL-M365A</a></td><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
 <td class="num">273</td><td class="num bad">39</td><td class="small">Workplace Services</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-1B68CF00BC.html">ZRH-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-B3631930FA.html">ZRH-OF-M365A</a></td><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
 <td class="num">122</td><td class="num bad">26</td><td class="small">Workplace Services</td></tr>
 </tbody></table>
 <h2>Required components</h2>

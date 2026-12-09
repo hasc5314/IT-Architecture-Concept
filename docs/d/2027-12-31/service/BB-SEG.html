@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2027-12-31/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2027-12-31/examples.html">Worked examples</a><a href="../../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../../d/2027-12-31/faq.html">FAQ</a><a href="../../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -84,48 +84,51 @@
   <div class="kpi bad"><b>40</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>0</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Bundled</span> into <a href="../../../d/2027-12-31/service/BB-DSW.html">BB-DSW</a>
+ · <b>Billing unit:</b> No unit of its own: part of the site network rate · <b>Cost driver:</b> Inspection throughput between the zones (firewall licences) and engineering effort per zone</p>
+<p class="small">Counted from: Zones and VLANs per site. Levers: Number of zones. Nobody orders segmentation, it is a security obligation. It is priced into the site network. <a href="../../../d/2027-12-31/chargeback.html#BB-SEG">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-63AADB21B4.html">BCN-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-779261E896.html">BCN-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-60A419926F.html">BLR-RD-SEG</a></td><td><a href="../../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-113A9E0F2F.html">BLR-RD-SEG</a></td><td><a href="../../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-876C693960.html">CHI-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/CHI-OF.html">Office Chicago</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-9A06D35259.html">CHI-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/CHI-OF.html">Office Chicago</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-F376A95FF2.html">DET-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/DET-PL.html">Plant Detroit</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-926F89C79F.html">DET-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/DET-PL.html">Plant Detroit</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-47C0CD2054.html">DXB-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/DXB-OF.html">Office Dubai</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-705BBD8825.html">DXB-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/DXB-OF.html">Office Dubai</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-041544E497.html">GOT-RD-SEG</a></td><td><a href="../../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-A20FEBA6F7.html">GOT-RD-SEG</a></td><td><a href="../../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-829421687F.html">JNB-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-C8BF10635F.html">JNB-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-6ED56C552F.html">LON-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/LON-OF.html">Office London</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-B65752320B.html">LON-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/LON-OF.html">Office London</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-5B4ACEE9CD.html">MIL-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/MIL-PL.html">Plant Milan</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-0415C304F4.html">MIL-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/MIL-PL.html">Plant Milan</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-35F50D410C.html">MTY-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-98115ADF00.html">MTY-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-269EA44315.html">PAR-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/PAR-OF.html">Office Paris</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-D29BD4E75F.html">PAR-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/PAR-OF.html">Office Paris</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-5D5E76313C.html">SAO-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-2DD4B9F6B9.html">SAO-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-2EE8239DEC.html">SEL-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SEL-OF.html">Office Seoul</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-DEB86C5E1F.html">SEL-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SEL-OF.html">Office Seoul</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-00EF331671.html">SHA-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-3CA228BCB3.html">SHA-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-84A3106D0E.html">SYD-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SYD-OF.html">Office Sydney</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-A86D435A34.html">SYD-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/SYD-OF.html">Office Sydney</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-4E31B43B2A.html">TOR-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/TOR-OF.html">Office Toronto</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-B2D1C44C64.html">TOR-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/TOR-OF.html">Office Toronto</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-164B0A7ED0.html">TYO-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-2F4C5A1650.html">TYO-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-B5C1A5509D.html">VIE-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/VIE-OF.html">Office Vienna</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-E9EE57C52F.html">VIE-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/VIE-OF.html">Office Vienna</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-03E9509847.html">WAW-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-958CA1ABC4.html">WAW-PL-SEG</a></td><td><a href="../../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-AF8B2F1CE4.html">ZRH-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-ED0C94BE57.html">ZRH-OF-SEG</a></td><td><a href="../../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

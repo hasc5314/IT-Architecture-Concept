@@ -15,7 +15,7 @@
   <a class="brand" href="../../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../../d/2026-12-05/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../d/2026-12-05/examples.html">Worked examples</a><a href="../../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../../d/2026-12-05/faq.html">FAQ</a><a href="../../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/history.html">History ▾</a>
       <div class="drop"><a href="../../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
     <div class="menu"><a href="../../../d/2026-12-05/roles.html">Roles ▾</a>
@@ -84,6 +84,9 @@
   <div class="kpi "><b>0</b><span>excluded from the rule due to EoL</span></div>
   <div class="kpi"><b>1</b><span>applications use the service</span></div>
 </div>
+<div class="card"><p><b>Chargeback</b> <span class="chip">Direct charge</span>
+ · <b>Billing unit:</b> Database per month, share of the processor licences of the Oracle cluster · <b>Cost driver:</b> Processor licences on every physical core of the cluster the database may run on (core factor 0.5), plus annual support of about 22 % of the licence</p>
+<p class="small">Counted from: Oracle product CIs on the members of &lt;LOC&gt;-ORA; physical cores of the hosts they may run on. Levers: Size of the dedicated Oracle cluster, number of databases. The driver is not the database but the cluster: the vendor does not accept VM limits, all cores count. So the licence block is fixed and shared per database, which rewards consolidation and makes leaving Oracle visible. <a href="../../../d/2026-12-05/chargeback.html#BB-ORA">All services</a></p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
