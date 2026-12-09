@@ -15,7 +15,7 @@
   <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
   <nav>
     <div class="menu"><a href="../../d/2027-12-31/concept.html">Concept ▾</a>
-      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../d/2027-12-31/faq.html">FAQ</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../d/2027-12-31/faq.html">FAQ</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
       <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
     <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
@@ -24,7 +24,7 @@
         <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
     <div class="menu"><span title="Architecture repository">Repository</span>
       <div class="drop">
-        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
         <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
@@ -90,14 +90,14 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-BKP">Backup Service</a>
   <span class="count">0</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-3110A2A152.html">FRA-DC-BKP</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-0CEC48B359.html">FRA-DC-BKP</a> <span class="count">0</span>
     <span class="chip bad" title="Excluded by EoL condition">1 EoL excluded</span></summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
     <tr class="excluded"><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00110">fra-bkp-repo01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00110">AST-00110</a></td><td>Deployed</td><td>Ubuntu Server 22.04 LTS</td><td><span class="chip bad">2027-06-01 EoL</span></td></tr>
     </tbody></table>
   </details>
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-4EA78FED0E.html">MUC-DC-BKP</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-A5683ED92A.html">MUC-DC-BKP</a> <span class="count">0</span>
     <span class="chip bad" title="Excluded by EoL condition">1 EoL excluded</span></summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
@@ -116,7 +116,7 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-M365BKP">M365 Backup (Veeam)</a>
   <span class="count">0</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-18C15CB7B0.html">FRA-DC-M365BKP</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-B9FD688EBC.html">FRA-DC-M365BKP</a> <span class="count">0</span>
     </summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
@@ -127,7 +127,7 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-NCB">Network Config Backup</a>
   <span class="count">0</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-6CA3ABA52E.html">FRA-DC-NCB</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-7001787343.html">FRA-DC-NCB</a> <span class="count">0</span>
     <span class="chip bad" title="Excluded by EoL condition">1 EoL excluded</span></summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
@@ -164,14 +164,14 @@
 <details class="tr bb" open><summary><span class="tag bb">Technology service</span> <a href="../../d/2027-12-31/t/ea/fact_sheet/row.html?id=BB-STO">Enterprise Storage (NetApp AFF)</a>
   <span class="count">0</span></summary>
   
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-F74C860C08.html">FRA-DC-STO</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-0B91D57CC0.html">FRA-DC-STO</a> <span class="count">0</span>
     <span class="chip bad" title="Excluded by EoL condition">1 EoL excluded</span></summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
     <tr class="excluded"><td><a href="../../d/2027-12-31/t/cmdb/ci/row.html?id=CS-AST-00108">fra-sto-01.example.local</a></td><td><a href="../../d/2027-12-31/t/asset/asset/row.html?id=AST-00108">AST-00108</a></td><td>Deployed</td><td>NetApp ONTAP 9.14.1</td><td><span class="chip bad">2027-01-31 EoL</span></td></tr>
     </tbody></table>
   </details>
-  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-E5473F3125.html">MUC-DC-STO</a> <span class="count">0</span>
+  <details class="tr vci" ><summary><span class="tag vci">CI collection</span> <a href="../../d/2027-12-31/vci/VCI-48717DB36B.html">MUC-DC-STO</a> <span class="count">0</span>
     <span class="chip bad" title="Excluded by EoL condition">1 EoL excluded</span></summary>
     <table class="grid"><thead><tr><th>CI</th><th>Asset</th><th>Status</th><th>OS</th><th>OS EoL</th></tr></thead><tbody>
     
