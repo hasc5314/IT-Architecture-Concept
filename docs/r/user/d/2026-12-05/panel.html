@@ -59,7 +59,7 @@
   <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -75,39 +75,57 @@
 what is being done. As of 2026-12-05.</p>
 <div class="panelcards">
   <a class="card panelcard bad" href="../../d/2026-12-05/panel/ceo.html">
-    <div class="verdict bad"><b>2 / 5</b><span>checks met</span></div>
+    <div class="verdict bad"><b>3 / 5</b><span>checks met</span></div>
     <h3>CEO</h3>
-    <p class="muted small">Is IT a risk to operations, and is it being fixed?</p>
+    <p class="muted small">Can IT carry the business: which business services are at risk, what does IT cost, and is it being fixed?</p>
     <p class="small"><span class="chip bad">80 %</span> Business services compliant</p><p class="small"><span class="chip bad">50 %</span> Business-critical applications on supported technology</p>
+  </a>
+  <a class="card panelcard ok" href="../../d/2026-12-05/panel/cfo.html">
+    <div class="verdict ok"><b>6 / 6</b><span>checks met</span></div>
+    <h3>CFO</h3>
+    <p class="muted small">What does IT cost per year, where is money tied up or spent on non-compliant services, what is up for renewal?</p>
+    
   </a>
   <a class="card panelcard bad" href="../../d/2026-12-05/panel/cio.html">
     <div class="verdict bad"><b>2 / 5</b><span>checks met</span></div>
     <h3>CIO</h3>
-    <p class="muted small">Do the technology services support the business, where are the risks, are the work packages on track?</p>
+    <p class="muted small">Do the technology services support the business capabilities, where are the risks by domain, are the work packages on track?</p>
     <p class="small"><span class="chip bad">50 %</span> Business-critical applications on supported technology</p><p class="small"><span class="chip warn">97 %</span> Technology services compliant (drift at most 10 %)</p>
   </a>
-  <a class="card panelcard bad" href="../../d/2026-12-05/panel/it_manager.html">
-    <div class="verdict bad"><b>5 / 8</b><span>checks met</span></div>
-    <h3>IT Manager</h3>
-    <p class="muted small">Is the estate under control: compliant, protected, supported and inventoried?</p>
-    <p class="small"><span class="chip bad">0 %</span> Clients compliant</p><p class="small"><span class="chip bad">0 %</span> Systems on a supported operating system</p>
+  <a class="card panelcard bad" href="../../d/2026-12-05/panel/domain_architect.html">
+    <div class="verdict bad"><b>2 / 6</b><span>checks met</span></div>
+    <h3>Domain Architect</h3>
+    <p class="muted small">Does my domain follow the standards and move toward the target architecture?</p>
+    <p class="small"><span class="chip warn">96 %</span> Technology services compliant (drift at most 10 %)</p><p class="small"><span class="chip bad">50 %</span> Components in use that are standard (SIB: standard or trial)</p>
   </a>
   <a class="card panelcard warn" href="../../d/2026-12-05/panel/service_owner.html">
     <div class="verdict warn"><b>4 / 5</b><span>checks met</span></div>
     <h3>Service Owner</h3>
-    <p class="muted small">Which technology services are compliant, and what drops out because of end of life?</p>
+    <p class="muted small">Which of my technology services are compliant, what drops out because of end of life, and what do they cost?</p>
     <p class="small"><span class="chip warn">97 %</span> Technology services compliant (drift at most 10 %)</p>
   </a>
+  <a class="card panelcard bad" href="../../d/2026-12-05/panel/ops.html">
+    <div class="verdict bad"><b>4 / 7</b><span>checks met</span></div>
+    <h3>Ops Manager</h3>
+    <p class="muted small">Is operations under control: CMDB correct, changes on schedule, inventory current, software known?</p>
+    <p class="small"><span class="chip bad">0 %</span> Systems (CIs) that belong to a service instance</p><p class="small"><span class="chip bad">0 %</span> CI collections conformant to their rule template</p>
+  </a>
+  <a class="card panelcard bad" href="../../d/2026-12-05/panel/ciso.html">
+    <div class="verdict bad"><b>3 / 5</b><span>checks met</span></div>
+    <h3>CISO</h3>
+    <p class="muted small">Where are we exposed: unprotected, unsupported or unknown systems, and expiring risk acceptances?</p>
+    <p class="small"><span class="chip bad">0 %</span> Systems on a supported operating system</p><p class="small"><span class="chip bad">0 %</span> Clients compliant</p>
+  </a>
   <a class="card panelcard bad" href="../../d/2026-12-05/panel/site_it.html">
-    <div class="verdict bad"><b>2 / 4</b><span>checks met</span></div>
-    <h3>Site IT lead</h3>
-    <p class="muted small">Which sites have non-compliant, unprotected or unknown devices?</p>
+    <div class="verdict bad"><b>3 / 5</b><span>checks met</span></div>
+    <h3>Site IT Manager</h3>
+    <p class="muted small">Which of my sites have non-compliant, unprotected, unknown or unseen devices?</p>
     <p class="small"><span class="chip bad">0 %</span> Sites within tolerance (each finding at most 10 %)</p><p class="small"><span class="chip bad">0 %</span> Clients compliant</p>
   </a>
 </div>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "panel.html", "route": "/panel", "routeFile": "panel.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "panel.html", "route": "/panel", "routeFile": "panel.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

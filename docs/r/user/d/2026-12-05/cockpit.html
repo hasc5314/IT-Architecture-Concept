@@ -59,7 +59,7 @@
   <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -126,7 +126,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 <table class="grid"><thead><tr><th>Work package</th><th>Objectives</th><th>Due</th><th>Components (architecture state)</th></tr></thead><tbody>
 <tr><td><span class="nolink" title="Not in the view of this role">Replace Windows Server 2012 R2 and 2016</span><br><span class="muted small">Migrate the remaining VMs before Windows Server 2016 reaches end of life.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2026-12-31</td>
-<td class="small">Windows Server 2012 R2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br>Windows Server 2016 <span class="chip warn">EoL &lt; 12 months</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">ONTAP upgrade before 2027-01-31</span><br><span class="muted small">ONTAP 9.14.1 leaves full support, upgrade both arrays.</span></td>
+<td class="small">Windows Server 2016 <span class="chip warn">EoL &lt; 12 months</span> <span class="muted">no longer in use</span><br>Windows Server 2012 R2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">ONTAP upgrade before 2027-01-31</span><br><span class="muted small">ONTAP 9.14.1 leaves full support, upgrade both arrays.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-01-15</td>
 <td class="small">NetApp ONTAP 9.14.1 <span class="chip warn">EoL &lt; 12 months</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Upgrade ClickHouse to a supported LTS</span><br><span class="muted small">Last legacy node in Frankfurt still runs 25.8 LTS (out of support). Target the newest LTS: 26.3 itself ends 2027-03-26, so stopping at 26.3 only buys two months.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-01-31</td>
@@ -134,7 +134,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-03-31</td>
 <td class="small">Microsoft SQL Server 2016 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Network OS refresh to current releases</span><br><span class="muted small">Upgrade switches and routers from IOS XE 17.9 and firewalls from PAN-OS 10.2. Target the current recommended releases: IOS XE 17.12 ends 2027-09-30 and PAN-OS 11.1 ends 2027-05-03, so they are only a stopgap.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31</td><td class="">2027-03-31</td>
-<td class="small">PAN-OS 10.2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br>Cisco IOS XE 17.9 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Replace Windows Embedded 7 line PCs</span><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
+<td class="small">Cisco IOS XE 17.9 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br>PAN-OS 10.2 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Replace Windows Embedded 7 line PCs</span><br><span class="muted small">Last line PC on Windows Embedded Standard 7, migrate to Windows 10 IoT LTSC 2021.</span></td>
 <td class="small">Zero end-of-life components by 2027-12-31, Digitize the shopfloor</td><td class="">2027-06-30</td>
 <td class="small">Windows Embedded Standard 7 <span class="chip bad">EoL</span> <span class="muted">no longer in use</span><br></td></tr><tr><td><span class="nolink" title="Not in the view of this role">Introduce a cloud data warehouse</span><br><span class="muted small">Bring production, machine and finance data together in one analytical store as a cloud service; first source is MES.</span></td>
 <td class="small">Digitize the shopfloor</td><td class="">2027-09-30</td>
@@ -189,7 +189,7 @@ being done about it? As of 2026-12-05. Every number links to the details.</p>
 </div>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "cockpit.html", "route": "/cockpit", "routeFile": "cockpit.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "cockpit.html", "route": "/cockpit", "routeFile": "cockpit.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

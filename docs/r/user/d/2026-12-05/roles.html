@@ -59,7 +59,7 @@
   <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" selected>a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -130,6 +130,11 @@ In this static edition a few sample roles are prepared; the local app offers eve
 <td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
 <td><span class="muted small">local app only</span>
 </td></tr><tr class="">
+<td><b>Domain Architect</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">the services and applications of one domain</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
 <td><b>Service Owner</b><br><span class="muted small">Architecture, service and operations</span></td>
 <td class="small">one technology service</td>
 <td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
@@ -138,6 +143,11 @@ In this static edition a few sample roles are prepared; the local app offers eve
 <td><b>Asset Management</b><br><span class="muted small">Architecture, service and operations</span></td>
 <td class="small">all rows</td>
 <td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv off" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
+<td><span class="muted small">local app only</span>
+</td></tr><tr class="">
+<td><b>Ops Manager</b><br><span class="muted small">Architecture, service and operations</span></td>
+<td class="small">all rows</td>
+<td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
 <td><span class="muted small">local app only</span>
 </td></tr><tr class="">
 <td><b>ITSM</b><br><span class="muted small">Architecture, service and operations</span></td>
@@ -165,10 +175,10 @@ In this static edition a few sample roles are prepared; the local app offers eve
 <td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv off" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv off" title="Records: single assets, devices, software, people">records</span> <span class="chip lv on" title="Commercial: contracts and costs">commercial</span> </td>
 <td><span class="muted small">local app only</span>
 </td></tr><tr class="">
-<td><b>Site IT lead</b><br><span class="muted small">Site and department</span></td>
+<td><b>Site IT manager</b><br><span class="muted small">Site and department</span></td>
 <td class="small">one site</td>
 <td><span class="chip lv on" title="Overview: aggregated figures, capabilities, concept">overview</span> <span class="chip lv on" title="Architecture: applications, services, building blocks, decisions, work packages">architecture</span> <span class="chip lv on" title="Configuration: CI collections, CIs, rules">configuration</span> <span class="chip lv on" title="Records: single assets, devices, software, people">records</span> <span class="chip lv off" title="Commercial: contracts and costs">commercial</span> </td>
-<td><a class="button small" href="../../../../r/site_it/index.html">View as Site IT lead, Plant Shanghai</a>
+<td><a class="button small" href="../../../../r/site_it/index.html">View as Site IT manager, Plant Shanghai</a>
 </td></tr><tr class="">
 <td><b>Department head</b><br><span class="muted small">Site and department</span></td>
 <td class="small">the people of one department and their devices</td>
@@ -287,6 +297,15 @@ In this static edition a few sample roles are prepared; the local app offers eve
 </section>
 
 <section class="card role">
+  <h3>Domain Architect <span class="muted small">stakeholder</span></h3>
+  <p class="small"><b>Concern:</b> Does my domain follow the standards and move toward the target architecture?</p>
+  <ul class="small"><li>Components in use against the standards (SIB) and end of life</li><li>Open architecture decisions</li><li>Gaps to the target and their work packages</li></ul>
+  <p class="small"><b>Viewpoint:</b> Technology and migration viewpoint. <span class="muted">Components of the domain&#39;s services against the standards, end of life, open decisions and gaps to the target</span></p>
+  <div class="kpis mini"><div class="kpi warn"><b>0</b><span>Business capabilities without application or service</span></div></div>
+  <p class="rolelinks"><span class="muted small">Views:</span> <a class="btn" href="../../d/2026-12-05/ea/trm.html">Technology reference model (TRM)</a> <a class="btn" href="../../d/2026-12-05/adr.html">Architecture decisions</a> <a class="btn" href="../../d/2026-12-05/governance.html">Governance</a> </p>
+</section>
+
+<section class="card role">
   <h3>Service Owner <span class="muted small">stakeholder</span></h3>
   <p class="small"><b>Concern:</b> How is my service doing: where is it delivered, for whom, on which versions?</p>
   <ul class="small"><li>Sites and CI collections</li><li>Operating systems and software in the service</li><li>What drops out of the rule because of EoL?</li></ul>
@@ -302,6 +321,15 @@ In this static edition a few sample roles are prepared; the local app offers eve
   <p class="small"><b>Viewpoint:</b> Physical viewpoint. <span class="muted">Hardware and its records against what discovery sees</span></p>
   <div class="kpis mini"><div class="kpi warn"><b>0</b><span>Unknown devices on the network (shadow IT)</span></div><div class="kpi warn"><b>0</b><span>Assets not seen for 30 days</span></div></div>
   <p class="rolelinks"><span class="muted small">Views:</span> <a class="btn" href="../../d/2026-12-05/ops.html#am">Asset Management</a> <a class="btn" href="../../d/2026-12-05/discovery/sources.html">Data sources</a> </p>
+</section>
+
+<section class="card role">
+  <h3>Ops Manager <span class="muted small">stakeholder</span></h3>
+  <p class="small"><b>Concern:</b> Is operations under control: CMDB correct, changes on schedule, inventory current?</p>
+  <ul class="small"><li>CIs in service instances, CI collections conformant</li><li>Changes due and not implemented</li><li>Assets not seen, software not normalized</li></ul>
+  <p class="small"><b>Viewpoint:</b> Implementation and deployment viewpoint. <span class="muted">CMDB quality, changes, inventory and software normalization</span></p>
+  <div class="kpis mini"><div class="kpi warn"><b>0</b><span>Assets not seen for 30 days</span></div><div class="kpi warn"><b>0</b><span>CI collections without members</span></div></div>
+  <p class="rolelinks"><span class="muted small">Views:</span> <a class="btn" href="../../d/2026-12-05/ops.html">Operations cockpit</a> <a class="btn" href="../../d/2026-12-05/work-packages.html#operational">Work packages and changes</a> <a class="btn" href="../../d/2026-12-05/vci.html">CI collections</a> </p>
 </section>
 
 <section class="card role">
@@ -355,7 +383,7 @@ In this static edition a few sample roles are prepared; the local app offers eve
 <div class="rolegrid">
 
 <section class="card role">
-  <h3>Site IT lead <span class="muted small">stakeholder</span></h3>
+  <h3>Site IT manager <span class="muted small">stakeholder</span></h3>
   <p class="small"><b>Concern:</b> What is at my site, who supports me, what do I need to fix?</p>
   <ul class="small"><li>Hardware here, services for the site</li><li>Non-compliant clients under my responsibility</li><li>Unknown devices on the network</li></ul>
   <p class="small"><b>Viewpoint:</b> Location viewpoint. <span class="muted">Hardware at the site, services provided for it, non-compliant clients</span></p>
@@ -386,7 +414,7 @@ In this static edition a few sample roles are prepared; the local app offers eve
 <p class="muted small">Data privacy, works council and audit questions are covered in the <a href="../../d/2026-12-05/ops.html#gov">Governance</a> section.</p>
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "roles.html", "route": "/roles", "routeFile": "roles.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "roles.html", "route": "/roles", "routeFile": "roles.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

@@ -56,7 +56,7 @@
   <div class="rolepick" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../../../../r/ceo/index.html" selected>CEO</option><option value="../../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../../r/user/index.html" >a user</option><option value="../../../../../index.html" >Senior Enterprise Architect (full data)</option>
+      <option value="../../../../../r/ceo/index.html" selected>CEO</option><option value="../../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../../r/user/index.html" >a user</option><option value="../../../../../index.html" >Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -69,10 +69,11 @@
 <div class="crumbs"><a href="../../../d/2026-12-05/panel.html">Control panels</a> / CEO</div>
 <div class="panelhead">
   <div><p class="eyebrow">Control panel · as of 2026-12-05</p><h1>CEO</h1>
-  <p class="concern">Is IT a risk to operations, and is it being fixed?</p></div>
+  <p class="concern">Can IT carry the business: which business services are at risk, what does IT cost, and is it being fixed?</p></div>
   <div class="verdict bad"><b>1 / 5</b><span>checks met</span></div>
 </div>
-<nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="on">CEO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/it_manager.html" class="">IT Manager</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="">Service Owner</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT lead</a></nav>
+<nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="on">CEO</a><a href="../../../d/2026-12-05/panel/cfo.html" class="">CFO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/domain_architect.html" class="">Domain Architect</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="">Service Owner</a><a href="../../../d/2026-12-05/panel/ops.html" class="">Ops Manager</a><a href="../../../d/2026-12-05/panel/ciso.html" class="">CISO</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT Manager</a></nav>
+
 
 <h2>Compliant or not</h2>
 <div class="checks">
@@ -94,11 +95,11 @@
     <span class="muted small">10 of 10</span>
     <span class="bar"><i style="width:100%"></i></span>
   </a>
-  <a class="check bad" href="#">
-    <span class="chip bad">not compliant</span>
-    <b>82 %</b><span class="clabel">Clients compliant</span>
-    <span class="muted small">8,103 of 9,933 · 1,830 not</span>
-    <span class="bar"><i style="width:82%"></i></span>
+  <a class="check warn" href="#">
+    <span class="chip warn">close</span>
+    <b>92 %</b><span class="clabel">Clients with endpoint protection</span>
+    <span class="muted small">9,144 of 9,933 · 789 not · cyber risk on the workplace</span>
+    <span class="bar"><i style="width:92%"></i></span>
   </a>
   <a class="check warn" href="#">
     <span class="chip warn">close</span>
@@ -109,7 +110,9 @@
 </div>
 <p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
 
-<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/cockpit.html#apps"><b>8</b><span>Business-critical applications</span></a><a class="kpi" href="../../../d/2026-12-05/cockpit.html#apps"><b>909,000</b><span>Application running costs p.a. (EUR)</span></a><a class="kpi" href="../../../d/2026-12-05/cockpit.html#kosten"><b>590,000</b><span>Contract volume p.a. (EUR)</span></a><a class="kpi" href="../../../d/2026-12-05/cockpit.html#kosten"><b>28,882,600</b><span>Hardware purchase value (EUR)</span></a></div>
+
+
+<div class="kpis mini"><a class="kpi" href="../../../d/2026-12-05/panel/cfo.html"><b>7,275,520</b><span>IT running cost p.a. (EUR): depreciation, contracts, applications</span></a><a class="kpi" href="../../../d/2026-12-05/cockpit.html#apps"><b>8</b><span>Business-critical applications</span></a><a class="kpi" href="#"><b>10</b><span>Work packages</span></a><a class="kpi" href="#"><b>431</b><span>Unknown devices on the network (shadow IT)</span></a></div>
 
 <div class="cols">
 <section><h2>Top risks</h2>
@@ -132,6 +135,16 @@
 <td class="warn">2027-03-31</td></tr><tr><td>Network OS refresh to current releases</td>
 <td class="warn">2027-03-31</td></tr></tbody></table></section>
 </div>
+
+
+
+
+
+
+
+
+
+
 
 <h2>Business services</h2>
 <p class="muted small">What the business orders. Status = worst status of every technology service it is composed of.</p>
@@ -157,7 +170,7 @@
 
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "panel/ceo.html", "route": "/panel/ceo", "routeFile": "panel/ceo.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "panel/ceo.html", "route": "/panel/ceo", "routeFile": "panel/ceo.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../../static/static.js"></script>
 
 </body>
 </html>

@@ -59,7 +59,7 @@
   <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../../../../r/ceo/index.html" >CEO</option><option value="../../../../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../../r/user/index.html" selected>a user</option><option value="../../../../../index.html" >Senior Enterprise Architect (full data)</option>
+      <option value="../../../../../r/ceo/index.html" >CEO</option><option value="../../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../../r/user/index.html" selected>a user</option><option value="../../../../../index.html" >Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -72,10 +72,11 @@
 <div class="crumbs"><a href="../../../d/2026-12-05/panel.html">Control panels</a> / Service Owner</div>
 <div class="panelhead">
   <div><p class="eyebrow">Control panel · as of 2026-12-05</p><h1>Service Owner</h1>
-  <p class="concern">Which technology services are compliant, and what drops out because of end of life?</p></div>
+  <p class="concern">Which of my technology services are compliant, what drops out because of end of life, and what do they cost?</p></div>
   <div class="verdict warn"><b>4 / 5</b><span>checks met</span></div>
 </div>
-<nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="">CEO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/it_manager.html" class="">IT Manager</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="on">Service Owner</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT lead</a></nav>
+<nav class="paneltabs"><a href="../../../d/2026-12-05/panel/ceo.html" class="">CEO</a><a href="../../../d/2026-12-05/panel/cfo.html" class="">CFO</a><a href="../../../d/2026-12-05/panel/cio.html" class="">CIO</a><a href="../../../d/2026-12-05/panel/domain_architect.html" class="">Domain Architect</a><a href="../../../d/2026-12-05/panel/service_owner.html" class="on">Service Owner</a><a href="../../../d/2026-12-05/panel/ops.html" class="">Ops Manager</a><a href="../../../d/2026-12-05/panel/ciso.html" class="">CISO</a><a href="../../../d/2026-12-05/panel/site_it.html" class="">Site IT Manager</a></nav>
+
 
 <h2>Compliant or not</h2>
 <div class="checks">
@@ -114,6 +115,8 @@
 
 
 
+
+
 <div class="cols">
 <section><h2>Top risks</h2>
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
@@ -127,111 +130,121 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
 <h2>Technology services</h2>
-<table class="grid"><thead><tr><th>Service</th><th>Compliance</th><th class="num">Instances</th><th class="num">Devices</th><th class="num">Dropped out</th><th>Cause (CIs)</th><th>Service owner</th></tr></thead><tbody>
+<table class="grid"><thead><tr><th>Service</th><th>Compliance</th><th class="num">Instances</th><th class="num">Devices</th><th class="num">Dropped out</th><th>Cause (CIs)</th><th>Service owner</th><th class="num">EUR p.a.</th></tr></thead><tbody>
 <tr><td>Managed Windows Client</td>
 <td><span class="chip bad">not compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small">Windows 11 Enterprise 23H2 (2, EoL 2026-11-10)</td><td class="small">Workplace Services</td></tr><tr><td>AD Forest Recovery</td>
+<td class="small">Windows 11 Enterprise 23H2 (2, EoL 2026-11-10)</td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>AD Forest Recovery</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td>Backup Service</td>
+<td class="small"></td><td class="small">Windows Server Ops</td><td class="num"></td></tr><tr><td>Backup Service</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Datacenter Ops</td></tr><tr><td>ClickHouse Analytics Cluster</td>
+<td class="small"></td><td class="small">Datacenter Ops</td><td class="num"></td></tr><tr><td>ClickHouse Analytics Cluster</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td>Client Backup (OneDrive KFM)</td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td><td class="num"></td></tr><tr><td>Client Backup (OneDrive KFM)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>Cloud Data Warehouse</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>Cloud Data Warehouse</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td>DNS, DHCP &amp; IPAM</td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td><td class="num"></td></tr><tr><td>DNS, DHCP &amp; IPAM</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>DR Replication MUC &lt;-&gt; FRA</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>DR Replication MUC &lt;-&gt; FRA</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Datacenter Ops</td></tr><tr><td>Database Backup</td>
+<td class="small"></td><td class="small">Datacenter Ops</td><td class="num"></td></tr><tr><td>Database Backup</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td>Directory Service</td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td><td class="num"></td></tr><tr><td>Directory Service</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td>Distribution Switching</td>
+<td class="small"></td><td class="small">Windows Server Ops</td><td class="num"></td></tr><tr><td>Distribution Switching</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>Endpoint Management (Intune)</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>Endpoint Management (Intune)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>Endpoint Protection (Defender)</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>Endpoint Protection (Defender)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Security Ops</td></tr><tr><td>Enterprise Storage (NetApp AFF)</td>
+<td class="small"></td><td class="small">Security Ops</td><td class="num"></td></tr><tr><td>Enterprise Storage (NetApp AFF)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Datacenter Ops</td></tr><tr><td>Entra ID &amp; Conditional Access</td>
+<td class="small"></td><td class="small">Datacenter Ops</td><td class="num"></td></tr><tr><td>Entra ID &amp; Conditional Access</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Security Ops</td></tr><tr><td>Internet Firewall</td>
+<td class="small"></td><td class="small">Security Ops</td><td class="num"></td></tr><tr><td>Internet Firewall</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>M365 Backup (Veeam)</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>M365 Backup (Veeam)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</td>
+<td class="small"></td><td class="small">Windows Server Ops</td><td class="num"></td></tr><tr><td>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>Managed Linux Server (VM)</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>Managed Linux Server (VM)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td>Managed MS SQL Server</td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td><td class="num"></td></tr><tr><td>Managed MS SQL Server</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td>Managed Oracle Database</td>
+<td class="small"></td><td class="small">Windows Server Ops</td><td class="num"></td></tr><tr><td>Managed Oracle Database</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Linux &amp; Database Ops</td></tr><tr><td>Managed Windows Server (VM)</td>
+<td class="small"></td><td class="small">Linux &amp; Database Ops</td><td class="num"></td></tr><tr><td>Managed Windows Server (VM)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td>Microsoft 365 Apps (Office)</td>
+<td class="small"></td><td class="small">Windows Server Ops</td><td class="num"></td></tr><tr><td>Microsoft 365 Apps (Office)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>Network Config Backup</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>Network Config Backup</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>Network Segmentation</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>Network Segmentation</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>OT Network (Shopfloor)</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>OT Network (Shopfloor)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">OT Support Plant</td></tr><tr><td>Power Platform</td>
+<td class="small"></td><td class="small">OT Support Plant</td><td class="num"></td></tr><tr><td>Power Platform</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>R&amp;D Workstation</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>R&amp;D Workstation</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td>Remote Access VPN (GlobalProtect)</td>
+<td class="small"></td><td class="small">Workplace Services</td><td class="num"></td></tr><tr><td>Remote Access VPN (GlobalProtect)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>S3 Object Storage (immutable)</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>S3 Object Storage (immutable)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Datacenter Ops</td></tr><tr><td>Shopfloor Client (LTSC)</td>
+<td class="small"></td><td class="small">Datacenter Ops</td><td class="num"></td></tr><tr><td>Shopfloor Client (LTSC)</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">OT Support Plant</td></tr><tr><td>Virtualization Platform</td>
+<td class="small"></td><td class="small">OT Support Plant</td><td class="num"></td></tr><tr><td>Virtualization Platform</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Datacenter Ops</td></tr><tr><td>WAN Routing</td>
+<td class="small"></td><td class="small">Datacenter Ops</td><td class="num"></td></tr><tr><td>WAN Routing</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr><tr><td>Wireless LAN</td>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr><tr><td>Wireless LAN</td>
 <td><span class="chip ok">compliant</span></td>
 <td class="num"></td><td class="num">0</td><td class="num "></td>
-<td class="small"></td><td class="small">Network Ops</td></tr></tbody></table>
+<td class="small"></td><td class="small">Network Ops</td><td class="num"></td></tr></tbody></table>
 <p class="muted small">Not compliant = more than 10 % of the CIs dropped out of the service rule (compliance drift, mostly end of life), or a component the service runs is past end of life. At risk = some drift within 10 %, or a component ends within 12 months.</p>
 
 
@@ -239,7 +252,7 @@
 
 </main>
 <footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "panel/service_owner.html", "route": "/panel/service_owner", "routeFile": "panel/service_owner.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../../static/static.js"></script>
+<script>window.SITE={"root": "../../..", "date": "2026-12-05", "file": "panel/service_owner.html", "route": "/panel/service_owner", "routeFile": "panel/service_owner.html", "shell": false, "small": ["asset.asset", "asset.asset_contract", "asset.asset_cost", "asset.asset_people", "asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci", "cmdb.ci_computer_system", "cmdb.ci_concrete_collection", "cmdb.ci_operating_system", "cmdb.ci_physical_location", "cmdb.ci_product", "cmdb.ci_relationship", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../../static/static.js"></script>
 
 </body>
 </html>
