@@ -35,7 +35,7 @@
         <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
         <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a>
         <hr>
-        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
       </div></div>
     <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
       <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
@@ -61,7 +61,7 @@
   <div class="rolepick" title="Data and pages are filtered for the role you pick">
     <label for="rolepick">View as</label>
     <select id="rolepick" onchange="if(this.value)location.href=this.value">
-      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT lead, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
+      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
     </select>
     
   </div>
@@ -96,314 +96,455 @@ point where both meet: its members carry the cost, and where the unit is the CI 
 <tr><td>1</td><td><b>Asset and contract</b></td><td>Purchase price, depreciation and annual contract cost, fed from the ERP into asset management. Licences are assets without a CI; their use by a VM is recorded (licence use).</td></tr><tr><td>2</td><td><b>CI</b></td><td>Cost per CI per year: depreciation of its asset plus its share of every contract that covers it. A VM has no asset of its own; it carries its share of the licence it consumes.</td></tr><tr><td>3</td><td><b>Service instance per site (CI collection &lt;LOC&gt;-&lt;CODE&gt;)</b></td><td>Sum over the members = cost of the service at that site. Where the billing unit is the CI itself (VM, switch, access point, device), the member count is the number of units.</td></tr><tr><td>4</td><td><b>Technology service (BB-&lt;CODE&gt;)</b></td><td>Cost pool = all its collections + contracts without CIs (SaaS, carrier) + the allocated services below it (for example the virtualization platform into the server rate). Divided by the units = rate.</td></tr><tr><td>5</td><td><b>Consumer</b></td><td>An application through its relation to the service, a site through its cost centre, a business unit through its users. The rate times the units counted for that consumer is the charge.</td></tr>
 </tbody></table>
 
-<h2 id="table">Billing unit and cost driver per service</h2>
-<p class="small">CMDB cost p.a. = depreciation of the member assets plus their share of the contracts that cover them, as on the
-<a href="../../d/2027-02-01/service-kpis.html">service KPIs</a>. It does not include contracts without CIs (SaaS, carrier lines) or effort, so it is a lower bound
-of the cost pool. "Per CI" is only a rate where the billing unit is the CI.</p>
+<h2 id="table">Billing unit, cost driver and rate per service</h2>
+<p class="small"><b>Rate per unit</b>: the price per consumption unit valid at Transition 2027-02-01, maintained per service and class (see
+<a href="#maintain">maintaining the rates</a>). Click a class to see or change it. <b>Data check</b>: CI collections and CIs of the service
+and their annual cost (depreciation of the member assets plus their share of the contracts that cover them, as on the
+<a href="../../d/2027-02-01/service-kpis.html">service KPIs</a>). It leaves out contracts without CIs (SaaS, carrier lines) and effort, so it is a lower bound.
+Where the billing unit is the CI itself, the cost per CI and month is shown in bold: the rate should not be below it.</p>
 
 <h3>Hybrid datacenter <span class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-HDC" title="PLT-HDC">Hybrid Datacenter Platform</a> <code class="small" style="white-space:nowrap">PLT-HDC</code></span></h3>
 <table class="grid"><thead><tr><th>Service</th><th>Mode</th><th>Billing unit</th><th>Counted from</th><th>Cost driver</th><th>Cost pool</th><th>Why</th>
-<th class="num">Collections / CIs</th><th class="num">CMDB cost p.a.</th><th class="num">per CI</th></tr></thead><tbody>
+<th>Rate per unit</th><th class="num">Data check</th></tr></thead><tbody>
 <tr id="BB-MWS">
 <td><a href="../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a> <code class="small">BB-MWS</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Virtual server per month, size class S/M/L (vCPU, RAM)</b></td><td class="small">Members of the collections &lt;LOC&gt;-MWS (virtual system CIs); vCPU and RAM from the CI</td>
 <td>Windows Server Datacenter licences on the physical cores of the hosts, plus the host capacity the VM reserves<div class="small muted">Levers: Number and size of VMs, density per host</div></td><td class="small">Licence share of <a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2025" title="ITC-WS2025">Windows Server 2025</a> <code class="small" style="white-space:nowrap">ITC-WS2025</code> (contract CON-MS-EA, split over the VMs that use it), rate of <a href="../../d/2027-02-01/service/BB-VIRT.html" title="BB-VIRT">Virtualization Platform</a> <code class="small" style="white-space:nowrap">BB-VIRT</code>, backup per VM from <a href="../../d/2027-02-01/service/BB-BKP.html" title="BB-BKP">Backup Service</a> <code class="small" style="white-space:nowrap">BB-BKP</code></td><td class="small">The consumer decides how many servers of which size. Datacenter licences are bought per host core, so the price per VM falls the denser the hosts are filled. A size class passes that on without charging exact cores.</td>
 
-<td class="num">4 / 534</td>
-<td class="num">86,158 €</td>
-<td class="num">161 €</td></tr><tr id="BB-VIRT">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/1.html" title="virtual server, 2 vCPU / 8 GB RAM · incl. Windows licence share, backup, monitoring">S</a>
+ <b>95 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/2.html" title="virtual server, 4 vCPU / 16 GB RAM">M</a>
+ <b>160 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/3.html" title="virtual server, 8 vCPU / 32 GB RAM">L</a>
+ <b>290 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">4 collections, 534 CIs<br>86,158 € p.a.
+<br><b>13 € per CI and month</b></td></tr><tr id="BB-VIRT">
 <td><a href="../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a> <code class="small">BB-VIRT</code></td>
 <td><span class="chip">Allocated</span><div class="small muted">into <a href="#BB-MWS">BB-MWS</a>, <a href="#BB-MLS">BB-MLS</a>, <a href="#BB-MSSQL">BB-MSSQL</a>, <a href="#BB-ORA">BB-ORA</a>, <a href="#BB-CH">BB-CH</a></div></td>
 <td><b>Allocated vCPU and GB RAM per month</b></td><td class="small">VIRTUALSYSTEMOS relations from the host CIs to the VMs; vCPU and RAM of the VM CIs</td>
 <td>Physical cores of the hosts: hypervisor subscription per core (minimum 16 per CPU) and host hardware<div class="small muted">Levers: Overcommit ratio, host generation (PowerEdge R760)</div></td><td class="small">Contract CON-BRCM-VCF, CON-DELL-PS, depreciation of the host assets</td><td class="small">Nobody orders a hypervisor. The cost depends on cores, the use on vCPU and RAM; the key in between is the overcommit ratio, which is IT&#39;s lever, not the consumer&#39;s.</td>
 
-<td class="num">4 / 34</td>
-<td class="num">166,573 €</td>
-<td class="num">4,899 €</td></tr><tr id="BB-BKP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/5.html" title="allocated GB RAM · internal">RAM</a>
+ <b>2.50 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/4.html" title="allocated vCPU · internal, goes into the server and database rates">vCPU</a>
+ <b>9 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">4 collections, 34 CIs<br>166,573 € p.a.
+</td></tr><tr id="BB-BKP">
 <td><a href="../../d/2027-02-01/service/BB-BKP.html">Backup Service</a> <code class="small">BB-BKP</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Protected server per month, plus backend TB above a base quota</b></td><td class="small">Servers in the backup jobs (members of &lt;LOC&gt;-MWS and &lt;LOC&gt;-MLS with a backup policy); repository TB</td>
 <td>Backup capacity in TB: retention period, copy to the second datacenter, immutable repository<div class="small muted">Levers: Retention, change rate of the data</div></td><td class="small">Backup server and repository assets, backup software licence per instance, share of <a href="../../d/2027-02-01/service/BB-OBJ.html" title="BB-OBJ">S3 Object Storage (immutable)</a> <code class="small" style="white-space:nowrap">BB-OBJ</code></td><td class="small">The licence counts per server, but the real money is the repository. Retention is what the consumer chooses, so TB above a base quota is charged separately.</td>
 
-<td class="num">2 / 3</td>
-<td class="num">8,972 €</td>
-<td class="num">2,991 €</td></tr><tr id="BB-DIR">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/6.html" title="protected server · incl. 1 TB backend">server</a>
+ <b>18 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/7.html" title="backend TB above the 1 TB quota">TB</a>
+ <b>25 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">2 collections, 3 CIs<br>8,972 € p.a.
+</td></tr><tr id="BB-DIR">
 <td><a href="../../d/2027-02-01/service/BB-DIR.html">Directory Service</a> <code class="small">BB-DIR</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-MWC">BB-MWC</a>, <a href="#BB-SHOP">BB-SHOP</a>, <a href="#BB-RDW">BB-RDW</a></div></td>
 <td><b>User account (part of the workplace package)</b></td><td class="small">Active user accounts in the directory</td>
 <td>Domain controller VMs (Windows licence and VM rate) and administration effort<div class="small muted">Levers: Number of domains and sites with their own DCs</div></td><td class="small">Rate of <a href="../../d/2027-02-01/service/BB-MWS.html" title="BB-MWS">Managed Windows Server (VM)</a> <code class="small" style="white-space:nowrap">BB-MWS</code> for the DCs, share of <a href="../../d/2027-02-01/service/BB-ADBKP.html" title="BB-ADBKP">AD Forest Recovery</a> <code class="small" style="white-space:nowrap">BB-ADBKP</code></td><td class="small">Every user needs an account; charging it separately creates more bookings than it saves. Small and stable cost.</td>
 
-<td class="num">2 / 4</td>
-<td class="num">645 €</td>
-<td class="num">161 €</td></tr><tr id="BB-MLS">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/8.html" title="user account · internal, bundled into the client packages">standard</a>
+ <b>0.60 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">2 collections, 4 CIs<br>645 € p.a.
+</td></tr><tr id="BB-MLS">
 <td><a href="../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a> <code class="small">BB-MLS</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Virtual server per month, size class S/M/L (vCPU, RAM)</b></td><td class="small">Members of the collections &lt;LOC&gt;-MLS; vCPU and RAM from the CI</td>
 <td>Linux subscription per VM (or per socket pair of the host with unlimited guests) plus the host capacity<div class="small muted">Levers: Number and size of VMs; Ubuntu instead of RHEL where support is not needed</div></td><td class="small">Contract CON-RH-SUB, rate of <a href="../../d/2027-02-01/service/BB-VIRT.html" title="BB-VIRT">Virtualization Platform</a> <code class="small" style="white-space:nowrap">BB-VIRT</code>, backup per VM</td><td class="small">Same logic as Windows servers. With a host subscription, density pays off, so the size class is the fair unit.</td>
 
-<td class="num">4 / 222</td>
-<td class="num">24,938 €</td>
-<td class="num">112 €</td></tr><tr id="BB-STO">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/9.html" title="virtual server, 2 vCPU / 8 GB RAM · incl. subscription share, backup, monitoring">S</a>
+ <b>70 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/10.html" title="virtual server, 4 vCPU / 16 GB RAM">M</a>
+ <b>120 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/11.html" title="virtual server, 8 vCPU / 32 GB RAM">L</a>
+ <b>220 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">4 collections, 222 CIs<br>24,938 € p.a.
+<br><b>9 € per CI and month</b></td></tr><tr id="BB-STO">
 <td><a href="../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a> <code class="small">BB-STO</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>GB provisioned per month, by tier (performance, capacity)</b></td><td class="small">Volumes and LUNs per consumer on the storage system CIs</td>
 <td>Usable TB of the all-flash systems (disk shelves), support contract and capacity licences<div class="small muted">Levers: Snapshot reserve, deduplication rate</div></td><td class="small">Contract CON-NTAP-SE, storage system assets</td><td class="small">Charge what is provisioned, not what is used: provisioned capacity is what has to be bought. Snapshot reserve is included in the GB price.</td>
 
-<td class="num">2 / 2</td>
-<td class="num">98,000 €</td>
-<td class="num">49,000 €</td></tr><tr id="BB-OBJ">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/13.html" title="GB provisioned, capacity tier">capacity</a>
+ <b>0.06 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/12.html" title="GB provisioned, performance tier · snapshot reserve included">performance</a>
+ <b>0.12 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">2 collections, 2 CIs<br>98,000 € p.a.
+</td></tr><tr id="BB-OBJ">
 <td><a href="../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a> <code class="small">BB-OBJ</code></td>
 <td><span class="chip">Allocated</span><div class="small muted">into <a href="#BB-BKP">BB-BKP</a>, <a href="#BB-DBBKP">BB-DBBKP</a>, <a href="#BB-M365BKP">BB-M365BKP</a>, <a href="#BB-CH">BB-CH</a></div></td>
 <td><b>TB stored per month</b></td><td class="small">Bucket size per consuming service (report of the storage system)</td>
 <td>Raw capacity including the overhead of object lock (retention cannot be shortened)<div class="small muted">Levers: Retention period set by the consuming service</div></td><td class="small">Share of the storage system assets and of CON-NTAP-SE</td><td class="small">Its consumers are other services, not people. The retention they set decides the volume.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-DR">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/14.html" title="TB stored · internal, goes into the backup rates">standard</a>
+ <b>18 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-DR">
 <td><a href="../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a> <code class="small">BB-DR</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Protected tier-1 application per month, by replicated TB</b></td><td class="small">Applications with business criticality tier 1 on the services, replicated volumes per application</td>
 <td>Second copy of the capacity in the other datacenter and the link between the datacenters<div class="small muted">Levers: Which applications are tier 1, RPO</div></td><td class="small">Storage and backup capacity in the second datacenter, datacenter interconnect</td><td class="small">Disaster recovery doubles storage. The application owner decides on tier 1, so the application pays the add-on.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-ADBKP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/16.html" title="replicated TB">TB</a>
+ <b>45 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/15.html" title="protected tier-1 application · base fee per application">application</a>
+ <b>150 EUR</b><span class="small muted">/month</span> <span class="tag">estimated</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-ADBKP">
 <td><a href="../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a> <code class="small">BB-ADBKP</code></td>
 <td><span class="chip">Allocated</span><div class="small muted">into <a href="#BB-DIR">BB-DIR</a></div></td>
 <td><b>No unit of its own</b></td><td class="small">Domain controllers in the backup</td>
 <td>Backup storage and the yearly recovery test (effort)<div class="small muted">Levers: Test frequency</div></td><td class="small">Backup capacity, effort of the directory team</td><td class="small">Insurance for the directory: it belongs to the directory&#39;s cost.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr>
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/17.html" title="domain controller in recovery · internal, part of the directory rate">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr>
 </tbody></table>
 
 <h3>Data <span class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-DATA" title="PLT-DATA">Data Platform</a> <code class="small" style="white-space:nowrap">PLT-DATA</code></span></h3>
 <table class="grid"><thead><tr><th>Service</th><th>Mode</th><th>Billing unit</th><th>Counted from</th><th>Cost driver</th><th>Cost pool</th><th>Why</th>
-<th class="num">Collections / CIs</th><th class="num">CMDB cost p.a.</th><th class="num">per CI</th></tr></thead><tbody>
+<th>Rate per unit</th><th class="num">Data check</th></tr></thead><tbody>
 <tr id="BB-MSSQL">
 <td><a href="../../d/2027-02-01/service/BB-MSSQL.html">Managed MS SQL Server</a> <code class="small">BB-MSSQL</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Licensed vCore per month, by edition (Standard, Enterprise), minimum 4 per server</b></td><td class="small">SQL Server product CIs on the members of &lt;LOC&gt;-MSSQL; vCPU of the VM</td>
 <td>SQL Server core licences with Software Assurance (2-core packs, at least 4 cores per VM)<div class="small muted">Levers: Edition, vCPU per instance, consolidation</div></td><td class="small">Licence share of the contract CON-MS-EA, rate of <a href="../../d/2027-02-01/service/BB-MWS.html" title="BB-MWS">Managed Windows Server (VM)</a> <code class="small" style="white-space:nowrap">BB-MWS</code> for the VM</td><td class="small">The licence is most of the cost. A price per instance would hide that a 16-vCPU Enterprise server costs many times a small Standard one; a price per vCore makes the consumer size it right.</td>
 
-<td class="num">4 / 58</td>
-<td class="num">9,358 €</td>
-<td class="num">161 €</td></tr><tr id="BB-ORA">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/18.html" title="licensed vCore, Standard edition (min. 4) · licence with Software Assurance">Standard</a>
+ <b>36 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/19.html" title="licensed vCore, Enterprise edition (min. 4)">Enterprise</a>
+ <b>135 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+
+</td>
+<td class="num small">4 collections, 58 CIs<br>9,358 € p.a.
+</td></tr><tr id="BB-ORA">
 <td><a href="../../d/2027-02-01/service/BB-ORA.html">Managed Oracle Database</a> <code class="small">BB-ORA</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Database per month, share of the processor licences of the Oracle cluster</b></td><td class="small">Oracle product CIs on the members of &lt;LOC&gt;-ORA; physical cores of the hosts they may run on</td>
 <td>Processor licences on every physical core of the cluster the database may run on (core factor 0.5), plus annual support of about 22 % of the licence<div class="small muted">Levers: Size of the dedicated Oracle cluster, number of databases</div></td><td class="small">Contract CON-ORCL-SUP, licence asset, host assets of the Oracle cluster</td><td class="small">The driver is not the database but the cluster: the vendor does not accept VM limits, all cores count. So the licence block is fixed and shared per database, which rewards consolidation and makes leaving Oracle visible.</td>
 
-<td class="num">4 / 11</td>
-<td class="num">1,106 €</td>
-<td class="num">101 €</td></tr><tr id="BB-CH">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/20.html" title="database (share of the cluster processor licences) · falls with every additional database on the cluster">standard</a>
+ <b>1,450 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">4 collections, 11 CIs<br>1,106 € p.a.
+</td></tr><tr id="BB-CH">
 <td><a href="../../d/2027-02-01/service/BB-CH.html">ClickHouse Analytics Cluster</a> <code class="small">BB-CH</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>TB stored (compressed) per month</b></td><td class="small">Storage per database on the members of &lt;LOC&gt;-CH</td>
 <td>Number of nodes (VMs and their storage); the software is open source<div class="small muted">Levers: Data retention, compression codec, replication factor</div></td><td class="small">Rate of <a href="../../d/2027-02-01/service/BB-MLS.html" title="BB-MLS">Managed Linux Server (VM)</a> <code class="small" style="white-space:nowrap">BB-MLS</code> for the nodes, share of <a href="../../d/2027-02-01/service/BB-OBJ.html" title="BB-OBJ">S3 Object Storage (immutable)</a> <code class="small" style="white-space:nowrap">BB-OBJ</code> for backups</td><td class="small">Without licence cost, the nodes are the cost and they grow with the stored data. Queries share the CPU.</td>
 
-<td class="num">2 / 3</td>
-<td class="num">302 €</td>
-<td class="num">101 €</td></tr><tr id="BB-CDWH">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/21.html" title="TB stored, compressed">standard</a>
+ <b>85 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">2 collections, 3 CIs<br>302 € p.a.
+</td></tr><tr id="BB-CDWH">
 <td><a href="../../d/2027-02-01/service/BB-CDWH.html">Cloud Data Warehouse</a> <code class="small">BB-CDWH</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Credits consumed plus TB stored per month, per virtual warehouse</b></td><td class="small">Consumption report of the vendor, one virtual warehouse per business unit</td>
 <td>Compute credits: warehouse size times runtime<div class="small muted">Levers: Auto-suspend, warehouse size</div></td><td class="small">Contract CON-SNOW-CAP (capacity commitment)</td><td class="small">Fully variable cost: pass it through one to one, so that auto-suspend and sizing are the consumer&#39;s business. No CI collection, the contract is the only cost object.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-DBBKP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/22.html" title="compute credit consumed · vendor price per credit">credit</a>
+ <b>3 EUR</b><span class="small muted">/month</span> <span class="tag">pass-through</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/23.html" title="TB stored">TB</a>
+ <b>23 EUR</b><span class="small muted">/month</span> <span class="tag">pass-through</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-DBBKP">
 <td><a href="../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a> <code class="small">BB-DBBKP</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Protected database per month, plus log backup TB</b></td><td class="small">Database product CIs with a backup policy</td>
 <td>Backup storage for the logs (RPO 15 minutes means many log backups) and the plug-in licences<div class="small muted">Levers: RPO, retention</div></td><td class="small">Backup capacity, share of <a href="../../d/2027-02-01/service/BB-OBJ.html" title="BB-OBJ">S3 Object Storage (immutable)</a> <code class="small" style="white-space:nowrap">BB-OBJ</code></td><td class="small">The RPO is the consumer&#39;s choice and drives the log volume, so the database pays, not the server.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr>
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/24.html" title="protected database · incl. log backups up to 500 GB">standard</a>
+ <b>25 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr>
 </tbody></table>
 
 <h3>Network <span class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-NET" title="PLT-NET">Enterprise Network Platform</a> <code class="small" style="white-space:nowrap">PLT-NET</code></span></h3>
 <table class="grid"><thead><tr><th>Service</th><th>Mode</th><th>Billing unit</th><th>Counted from</th><th>Cost driver</th><th>Cost pool</th><th>Why</th>
-<th class="num">Collections / CIs</th><th class="num">CMDB cost p.a.</th><th class="num">per CI</th></tr></thead><tbody>
+<th>Rate per unit</th><th class="num">Data check</th></tr></thead><tbody>
 <tr id="BB-DSW">
 <td><a href="../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a> <code class="small">BB-DSW</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Site per month, size class by active ports</b></td><td class="small">Members of the collections &lt;LOC&gt;-DSW (switch CIs) and their ports</td>
 <td>Switch hardware (depreciation) and the maintenance contract per device<div class="small muted">Levers: Number of floors and ports, switch generation</div></td><td class="small">Contract CON-CSCO-SN, switch assets</td><td class="small">A site cannot pick its switches one by one, they follow the building. A size class by ports keeps a plant and a small office apart without counting every port.</td>
 
-<td class="num">30 / 284</td>
-<td class="num">535,763 €</td>
-<td class="num">1,886 €</td></tr><tr id="BB-WAN">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/25.html" title="site up to 200 active ports · incl. segmentation and DNS/DHCP">S</a>
+ <b>1,200 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/26.html" title="site up to 800 active ports">M</a>
+ <b>3,500 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/27.html" title="site above 800 active ports">L</a>
+ <b>8,000 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">30 collections, 284 CIs<br>535,763 € p.a.
+</td></tr><tr id="BB-WAN">
 <td><a href="../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a> <code class="small">BB-WAN</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Site connection per month, by bandwidth class</b></td><td class="small">Members of the collections &lt;LOC&gt;-WAN (router CIs) and the carrier circuit per site</td>
 <td>Bandwidth of the carrier circuit (carrier contract); the router is small next to the line<div class="small muted">Levers: Bandwidth, redundancy (second line)</div></td><td class="small">Carrier contract (not in the data yet), CON-CSCO-SN, router assets</td><td class="small">Bandwidth and redundancy are the only things the site decides, and they set the price of the line.</td>
 
-<td class="num">30 / 38</td>
-<td class="num">92,881 €</td>
-<td class="num">2,444 €</td></tr><tr id="BB-IFW">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/28.html" title="site connection 100 Mbit/s · carrier line plus router">100M</a>
+ <b>650 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/29.html" title="site connection 500 Mbit/s">500M</a>
+ <b>1,400 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/30.html" title="site connection 1 Gbit/s">1G</a>
+ <b>2,300 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+
+</td>
+<td class="num small">30 collections, 38 CIs<br>92,881 € p.a.
+</td></tr><tr id="BB-IFW">
 <td><a href="../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a> <code class="small">BB-IFW</code></td>
 <td><span class="chip">Allocated</span><div class="small muted">into <a href="#BB-WAN">BB-WAN</a>, <a href="#BB-RA">BB-RA</a></div></td>
 <td><b>Named user per month (central internet breakout)</b></td><td class="small">Users per site (user groups, directory)</td>
 <td>Throughput class of the firewall pair and the threat prevention subscriptions<div class="small muted">Levers: Traffic volume, TLS inspection</div></td><td class="small">Contract CON-PAN-SUP, firewall assets</td><td class="small">Internet traffic grows with people, not with sites. The firewall is shared, so its cost goes to the sites by users.</td>
 
-<td class="num">4 / 9</td>
-<td class="num">57,635 €</td>
-<td class="num">6,404 €</td></tr><tr id="BB-SEG">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/31.html" title="named user (internet breakout) · internal, allocated to the sites by users">standard</a>
+ <b>2.10 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">4 collections, 9 CIs<br>57,635 € p.a.
+</td></tr><tr id="BB-SEG">
 <td><a href="../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a> <code class="small">BB-SEG</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-DSW">BB-DSW</a></div></td>
 <td><b>No unit of its own: part of the site network rate</b></td><td class="small">Zones and VLANs per site</td>
 <td>Inspection throughput between the zones (firewall licences) and engineering effort per zone<div class="small muted">Levers: Number of zones</div></td><td class="small">Share of the firewall assets and contracts</td><td class="small">Nobody orders segmentation, it is a security obligation. It is priced into the site network.</td>
 
-<td class="num">20 / 36</td>
-<td class="num">230,538 €</td>
-<td class="num">6,404 €</td></tr><tr id="BB-RA">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/32.html" title="part of the site network rate · priced into the switching rate">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">20 collections, 36 CIs<br>230,538 € p.a.
+</td></tr><tr id="BB-RA">
 <td><a href="../../d/2027-02-01/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a> <code class="small">BB-RA</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Remote access user per month (named)</b></td><td class="small">Members of the VPN group in the directory</td>
 <td>Gateway licences and firewall capacity for concurrent sessions<div class="small muted">Levers: Share of users working remotely at the same time</div></td><td class="small">Share of CON-PAN-SUP, share of the firewall assets</td><td class="small">The cost follows the users who need remote access, and their department decides who does.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-WLAN">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/33.html" title="remote access user">standard</a>
+ <b>4.50 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-WLAN">
 <td><a href="../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a> <code class="small">BB-WLAN</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Access point per month</b></td><td class="small">Members of the collections &lt;LOC&gt;-WLAN (access point CIs)</td>
 <td>Access point hardware and the licence per access point<div class="small muted">Levers: Coverage (number of access points), guest WLAN</div></td><td class="small">Access point assets, CON-CSCO-SN</td><td class="small">Coverage is the site&#39;s decision; access points are easy to count from the CMDB.</td>
 
-<td class="num">20 / 336</td>
-<td class="num">95,504 €</td>
-<td class="num">284 €</td></tr><tr id="BB-DDI">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/34.html" title="access point">standard</a>
+ <b>22 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">20 collections, 336 CIs<br>95,504 € p.a.
+<br><b>24 € per CI and month</b></td></tr><tr id="BB-DDI">
 <td><a href="../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a> <code class="small">BB-DDI</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-DSW">BB-DSW</a></div></td>
 <td><b>No unit of its own: part of the site network rate</b></td><td class="small">IP scopes per site</td>
 <td>Domain controller capacity and IP address management effort<div class="small muted">Levers: Number of scopes and zones</div></td><td class="small">Rate of <a href="../../d/2027-02-01/service/BB-DIR.html" title="BB-DIR">Directory Service</a> <code class="small" style="white-space:nowrap">BB-DIR</code></td><td class="small">Small and runs on the domain controllers. A separate charge would cost more to book than it brings.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-OT">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/35.html" title="part of the site network rate · priced into the switching rate">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-OT">
 <td><a href="../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a> <code class="small">BB-OT</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>OT network port per month, per plant</b></td><td class="small">Members of the collections &lt;LOC&gt;-OT (industrial switch CIs) and their ports</td>
 <td>Industrial switch hardware (rugged, long life) and its maintenance<div class="small muted">Levers: Number of production lines connected</div></td><td class="small">Industrial switch assets, CON-CSCO-SN</td><td class="small">The plant decides how many lines are connected. A separate rate keeps the higher hardware price out of the office network.</td>
 
-<td class="num">7 / 115</td>
-<td class="num">108,587 €</td>
-<td class="num">944 €</td></tr><tr id="BB-NCB">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/36.html" title="OT network port">standard</a>
+ <b>9 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">7 collections, 115 CIs<br>108,587 € p.a.
+</td></tr><tr id="BB-NCB">
 <td><a href="../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a> <code class="small">BB-NCB</code></td>
 <td><span class="chip">Allocated</span><div class="small muted">into <a href="#BB-DSW">BB-DSW</a>, <a href="#BB-WAN">BB-WAN</a>, <a href="#BB-IFW">BB-IFW</a>, <a href="#BB-WLAN">BB-WLAN</a>, <a href="#BB-OT">BB-OT</a></div></td>
 <td><b>Managed network device</b></td><td class="small">Network CIs in the configuration backup</td>
 <td>Small VM and effort<div class="small muted">Levers: Number of devices</div></td><td class="small">Rate of <a href="../../d/2027-02-01/service/BB-MLS.html" title="BB-MLS">Managed Linux Server (VM)</a> <code class="small" style="white-space:nowrap">BB-MLS</code> for the backup server</td><td class="small">An IT tool for the network services; its cost goes to them by device count.</td>
 
-<td class="num">1 / 1</td>
-<td class="num">161 €</td>
-<td class="num">161 €</td></tr>
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/37.html" title="managed network device · internal, allocated to the network services">standard</a>
+ <b>1.20 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">1 collections, 1 CIs<br>161 € p.a.
+</td></tr>
 </tbody></table>
 
 <h3>Digital workplace <span class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-DWP" title="PLT-DWP">Digital Workplace Platform</a> <code class="small" style="white-space:nowrap">PLT-DWP</code></span></h3>
 <table class="grid"><thead><tr><th>Service</th><th>Mode</th><th>Billing unit</th><th>Counted from</th><th>Cost driver</th><th>Cost pool</th><th>Why</th>
-<th class="num">Collections / CIs</th><th class="num">CMDB cost p.a.</th><th class="num">per CI</th></tr></thead><tbody>
+<th>Rate per unit</th><th class="num">Data check</th></tr></thead><tbody>
 <tr id="BB-MWC">
 <td><a href="../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a> <code class="small">BB-MWC</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Managed device per month (package)</b></td><td class="small">Members of the collections &lt;LOC&gt;-MWC-OFFICE (computer system CIs)</td>
 <td>Device hardware (depreciation over four years) and warranty, then service desk tickets per device<div class="small muted">Levers: Device model, replacement cycle</div></td><td class="small">Laptop assets (<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-LAT5450" title="ITC-LAT5450">Dell Latitude 5450</a> <code class="small" style="white-space:nowrap">ITC-LAT5450</code>), contract CON-DELL-PS, plus the bundled services below</td><td class="small">Managers order a device for a person, so the device is the unit. The package (management, protection, office apps, client backup) keeps the offer simple. User licences stay with Microsoft 365.</td>
 
-<td class="num">24 / 4,746</td>
-<td class="num">1,353,014 €</td>
-<td class="num">285 €</td></tr><tr id="BB-SHOP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/38.html" title="managed office device (package) · incl. endpoint management, protection, office apps, client backup">standard</a>
+ <b>48 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">24 collections, 4,746 CIs<br>1,353,014 € p.a.
+<br><b>24 € per CI and month</b></td></tr><tr id="BB-SHOP">
 <td><a href="../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a> <code class="small">BB-SHOP</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Shopfloor PC per month</b></td><td class="small">Members of the collections &lt;LOC&gt;-SHOP-PROD</td>
 <td>Industrial PC hardware (depreciation over seven years), long-term servicing licences and support on site<div class="small muted">Levers: Number of line PCs</div></td><td class="small">Industrial PC assets, CON-DELL-PS</td><td class="small">Longer life and no feature updates give a different rate. Its own price stops offices from paying for the plants or the other way round.</td>
 
-<td class="num">7 / 2,986</td>
-<td class="num">1,269,304 €</td>
-<td class="num">425 €</td></tr><tr id="BB-RDW">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/39.html" title="shopfloor PC · seven years of life">standard</a>
+ <b>39 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">7 collections, 2,986 CIs<br>1,269,304 € p.a.
+<br><b>35 € per CI and month</b></td></tr><tr id="BB-RDW">
 <td><a href="../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a> <code class="small">BB-RDW</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Workstation per month, by class (CAD, simulation)</b></td><td class="small">Members of the collections &lt;LOC&gt;-RDW-RD</td>
 <td>Workstation hardware (GPU, memory), depreciation<div class="small muted">Levers: Hardware class</div></td><td class="small">Workstation assets (<a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-PREC5860" title="ITC-PREC5860">Dell Precision 5860 Tower</a> <code class="small" style="white-space:nowrap">ITC-PREC5860</code>), CON-DELL-PS</td><td class="small">The device price varies by a factor of three. A class per profile keeps it fair.</td>
 
-<td class="num">3 / 371</td>
-<td class="num">506,447 €</td>
-<td class="num">1,365 €</td></tr><tr id="BB-MDM">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/40.html" title="workstation, CAD class">CAD</a>
+ <b>120 EUR</b><span class="small muted">/month</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/41.html" title="workstation, simulation class (GPU)">simulation</a>
+ <b>210 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">3 collections, 371 CIs<br>506,447 € p.a.
+<br><b>114 € per CI and month</b></td></tr><tr id="BB-MDM">
 <td><a href="../../d/2027-02-01/service/BB-MDM.html">Endpoint Management (Intune)</a> <code class="small">BB-MDM</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-MWC">BB-MWC</a>, <a href="#BB-SHOP">BB-SHOP</a>, <a href="#BB-RDW">BB-RDW</a></div></td>
 <td><b>Managed device</b></td><td class="small">Devices enrolled in endpoint management</td>
 <td>Licence per user, included in the Microsoft 365 plan<div class="small muted">Levers: None at the margin</div></td><td class="small">Share of CON-MS-M365</td><td class="small">Already paid with the user licence; an extra device costs nothing more.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-EDR">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/42.html" title="managed device · included in the user licence">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-EDR">
 <td><a href="../../d/2027-02-01/service/BB-EDR.html">Endpoint Protection (Defender)</a> <code class="small">BB-EDR</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-MWC">BB-MWC</a>, <a href="#BB-MWS">BB-MWS</a>, <a href="#BB-MLS">BB-MLS</a></div></td>
 <td><b>Protected device</b></td><td class="small">Devices with the agent (discovery source EDR)</td>
 <td>Clients: licence per user in the Microsoft 365 plan. Servers: licence per server<div class="small muted">Levers: Number of servers</div></td><td class="small">Share of CON-MS-M365, server licences</td><td class="small">Clients are covered by the user licence. Servers are counted per server, so their share goes into the server rate.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-CLBKP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/43.html" title="protected server · goes into the server rates; clients are in the user licence">server</a>
+ <b>5 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-CLBKP">
 <td><a href="../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a> <code class="small">BB-CLBKP</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-MWC">BB-MWC</a></div></td>
 <td><b>User</b></td><td class="small">Users with known folder move</td>
 <td>Storage in the user licence; extra cost only above the quota<div class="small muted">Levers: Storage per user</div></td><td class="small">Share of CON-MS-M365</td><td class="small">No cost of its own as long as the quota holds.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr>
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/44.html" title="user · included in the user licence">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr>
 </tbody></table>
 
 <h3>Microsoft 365 <span class="small"><a href="../../d/2027-02-01/t/ea/fact_sheet/row.html?id=PLT-M365" title="PLT-M365">Microsoft 365 Platform</a> <code class="small" style="white-space:nowrap">PLT-M365</code></span></h3>
 <table class="grid"><thead><tr><th>Service</th><th>Mode</th><th>Billing unit</th><th>Counted from</th><th>Cost driver</th><th>Cost pool</th><th>Why</th>
-<th class="num">Collections / CIs</th><th class="num">CMDB cost p.a.</th><th class="num">per CI</th></tr></thead><tbody>
+<th>Rate per unit</th><th class="num">Data check</th></tr></thead><tbody>
 <tr id="BB-M365C">
 <td><a href="../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <code class="small">BB-M365C</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Licensed user per month, by plan (full user, frontline worker)</b></td><td class="small">Licence assignments in the cloud identity</td>
 <td>User licences by plan in the contract<div class="small muted">Levers: Plan mix: frontline workers on the smaller plan</div></td><td class="small">Contract CON-MS-M365</td><td class="small">The licence is the cost, one to one. The plan mix is the only lever and it belongs to the business unit.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-M365A">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/46.html" title="licensed user, frontline plan">frontline</a>
+ <b>7.50 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+<div><a href="../../d/2027-02-01/t/ea/service_rate/row/45.html" title="licensed user, full plan">full</a>
+ <b>52 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-M365A">
 <td><a href="../../d/2027-02-01/service/BB-M365A.html">Microsoft 365 Apps (Office)</a> <code class="small">BB-M365A</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-M365C">BB-M365C</a></div></td>
 <td><b>Licensed user (part of the plan)</b></td><td class="small">Office product CIs on the client collections &lt;LOC&gt;-M365A (for compliance, not for the charge)</td>
 <td>Included in the user licence<div class="small muted">Levers: None at the margin</div></td><td class="small">Share of CON-MS-M365</td><td class="small">Paid with the plan. The installations are counted to find old versions, not to charge.</td>
 
-<td class="num">25 / 5,309</td>
-<td class="num">1,936,877 €</td>
-<td class="num">365 €</td></tr><tr id="BB-PP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/47.html" title="licensed user · included in the full plan">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">25 collections, 5,309 CIs<br>1,936,877 € p.a.
+</td></tr><tr id="BB-PP">
 <td><a href="../../d/2027-02-01/service/BB-PP.html">Power Platform</a> <code class="small">BB-PP</code></td>
 <td><span class="chip">Direct charge</span></td>
 <td><b>Premium user or flow per month</b></td><td class="small">Premium licence assignments, flows with premium connectors</td>
 <td>Premium licences and storage capacity of the platform<div class="small muted">Levers: Number of premium flows</div></td><td class="small">Premium licences (in the Microsoft contract)</td><td class="small">Standard flows are in the plan. Premium is ordered by the team that builds the flow, so that team pays.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-M365BKP">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/48.html" title="premium user · standard flows are in the plan">premium</a>
+ <b>14 EUR</b><span class="small muted">/month</span> <span class="tag">negotiated</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr><tr id="BB-M365BKP">
 <td><a href="../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a> <code class="small">BB-M365BKP</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-M365C">BB-M365C</a></div></td>
 <td><b>Protected user</b></td><td class="small">Users in the backup jobs</td>
 <td>Backup licence per user and object storage in TB<div class="small muted">Levers: Retention</div></td><td class="small">Backup licence, server asset, share of <a href="../../d/2027-02-01/service/BB-OBJ.html" title="BB-OBJ">S3 Object Storage (immutable)</a> <code class="small" style="white-space:nowrap">BB-OBJ</code></td><td class="small">Every user of the collaboration service is protected; it is priced into the user rate.</td>
 
-<td class="num">1 / 0</td>
-<td class="num"></td>
-<td class="num"></td></tr><tr id="BB-ENTRA">
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/49.html" title="protected user · bundled into the collaboration rate">standard</a>
+ <b>1.80 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small">1 collections, 0 CIs
+</td></tr><tr id="BB-ENTRA">
 <td><a href="../../d/2027-02-01/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a> <code class="small">BB-ENTRA</code></td>
 <td><span class="chip">Bundled</span><div class="small muted">into <a href="#BB-M365C">BB-M365C</a>, <a href="#BB-MWC">BB-MWC</a></div></td>
 <td><b>Licensed user (part of the plan)</b></td><td class="small">User and guest accounts in the cloud identity</td>
 <td>Identity licence in the plan; guests above the free tier<div class="small muted">Levers: Number of guest users</div></td><td class="small">Share of CON-MS-M365</td><td class="small">Included in the user licence. Guests are watched as a count, not charged.</td>
 
-<td class="num"><span class="muted">none</span></td>
-<td class="num"></td>
-<td class="num"></td></tr>
+<td class="rates"><div><a href="../../d/2027-02-01/t/ea/service_rate/row/50.html" title="licensed user · included in the plan">standard</a>
+ <b>0 EUR</b><span class="small muted">/month</span></div>
+
+</td>
+<td class="num small"><span class="muted">no CIs</span></td></tr>
 </tbody></table>
 
 
+
+
+<h2 id="maintain">Maintaining the rates</h2>
+<div class="card"><p>Rates are records of their own (<a href="../../d/2027-02-01/t/ea/service_rate.html">rates per consumption unit</a>), one per service, class and
+validity. A price change is a new record with a new <code>valid_from</code>; from that day the newest record of the class wins, the old
+one stays as history. <code>valid_until</code> is only needed to end a class without a successor. The page always shows the rate valid at the
+selected architecture state.</p></div>
+<table class="grid"><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>building_block_id</code></td><td>The technology service (BB-…). Only services can have rates.</td></tr>
+<tr><td><code>unit_class</code></td><td>Size class, edition or plan: S, M, L, Standard, Enterprise, full, frontline. <code>standard</code> if there is only one.</td></tr>
+<tr><td><code>unit</code></td><td>The billing unit as the consumer reads it on the bill.</td></tr>
+<tr><td><code>price</code>, <code>currency</code>, <code>period</code></td><td>Price per unit and period (month, year, one-off). 0 for bundled services, so that the bundle is visible.</td></tr>
+<tr><td><code>valid_from</code>, <code>valid_until</code></td><td>Validity. Open end = valid until a newer record of the same class starts.</td></tr>
+<tr><td><code>basis</code></td><td><b>calculated</b> from cost pool and units, <b>negotiated</b> from a vendor price, <b>pass-through</b> of a consumption price, <b>estimated</b> until data is there.</td></tr>
+<tr><td><code>maintained_by</code>, <code>note</code></td><td>Who owns the figure (service owner, IT controlling) and what is included.</td></tr>
+</tbody></table>
+<p class="small">This instance is view-only. Rates are changed in the maintenance mode of the app (start with
+<code>ARCH2ASSET_READONLY=0</code>) or loaded with the data import; the start values come with the seed data.</p>
 
 <h2 id="rules">Rules</h2>
 <ul>
@@ -420,7 +561,7 @@ unit. Both views belong on the service page.</li>
 </ul>
 </main>
 <footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
-<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "chargeback.html", "route": "/chargeback", "routeFile": "chargeback.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location"]};</script><script src="../../static/static.js"></script>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "chargeback.html", "route": "/chargeback", "routeFile": "chargeback.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
 
 </body>
 </html>

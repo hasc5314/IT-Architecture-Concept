@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Control panel: Domain Architect · From Architecture to Asset</title>
+<meta property="og:title" content="Control panel: Domain Architect">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../../../d/2027-02-01/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../../../d/2027-02-01/examples.html">Worked examples</a><a href="../../../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../../../d/2027-02-01/faq.html">FAQ</a><a href="../../../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../../../d/2027-02-01/history.html">History ▾</a>
+      <div class="drop"><a href="../../../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../../../d/2027-02-01/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../../../d/2027-02-01/roles.html"><b>Views by role</b></a><a href="../../../../d/2027-02-01/panel.html"><b>Control panels</b></a><hr><a href="../../../../d/2027-02-01/cockpit.html">Management cockpit</a>
+        <a href="../../../../d/2027-02-01/domain/infra.html">IT leadership domains</a><a href="../../../../d/2027-02-01/services.html">Service catalog (service owners)</a>
+        <a href="../../../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../../../d/2027-02-01/org.html">Organization and departments</a><a href="../../../../d/2027-02-01/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../../../d/2027-02-01/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../../d/2027-02-01/deps.html">Dependency views</a>
+        <a href="../../../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../../../d/2027-02-01/ea/trm.html">Technology reference model</a>
+        <a href="../../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../../../d/2027-02-01/history.html">History 2010 to today</a>
+        <a href="../../../../d/2027-02-01/adr.html">Architecture Decision Records</a>
+        <a href="../../../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../../../d/2027-02-01/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../../../d/2027-02-01/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../../../d/2027-02-01/t/asset/person.html">People</a><a href="../../../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../../../d/2027-02-01/locations.html"><b>All locations</b></a><a href="../../../../d/2027-02-01/map.html"><b>World map</b></a><hr>
+        <a href="../../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../../../d/2027-02-01/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../../../d/2027-02-01/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../../../d/2027-02-01/map.html">Locations worldwide (map)</a><a href="../../../../d/2027-02-01/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../../../d/2027-02-01/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../../../d/2027-02-01/discovery.html">Client-Funnel</a>
+        <a href="../../../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../../../d/2027-02-01/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../../../d/2027-02-01/software.html">Software &amp; EoL</a>
+    <a href="../../../../d/2027-02-01/vci.html">CI collections</a>
+    <a href="../../../../d/2027-02-01/rules.html">Mapping rules</a>
+    <a href="../../../../d/2027-02-01/system-rules.html">System rules</a>
+    <a href="../../../../d/2027-02-01/trace.html">Traceability</a>
+    <a href="../../../../d/2027-02-01/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" >a user</option><option value="../../../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" selected>Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<div class="crumbs"><a href="../../../../d/2027-02-01/panel.html">Control panels</a> / Domain Architect</div>
+<div class="panelhead">
+  <div><p class="eyebrow">Control panel · as of 2027-02-01</p><h1>Domain Architect</h1>
+  <p class="concern">Does my domain follow the standards and move toward the target architecture?</p></div>
+  <div class="verdict bad"><b>1 / 6</b><span>checks met</span></div>
+</div>
+<nav class="paneltabs"><a href="../../../../d/2027-02-01/panel/ceo.html" class="">CEO</a><a href="../../../../d/2027-02-01/panel/cfo.html" class="">CFO</a><a href="../../../../d/2027-02-01/panel/cio.html" class="">CIO</a><a href="../../../../d/2027-02-01/panel/domain_architect.html" class="on">Domain Architect</a><a href="../../../../d/2027-02-01/panel/service_owner.html" class="">Service Owner</a><a href="../../../../d/2027-02-01/panel/ops.html" class="">Ops Manager</a><a href="../../../../d/2027-02-01/panel/ciso.html" class="">CISO</a><a href="../../../../d/2027-02-01/panel/site_it.html" class="">Site IT Manager</a></nav>
+<nav class="paneltabs sub"><span class="muted small">Domain:</span><a href="../../../../d/2027-02-01/panel/domain_architect/infra.html" class="on">Infrastructure</a><a href="../../../../d/2027-02-01/panel/domain_architect/cloud.html" class="">Cloud &amp; Collaboration</a><a href="../../../../d/2027-02-01/panel/domain_architect/data.html" class="">Data</a><a href="../../../../d/2027-02-01/panel/domain_architect/eng.html" class="">Engineering Applications</a><a href="../../../../d/2027-02-01/panel/domain_architect/mfg.html" class="">Manufacturing Applications</a><a href="../../../../d/2027-02-01/panel/domain_architect/wp.html" class="">Digital Workplace</a><a href="../../../../d/2027-02-01/panel/domain_architect/sec.html" class="">Security &amp; Identity</a></nav>
+<p class="muted small">Data centers, servers, storage, backup, network and operations tools. · <a href="../../../../d/2027-02-01/domain/infra.html">Domain view</a></p>
+
+<h2>Compliant or not</h2>
+<div class="checks">
+  <a class="check bad" href="../../../../d/2027-02-01/services.html">
+    <span class="chip bad">not compliant</span>
+    <b>39 %</b><span class="clabel">Technology services compliant (drift at most 10 %)</span>
+    <span class="muted small">9 of 23 · 14 not · 5 of them at risk</span>
+    <span class="bar"><i style="width:39%"></i></span>
+  </a>
+  <a class="check bad" href="../../../../d/2027-02-01/governance.html#principles">
+    <span class="chip bad">not compliant</span>
+    <b>52 %</b><span class="clabel">Components in use that are standard (SIB: standard or trial)</span>
+    <span class="muted small">17 of 33 · 16 not · deprecated, retired or not classified</span>
+    <span class="bar"><i style="width:52%"></i></span>
+  </a>
+  <a class="check bad" href="../../../../d/2027-02-01/software__2afb71a842.html">
+    <span class="chip bad">not compliant</span>
+    <b>76 %</b><span class="clabel">Components in use that are supported (not past end of life)</span>
+    <span class="muted small">25 of 33 · 8 not</span>
+    <span class="bar"><i style="width:76%"></i></span>
+  </a>
+  <a class="check ok" href="../../../../d/2027-02-01/governance.html#gaps">
+    <span class="chip ok">compliant</span>
+    <b>100 %</b><span class="clabel">Gaps to the target with a work package</span>
+    <span class="muted small">4 of 4</span>
+    <span class="bar"><i style="width:100%"></i></span>
+  </a>
+  <a class="check bad" href="../../../../d/2027-02-01/adr.html">
+    <span class="chip bad">not compliant</span>
+    <b>52 %</b><span class="clabel">Architecture decisions taken (not still proposed)</span>
+    <span class="muted small">12 of 23 · 11 not</span>
+    <span class="bar"><i style="width:52%"></i></span>
+  </a>
+  <a class="check bad" href="../../../../d/2027-02-01/ea/obsolescence.html">
+    <span class="chip bad">not compliant</span>
+    <b>50 %</b><span class="clabel">Applications of the domain on supported technology</span>
+    <span class="muted small">2 of 4 · 2 not</span>
+    <span class="bar"><i style="width:50%"></i></span>
+  </a>
+</div>
+<p class="muted small">Compliant = 100 % met. Close = up to 10 % short. Not compliant = more than 10 % short. Click a check for the details.</p>
+
+
+
+
+
+<div class="cols">
+<section><h2>Top risks</h2>
+<table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
+<tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td class="small">615 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td class="small">344 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+<td class="small">86 CI(s), past end of life, retired</td><td class="small">Network OS refresh to current releases</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
+<td class="small">65 CI(s), past end of life, deprecated</td><td class="small">Replace Windows Server 2012 R2 and 2016</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+<td class="small">14 CI(s), past end of life</td><td class="small">ONTAP upgrade before 2027-01-31</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+<td class="small">4 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr></tbody></table>
+<p class="muted small">6 more not shown.</p></section>
+
+</div>
+
+
+
+
+
+<h2>Components in use against the standards</h2>
+<table class="grid"><thead><tr><th>Component</th><th>Standard (SIB)</th><th>Lifecycle</th><th class="num">CIs</th><th>Gap and work package</th></tr></thead><tbody>
+<tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2026-11-10</span></td>
+<td class="num">615</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2025-10-14</span></td>
+<td class="num">344</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2026-09-30</span></td>
+<td class="num">86</td><td class="small">to target: Network OS refresh to current releases (due 2027-03-31)</td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2027-01-12</span></td>
+<td class="num">65</td><td class="small">to transition: Replace Windows Server 2012 R2 and 2016 (due 2026-12-31)</td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2026-10-13</span></td>
+<td class="num">4</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2025-08-27</span></td>
+<td class="num">3</td><td class="small">to target: Network OS refresh to current releases (due 2027-03-31)</td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-VB365-8">Veeam Backup for Microsoft 365 8</a></td>
+<td><span class="chip bad">retired</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2026-09-03</span></td>
+<td class="num">1</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2027-01-31</span></td>
+<td class="num">14</td><td class="small">to transition: ONTAP upgrade before 2027-01-31 (due 2027-01-15)</td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip warn">EoL &lt; 12 months</span> <span class="muted small">2027-06-01</span></td>
+<td class="num">46</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip warn">EoL &lt; 12 months</span> <span class="muted small">2027-05-03</span></td>
+<td class="num">45</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip warn">EoL &lt; 12 months</span> <span class="muted small">2027-02-28</span></td>
+<td class="num">14</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip warn">EoL &lt; 12 months</span> <span class="muted small">2027-10-12</span></td>
+<td class="num">5,589</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2031-10-14</span></td>
+<td class="num">1,441</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W10LTSC19">Windows 10 Enterprise LTSC 2019</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2029-01-09</span></td>
+<td class="num">608</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2027-09-30</span></td>
+<td class="num">437</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2029-01-09</span></td>
+<td class="num">161</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-RHEL8">Red Hat Enterprise Linux 8</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2029-05-31</span></td>
+<td class="num">77</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-ESXI8">VMware vSphere ESXi 8</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2027-10-11</span></td>
+<td class="num">34</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-LAT5450">Dell Latitude 5450</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2029-03-01</span></td>
+<td class="num">6,139</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-OPTXE4">Dell OptiPlex XE4</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2030-06-01</span></td>
+<td class="num">3,385</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-W10IOT21">Windows 10 IoT Enterprise LTSC 2021</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2032-01-13</span></td>
+<td class="num">2,668</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-PREC5860">Dell Precision 5860 Tower</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2031-06-01</span></td>
+<td class="num">409</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C9136">Cisco Catalyst 9136 Access Point</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2032-01-01</span></td>
+<td class="num">336</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C9300">Cisco Catalyst 9300</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2030-06-01</span></td>
+<td class="num">274</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-IE3400">Cisco Catalyst IE3400</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2031-06-01</span></td>
+<td class="num">139</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-RHEL9">Red Hat Enterprise Linux 9</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2032-05-31</span></td>
+<td class="num">102</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2034-11-14</span></td>
+<td class="num">78</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C9500">Cisco Catalyst 9500</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2031-01-01</span></td>
+<td class="num">58</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-PA3410">Palo Alto PA-3410</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2032-06-01</span></td>
+<td class="num">52</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-C8300">Cisco Catalyst 8300</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2032-01-01</span></td>
+<td class="num">52</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2031-02-01</span></td>
+<td class="num">36</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-AFFA400">NetApp AFF A400</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip ok">supported</span> <span class="muted small">2030-01-01</span></td>
+<td class="num">2</td><td class="small"></td></tr><tr><td><a href="../../../../d/2027-02-01/t/ea/fact_sheet/row.html?id=ITC-OXIDIZED">Oxidized 0.30</a></td>
+<td><span class="chip ok">standard</span></td>
+<td><span class="chip none">no EoL date</span></td>
+<td class="num">1</td><td class="small"></td></tr></tbody></table>
+<p class="muted small">Every component the services of the domain require and run on at least one CI. Standard = Standards Information Base (SIB) status; retired and past end of life need a gap to the target with a work package.</p>
+
+<h2>Open architecture decisions</h2>
+<table class="grid"><thead><tr><th>Decision</th><th>Title</th></tr></thead><tbody>
+<tr><td><a href="../../../../d/2027-02-01/adr/ADR-027.html">ADR-027</a></td><td>Storage renewal 2026/2027</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-028.html">ADR-028</a></td><td>Run laptops until failure, 5 years at most</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-029.html">ADR-029</a></td><td>Production clients on a long-term channel</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-030.html">ADR-030</a></td><td>Virtualization platform: renew the subscription or switch</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-031.html">ADR-031</a></td><td>Server hardware 7 instead of 5 years</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-032.html">ADR-032</a></td><td>Updates for security agents and operating systems in rings</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-033.html">ADR-033</a></td><td>Line PCs follow the lifecycle of the production line</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-034.html">ADR-034</a></td><td>Virtual workplaces for plant clients</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-035.html">ADR-035</a></td><td>Serve small sites regionally instead of locally</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-036.html">ADR-036</a></td><td>Linux first for new server workloads</td></tr><tr><td><a href="../../../../d/2027-02-01/adr/ADR-037.html">ADR-037</a></td><td>NIS2 evidence directly from the asset inventory</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+<h2>Technology services</h2>
+<table class="grid"><thead><tr><th>Service</th><th>Compliance</th><th class="num">Instances</th><th class="num">Devices</th><th class="num">Dropped out</th><th>Cause (CIs)</th><th>Service owner</th></tr></thead><tbody>
+<tr><td><a href="../../../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">24</td><td class="num">0</td><td class="num bad">6139</td>
+<td class="small">Management contact &lt; 30 days (4880), Windows 11 Enterprise 23H2 (615), Windows 10 22H2 (344)</td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">7</td><td class="num">0</td><td class="num bad">3385</td>
+<td class="small">Management contact &lt; 30 days (3231), Defender onboarded (226), Windows Embedded Standard 7 (109)</td><td class="small">OT Support Plant</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">3</td><td class="num">0</td><td class="num bad">409</td>
+<td class="small">Management contact &lt; 30 days (388), Defender onboarded (31), Office LTSC 2021 (17)</td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">4</td><td class="num">469</td><td class="num bad">83</td>
+<td class="small">Windows Server 2016 (65), Windows Server 2012 R2 (18), Microsoft SQL Server 2016 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">30</td><td class="num">284</td><td class="num bad">48</td>
+<td class="small">Cisco IOS XE 17.9 (48), Cisco IOS XE 17.12 (284, EoL 2027-09-30)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-OT.html">OT Network (Shopfloor)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">7</td><td class="num">115</td><td class="num bad">24</td>
+<td class="small">Cisco IOS XE 17.9 (24), Cisco IOS XE 17.12 (115, EoL 2027-09-30)</td><td class="small">OT Support Plant</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-WAN.html">WAN Routing</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">30</td><td class="num">38</td><td class="num bad">14</td>
+<td class="small">Cisco IOS XE 17.9 (14), Cisco IOS XE 17.12 (38, EoL 2027-09-30)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-IFW.html">Internet Firewall</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">4</td><td class="num">9</td><td class="num bad">3</td>
+<td class="small">PAN-OS 10.2 (3), PAN-OS 11.1 (9, EoL 2027-05-03)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">2</td><td class="num">0</td><td class="num bad">2</td>
+<td class="small">NetApp ONTAP 9.14.1 (2)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-BKP.html">Backup Service</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">2</td><td class="num">3</td><td class="num bad">1</td>
+<td class="small">Veeam Backup for Microsoft 365 8 (1), Ubuntu Server 22.04 LTS (2, EoL 2027-06-01), Veeam Backup &amp; Replication 12 (2, EoL 2027-02-28)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num">1</td><td class="num">0</td><td class="num bad">1</td>
+<td class="small">Veeam Backup for Microsoft 365 8 (1)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31), Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-DBBKP.html">Database Backup</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31), Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad">not compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">NetApp ONTAP 9.14.1 (4, EoL 2027-01-31)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-SEG.html">Network Segmentation</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">20</td><td class="num">36</td><td class="num bad">4</td>
+<td class="small">PAN-OS 10.2 (4), PAN-OS 11.1 (36, EoL 2027-05-03)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-ADBKP.html">AD Forest Recovery</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small">Veeam Backup &amp; Replication 12 (4, EoL 2027-02-28)</td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">4</td><td class="num">222</td><td class="num "></td>
+<td class="small">Ubuntu Server 22.04 LTS (43, EoL 2027-06-01)</td><td class="small">Linux &amp; Database Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-NCB.html">Network Config Backup</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">1</td><td class="num">1</td><td class="num "></td>
+<td class="small">Ubuntu Server 22.04 LTS (1, EoL 2027-06-01)</td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td><span class="chip warn">at risk</span></td>
+<td class="num">4</td><td class="num">34</td><td class="num "></td>
+<td class="small">VMware vSphere ESXi 8 (34, EoL 2027-10-11)</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Workplace Services</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="num"></td><td class="num">0</td><td class="num "></td>
+<td class="small"></td><td class="small">Network Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="num">2</td><td class="num">4</td><td class="num "></td>
+<td class="small"></td><td class="small">Windows Server Ops</td></tr><tr><td><a href="../../../../d/2027-02-01/service/BB-WLAN.html">Wireless LAN</a></td>
+<td><span class="chip ok">compliant</span></td>
+<td class="num">20</td><td class="num">336</td><td class="num "></td>
+<td class="small"></td><td class="small">Network Ops</td></tr></tbody></table>
+<p class="muted small">Not compliant = more than 10 % of the CIs dropped out of the service rule (compliance drift, mostly end of life), or a component the service runs is past end of life. At risk = some drift within 10 %, or a component ends within 12 months.</p>
+
+
+
+
+</main>
+<footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../../../..", "date": "2027-02-01", "file": "panel/domain_architect/infra.html", "route": "/panel/domain_architect/infra", "routeFile": "panel/domain_architect/infra.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.ea_location", "ea.service_rate"]};</script><script src="../../../../static/static.js"></script>
+
+</body>
+</html>
