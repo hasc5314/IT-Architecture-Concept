@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Data quality: AS-IS import with field mapping · From Architecture to Asset</title>
+<meta property="og:title" content="Data quality: AS-IS import with field mapping">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2026-12-05/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><a href="../../d/2026-12-05/panel.html"><b>Control panels</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2026-12-05/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/data-quality.html">Data quality dashboard</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">CI collections</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" selected>Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" >a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<div class="crumbs"><a href="../../d/2026-12-05/data-quality.html">Data quality</a> / AS-IS import</div>
+<h1>AS-IS import with a configurable field mapping</h1>
+<p class="lead">Bring measured AS-IS data in from any export: discovery records of a source (directory, DHCP, endpoint protection,
+virtualization, a new tool) or the asset register from the ERP. A profile maps each target field to a column of the file, with a
+transform and a default. Preview first, then import; a discovery import runs the matching again (serial, host name, MAC), so the
+<a href="../../d/2026-12-05/data-quality.html">data quality</a> and the <a href="../../d/2026-12-05/target-fit.html">target fit</a> change at once.</p>
+
+<div id="imp" class="imp" data-static="1" data-may="">
+<a id="samplebase" href="../../static/samples/" hidden>samples</a>
+<section class="card imp-step">
+  <h3>1. Profile and file</h3>
+  <div class="imp-row">
+    <label>Profile <select id="imp-profile"><option value="">(new profile)</option><option value="PRF-ERP">Asset list from ERP (fixed assets)</option><option value="PRF-DHCP">DHCP lease export (new source)</option><option value="PRF-MDE">Endpoint protection device export</option></select></label>
+    <label>Target <select id="imp-target"><option value="disc_record">Discovery records of a source (AS-IS)</option><option value="asset">Assets (asset register, ERP)</option></select></label>
+    <label id="imp-src-l">Source <select id="imp-source"><option value="SRC-AD">Active Directory (SRC-AD)</option><option value="SRC-MECM">Configuration Manager (software distribution) (SRC-MECM)</option><option value="SRC-MDE">Microsoft Defender for Endpoint (SRC-MDE)</option><option value="SRC-ENTRA">Microsoft Entra ID (SRC-ENTRA)</option><option value="SRC-INTUNE">Microsoft Intune (SRC-INTUNE)</option><option value="SRC-NET">Network (switch MAC tables, DHCP leases) (SRC-NET)</option><option value="SRC-VMM">Virtualization manager (VM and host inventory) (SRC-VMM)</option><option value="__new">new source ...</option></select></label>
+    <label id="imp-newsrc-l" hidden>New source ID <input id="imp-newsrc" placeholder="SRC-CMDBX" size="12"></label>
+    <label>Delimiter <select id="imp-delim"><option value="">detect</option><option value=",">comma</option><option value=";">semicolon</option><option value="&#9;">tab</option><option value="|">pipe</option></select></label>
+  </div>
+  <p id="imp-desc" class="small muted"></p>
+  <div class="imp-row">
+    <label>CSV file <input type="file" id="imp-file" accept=".csv,.txt,.tsv"></label>
+    <button type="button" class="ghost" id="imp-sample">Load the profile's sample file</button>
+    <span class="small muted">Samples: <a href="../../static/samples/erp-assets.csv" download>erp-assets.csv</a>, <a href="../../static/samples/dhcp-leases.csv" download>dhcp-leases.csv</a>, <a href="../../static/samples/edr-devices.csv" download>edr-devices.csv</a></span>
+  </div>
+  <p id="imp-fileinfo" class="small"></p>
+</section>
+
+<section class="card imp-step">
+  <h3>2. Field mapping</h3>
+  <p class="small muted">Value map: one pair per line, <code>source value = target value</code>; <code>* = value</code> catches everything else. Required fields are marked.</p>
+  <table class="grid small" id="imp-map"><thead><tr><th>Target field</th><th>Source column</th><th>Transform</th><th>Value map</th><th>Default</th><th>First value → result</th></tr></thead><tbody></tbody></table>
+  <div class="imp-row"><button type="button" class="ghost" id="imp-suggest">Suggest columns by name</button>
+    <label>Profile name <input id="imp-name" size="34"></label>
+    <button type="button" class="ghost" id="imp-save" disabled>Save profile</button>
+    <span id="imp-savemsg" class="small"></span></div>
+</section>
+
+<section class="card imp-step">
+  <h3>3. Preview and import</h3>
+  <div class="imp-row"><button type="button" id="imp-preview">Preview</button>
+    <button type="button" id="imp-run" disabled>Import</button>
+    <span id="imp-msg" class="small"></span></div>
+  <p class="small muted">Static edition: the preview runs in your browser; saving and importing need the running app.</p>
+  
+  <div id="imp-result"></div>
+</section>
+</div>
+
+<h2>Recent imports</h2>
+<p class="muted">No import yet. The demo data comes from the seed.</p>
+
+<h2>How it works</h2>
+<table class="grid small"><thead><tr><th>Step</th><th>What happens</th></tr></thead><tbody>
+<tr><td>Map</td><td>Each target field takes one column, transformed: UPPER CASE, lower case, short host name, MAC address AA:BB:CC:DD:EE:FF, date YYYY-MM-DD, value map. Empty values fall back to the default.</td></tr>
+<tr><td>Check</td><td>Required fields, at least one match key (host name, serial number or MAC address) for discovery records, an asset ID or serial for assets, known location codes, valid asset type and status. Rejected rows are listed and logged; the valid rows are imported.</td></tr>
+<tr><td>Write</td><td>Discovery records: insert or update by source and record key, then matching, merged device view and asset enrichment run again. Assets: update by asset ID or serial number, otherwise insert.</td></tr>
+<tr><td>Automate</td><td>The same profile runs without the page: <code>python run.py --import PRF-DHCP leases.csv</code>, e.g. nightly from the scheduler.</td></tr>
+</tbody></table>
+<script id="imp-boot" type="application/json">{"profiles": [{"profile_id": "PRF-ERP", "name": "Asset list from ERP (fixed assets)", "target": "asset", "source_id": null, "delimiter": ",", "mapping": {"asset_id": {"column": "Inventory No"}, "name": {"column": "Description"}, "serial_number": {"column": "Serial", "transform": "upper"}, "manufacturer": {"column": "Manufacturer"}, "product_name": {"column": "Model"}, "location_code": {"column": "Plant", "transform": "map", "map": {"1000": "MUC-DC", "1100": "MUC-OF", "1200": "FRA-DC", "2000": "ING-PL", "3000": "SHA-PL", "4000": "DET-PL"}}, "cost_center": {"column": "Cost Center", "transform": "upper"}, "received_date": {"column": "Acquired on", "transform": "date"}, "asset_type": {"default": "Computer System"}, "tier3": {"column": "Asset Class", "transform": "map", "map": {"SRV": "Server", "NB": "Laptop", "NW": "Switch"}}, "status": {"default": "Deployed"}}, "description": "Fixed asset register: inventory number, serial, plant (mapped to the location code), cost center, acquisition date.", "sample": "erp-assets.csv"}, {"profile_id": "PRF-DHCP", "name": "DHCP lease export (new source)", "target": "disc_record", "source_id": "SRC-DHCP", "delimiter": ",", "mapping": {"source_key": {"column": "ClientId", "transform": "mac"}, "hostname": {"column": "HostName", "transform": "short_host"}, "mac_address": {"column": "ClientId", "transform": "mac"}, "ip_address": {"column": "IPAddress"}, "last_seen": {"column": "LeaseExpiryTime", "transform": "date"}, "location_code": {"column": "ScopeId", "transform": "map", "map": {"10.18.0.0": "MUC-OF", "10.17.0.0": "MUC-DC", "10.8.0.0": "FRA-DC", "10.12.0.0": "ING-PL"}}, "device_type": {"default": "DHCP client"}}, "description": "Lease export of the DHCP servers as a new AS-IS source: IP, client MAC (with dashes), host name, scope. The scope tells the site. The first import creates the source.", "sample": "dhcp-leases.csv"}, {"profile_id": "PRF-MDE", "name": "Endpoint protection device export", "target": "disc_record", "source_id": "SRC-MDE", "delimiter": ";", "mapping": {"source_key": {"column": "Device ID"}, "hostname": {"column": "Device Name", "transform": "short_host"}, "fqdn": {"column": "Device Name", "transform": "lower"}, "os_name": {"column": "OS Platform", "transform": "map", "map": {"WindowsServer2022": "Windows Server 2022", "WindowsServer2019": "Windows Server 2019", "WindowsServer2016": "Windows Server 2016", "WindowsServer2025": "Windows Server 2025", "WindowsServer2012R2": "Windows Server 2012 R2", "Windows11": "Windows 11 Enterprise 24H2"}}, "ip_address": {"column": "IP Addresses"}, "mac_address": {"column": "MAC Address", "transform": "mac"}, "onboarding_status": {"column": "Onboarding Status"}, "last_seen": {"column": "Last Seen", "transform": "date"}, "device_type": {"column": "Device Type"}}, "description": "Device list exported from the endpoint protection portal (semicolon separated, dates as dd.mm.yyyy).", "sample": "edr-devices.csv"}], "targets": {"disc_record": {"label": "Discovery records of a source (AS-IS)", "key": "source_key", "fields": [{"key": "source_key", "label": "Record key in the source", "required": true, "synonyms": ["id", "deviceid", "device id", "objectguid", "key", "clientid", "uuid"]}, {"key": "hostname", "label": "Host name", "required": false, "synonyms": ["hostname", "host name", "devicename", "device name", "computername", "name", "dnshostname"]}, {"key": "fqdn", "label": "Fully qualified name", "required": false, "synonyms": ["fqdn", "dns name", "dnsname"]}, {"key": "serial_number", "label": "Serial number", "required": false, "synonyms": ["serial", "serialnumber", "serial number", "sn"]}, {"key": "mac_address", "label": "MAC address", "required": false, "synonyms": ["mac", "macaddress", "mac address", "clientid", "client id"]}, {"key": "ip_address", "label": "IP address", "required": false, "synonyms": ["ip", "ipaddress", "ip address", "ip addresses"]}, {"key": "os_name", "label": "Operating system", "required": false, "synonyms": ["os", "operatingsystem", "operating system", "os platform", "osname", "guest os"]}, {"key": "ou_path", "label": "OU path", "required": false, "synonyms": ["ou", "distinguishedname", "ou path"]}, {"key": "managed_by", "label": "Managed by", "required": false, "synonyms": ["managedby", "managed by", "management"]}, {"key": "onboarding_status", "label": "Onboarding status", "required": false, "synonyms": ["onboarding status", "onboardingstatus"]}, {"key": "device_type", "label": "Device type", "required": false, "synonyms": ["devicetype", "device type", "type"]}, {"key": "last_seen", "label": "Last seen", "required": false, "synonyms": ["lastseen", "last seen", "last sync", "lastlogon", "leaseexpirytime", "last contact"]}, {"key": "location_code", "label": "Location code", "required": false, "synonyms": ["location", "site", "location code", "scopeid", "scope", "plant"]}]}, "asset": {"label": "Assets (asset register, ERP)", "key": "asset_id", "fields": [{"key": "asset_id", "label": "Asset ID", "required": false, "synonyms": ["asset id", "assetid", "inventory no", "inventory number", "asset number", "asset"]}, {"key": "name", "label": "Name", "required": true, "synonyms": ["name", "description", "hostname", "asset name"]}, {"key": "asset_type", "label": "Asset type", "required": false, "synonyms": ["asset type", "type", "asset class"]}, {"key": "tier3", "label": "Product category (tier 3)", "required": false, "synonyms": ["tier3", "category", "asset class", "class"]}, {"key": "status", "label": "Status", "required": false, "synonyms": ["status", "state"]}, {"key": "serial_number", "label": "Serial number", "required": false, "synonyms": ["serial", "serialnumber", "serial number", "sn"]}, {"key": "manufacturer", "label": "Manufacturer", "required": false, "synonyms": ["manufacturer", "vendor", "make"]}, {"key": "product_name", "label": "Product", "required": false, "synonyms": ["product", "model", "product name"]}, {"key": "location_code", "label": "Location code", "required": false, "synonyms": ["location", "site", "plant", "location code"]}, {"key": "cost_center", "label": "Cost center", "required": false, "synonyms": ["cost center", "costcenter", "cost centre", "kostenstelle"]}, {"key": "received_date", "label": "Received on", "required": false, "synonyms": ["received", "acquired on", "purchase date", "received date"]}]}}, "transforms": {"": "as is (trimmed)", "upper": "UPPER CASE", "lower": "lower case", "short_host": "short host name", "mac": "MAC address AA:BB:CC:DD:EE:FF", "date": "date YYYY-MM-DD", "map": "value map"}, "locations": ["ASH-DC", "BCN-OF", "BER-OF", "BLR-RD", "CHI-OF", "DET-PL", "DXB-OF", "FRA-DC", "FRA-OF", "GOT-RD", "HAM-OF", "ING-PL", "JNB-PL", "LON-OF", "MIL-PL", "MTY-PL", "MUC-DC", "MUC-OF", "MUC-RD", "PAR-OF", "SAO-OF", "SEL-OF", "SHA-PL", "SIN-DC", "SYD-OF", "TOR-OF", "TYO-OF", "VIE-OF", "WAW-PL", "ZRH-OF"], "assetTypes": ["Business Service", "Computer System", "Equipment", "Hardware", "Network", "Other", "Software"], "assetStatus": ["Ordered", "Received", "Being Assembled", "Deployed", "In Repair", "Down", "End of Life", "Transferred", "Delete", "In Inventory", "On Loan", "Disposed", "Reserved", "Return to Vendor"]}</script>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "import.html", "route": "/import", "routeFile": "import.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+<script src="../../static/import.js"></script>
+</body>
+</html>

@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Data quality: Target fit per building block · From Architecture to Asset</title>
+<meta property="og:title" content="Data quality: Target fit per building block">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2026-12-05/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><a href="../../d/2026-12-05/panel.html"><b>Control panels</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2026-12-05/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/data-quality.html">Data quality dashboard</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">CI collections</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick scoped" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../../../r/ceo/index.html" >CEO</option><option value="../../../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../../../r/service_owner/index.html" selected>Service Owner, Managed Windows Client</option><option value="../../../../r/user/index.html" >a user</option><option value="../../../../index.html" >Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<div class="crumbs"><a href="../../d/2026-12-05/data-quality.html">Data quality</a> / Target fit</div>
+<h1>Target architecture against the AS-IS</h1>
+<p class="lead">TO-BE: the variants (product and version) the architecture allows per building block, with their status as of
+Baseline 2026-12-05. AS-IS: what the CIs of the service instances really run, including the CIs that dropped out of the rule. A CI counts
+with the worst status among the components it runs. Across all building blocks 84 % of 6,139 service-CI pairs are on target.</p>
+
+<table class="grid small"><thead><tr><th>Status</th><th>Counts as</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><span class="chip dqs-preferred">Preferred</span></td><td>target</td><td>The standard for new deployments and the target for the estate.</td></tr><tr><td><span class="chip dqs-phase_in">Phase-in</span></td><td>target</td><td>Planned or being introduced; new deployments may use it, it becomes preferred.</td></tr><tr><td><span class="chip dqs-tolerated">Tolerated</span></td><td>acceptable</td><td>Allowed where it runs today; no new deployments, no active migration yet.</td></tr><tr><td><span class="chip dqs-phase_out">Phase-out</span></td><td>gap</td><td>Being replaced; every instance needs a migration date (work package).</td></tr><tr><td><span class="chip dqs-retired">Retired</span></td><td>gap</td><td>Not allowed any more; an instance is a gap against the architecture.</td></tr>
+<tr><td><span class="chip dqs-unlisted">Not in target</span></td><td>gap</td><td>Runs on the CIs of the service, but the building block does not list it.</td></tr>
+</tbody></table>
+
+
+<section class="card dr tobe dq-fit" id="BB-MWC">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__e9fd3ad25a.html">Managed Windows Client</a></h3>
+    <span class="chip ok">84 % on target</span>
+    <span class="chip">84 % acceptable</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-MWC.html">service</a></div>
+  <p class="small muted">24 service instances · 6,139 CIs (6,139 with an asset)</p>
+  <span class="bar dq-mix"><i class="seg dqs-preferred" style="width:84.37856328392246%" title="Preferred: 5180 CIs"></i><i class="seg dqs-retired" style="width:15.621436716077538%" title="Retired: 959 CIs"></i></span>
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-LAT5450">Dell Latitude 5450</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2029-03-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num">5,180</td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-10-12</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num">344</td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2025-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num">615</td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-11-10</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-ADBKP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__f2867b0469.html">AD Forest Recovery</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-ADBKP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-02-28</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2031-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-BKP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__12f8d2c077.html">Backup Service</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-BKP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-02-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-02-28</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2031-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-CH">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__fb9c2ddf97.html">ClickHouse Analytics Cluster</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-CH.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL9">Red Hat Enterprise Linux 9</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-05-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH263">ClickHouse 26.3 LTS</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-03-26</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-CH258">ClickHouse 25.8 LTS</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-08-29</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-CLBKP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__5f1171d986.html">Client Backup (OneDrive KFM)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-CLBKP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ODB">OneDrive for Business</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-CDWH">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__f7dfba71eb.html">Cloud Data Warehouse</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-CDWH.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SNOW">Snowflake Data Cloud</a></td>
+  <td><span class="chip dqs-phase_in">Phase-in</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-trial">trial</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-DDI">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-DDI.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2031-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-DR">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__bb11e11303.html">DR Replication MUC &lt;-&gt; FRA</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-DR.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-01-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-02-28</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-DBBKP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__1bf8aa0ad2.html">Database Backup</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-DBBKP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-01-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VBR12">Veeam Backup &amp; Replication 12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-02-28</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-DIR">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__b729d03093.html">Directory Service</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-DIR.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2031-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-DSW">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__891c9857a7.html">Distribution Switching</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-DSW.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9300">Cisco Catalyst 9300</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2030-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9500">Cisco Catalyst 9500</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-MDM">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__0dca437261.html">Endpoint Management (Intune)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-MDM.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-INTUNE">Microsoft Intune</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-EDR">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-EDR.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-MDE">Microsoft Defender for Endpoint</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-STO">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__95f8299075.html">Enterprise Storage (NetApp AFF)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-STO.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-AFFA400">NetApp AFF A400</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2030-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-01-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-ENTRA">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-ENTRA.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ENTRA">Microsoft Entra ID</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-IFW">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__e1c254453c.html">Internet Firewall</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-IFW.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PA3410">Palo Alto PA-3410</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-05-03</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS102">PAN-OS 10.2</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2025-08-27</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-M365BKP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__9f206b4a2e.html">M365 Backup (Veeam)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-M365BKP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2031-10-14</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-VB365-8">Veeam Backup for Microsoft 365 8</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-09-03</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-M365C">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__f857e2298c.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-M365C.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-EXO">Exchange Online</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-TEAMS">Microsoft Teams</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ODB">OneDrive for Business</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SPO">SharePoint Online</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-MLS">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__f462acc9d6.html">Managed Linux Server (VM)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    
+    <a class="small" href="../../d/2026-12-05/service/BB-MLS.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL9">Red Hat Enterprise Linux 9</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-05-31</td><td class="small">Standard Linux for new servers.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ESXI8">VMware vSphere ESXi 8</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span> <span class="warn small" title="The architecture wants it, the vendor lifecycle says phase out">conflict</span></td>
+  <td class="small">2027-10-11</td><td class="small">Platform the VMs run on (dependency, not an OS variant).</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL8">Red Hat Enterprise Linux 8</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span></td>
+  <td class="small">Phase-out from 2027-12-31</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2029-05-31</td><td class="small">No new servers.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+  <td><span class="chip dqs-phase_out">Phase-out</span></td>
+  <td class="small">Retired from 2027-06-01</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-06-01</td><td class="small">Only for appliances that require Ubuntu; replace by RHEL 9.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-MSSQL">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__e07c1a9adb.html">Managed MS SQL Server</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    
+    <a class="small" href="../../d/2026-12-05/service/BB-MSSQL.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2022">Microsoft SQL Server 2022</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2033-01-11</td><td class="small">Standard for new databases.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span> <span class="warn small" title="The architecture wants it, the vendor lifecycle says phase out">conflict</span></td>
+  <td class="small">2031-10-14</td><td class="small">Operating system of the database VMs.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td>
+  <td><span class="chip dqs-phase_in">Phase-in</span></td>
+  <td class="small">Preferred from 2027-07-01</td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2034-11-14</td><td class="small">As for Managed Windows Server.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2019">Microsoft SQL Server 2019</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2030-01-08</td><td class="small">Runs until the application&#39;s next major release.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span></td>
+  <td class="small">Phase-out from 2027-12-31</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2029-01-09</td><td class="small">As for Managed Windows Server.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
+  <td><span class="chip dqs-phase_out">Phase-out</span></td>
+  <td class="small">Retired from 2027-01-12</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-01-12</td><td class="small">As for Managed Windows Server.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-SQL2016">Microsoft SQL Server 2016</a></td>
+  <td><span class="chip dqs-retired">Retired</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-07-14</td><td class="small">Past end of support (July 2026); every instance is a gap.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2012R2">Windows Server 2012 R2</a></td>
+  <td><span class="chip dqs-retired">Retired</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2023-10-10</td><td class="small">Past end of life.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-ORA">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__05eef167fb.html">Managed Oracle Database</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-ORA.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ORA19">Oracle Database 19c</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2029-12-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-RHEL8">Red Hat Enterprise Linux 8</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2029-05-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-MWS">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__b4cce32a80.html">Managed Windows Server (VM)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    
+    <a class="small" href="../../d/2026-12-05/service/BB-MWS.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ESXI8">VMware vSphere ESXi 8</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span> <span class="warn small" title="The architecture wants it, the vendor lifecycle says phase out">conflict</span></td>
+  <td class="small">2027-10-11</td><td class="small">Platform the VMs run on (dependency, not an OS variant).</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2022">Windows Server 2022</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span> <span class="warn small" title="The architecture wants it, the vendor lifecycle says phase out">conflict</span></td>
+  <td class="small">2031-10-14</td><td class="small">Standard for every new server.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2025">Windows Server 2025</a></td>
+  <td><span class="chip dqs-phase_in">Phase-in</span></td>
+  <td class="small">Preferred from 2027-07-01</td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2034-11-14</td><td class="small">Pilot in 2027, preferred from July 2027.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span></td>
+  <td class="small">Phase-out from 2027-12-31</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2029-01-09</td><td class="small">No new servers; migration planned with the 2028 budget.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
+  <td><span class="chip dqs-phase_out">Phase-out</span></td>
+  <td class="small">Retired from 2027-01-12</td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-01-12</td><td class="small">Replace before end of extended support.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-WS2012R2">Windows Server 2012 R2</a></td>
+  <td><span class="chip dqs-retired">Retired</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2023-10-10</td><td class="small">Past end of life; every remaining VM is a gap.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-M365A">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__d850d35248.html">Microsoft 365 Apps (Office)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-M365A.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-M365APPS">Microsoft 365 Apps for enterprise Monthly Enterprise Channel</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-NCB">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__67d8f28eeb.html">Network Config Backup</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-NCB.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OXIDIZED">Oxidized 0.30</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-SEG">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__e72457dbcc.html">Network Segmentation</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-SEG.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9500">Cisco Catalyst 9500</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PA3410">Palo Alto PA-3410</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-05-03</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-OT">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__8372c5dc44.html">OT Network (Shopfloor)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-OT.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IE3400">Cisco Catalyst IE3400</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-PP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__5140b84dec.html">Power Platform</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-PP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PAUTO">Power Automate</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-RDW">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__a14af62c53.html">R&amp;D Workstation</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-RDW.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PREC5860">Dell Precision 5860 Tower</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-10-12</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-RA">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__cb15c907d5.html">Remote Access VPN (GlobalProtect)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-RA.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ENTRA">Microsoft Entra ID</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small"></td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PA3410">Palo Alto PA-3410</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-PANOS111">PAN-OS 11.1</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-05-03</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-OBJ">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__f02aee3d81.html">S3 Object Storage (immutable)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-OBJ.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ONTAP914">NetApp ONTAP 9.14.1</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2027-01-31</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-SHOP">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__61f10ca86d.html">Shopfloor Client (LTSC)</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-SHOP.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OPTXE4">Dell OptiPlex XE4</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2030-06-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10IOT21">Windows 10 IoT Enterprise LTSC 2021</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-01-13</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-W10LTSC19">Windows 10 Enterprise LTSC 2019</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2029-01-09</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-OFFLTSC21">Office LTSC 2021</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-10-13</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-VIRT">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__a5bb909bee.html">Virtualization Platform</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-VIRT.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-R760">Dell PowerEdge R760</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-02-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-ESXI8">VMware vSphere ESXi 8</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-10-11</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-WAN">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__11145c75ad.html">WAN Routing</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-WAN.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C8300">Cisco Catalyst 8300</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
+  <td><span class="chip dqs-retired">Retired</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-retired">retired</span></td>
+  <td class="small">2026-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr tobe dq-fit" id="BB-WLAN">
+  <div class="drhead"><h3><a href="../../d/2026-12-05/target-fit__57f1b021e9.html">Wireless LAN</a></h3>
+    <span class="chip none">no CIs to measure</span>
+    <span class="chip" title="No explicit decision: status derived from the standard status (SIB)">derived</span>
+    <a class="small" href="../../d/2026-12-05/service/BB-WLAN.html">service</a></div>
+  <p class="small muted">0 service instances · 0 CIs (0 with an asset)</p>
+  
+  <table class="grid small"><thead><tr><th>Variant (SBB)</th><th>TO-BE status</th><th>Next</th><th class="num">AS-IS CIs</th><th>Vendor status (SIB)</th><th>End of life</th><th>Note</th></tr></thead><tbody>
+  <tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9136">Cisco Catalyst 9136 Access Point</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2032-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-C9500">Cisco Catalyst 9500</a></td>
+  <td><span class="chip dqs-preferred">Preferred</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-standard">standard</span></td>
+  <td class="small">2031-01-01</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr><tr><td><a href="../../d/2026-12-05/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+  <td><span class="chip dqs-tolerated">Tolerated</span> <span class="muted">derived</span></td>
+  <td class="small"></td>
+  <td class="num"></td>
+  <td><span class="chip sib-deprecated">deprecated</span></td>
+  <td class="small">2027-09-30</td><td class="small">Derived from the standard status (SIB); no explicit decision yet.</td></tr>
+  </tbody></table>
+</section>
+
+<p class="muted small">The TO-BE status lives in the architecture repository (table <a href="../../d/2026-12-05/t/ea/bb_variant.html">building block variants</a>) and is decided by the Architecture Board. "Derived" means nobody has decided yet: the status follows the standard status in the SIB (standard → preferred, trial → phase-in, deprecated → tolerated, retired → retired). A conflict marks a variant the architecture prefers although the vendor's mainstream support has ended.</p>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "target-fit.html", "route": "/target-fit", "routeFile": "target-fit.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.change_record", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.ci_virtual_system_enabler", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
