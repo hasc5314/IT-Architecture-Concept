@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Data quality · From Architecture to Asset</title>
+<meta property="og:title" content="Data quality">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-02-01/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2027-02-01/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-02-01/concept.html">Concept: layers and rules</a><a href="../../d/2027-02-01/modelling.html">Modelling guideline</a><a href="../../d/2027-02-01/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2027-02-01/examples.html">Worked examples</a><a href="../../d/2027-02-01/data-requirements.html">Data requirements</a><a href="../../d/2027-02-01/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2027-02-01/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2027-02-01/import.html">AS-IS import with field mapping</a><a href="../../d/2027-02-01/faq.html">FAQ</a><a href="../../d/2027-02-01/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2027-02-01/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a><a href="../../d/2027-02-01/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-02-01/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-02-01/roles.html"><b>Views by role</b></a><a href="../../d/2027-02-01/panel.html"><b>Control panels</b></a><hr><a href="../../d/2027-02-01/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-02-01/domain/infra.html">IT leadership domains</a><a href="../../d/2027-02-01/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-02-01/ops.html">Operations and governance</a><a href="../../d/2027-02-01/org.html">Organization and departments</a><a href="../../d/2027-02-01/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-02-01/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2027-02-01/deps.html">Dependency views</a>
+        <a href="../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../d/2027-02-01/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-02-01/history.html">History 2010 to today</a>
+        <a href="../../d/2027-02-01/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-02-01/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-02-01/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2027-02-01/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-02-01/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-02-01/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-02-01/t/ea/ea_location.html">Locations</a><a href="../../d/2027-02-01/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2027-02-01/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2027-02-01/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2027-02-01/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-02-01/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-02-01/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-02-01/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-02-01/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-02-01/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-02-01/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2027-02-01/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-02-01/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-02-01/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2027-02-01/t/asset/asset.html">Assets</a><a href="../../d/2027-02-01/t/asset/site.html">Sites</a><a href="../../d/2027-02-01/t/asset/person.html">People</a><a href="../../d/2027-02-01/t/asset/support_group.html">Support groups</a><a href="../../d/2027-02-01/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-02-01/t/asset/contract.html">Contracts</a><a href="../../d/2027-02-01/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-02-01/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-02-01/locations.html"><b>All locations</b></a><a href="../../d/2027-02-01/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-02-01/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-02-01/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-02-01/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-02-01/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-02-01/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-02-01/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-02-01/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-02-01/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-02-01/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-02-01/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-02-01/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-02-01/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-02-01/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-02-01/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-02-01/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-02-01/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-02-01/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-02-01/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-02-01/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-02-01/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-02-01/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-02-01/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-02-01/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-02-01/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-02-01/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-02-01/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-02-01/map.html">Locations worldwide (map)</a><a href="../../d/2027-02-01/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2027-02-01/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-02-01/discovery/sources.html">Data sources</a><a href="../../d/2027-02-01/data-quality.html">Data quality dashboard</a><a href="../../d/2027-02-01/import.html">AS-IS import with field mapping</a><a href="../../d/2027-02-01/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-02-01/discovery/devices.html">Devices</a><a href="../../d/2027-02-01/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2027-02-01/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-02-01/vci.html">CI collections</a>
+    <a href="../../d/2027-02-01/rules.html">Mapping rules</a>
+    <a href="../../d/2027-02-01/system-rules.html">System rules</a>
+    <a href="../../d/2027-02-01/trace.html">Traceability</a>
+    <a href="../../d/2027-02-01/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" selected>Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<h1>Data quality: can the data carry the concept?</h1>
+<p class="lead">Which sources feed the chain from capability to asset, how many of the links between them are maintained, how
+complete each layer is, and how close the AS-IS is to the target architecture. Every figure is computed live from the data
+(Transition 2027-02-01). Each layer is checked only for the fields the three questions below really need.</p>
+
+<div class="kpis">
+  <a class="kpi warn" href="#chain"><b>87 %</b><span>links between the layers maintained</span></a>
+  <a class="kpi warn" href="#layers"><b>90 %</b><span>required fields filled (mean of the layers)</span></a>
+  <a class="kpi ok" href="#fit"><b>85 %</b><span>of the estate on a target variant</span></a>
+  <a class="kpi" href="#fit"><b>93 %</b><span>incl. tolerated variants</span></a>
+  <a class="kpi" href="#sources"><b>13</b><span>sources</span></a>
+</div>
+
+<h2 id="questions">Can we answer the three questions?</h2>
+<div class="cards dq-q">
+  <div class="card dq ok">
+    <div class="card-h"><b>Which capabilities are supported by which building blocks?</b><span class="chip ok">100 %</span></div>
+    <span class="small muted">Capability map with the technology services behind each capability.</span>
+    <span class="bar"><i style="width:100%"></i></span>
+    <span class="small">Every input is complete.</span>
+    <span class="small muted">7 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
+  </div>
+  <div class="card dq warn">
+    <div class="card-h"><b>Which service instances, CIs and assets stand behind a building block?</b><span class="chip warn">90 %</span></div>
+    <span class="small muted">Service instance per site, its configuration items and the bought assets.</span>
+    <span class="bar"><i style="width:90%"></i></span>
+    <span class="small">Weakest input: <b>Scanned in the last 30 days</b> (Configuration item (system), 0 %)</span>
+    <span class="small muted">16 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
+  </div>
+  <div class="card dq bad">
+    <div class="card-h"><b>How close is the AS-IS to the target architecture?</b><span class="chip bad">65 %</span></div>
+    <span class="small muted">Share of the estate that runs a preferred or phase-in variant of its building block.</span>
+    <span class="bar"><i style="width:65%"></i></span>
+    <span class="small">Weakest input: <b>Scanned in the last 30 days</b> (Configuration item (system), 0 %)</span>
+    <span class="small muted">9 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
+  </div>
+</div>
+
+<h2 id="tobe">TO-BE, configuration and AS-IS: what each means</h2>
+<table class="grid"><thead><tr><th>View</th><th>What it says</th><th>Where it lives, who maintains it</th><th>Example: Managed Windows Server</th></tr></thead><tbody>
+<tr><td><span class="chip dqz tobe">TO-BE</span><br><b>Target architecture</b></td>
+  <td>What we have decided: building blocks, the variants each allows and their status, the locations a service is provided for, the rule that finds its CIs. Dated: Baseline, Transition and Target show how the plan moves.</td>
+  <td class="small">Architecture repository; enterprise architect and Architecture Board decide, service owner proposes.</td>
+  <td class="small">Windows Server 2022 <span class="chip ok">preferred</span>, 2025 <span class="chip ok">phase-in</span> (preferred from July 2027), 2019 <span class="chip warn">tolerated</span>, 2016 <span class="chip bad">phase-out</span> (retired from 12 Jan 2027).</td></tr>
+<tr><td><span class="chip dqz cfg">Configuration</span><br><b>Registered state</b></td>
+  <td>What the CMDB holds: the systems and their OS and product CIs, grouped into service instances (CI collection per service and site) by the rule. The bridge between plan and reality, not a plan of its own.</td>
+  <td class="small">CMDB; generated from discovery and the rule templates, configuration manager owns the quality.</td>
+  <td class="small">Service instance MUC-MWS with every Windows VM at Munich; each VM has an OS CI pointing to its SBB.</td></tr>
+<tr><td><span class="chip dqz asis">AS-IS</span><br><b>Measured reality</b></td>
+  <td>What the sources see on the network today: directory, endpoint management, endpoint protection, DHCP and switches, virtualization. Raw, never edited; it updates the CMDB and the assets.</td>
+  <td class="small">Discovery sources and <a href="../../d/2027-02-01/import.html">imports with a field mapping</a>; each source has an owner.</td>
+  <td class="small">The CIs of the service, fed by the virtualization manager, run Windows Server 2022: 230, Windows Server 2025: 78, Windows Server 2019: 161, Windows Server 2012 R2: 18, Windows Server 2016: 65.</td></tr>
+<tr><td><span class="chip dqz itam">Assets</span><br><b>Bought reality</b></td>
+  <td>What was bought: hardware, licences, contracts, cost. 1:1 to a physical CI, none for a virtual machine.</td>
+  <td class="small">Asset management, fed from procurement and ERP; asset manager.</td>
+  <td class="small">The ESXi hosts under the VMs are assets; the VMs themselves are not.</td></tr>
+<tr><td><b>Gap</b></td>
+  <td colspan="2">TO-BE against AS-IS: CIs that run a phase-out, retired or unlisted variant. Each gap needs a work package; tolerated variants are accepted for now but are not the target.</td>
+  <td class="small"><a href="../../d/2027-02-01/target-fit__b4cce32a80.html">Target fit of Managed Windows Server</a></td></tr>
+</tbody></table>
+
+<h2 id="sources">Sources</h2>
+<table class="grid"><thead><tr><th>Source</th><th>View</th><th>Delivers</th><th class="num">Records</th><th class="num">Matched</th><th>Last update</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/ea/metamodel.html">Architecture repository</a></td><td><span class="chip dqz tobe">TO-BE</span></td>
+<td class="small">capabilities, applications, building blocks, SBBs, variant status, decisions</td><td class="num">403</td>
+<td class="num"></td>
+<td class="small">2026-12-12</td></tr><tr><td><a href="../../d/2027-02-01/service-layer.html">Service catalogue</a></td><td><span class="chip dqz tobe">TO-BE</span></td>
+<td class="small">business services and offerings, composition, customers</td><td class="num">8</td>
+<td class="num"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/t/cmdb/ci.html">Solutions landscape: CMDB</a></td><td><span class="chip dqz cfg">Configuration</span></td>
+<td class="small">systems, OS and product CIs, CI collections (service instances)</td><td class="num">31,155</td>
+<td class="num"></td>
+<td class="small">2026-12-01</td></tr><tr><td><a href="../../d/2027-02-01/t/asset/asset.html">Solutions landscape: Asset management</a></td><td><span class="chip dqz itam">Assets</span></td>
+<td class="small">hardware assets, licences, contracts, support groups</td><td class="num">11,154</td>
+<td class="num"></td>
+<td class="small">2026-12-12</td></tr><tr><td><a href="../../d/2027-02-01/t/asset/asset_cost.html">Procurement, ERP</a></td><td><span class="chip dqz itam">Assets</span></td>
+<td class="small">purchase cost, depreciation, cost centres</td><td class="num">11,139</td>
+<td class="num"></td>
+<td class="small"></td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Active Directory</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">Hostname, OU (organizational unit), operating system, last logon</td><td class="num">10,725</td>
+<td class="num"><span class="ok">100 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Configuration Manager (software distribution)</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">Serial number, collection (who operates the device), OS, installed software, last heartbeat</td><td class="num">5,091</td>
+<td class="num"><span class="ok">100 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Microsoft Defender for Endpoint</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">Onboarding status, OS, MAC/IP, installed software, discovered unmanaged devices</td><td class="num">10,248</td>
+<td class="num"><span class="ok">99 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Microsoft Entra ID</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">Hostname, join type, operating system, last sign-in</td><td class="num">6,548</td>
+<td class="num"><span class="ok">100 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Microsoft Intune</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">Serial number, hostname, OS version, management owner, last sync</td><td class="num">5,485</td>
+<td class="num"><span class="ok">100 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Network (switch MAC tables, DHCP leases)</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">MAC, IP, switch site, DHCP hostname</td><td class="num">11,452</td>
+<td class="num"><span class="ok">96 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/discovery/sources.html">Virtualization manager (VM and host inventory)</a></td><td><span class="chip dqz asis">AS-IS</span></td>
+<td class="small">VM name, guest OS, cluster, power state; hosts with serial number and hypervisor version</td><td class="num">808</td>
+<td class="num"><span class="ok">100 %</span></td>
+<td class="small">2026-12-04</td></tr><tr><td><a href="../../d/2027-02-01/ea/eol-sources.html">endoflife.date and vendor pages</a></td><td><span class="chip dqz ref">Reference</span></td>
+<td class="small">end of support and end of life per product version</td><td class="num">40</td>
+<td class="num"></td>
+<td class="small"></td></tr>
+</tbody></table>
+<p class="muted small">Matched = share of the source's records that reconcile to an asset or a CI. New AS-IS sources come in through <a href="../../d/2027-02-01/import.html">AS-IS import</a>.</p>
+
+<h2 id="chain">Links along the chain</h2>
+<p class="muted small">Each link is checked both ways: does the upper element reach down, and does the lower element hang on something above it?</p>
+<div class="dq-chain">
+  <div class="dq-link">
+    <div class="dq-ends"><b>Capability</b> <span class="muted">→</span> <b>Building block</b></div>
+    <div class="dq-way ok"><b>100 %</b> capabilities supported by at least one building block <span class="muted">(19 of 19)</span><span class="bar"><i style="width:100%"></i></span></div>
+    <div class="dq-way ok"><b>100 %</b> technology services that reach a capability <span class="muted">(26 of 26)</span><span class="bar"><i style="width:100%"></i></span></div>
+    <div class="small muted"><code>relApplicationToBusinessCapability + relApplicationToITComponent, relITComponentToBusinessCapability, value streams</code></div>
+  </div>
+  <div class="dq-link">
+    <div class="dq-ends"><b>Building block</b> <span class="muted">→</span> <b>Service instance</b></div>
+    <div class="dq-way ok"><b>95 %</b> planned service instances that exist <span class="muted">(125 of 132)</span><span class="bar"><i style="width:95%"></i></span></div>
+    <div class="dq-way ok"><b>96 %</b> service instances at a planned location <span class="muted">(192 of 200)</span><span class="bar"><i style="width:96%"></i></span></div>
+    <div class="small muted"><code>fact_sheet_location (plan) against ci_concrete_collection; local services at every planned site, regional and global ones at least once</code></div>
+  </div>
+  <div class="dq-link">
+    <div class="dq-ends"><b>Service instance</b> <span class="muted">→</span> <b>CI</b></div>
+    <div class="dq-way warn"><b>94 %</b> service instances with member CIs <span class="muted">(189 of 200)</span><span class="bar"><i style="width:94%"></i></span></div>
+    <div class="dq-way warn"><b>85 %</b> systems in a service instance <span class="muted">(10,171 of 11,913)</span><span class="bar"><i style="width:85%"></i></span></div>
+    <div class="small muted"><code>MEMBEROFCOLLECTION, computed from the rule</code></div>
+  </div>
+  <div class="dq-link">
+    <div class="dq-ends"><b>CI</b> <span class="muted">→</span> <b>Asset</b></div>
+    <div class="dq-way ok"><b>100 %</b> physical systems with an asset <span class="muted">(11,139 of 11,139)</span><span class="bar"><i style="width:100%"></i></span></div>
+    <div class="dq-way ok"><b>100 %</b> hardware assets in use with a CI <span class="muted">(10,734 of 10,734)</span><span class="bar"><i style="width:100%"></i></span></div>
+    <div class="small muted"><code>asset.ci_reconciliation_id = ci.reconciliation_identity (1:1, virtual machines N:0)</code></div>
+  </div>
+  <div class="dq-link">
+    <div class="dq-ends"><b>AS-IS device</b> <span class="muted">→</span> <b>CI / asset</b></div>
+    <div class="dq-way ok"><b>96 %</b> discovered devices matched to an asset or a CI <span class="muted">(11,908 of 12,389)</span><span class="bar"><i style="width:96%"></i></span></div>
+    <div class="dq-way bad"><b>0 %</b> systems seen by discovery in the last 30 days <span class="muted">(0 of 11,000)</span><span class="bar"><i style="width:0%"></i></span></div>
+    <div class="small muted"><code>serial number, host name, MAC address (disc_record -&gt; disc_device)</code></div>
+  </div>
+</div>
+
+<h2 id="layers">Completeness per layer</h2>
+<p class="muted small">Only the fields needed for the overall picture. The chips say which question a field feeds; adding a field is one line in the lineage definition (<code>app/quality.py</code>, LAYERS).</p>
+
+<section class="card dr dq-layer tobe" id="l-cap">
+  <div class="drhead"><h3>Business capability (leaf)</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
+    <span class="chip ok">100 %</span><span class="muted small">19 records</span></div>
+  <p class="small muted"><b>Source:</b> Architecture repository · <b>Owner:</b> Business architect</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Placed under an L1 capability</td><td class="num"><span class="ok">100 %</span> <span class="muted">19/19</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>rolls status up the map</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Supported by an application, a business process or a building block</td><td class="num"><span class="ok">100 %</span> <span class="muted">19/19</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the start of the chain</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer tobe" id="l-app">
+  <div class="drhead"><h3>Business application</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
+    <span class="chip ok">100 %</span><span class="muted small">13 records</span></div>
+  <p class="small muted"><b>Source:</b> Architecture repository · <b>Owner:</b> Application owner</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Linked to a capability</td><td class="num"><span class="ok">100 %</span> <span class="muted">13/13</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>why the business needs it</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Runs on a technology service</td><td class="num"><span class="ok">100 %</span> <span class="muted">13/13</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>carries the capability down to the building block</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> <a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer tobe" id="l-bsvc">
+  <div class="drhead"><h3>Business service &amp; offering</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
+    <span class="chip ok">100 %</span><span class="muted small">8 records</span></div>
+  <p class="small muted"><b>Source:</b> Service catalogue · <b>Owner:</b> Service owner</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Serves a value stream</td><td class="num"><span class="ok">100 %</span> <span class="muted">8/8</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>links the offer to the capabilities</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Composed of technology services</td><td class="num"><span class="ok">100 %</span> <span class="muted">8/8</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the delivery behind the offer</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> <a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer tobe" id="l-bb">
+  <div class="drhead"><h3>Building block (technology service)</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
+    <span class="chip bad">75 %</span><span class="muted small">26 records</span></div>
+  <p class="small muted"><b>Source:</b> Architecture repository · <b>Owner:</b> Service owner</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Reaches a capability (also through the services built on it)</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>otherwise nobody can say what it is for</td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Provided for at least one location</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the plan the service instances are checked against</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Rule template for its CIs (or SaaS without CIs)</td><td class="num"><span class="bad">65 %</span> <span class="muted">17/26</span></td>
+  <td><span class="bar bad"><i style="width:65%"></i></span></td><td>how its CIs are found at every site</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Variants with a TO-BE status</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the target the AS-IS is measured against</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr><tr><td>Status decided by the architecture, not derived</td><td class="num"><span class="bad">12 %</span> <span class="muted">3/26</span></td>
+  <td><span class="bar bad"><i style="width:12%"></i></span></td><td>a derived status only repeats the vendor lifecycle</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer tobe" id="l-sbb">
+  <div class="drhead"><h3>Solution building block (product and version)</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
+    <span class="chip warn">89 %</span><span class="muted small">51 records</span></div>
+  <p class="small muted"><b>Source:</b> Architecture repository, vendor lifecycle · <b>Owner:</b> Enterprise architect</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>TRM category</td><td class="num"><span class="ok">100 %</span> <span class="muted">51/51</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>tells which variants replace each other</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr><tr><td>End-of-life date</td><td class="num"><span class="bad">78 %</span> <span class="muted">40/51</span></td>
+  <td><span class="bar bad"><i style="width:78%"></i></span></td><td>drives phase-out and retired</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer cfg" id="l-inst">
+  <div class="drhead"><h3>Service instance (CI collection: service × site)</h3><span class="chip dqz cfg">Configuration (CMDB)</span>
+    <span class="chip ok">97 %</span><span class="muted small">200 records</span></div>
+  <p class="small muted"><b>Source:</b> CMDB, generated from the rule template · <b>Owner:</b> Service owner</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Has member CIs</td><td class="num"><span class="warn">94 %</span> <span class="muted">189/200</span></td>
+  <td><span class="bar warn"><i style="width:94%"></i></span></td><td>an empty instance shows nothing behind the service</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Location is in the service&#39;s plan</td><td class="num"><span class="ok">96 %</span> <span class="muted">192/200</span></td>
+  <td><span class="bar ok"><i style="width:96%"></i></span></td><td>an unplanned instance means plan or estate is wrong</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Accountable group</td><td class="num"><span class="ok">100 %</span> <span class="muted">200/200</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>who acts when members drop out</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer cfg" id="l-ci">
+  <div class="drhead"><h3>Configuration item (system)</h3><span class="chip dqz cfg">Configuration (CMDB)</span>
+    <span class="chip bad">79 %</span><span class="muted small">11,913 records</span></div>
+  <p class="small muted"><b>Source:</b> CMDB, fed by discovery · <b>Owner:</b> Configuration manager</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Location</td><td class="num"><span class="ok">100 %</span> <span class="muted">11,913/11,913</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>places the CI in a service instance</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Operating system or product linked to an SBB</td><td class="num"><span class="ok">97 %</span> <span class="muted">11,577/11,913</span></td>
+  <td><span class="bar ok"><i style="width:97%"></i></span></td><td>the only way to compare the AS-IS with the variants</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr><tr><td>Member of a CI collection</td><td class="num"><span class="ok">97 %</span> <span class="muted">11,546/11,913</span></td>
+  <td><span class="bar ok"><i style="width:97%"></i></span></td><td>belongs to a service instance (or to the site IT&#39;s non-compliant collection)</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Bought asset (physical) or virtual</td><td class="num"><span class="ok">100 %</span> <span class="muted">11,913/11,913</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>1:1 to the asset; virtual machines have none (N:0)</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Scanned in the last 30 days</td><td class="num"><span class="bad">0 %</span> <span class="muted">0/11,913</span></td>
+  <td><span class="bar bad"><i style="width:0%"></i></span></td><td>a stale CI may not exist any more</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> <a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer itam" id="l-asset">
+  <div class="drhead"><h3>IT asset (hardware)</h3><span class="chip dqz itam">Assets (bought reality)</span>
+    <span class="chip ok">100 %</span><span class="muted small">11,040 records</span></div>
+  <p class="small muted"><b>Source:</b> Asset management · <b>Owner:</b> Asset manager</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Linked to a CI</td><td class="num"><span class="ok">100 %</span> <span class="muted">11,040/11,040</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>connects what was bought to what runs</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Serial number</td><td class="num"><span class="ok">100 %</span> <span class="muted">11,040/11,040</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>how discovery finds it</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Location</td><td class="num"><span class="ok">100 %</span> <span class="muted">11,040/11,040</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>where it stands</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr>
+  </tbody></table>
+</section>
+
+<section class="card dr dq-layer asis" id="l-disc">
+  <div class="drhead"><h3>Discovered device (AS-IS)</h3><span class="chip dqz asis">AS-IS (measured)</span>
+    <span class="chip bad">74 %</span><span class="muted small">12,389 records</span></div>
+  <p class="small muted"><b>Source:</b> Discovery sources (directory, endpoint, network, virtualization) · <b>Owner:</b> Owner of each source</p>
+  <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
+  <tr><td>Matched to an asset or a CI</td><td class="num"><span class="ok">96 %</span> <span class="muted">11,908/12,389</span></td>
+  <td><span class="bar ok"><i style="width:96%"></i></span></td><td>unmatched = shadow IT or a missing CI</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> <a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr><tr><td>Operating system mapped to an SBB</td><td class="num"><span class="ok">99 %</span> <span class="muted">12,239/12,389</span></td>
+  <td><span class="bar ok"><i style="width:99%"></i></span></td><td>raw OS names must normalize to a product version</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr><tr><td>Location known</td><td class="num"><span class="ok">100 %</span> <span class="muted">12,389/12,389</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the site IT that has to act</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Seen in the last 30 days</td><td class="num"><span class="bad">0 %</span> <span class="muted">0/12,389</span></td>
+  <td><span class="bar bad"><i style="width:0%"></i></span></td><td>the AS-IS has to be current</td>
+  <td><a class="chip" href="#questions" title="How close is the AS-IS to the target architecture?">target fit</a> </td></tr>
+  </tbody></table>
+</section>
+
+
+<h2 id="fit">Target architecture against the AS-IS</h2>
+<p>17,627 service-CI pairs measured: <b>85 %</b> run a preferred or phase-in variant, 93 % including tolerated,
+<b>1,307</b> run a phase-out, retired or unlisted variant. 336 CIs have no software linked to an SBB and cannot be compared.
+<a href="../../d/2027-02-01/target-fit.html">All building blocks</a></p>
+<table class="grid"><thead><tr><th>Building block</th><th class="num">CIs</th><th>Variants in the AS-IS</th><th class="num">On target</th><th class="num">Acceptable</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">332</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:85.5421686746988%" title="Tolerated: 284"></i><i class="seg dqs-retired" style="width:14.457831325301205%" title="Retired: 48"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">86 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__8372c5dc44.html">OT Network (Shopfloor)</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">139</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:82.73381294964028%" title="Tolerated: 115"></i><i class="seg dqs-retired" style="width:17.26618705035971%" title="Retired: 24"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">83 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">52</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:73.07692307692308%" title="Tolerated: 38"></i><i class="seg dqs-retired" style="width:26.923076923076923%" title="Retired: 14"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">73 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__e72457dbcc.html">Network Segmentation</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">40</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:90.0%" title="Tolerated: 36"></i><i class="seg dqs-unlisted" style="width:10.0%" title="Not in target: 4"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">90 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__a5bb909bee.html">Virtualization Platform</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">34</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:100.0%" title="Tolerated: 34"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">100 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">12</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:75.0%" title="Tolerated: 9"></i><i class="seg dqs-retired" style="width:25.0%" title="Retired: 3"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">75 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__05eef167fb.html">Managed Oracle Database</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">11</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:100.0%" title="Tolerated: 11"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">100 %</td></tr><tr><td><a href="../../d/2027-02-01/target-fit__12f8d2c077.html">Backup Service</a> <span class="chip" title="Status derived from the standard status (SIB)">derived</span></td>
+<td class="num">4</td>
+<td><span class="bar dq-mix"><i class="seg dqs-tolerated" style="width:75.0%" title="Tolerated: 3"></i><i class="seg dqs-unlisted" style="width:25.0%" title="Not in target: 1"></i></span></td>
+<td class="num"><span class="bad">0 %</span></td><td class="num">75 %</td></tr>
+</tbody></table>
+<p class="small"><span class="chip dqs-preferred">preferred</span> <span class="chip dqs-phase_in">phase-in</span> <span class="chip dqs-tolerated">tolerated</span> <span class="chip dqs-phase_out">phase-out</span> <span class="chip dqs-retired">retired</span> <span class="chip dqs-unlisted">not in target</span> <span class="muted">· the eight building blocks furthest from target</span></p>
+
+<h2 id="caps">Capabilities, building blocks and the estate behind them</h2>
+<table class="grid"><thead><tr><th>Capability</th><th>Building blocks (target fit)</th><th class="num">Service instances</th><th class="num">CIs</th><th class="num">Assets</th><th class="num">On target</th></tr></thead><tbody>
+<tr class="grp"><td colspan="6"><b>Collaboration &amp; Communication</b></td></tr>
+<tr><td>Communication</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html" title="via application">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html" title="via application">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__e9fd3ad25a.html" title="via direct">Managed Windows Client · 84 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html" title="via application">Microsoft 365 Apps (Office) · 100 %</a> 
+
+</td>
+<td class="num">50</td><td class="num">6,532</td><td class="num">6,531</td>
+<td class="num"><span class="ok">92 %</span></td></tr><tr><td>Document &amp; Knowledge Management</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html" title="via application">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html" title="via application">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html" title="via application">Microsoft 365 Apps (Office) · 100 %</a> 
+
+</td>
+<td class="num">32</td><td class="num">6,774</td><td class="num">6,222</td>
+<td class="num"><span class="ok">96 %</span></td></tr><tr class="grp"><td colspan="6"><b>Finance</b></td></tr>
+<tr><td>Accounting</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 12 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">118</td><td class="num">7,506</td><td class="num">6,618</td>
+<td class="num"><span class="ok">91 %</span></td></tr><tr><td>Controlling</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f7dfba71eb.html" title="via application">Cloud Data Warehouse</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+
+</td>
+<td class="num">6</td><td class="num">554</td><td class="num">2</td>
+<td class="num"><span class="bad">55 %</span></td></tr><tr class="grp"><td colspan="6"><b>Governance, Risk &amp; Compliance</b></td></tr>
+<tr><td>Information Security Management</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html" title="via application">Directory Service · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html" title="via direct">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html" title="via direct">Entra ID &amp; Conditional Access</a> 
+
+</td>
+<td class="num">2</td><td class="num">4</td><td class="num">0</td>
+<td class="num"><span class="bad">0 %</span></td></tr><tr><td>Risk &amp; Business Continuity Management</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__bb11e11303.html" title="via direct">DR Replication MUC &lt;-&gt; FRA</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+
+</td>
+<td class="num">6</td><td class="num">554</td><td class="num">2</td>
+<td class="num"><span class="bad">55 %</span></td></tr><tr class="grp"><td colspan="6"><b>Human Resources</b></td></tr>
+<tr><td>Personnel Administration</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 11 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">116</td><td class="num">7,504</td><td class="num">6,616</td>
+<td class="num"><span class="ok">91 %</span></td></tr><tr><td>Payroll</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html" title="via application">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e07c1a9adb.html" title="via application">Managed MS SQL Server · 39 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 10 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">120</td><td class="num">7,504</td><td class="num">6,616</td>
+<td class="num"><span class="ok">91 %</span></td></tr><tr><td>Time &amp; Attendance</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html" title="via application">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e07c1a9adb.html" title="via application">Managed MS SQL Server · 39 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+
+</td>
+<td class="num">10</td><td class="num">552</td><td class="num">0</td>
+<td class="num"><span class="bad">54 %</span></td></tr><tr class="grp"><td colspan="6"><b>Manufacturing</b></td></tr>
+<tr><td>Production Execution</td>
+<td>
+<a class="chip none" href="../../d/2027-02-01/target-fit__1bf8aa0ad2.html" title="via application">Database Backup</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__05eef167fb.html" title="via application">Managed Oracle Database · 0 %</a> <a class="chip warn" href="../../d/2027-02-01/target-fit__61f10ca86d.html" title="via application">Shopfloor Client (LTSC) · 79 %</a> 
+<details class="dq-via"><summary class="small muted">+ 9 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__8372c5dc44.html">OT Network (Shopfloor) · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> </details>
+</td>
+<td class="num">55</td><td class="num">3,604</td><td class="num">3,588</td>
+<td class="num"><span class="warn">74 %</span></td></tr><tr><td>Machine Data Analytics</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__fb9c2ddf97.html" title="via application">ClickHouse Analytics Cluster · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f7dfba71eb.html" title="via application">Cloud Data Warehouse</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__8372c5dc44.html" title="via application">OT Network (Shopfloor) · 0 %</a> 
+
+</td>
+<td class="num">9</td><td class="num">143</td><td class="num">139</td>
+<td class="num"><span class="bad">0 %</span></td></tr><tr><td>Quality Management</td>
+<td>
+<a class="chip none" href="../../d/2027-02-01/target-fit__1bf8aa0ad2.html" title="via application">Database Backup</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__05eef167fb.html" title="via application">Managed Oracle Database · 0 %</a> <a class="chip warn" href="../../d/2027-02-01/target-fit__61f10ca86d.html" title="via application">Shopfloor Client (LTSC) · 79 %</a> 
+
+</td>
+<td class="num">11</td><td class="num">3,396</td><td class="num">3,385</td>
+<td class="num"><span class="warn">78 %</span></td></tr><tr class="grp"><td colspan="6"><b>Product Development</b></td></tr>
+<tr><td>Product Engineering</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__e07c1a9adb.html" title="via application">Managed MS SQL Server · 39 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__a14af62c53.html" title="via application">R&amp;D Workstation · 100 %</a> 
+<details class="dq-via"><summary class="small muted">+ 11 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> </details>
+</td>
+<td class="num">99</td><td class="num">6,702</td><td class="num">6,633</td>
+<td class="num"><span class="ok">94 %</span></td></tr><tr><td>Product Data Management</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__e07c1a9adb.html" title="via application">Managed MS SQL Server · 39 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__a14af62c53.html" title="via application">R&amp;D Workstation · 100 %</a> 
+<details class="dq-via"><summary class="small muted">+ 11 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> </details>
+</td>
+<td class="num">99</td><td class="num">6,702</td><td class="num">6,633</td>
+<td class="num"><span class="ok">94 %</span></td></tr><tr class="grp"><td colspan="6"><b>Sales &amp; Order Management</b></td></tr>
+<tr><td>Billing</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 11 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">118</td><td class="num">7,506</td><td class="num">6,618</td>
+<td class="num"><span class="ok">91 %</span></td></tr><tr><td>Order Management</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 11 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">118</td><td class="num">7,506</td><td class="num">6,618</td>
+<td class="num"><span class="ok">91 %</span></td></tr><tr class="grp"><td colspan="6"><b>Supply Chain Management</b></td></tr>
+<tr><td>Logistics &amp; Warehousing</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+
+</td>
+<td class="num">6</td><td class="num">554</td><td class="num">2</td>
+<td class="num"><span class="bad">55 %</span></td></tr><tr><td>Production Planning</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 9 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__8372c5dc44.html">OT Network (Shopfloor) · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> </details>
+</td>
+<td class="num">50</td><td class="num">757</td><td class="num">205</td>
+<td class="num"><span class="bad">40 %</span></td></tr><tr><td>Procurement</td>
+<td>
+<a class="chip bad" href="../../d/2027-02-01/target-fit__12f8d2c077.html" title="via application">Backup Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b4cce32a80.html" title="via application">Managed Windows Server (VM) · 56 %</a> 
+<details class="dq-via"><summary class="small muted">+ 12 through business services</summary><a class="chip none" href="../../d/2027-02-01/target-fit__ef4f04942c.html">DNS, DHCP &amp; IPAM</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__b729d03093.html">Directory Service · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__891c9857a7.html">Distribution Switching · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__0dca437261.html">Endpoint Management (Intune)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__488ce7d36b.html">Endpoint Protection (Defender)</a> <a class="chip none" href="../../d/2027-02-01/target-fit__ae132099f7.html">Entra ID &amp; Conditional Access</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__e1c254453c.html">Internet Firewall · 0 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__9f206b4a2e.html">M365 Backup (Veeam) · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__f857e2298c.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a> <a class="chip ok" href="../../d/2027-02-01/target-fit__d850d35248.html">Microsoft 365 Apps (Office) · 100 %</a> <a class="chip bad" href="../../d/2027-02-01/target-fit__11145c75ad.html">WAN Routing · 0 %</a> <a class="chip none" href="../../d/2027-02-01/target-fit__57f1b021e9.html">Wireless LAN</a> </details>
+</td>
+<td class="num">118</td><td class="num">7,506</td><td class="num">6,618</td>
+<td class="num"><span class="ok">91 %</span></td></tr>
+</tbody></table>
+<p class="muted small">Shown first: building blocks that support the capability through an application that runs on them or directly; the ones behind a business service (value stream) are folded. The figures count the whole estate behind all of them. Chip colour = share of the building block's CIs on a target variant; grey: no CIs to measure (SaaS or not yet modelled).</p>
+</main>
+<footer>v0.4.0 · as of Transition 2027-02-01 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-02-01", "file": "data-quality.html", "route": "/data-quality", "routeFile": "data-quality.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
