@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Data quality: Lineage: M365 Collaboration (Exchange, SharePoint, Teams, OneDrive) · From Architecture to Asset</title>
+<meta property="og:title" content="Data quality: Lineage: M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2026-12-05/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2026-12-05/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/index.html"><b>The idea in one picture</b></a><a href="../../d/2026-12-05/concept.html">Concept: layers and rules</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline</a><a href="../../d/2026-12-05/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2026-12-05/examples.html">Worked examples</a><a href="../../d/2026-12-05/data-requirements.html">Data requirements</a><a href="../../d/2026-12-05/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2026-12-05/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2026-12-05/target-matrix.html">Status matrix: building block × variant</a><a href="../../d/2026-12-05/lineage.html">Lineage: capability to asset</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/faq.html">FAQ</a><a href="../../d/2026-12-05/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/history.html"><b>History 2010 to today</b></a><a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a><a href="../../d/2026-12-05/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2026-12-05/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2026-12-05/roles.html"><b>Views by role</b></a><a href="../../d/2026-12-05/panel.html"><b>Control panels</b></a><hr><a href="../../d/2026-12-05/cockpit.html">Management cockpit</a>
+        <a href="../../d/2026-12-05/domain/infra.html">IT leadership domains</a><a href="../../d/2026-12-05/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2026-12-05/ops.html">Operations and governance</a><a href="../../d/2026-12-05/org.html">Organization and departments</a><a href="../../d/2026-12-05/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2026-12-05/deps.html">Dependency views</a>
+        <a href="../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../d/2026-12-05/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2026-12-05/history.html">History 2010 to today</a>
+        <a href="../../d/2026-12-05/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2026-12-05/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2026-12-05/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2026-12-05/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2026-12-05/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2026-12-05/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2026-12-05/t/ea/ea_location.html">Locations</a><a href="../../d/2026-12-05/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2026-12-05/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2026-12-05/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2026-12-05/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2026-12-05/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2026-12-05/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2026-12-05/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2026-12-05/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2026-12-05/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2026-12-05/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2026-12-05/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2026-12-05/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2026-12-05/t/asset/asset.html">Assets</a><a href="../../d/2026-12-05/t/asset/site.html">Sites</a><a href="../../d/2026-12-05/t/asset/person.html">People</a><a href="../../d/2026-12-05/t/asset/support_group.html">Support groups</a><a href="../../d/2026-12-05/t/asset/asset_people.html">Asset people</a><a href="../../d/2026-12-05/t/asset/contract.html">Contracts</a><a href="../../d/2026-12-05/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2026-12-05/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2026-12-05/locations.html"><b>All locations</b></a><a href="../../d/2026-12-05/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2026-12-05/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2026-12-05/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2026-12-05/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2026-12-05/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2026-12-05/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2026-12-05/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2026-12-05/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2026-12-05/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2026-12-05/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2026-12-05/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2026-12-05/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2026-12-05/map.html">Locations worldwide (map)</a><a href="../../d/2026-12-05/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2026-12-05/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2026-12-05/discovery/sources.html">Data sources</a><a href="../../d/2026-12-05/data-quality.html">Data quality dashboard</a><a href="../../d/2026-12-05/import.html">AS-IS import with field mapping</a><a href="../../d/2026-12-05/discovery.html">Client-Funnel</a>
+        <a href="../../d/2026-12-05/discovery/devices.html">Devices</a><a href="../../d/2026-12-05/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2026-12-05/software.html">Software &amp; EoL</a>
+    <a href="../../d/2026-12-05/vci.html">CI collections</a>
+    <a href="../../d/2026-12-05/rules.html">Mapping rules</a>
+    <a href="../../d/2026-12-05/system-rules.html">System rules</a>
+    <a href="../../d/2026-12-05/trace.html">Traceability</a>
+    <a href="../../d/2026-12-05/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" selected>Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" >Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<div class="crumbs"><a href="../../d/2026-12-05/data-quality.html">Data quality</a> / Lineage / M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</div>
+<h1>M365 Collaboration (Exchange, SharePoint, Teams, OneDrive): from service to asset</h1>
+<p class="lead">The flow follows the service down to the
+variants the CIs run, the service instances (CI collections per site), the CIs and the bought assets, as of Baseline 2026-12-05.
+The width of a band is the number of service-CI pairs; from the variant column on, the colour is the TO-BE status of the variant
+that decides the CI's status.
+
+</p>
+
+<details class="ln-pick card"><summary>Choose another capability or service</summary>
+<div class="ln-cols"><div><h4>Capabilities</h4><a href="../../d/2026-12-05/lineage__9d3d75ac74.html" class="">Communication <span class="muted">12,360</span></a><a href="../../d/2026-12-05/lineage__7dc48603ab.html" class="">Document &amp; Knowledge Management <span class="muted">6,777</span></a><a href="../../d/2026-12-05/lineage__c45a10606f.html" class="">Accounting <span class="muted">7,513</span></a><a href="../../d/2026-12-05/lineage__1a8e8b6e0d.html" class="">Controlling <span class="muted">556</span></a><a href="../../d/2026-12-05/lineage__8636cdfdb5.html" class="">Information Security Management <span class="muted">4</span></a><a href="../../d/2026-12-05/lineage__77c4c14439.html" class="">Risk &amp; Business Continuity Management <span class="muted">556</span></a><a href="../../d/2026-12-05/lineage__43e1821145.html" class="">Payroll <span class="muted">7,573</span></a><a href="../../d/2026-12-05/lineage__15b9ee211c.html" class="">Personnel Administration <span class="muted">7,509</span></a><a href="../../d/2026-12-05/lineage__605bd2561e.html" class="">Time &amp; Attendance <span class="muted">620</span></a><a href="../../d/2026-12-05/lineage__2c3715d86f.html" class="">Machine Data Analytics <span class="muted">143</span></a><a href="../../d/2026-12-05/lineage__c16a858a4f.html" class="">Production Execution <span class="muted">3,604</span></a><a href="../../d/2026-12-05/lineage__4c8da0f572.html" class="">Quality Management <span class="muted">3,396</span></a><a href="../../d/2026-12-05/lineage__9d8ee4b865.html" class="">Product Data Management <span class="muted">7,094</span></a><a href="../../d/2026-12-05/lineage__66235f125f.html" class="">Product Engineering <span class="muted">7,094</span></a><a href="../../d/2026-12-05/lineage__b495ae2bae.html" class="">Billing <span class="muted">7,513</span></a><a href="../../d/2026-12-05/lineage__970770de64.html" class="">Order Management <span class="muted">7,513</span></a><a href="../../d/2026-12-05/lineage__80c56ef9fc.html" class="">Logistics &amp; Warehousing <span class="muted">556</span></a><a href="../../d/2026-12-05/lineage__129931acdb.html" class="">Procurement <span class="muted">7,513</span></a><a href="../../d/2026-12-05/lineage__4f66c549cb.html" class="">Production Planning <span class="muted">764</span></a></div>
+<div><h4>Services</h4><a href="../../d/2026-12-05/lineage__12f8d2c077.html" class="">Backup Service <span class="muted">4</span></a><a href="../../d/2026-12-05/lineage__fb9c2ddf97.html" class="">ClickHouse Analytics Cluster <span class="muted">4</span></a><a href="../../d/2026-12-05/lineage__b729d03093.html" class="">Directory Service <span class="muted">4</span></a><a href="../../d/2026-12-05/lineage__891c9857a7.html" class="">Distribution Switching <span class="muted">332</span></a><a href="../../d/2026-12-05/lineage__95f8299075.html" class="">Enterprise Storage (NetApp AFF) <span class="muted">2</span></a><a href="../../d/2026-12-05/lineage__e1c254453c.html" class="">Internet Firewall <span class="muted">12</span></a><a href="../../d/2026-12-05/lineage__9f206b4a2e.html" class="">M365 Backup (Veeam) <span class="muted">1</span></a><a href="../../d/2026-12-05/lineage__f462acc9d6.html" class="">Managed Linux Server (VM) <span class="muted">222</span></a><a href="../../d/2026-12-05/lineage__e07c1a9adb.html" class="">Managed MS SQL Server <span class="muted">64</span></a><a href="../../d/2026-12-05/lineage__05eef167fb.html" class="">Managed Oracle Database <span class="muted">11</span></a><a href="../../d/2026-12-05/lineage__e9fd3ad25a.html" class="">Managed Windows Client <span class="muted">6,139</span></a><a href="../../d/2026-12-05/lineage__b4cce32a80.html" class="">Managed Windows Server (VM) <span class="muted">552</span></a><a href="../../d/2026-12-05/lineage__d850d35248.html" class="">Microsoft 365 Apps (Office) <span class="muted">6,220</span></a><a href="../../d/2026-12-05/lineage__67d8f28eeb.html" class="">Network Config Backup <span class="muted">1</span></a><a href="../../d/2026-12-05/lineage__e72457dbcc.html" class="">Network Segmentation <span class="muted">40</span></a><a href="../../d/2026-12-05/lineage__8372c5dc44.html" class="">OT Network (Shopfloor) <span class="muted">139</span></a><a href="../../d/2026-12-05/lineage__a14af62c53.html" class="">R&amp;D Workstation <span class="muted">409</span></a><a href="../../d/2026-12-05/lineage__61f10ca86d.html" class="">Shopfloor Client (LTSC) <span class="muted">3,385</span></a><a href="../../d/2026-12-05/lineage__a5bb909bee.html" class="">Virtualization Platform <span class="muted">34</span></a><a href="../../d/2026-12-05/lineage__11145c75ad.html" class="">WAN Routing <span class="muted">52</span></a><a href="../../d/2026-12-05/lineage__57f1b021e9.html" class="">Wireless LAN <span class="muted">336</span></a></div></div>
+</details>
+
+<div class="card ln-card">
+<div class="ln-legend"><span><i class="dqs-preferred"></i>Preferred</span><span><i class="dqs-phase_in"></i>Phase-in</span><span><i class="dqs-tolerated"></i>Tolerated</span><span><i class="dqs-phase_out"></i>Phase-out</span><span><i class="dqs-retired"></i>Retired</span><span><i class="dqs-unlisted"></i>Not in target or gap</span><span><i class="ln-neutral"></i>before the variant is known</span></div>
+<div class="ln-scroll"><svg id="ln" role="img" aria-label="Flow from M365 Collaboration (Exchange, SharePoint, Teams, OneDrive) to assets"></svg></div>
+<p class="small muted">Small variants and service instances are grouped. A service used by several applications is split evenly between
+them. Hover a band for its number. Click a node to open it.</p>
+</div>
+
+
+
+<nav hidden id="ln-links"></nav>
+<script type="application/json" id="ln-data">{"columns": ["Service", "Variant (SBB)", "Service instance", "CI", "Asset"], "nodes": [], "links": []}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('ln-data').textContent);
+const svg = document.getElementById('ln');
+const COL = {preferred:'#2e9d57', phase_in:'#7cc79a', tolerated:'#f0c24b', phase_out:'#e8873a', retired:'#c7372b', unlisted:'#7a2a8c'};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HREF = {}; document.querySelectorAll('#ln-links a').forEach(a => HREF[a.dataset.id] = a.getAttribute('href'));
+const fmt = v => (Math.round(v * 10) / 10).toLocaleString('en');
+function draw() {
+  const W = Math.max(svg.parentNode.clientWidth, 900), nw = 12, gap = 12, top = 30, labelW = 210;
+  const ncol = D.columns.length, colX = c => 8 + c * ((W - labelW - 8) / (ncol - 1));
+  const N = {};
+  D.nodes.forEach(n => N[n.id] = Object.assign({}, n, {oy: 0, iy: 0}));
+  const byCol = D.columns.map((_, c) => D.nodes.filter(n => n.col === c).map(n => N[n.id]));
+  const order = {preferred:0, phase_in:1, tolerated:2, phase_out:3, retired:4, unlisted:5};
+  byCol.forEach(ns => ns.sort((a, b) => ((order[a.status] ?? -1) - (order[b.status] ?? -1)) || (b.value - a.value)));
+  const most = Math.max(...byCol.map(ns => ns.length));
+  const H = Math.max(360, most * 34 + top + 20);
+  const k = Math.min(...byCol.filter(ns => ns.length).map(ns => (H - top - 10 - gap * (ns.length - 1)) / ns.reduce((t, n) => t + n.value, 0)));
+  byCol.forEach((ns, c) => { let y = top; ns.forEach(n => { n.x = colX(c); n.y = y; n.h = Math.max(2, n.value * k); y += n.h + gap; }); });
+  // links in the order of their target nodes to keep bands untangled
+  const L = D.links.slice().sort((p, q) => (N[p.a].y - N[q.a].y) || (N[p.b].y - N[q.b].y));
+  let o = D.columns.map((t, c) => `<text class="ln-h" x="${colX(c)}" y="14">${esc(t)}</text>`).join('');
+  for (const l of L) {
+    const A = N[l.a], B = N[l.b], w = l.v * k, y0 = A.y + A.oy + w / 2, y1 = B.y + B.iy + w / 2; A.oy += w; B.iy += w;
+    const x0 = A.x + nw, x1 = B.x, m = (x0 + x1) / 2, c = COL[l.s] || '#7e94c9';
+    o += `<path d="M${x0},${y0}C${m},${y0} ${m},${y1} ${x1},${y1}" fill="none" stroke="${c}" stroke-opacity="${l.s ? .55 : .3}" stroke-width="${Math.max(1, w)}"><title>${esc(A.label)} → ${esc(B.label)}: ${fmt(l.v)}</title></path>`;
+  }
+  for (const n of Object.values(N)) {
+    const c = COL[n.status] || '#2753c9';
+    const short = n.label.length > 30 ? n.label.slice(0, 28) + '…' : n.label;
+    const lab = `<text class="ln-t" x="${n.x + nw + 5}" y="${n.y + n.h / 2 + 4}">${esc(short)} <tspan class="ln-v">${fmt(n.value)}</tspan></text>`;
+    const box = `<rect x="${n.x}" y="${n.y}" width="${nw}" height="${n.h}" rx="2" fill="${c}"><title>${esc(n.label)}: ${fmt(n.value)}</title></rect>`;
+    o += HREF[n.id] ? `<a href="${esc(HREF[n.id])}">${box}${lab}</a>` : box + lab;
+  }
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.innerHTML = o;
+}
+draw();
+const lnRO = new ResizeObserver(() => draw()); lnRO.observe(svg.parentNode);
+}
+</script>
+</main>
+<footer>v0.4.0 · as of Baseline 2026-12-05 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2026-12-05", "file": "lineage__f857e2298c.html", "route": "/lineage", "routeFile": "lineage.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
