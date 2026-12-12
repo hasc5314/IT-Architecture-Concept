@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,68 +89,75 @@
 <p><b>Rate:</b> <a href="../../../d/2026-12-05/t/ea/service_rate/row/28.html">100M</a> 650.00 EUR/month <span class="small muted">(site connection 100 Mbit/s)</span> · <a href="../../../d/2026-12-05/t/ea/service_rate/row/29.html">500M</a> 1,400.00 EUR/month <span class="small muted">(site connection 500 Mbit/s)</span> · <a href="../../../d/2026-12-05/t/ea/service_rate/row/30.html">1G</a> 2,300.00 EUR/month <span class="small muted">(site connection 1 Gbit/s)</span>
 </p>
 <p class="small">Counted from: Members of the collections &lt;LOC&gt;-WAN (router CIs) and the carrier circuit per site. Levers: Bandwidth, redundancy (second line). Bandwidth and redundancy are the only things the site decides, and they set the price of the line. <a href="../../../d/2026-12-05/chargeback.html#BB-WAN">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2026-12-05/service-dependencies__c4c1febb10.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2026-12-05/service/BB-NCB.html" title="config backup">Network Config Backup</a> <span class="chip warn">soft</span> <span class="muted">config backup</span>
+</p>
+<p class="small"><b>Needed by:</b> <a href="../../../d/2026-12-05/service/BB-DR.html" title="replication MUC &lt;-&gt; FRA runs over the WAN">DR Replication MUC &lt;-&gt; FRA</a> <span class="chip bad">hard</span>
+<br><b>Part of:</b> <a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../../d/2026-12-05/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></p>
+<p class="small"><b>If it fails:</b> 4 services down (DR Replication MUC &lt;-&gt; FRA, Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)),
+11 degraded, 2 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-7D8CDCF7D4.html">ASH-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-B6E5A4ACFE.html">ASH-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ASH-DC.html">Datacenter Ashburn</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-7532EB41D1.html">BCN-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-814B81FC6E.html">BCN-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BCN-OF.html">Office Barcelona</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-6D1D169569.html">BER-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-8E15496255.html">BER-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BER-OF.html">Office Berlin</a></td>
 <td class="num">0</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-25A00274B0.html">BLR-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-6062459BBB.html">BLR-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/BLR-RD.html">R&amp;D Center Bangalore</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-D2C7656DBB.html">CHI-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-9390AAE559.html">CHI-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/CHI-OF.html">Office Chicago</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-461679AE28.html">DET-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-88B202E170.html">DET-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/DET-PL.html">Plant Detroit</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-B6EAEA1C83.html">DXB-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-CBBD0BFB31.html">DXB-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/DXB-OF.html">Office Dubai</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-4D0049BABB.html">FRA-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-F6295663E3.html">FRA-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-FA736F8325.html">FRA-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-A32F024B38.html">FRA-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/FRA-OF.html">Office Frankfurt</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-D5A2EE02F0.html">GOT-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-A24B2BF6B8.html">GOT-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/GOT-RD.html">R&amp;D Center Gothenburg</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-B16F422A49.html">HAM-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-B5ACB009A0.html">HAM-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/HAM-OF.html">Office Hamburg</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-2949F09477.html">ING-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-35BACA4252.html">ING-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ING-PL.html">Plant Ingolstadt</a></td>
 <td class="num">0</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-C1B2A060A1.html">JNB-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-042F44DF1E.html">JNB-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/JNB-PL.html">Plant Johannesburg</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-4921D9823B.html">LON-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-F27AEB19B6.html">LON-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/LON-OF.html">Office London</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-C4B0B20158.html">MIL-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-C5E94BEC05.html">MIL-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MIL-PL.html">Plant Milan</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-C0D2BA9001.html">MTY-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-86822486CD.html">MTY-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MTY-PL.html">Plant Monterrey</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-9282B52E08.html">MUC-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-6DC7E3D200.html">MUC-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-A4FF99B6DE.html">MUC-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-1F18B64844.html">MUC-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-OF.html">Office Munich</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-ADA7E587EC.html">MUC-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-E2E4F94870.html">MUC-RD-WAN</a></td><td><a href="../../../d/2026-12-05/locations/MUC-RD.html">R&amp;D Center Munich</a></td>
 <td class="num">1</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-27D479BA12.html">PAR-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-EE33A6D546.html">PAR-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/PAR-OF.html">Office Paris</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-B3310478D8.html">SAO-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-0C1D0FA866.html">SAO-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SAO-OF.html">Office Sao Paulo</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-A04738B43D.html">SEL-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-F909A7D9E5.html">SEL-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SEL-OF.html">Office Seoul</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-A4567D7867.html">SHA-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-13283AE27A.html">SHA-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-FA19E4BE33.html">SIN-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-A8A185C136.html">SIN-DC-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SIN-DC.html">Datacenter Singapore</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-19FA22C291.html">SYD-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-C14EC197F1.html">SYD-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/SYD-OF.html">Office Sydney</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-8DA44EABA7.html">TOR-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-0E6750B3F1.html">TOR-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/TOR-OF.html">Office Toronto</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-97C97A578F.html">TYO-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-6FFBA9BA25.html">TYO-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/TYO-OF.html">Office Tokyo</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-B50C06B714.html">VIE-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-10A7F27CA9.html">VIE-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/VIE-OF.html">Office Vienna</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-6CCE50EDCE.html">WAW-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-D6D58577D5.html">WAW-PL-WAN</a></td><td><a href="../../../d/2026-12-05/locations/WAW-PL.html">Plant Warsaw</a></td>
 <td class="num">0</td><td class="num bad">2</td><td class="small">Network Ops</td></tr>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-856F863E07.html">ZRH-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-CFD4DE4043.html">ZRH-OF-WAN</a></td><td><a href="../../../d/2026-12-05/locations/ZRH-OF.html">Office Zurich</a></td>
 <td class="num">1</td><td class="num bad">1</td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

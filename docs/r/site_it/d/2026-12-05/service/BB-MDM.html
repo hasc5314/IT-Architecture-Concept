@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,6 +89,13 @@
 <p><b>Rate:</b> <a href="../../../d/2026-12-05/t/ea/service_rate/row/42.html">standard</a> 0.00 EUR/month <span class="small muted">(managed device)</span>
 </p>
 <p class="small">Counted from: Devices enrolled in endpoint management. Levers: None at the margin. Already paid with the user licence; an extra device costs nothing more. <a href="../../../d/2026-12-05/chargeback.html#BB-MDM">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2026-12-05/service-dependencies__26e5830e4f.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2026-12-05/service/BB-ENTRA.html" title="device enrolment and compliance need Entra ID">Entra ID &amp; Conditional Access</a> <span class="chip bad">hard</span> <span class="muted">device enrolment and compliance need Entra ID</span>
+</p>
+<p class="small"><b>Needed by:</b> <span class="muted">no technology service</span>
+<br><b>Part of:</b> <a href="../../../d/2026-12-05/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a>, <a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../../d/2026-12-05/service/BB-M365A.html">Microsoft 365 Apps (Office)</a>, <a href="../../../d/2026-12-05/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../../d/2026-12-05/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></p>
+<p class="small"><b>If it fails:</b> 5 services down (Client Backup (OneDrive KFM), Managed Windows Client, Microsoft 365 Apps (Office), R&amp;D Workstation, Shopfloor Client (LTSC)),
+0 degraded, 3 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>

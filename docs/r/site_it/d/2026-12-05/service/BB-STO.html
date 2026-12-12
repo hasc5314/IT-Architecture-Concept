@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,6 +89,13 @@
 <p><b>Rate:</b> <a href="../../../d/2026-12-05/t/ea/service_rate/row/13.html">capacity</a> 0.06 EUR/month <span class="small muted">(GB provisioned, capacity tier)</span> · <a href="../../../d/2026-12-05/t/ea/service_rate/row/12.html">performance</a> 0.12 EUR/month <span class="small muted">(GB provisioned, performance tier)</span>
 </p>
 <p class="small">Counted from: Volumes and LUNs per consumer on the storage system CIs. Levers: Snapshot reserve, deduplication rate. Charge what is provisioned, not what is used: provisioned capacity is what has to be bought. Snapshot reserve is included in the GB price. <a href="../../../d/2026-12-05/chargeback.html#BB-STO">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2026-12-05/service-dependencies__3ecd1ee194.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2026-12-05/service/BB-DR.html" title="replication to the second data center">DR Replication MUC &lt;-&gt; FRA</a> <span class="chip warn">soft</span> <span class="muted">replication to the second data center</span>; <a href="../../../d/2026-12-05/service/BB-DSW.html" title="NFS and iSCSI over the data center switches">Distribution Switching</a> <span class="chip bad">hard</span> <span class="muted">NFS and iSCSI over the data center switches</span>
+</p>
+<p class="small"><b>Needed by:</b> <a href="../../../d/2026-12-05/service/BB-VIRT.html" title="datastores on the NetApp">Virtualization Platform</a> <span class="chip bad">hard</span>
+</p>
+<p class="small"><b>If it fails:</b> 10 services down (ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform, Virtualization Platform),
+0 degraded, 10 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>

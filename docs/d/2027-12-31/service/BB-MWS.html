@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,16 +89,23 @@
 <p><b>Rate:</b> <a href="../../../d/2027-12-31/t/ea/service_rate/row/1.html">S</a> 95.00 EUR/month <span class="small muted">(virtual server, 2 vCPU / 8 GB RAM)</span> · <a href="../../../d/2027-12-31/t/ea/service_rate/row/2.html">M</a> 160.00 EUR/month <span class="small muted">(virtual server, 4 vCPU / 16 GB RAM)</span> · <a href="../../../d/2027-12-31/t/ea/service_rate/row/3.html">L</a> 290.00 EUR/month <span class="small muted">(virtual server, 8 vCPU / 32 GB RAM)</span>
 </p>
 <p class="small">Counted from: Members of the collections &lt;LOC&gt;-MWS (virtual system CIs); vCPU and RAM from the CI. Levers: Number and size of VMs, density per host. The consumer decides how many servers of which size. Datacenter licences are bought per host core, so the price per VM falls the denser the hosts are filled. A size class passes that on without charging exact cores. <a href="../../../d/2027-12-31/chargeback.html#BB-MWS">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2027-12-31/service-dependencies__93a1de5789.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2027-12-31/service/BB-BKP.html" title="image backup; without it no restore point">Backup Service</a> <span class="chip warn">soft</span> <span class="muted">image backup; without it no restore point</span>; <a href="../../../d/2027-12-31/service/BB-DDI.html" title="name resolution for every client connection">DNS, DHCP &amp; IPAM</a> <span class="chip bad">hard</span> <span class="muted">name resolution for every client connection</span>; <a href="../../../d/2027-12-31/service/BB-DIR.html" title="domain join, Kerberos logon of services and admins">Directory Service</a> <span class="chip bad">hard</span> <span class="muted">domain join, Kerberos logon of services and admins</span>; <a href="../../../d/2027-12-31/service/BB-EDR.html" title="Defender sensor; without it no detection, server keeps running">Endpoint Protection (Defender)</a> <span class="chip warn">soft</span> <span class="muted">Defender sensor; without it no detection, server keeps running</span>; <a href="../../../d/2027-12-31/service/BB-VIRT.html" title="Windows VMs run on the virtualization platform">Virtualization Platform</a> <span class="chip bad">hard</span> <span class="muted">Windows VMs run on the virtualization platform</span>
+</p>
+<p class="small"><b>Needed by:</b> <a href="../../../d/2027-12-31/service/BB-M365BKP.html" title="Veeam for M365 runs on a managed Windows server">M365 Backup (Veeam)</a> <span class="chip bad">hard</span>, <a href="../../../d/2027-12-31/service/BB-MSSQL.html" title="SQL Server runs on managed Windows servers">Managed MS SQL Server</a> <span class="chip bad">hard</span>
+</p>
+<p class="small"><b>If it fails:</b> 5 services down (Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed MS SQL Server, Power Platform),
+0 degraded, 8 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-C6811E3C36.html">ASH-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-E81CB47261.html">ASH-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn</a></td>
 <td class="num">251</td><td class="num bad">39</td><td class="small">Windows Server Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-1C8A9C80CD.html">FRA-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-D5FE161F8A.html">FRA-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">11</td><td class="num bad">1</td><td class="small">Windows Server Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-15F458402C.html">MUC-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-F66B6770B1.html">MUC-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">12</td><td class="num bad">4</td><td class="small">Windows Server Ops</td></tr>
-<tr><td><a href="../../../d/2027-12-31/vci/VCI-06414BFF32.html">SIN-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<tr><td><a href="../../../d/2027-12-31/vci/VCI-F8C3998DBB.html">SIN-DC-MWS</a></td><td><a href="../../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore</a></td>
 <td class="num">195</td><td class="num bad">39</td><td class="small">Windows Server Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>
