@@ -249,3 +249,27 @@ tr.grp td{background:#f6f7fa}
 .imp-row label{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:2px}
 #imp-map textarea{font-family:inherit;font-size:12px}#imp-map td{vertical-align:top}tr.imp-bad td{background:#fdf1ef}
 .dq-via summary{cursor:pointer;margin-top:2px}
+/* status matrix and lineage (archviews.py) */
+.tm-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:10px 0 14px}
+.tm-seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.tm-seg a{padding:8px 12px;color:var(--ink)}.tm-seg a.on{background:var(--brand);color:#fff}.tm-seg a:hover{text-decoration:none}
+.tm-scroll,.ln-scroll{overflow-x:auto}
+table.tm{min-width:1150px}table.tm td{vertical-align:top}
+.tm-chip{display:inline-block;margin:0 4px 4px 0;white-space:nowrap}.tm-chip:hover{text-decoration:none;filter:brightness(.95)}
+.tm-next{display:block;font-size:11.5px;color:var(--muted);margin:-2px 0 6px}
+.bar.tm-mix{min-width:110px;display:flex;margin-bottom:4px}
+.ln-pick summary{cursor:pointer;font-weight:600}
+.ln-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:10px}
+.ln-cols h4{margin:0 0 6px}.ln-cols a{display:block;padding:3px 6px;border-radius:4px}.ln-cols a.on{background:var(--brand2);font-weight:600}
+.ln-card{margin-top:14px}
+.ln-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.ln-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.ln-legend i.ln-neutral{background:#7e94c9}
+#ln{display:block}#ln .ln-h{font-weight:600;font-size:12px;fill:var(--muted)}
+#ln .ln-t{font-size:12px;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+#ln .ln-v{fill:var(--muted)}#ln a:hover .ln-t{text-decoration:underline}
+a.tm-chip::before{display:none}
+table.tm th:first-child,table.tm td:first-child{width:190px;min-width:170px}
+.tm-top{margin:12px 0 16px}.tm-top h3{margin:0 0 8px}
+tr.tm-group td{background:var(--brand2);font-weight:600;padding-top:10px}
+tr.ln-hosts td{border-top:0;padding-top:0}tr.ln-hosts a{display:inline-block;margin:2px 10px 2px 0;font-size:12.5px}
