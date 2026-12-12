@@ -70,24 +70,45 @@
     if (!v && spec.default) v = spec.default;
     return v || null;
   }
+  // kinds of a field (same rules as check_kind in app/importer.py)
+  const FLAGS = { yes: 1, y: 1, true: 1, "1": 1, ja: 1, j: 1, x: 1, no: 0, n: 0, false: 0, "0": 0, nein: 0, "-": 0 };
+  function toNumber(v) {
+    let s = v.replace(/[^0-9,.\-]/g, "");
+    if (s.includes(",") && s.includes(".")) s = s.lastIndexOf(",") > s.lastIndexOf(".") ? s.replace(/\./g, "").replace(",", ".") : s.replace(/,/g, "");
+    else if (s.includes(",")) s = s.replace(",", ".");
+    const n = Number(s);
+    if (s === "" || Number.isNaN(n)) throw new Error("not a number: " + v);
+    return n;
+  }
+  function checkKind(f, v) {
+    if (v == null || !f.kind) return v;
+    if (f.kind === "date") return toDate(v);
+    if (f.kind === "number") return toNumber(v);
+    if (f.kind === "flag") {
+      const k = v.trim().toLowerCase();
+      if (!(k in FLAGS)) throw new Error("not yes or no: " + v);
+      return FLAGS[k];
+    }
+    if (f.kind === "ids") return Array.from(new Set(v.split(/[;,|\s]+/).filter(Boolean))).join(";") || null;
+    const low = v.trim().toLowerCase();
+    const hit = f.values.find((k) => String(k).toLowerCase() === low ||
+      (f.labels && String(f.labels[k]).toLowerCase() === low));
+    if (hit === undefined) throw new Error("'" + v + "' is not one of " + f.values.join(", "));
+    return hit;
+  }
   function mapRows(target, mapping, rows) {
-    const fields = BOOT.targets[target].fields, locs = new Set(BOOT.locations);
+    const t = BOOT.targets[target], fields = t.fields, locs = new Set(BOOT.locations);
     return rows.map((r, i) => {
-      const values = {}, issues = [];
+      const values = {}, issues = [], bad = new Set();
       fields.forEach((f) => {
         const spec = mapping[f.key];
         if (!spec) return;
-        try { values[f.key] = apply(spec, r); } catch (e) { values[f.key] = null; issues.push(f.label + ": " + e.message); }
+        try { values[f.key] = checkKind(f, apply(spec, r)); } catch (e) { values[f.key] = null; bad.add(f.key); issues.push(f.label + ": " + e.message); }
       });
-      fields.forEach((f) => { if (f.required && !values[f.key]) issues.push(f.label + " is missing"); });
-      if (target === "disc_record" && !["hostname", "serial_number", "mac_address"].some((k) => values[k]))
-        issues.push("needs a host name, serial number or MAC address to be matched");
-      if (target === "asset") {
-        if (!values.asset_id && !values.serial_number) issues.push("needs an asset ID or a serial number");
-        if (values.asset_type && !BOOT.assetTypes.includes(values.asset_type)) issues.push("asset type '" + values.asset_type + "' is not valid");
-        if (values.status && !BOOT.assetStatus.includes(values.status)) issues.push("status '" + values.status + "' is not valid");
-      }
-      if (values.location_code && !locs.has(values.location_code)) issues.push("location '" + values.location_code + "' is unknown (add it to the value map)");
+      fields.forEach((f) => { if (f.required && !bad.has(f.key) && (values[f.key] == null || values[f.key] === "")) issues.push(f.label + " is missing"); });
+      t.need_any.forEach((n) => { if (!n.fields.some((k) => values[k])) issues.push(n.message); });
+      if (values.location_code && !t.creates_location && !locs.has(values.location_code))
+        issues.push("location '" + values.location_code + "' is unknown (add it to the value map or import the site first)");
       return { n: i + 1, values, issues, ok: !issues.length };
     });
   }
@@ -140,7 +161,7 @@
   function profile() { return BOOT.profiles.find((p) => p.profile_id === $("imp-profile").value); }
   function sourceId() { return $("imp-source").value === "__new" ? $("imp-newsrc").value.trim() : $("imp-source").value; }
   function showSource() {
-    const disc = $("imp-target").value === "disc_record";
+    const disc = BOOT.targets[$("imp-target").value].needs_source;
     $("imp-src-l").hidden = !disc;
     $("imp-newsrc-l").hidden = !disc || $("imp-source").value !== "__new";
   }
@@ -199,7 +220,7 @@
   // ---------------------------------------------------------------- preview, save, import
   function payload() {
     return { profile_id: $("imp-profile").value || null, name: $("imp-name").value.trim(), target: $("imp-target").value,
-             source_id: $("imp-target").value === "disc_record" ? sourceId() : null, delimiter: $("imp-delim").value || null,
+             source_id: BOOT.targets[$("imp-target").value].needs_source ? sourceId() : null, delimiter: $("imp-delim").value || null,
              mapping: readMapping(), text, file_name: fileName, description: $("imp-desc").textContent };
   }
   function table(target, list, action) {
@@ -211,12 +232,12 @@
   function preview() {
     if (!text) { $("imp-msg").textContent = "Load a file first."; return; }
     const p = payload(), mapped = mapRows(p.target, p.mapping, data);
-    const bad = mapped.filter((m) => !m.ok);
-    const draw = (srv) => {
-      const sample = srv ? srv.sample : mapped.slice(0, 25);
-      $("imp-result").innerHTML = `<p><b>${data.length}</b> rows · <b class="ok">${data.length - bad.length}</b> valid · <b class="${bad.length ? "bad" : ""}">${bad.length}</b> rejected${
-        srv ? ` · would insert <b>${srv.inserted}</b>, update <b>${srv.updated}</b>` : ""}</p>${table(p.target, sample, !!srv)}${
-        bad.length ? `<h4>Rejected rows</h4>${table(p.target, bad.slice(0, 25), false)}` : ""}`;
+    const draw = (srv) => {  // the server adds the checks that need the databases (references, existing records)
+      const sample = srv ? srv.sample : mapped.slice(0, 25), bad = srv ? srv.issues : mapped.filter((m) => !m.ok).slice(0, 25);
+      const nBad = srv ? srv.rejected : mapped.filter((m) => !m.ok).length;
+      $("imp-result").innerHTML = `<p><b>${data.length}</b> rows · <b class="ok">${data.length - nBad}</b> valid · <b class="${nBad ? "bad" : ""}">${nBad}</b> rejected${
+        srv ? ` · would insert <b>${srv.inserted}</b>, update <b>${srv.updated}</b>` : " · checks against the databases need the running app"}</p>${table(p.target, sample, !!srv)}${
+        bad.length ? `<h4>Rejected rows</h4>${table(p.target, bad, false)}` : ""}`;
     };
     draw(null);
     if (STATIC) return;
