@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,6 +89,13 @@
 <p><b>Rate:</b> <a href="../../../d/2027-02-01/t/ea/service_rate/row/43.html">server</a> 5.00 EUR/month <span class="small muted">(protected server)</span>
 </p>
 <p class="small">Counted from: Devices with the agent (discovery source EDR). Levers: Number of servers. Clients are covered by the user licence. Servers are counted per server, so their share goes into the server rate. <a href="../../../d/2027-02-01/chargeback.html#BB-EDR">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2027-02-01/service-dependencies__131de0a3dd.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2027-02-01/service/BB-ENTRA.html" title="portal and onboarding; sensors keep protecting">Entra ID &amp; Conditional Access</a> <span class="chip warn">soft</span> <span class="muted">portal and onboarding; sensors keep protecting</span>
+</p>
+<p class="small"><b>Needed by:</b> <a href="../../../d/2027-02-01/service/BB-MLS.html" title="Defender sensor">Managed Linux Server (VM)</a> <span class="chip warn">soft</span>, <a href="../../../d/2027-02-01/service/BB-MWS.html" title="Defender sensor; without it no detection, server keeps running">Managed Windows Server (VM)</a> <span class="chip warn">soft</span>
+<br><b>Part of:</b> <a href="../../../d/2027-02-01/service/BB-MWC.html">Managed Windows Client</a>, <a href="../../../d/2027-02-01/service/BB-RDW.html">R&amp;D Workstation</a>, <a href="../../../d/2027-02-01/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></p>
+<p class="small"><b>If it fails:</b> 3 services down (Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)),
+9 degraded, 2 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>

@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -78,7 +78,7 @@ complete each layer is, and how close the AS-IS is to the target architecture. E
 
 <div class="kpis">
   <a class="kpi warn" href="#chain"><b>87 %</b><span>links between the layers maintained</span></a>
-  <a class="kpi warn" href="#layers"><b>90 %</b><span>required fields filled (mean of the layers)</span></a>
+  <a class="kpi warn" href="#layers"><b>91 %</b><span>required fields filled (mean of the layers)</span></a>
   <a class="kpi ok" href="#fit"><b>85 %</b><span>of the estate on a target variant</span></a>
   <a class="kpi" href="#fit"><b>91 %</b><span>incl. tolerated variants</span></a>
   <a class="kpi" href="#sources"><b>13</b><span>sources</span></a>
@@ -94,11 +94,11 @@ complete each layer is, and how close the AS-IS is to the target architecture. E
     <span class="small muted">7 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
   </div>
   <div class="card dq warn">
-    <div class="card-h"><b>Which service instances, CIs and assets stand behind a building block?</b><span class="chip warn">90 %</span></div>
+    <div class="card-h"><b>Which service instances, CIs and assets stand behind a building block?</b><span class="chip warn">91 %</span></div>
     <span class="small muted">Service instance per site, its configuration items and the bought assets.</span>
-    <span class="bar"><i style="width:90%"></i></span>
+    <span class="bar"><i style="width:91%"></i></span>
     <span class="small">Weakest input: <b>Scanned in the last 30 days</b> (Configuration item (system), 0 %)</span>
-    <span class="small muted">16 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
+    <span class="small muted">17 fields feed this answer, see <a href="#layers">completeness per layer</a>.</span>
   </div>
   <div class="card dq bad">
     <div class="card-h"><b>How close is the AS-IS to the target architecture?</b><span class="chip bad">65 %</span></div>
@@ -256,12 +256,14 @@ complete each layer is, and how close the AS-IS is to the target architecture. E
 
 <section class="card dr dq-layer tobe" id="l-bb">
   <div class="drhead"><h3>Building block (technology service)</h3><span class="chip dqz tobe">TO-BE (architecture)</span>
-    <span class="chip bad">75 %</span><span class="muted small">26 records</span></div>
+    <span class="chip warn">80 %</span><span class="muted small">26 records</span></div>
   <p class="small muted"><b>Source:</b> Architecture repository · <b>Owner:</b> Service owner</p>
   <table class="grid small"><thead><tr><th>Field or link</th><th class="num">Filled</th><th style="width:22%"></th><th>Why it is needed</th><th>Feeds</th></tr></thead><tbody>
   <tr><td>Reaches a capability (also through the services built on it)</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
   <td><span class="bar ok"><i style="width:100%"></i></span></td><td>otherwise nobody can say what it is for</td>
-  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Provided for at least one location</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
+  <td><a class="chip" href="#questions" title="Which capabilities are supported by which building blocks?">capability map</a> </td></tr><tr><td>Runtime dependencies typed hard or soft, with a reason</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
+  <td><span class="bar ok"><i style="width:100%"></i></span></td><td>decides whether a failure travels upwards (impact analysis)</td>
+  <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Provided for at least one location</td><td class="num"><span class="ok">100 %</span> <span class="muted">26/26</span></td>
   <td><span class="bar ok"><i style="width:100%"></i></span></td><td>the plan the service instances are checked against</td>
   <td><a class="chip" href="#questions" title="Which service instances, CIs and assets stand behind a building block?">estate</a> </td></tr><tr><td>Rule template for its CIs (or SaaS without CIs)</td><td class="num"><span class="bad">65 %</span> <span class="muted">17/26</span></td>
   <td><span class="bar bad"><i style="width:65%"></i></span></td><td>how its CIs are found at every site</td>

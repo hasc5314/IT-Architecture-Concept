@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,10 +89,17 @@
 <p><b>Rate:</b> <a href="../../../d/2027-02-01/t/ea/service_rate/row/49.html">standard</a> 1.80 EUR/month <span class="small muted">(protected user)</span>
 </p>
 <p class="small">Counted from: Users in the backup jobs. Levers: Retention. Every user of the collaboration service is protected; it is priced into the user rate. <a href="../../../d/2027-02-01/chargeback.html#BB-M365BKP">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2027-02-01/service-dependencies__88873764bf.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2027-02-01/service/BB-MWS.html" title="Veeam for M365 runs on a managed Windows server">Managed Windows Server (VM)</a> <span class="chip bad">hard</span> <span class="muted">Veeam for M365 runs on a managed Windows server</span>; <a href="../../../d/2027-02-01/service/BB-OBJ.html" title="backup target">S3 Object Storage (immutable)</a> <span class="chip bad">hard</span> <span class="muted">backup target</span>
+</p>
+<p class="small"><b>Needed by:</b> <span class="muted">no technology service</span>
+<br><b>Part of:</b> <a href="../../../d/2027-02-01/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></p>
+<p class="small"><b>If it fails:</b> 3 services down (Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform),
+0 degraded, 1 application down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-40D47B94DD.html">FRA-DC-M365BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-35ED94C091.html">FRA-DC-M365BKP</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">0</td><td class="num bad">1</td><td class="small">Windows Server Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

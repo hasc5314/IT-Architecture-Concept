@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2027-12-31/deps.html">Dependency views</a>
         <a href="../../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-12-31/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../../d/2027-12-31/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -97,9 +97,9 @@
   </a>
   <a class="check bad" href="../../../d/2027-12-31/software__2afb71a842.html">
     <span class="chip bad">not compliant</span>
-    <b>64 %</b><span class="clabel">Components in use that are supported (not past end of life)</span>
-    <span class="muted small">21 of 33 · 12 not</span>
-    <span class="bar"><i style="width:64%"></i></span>
+    <b>61 %</b><span class="clabel">Components in use that are supported (not past end of life)</span>
+    <span class="muted small">20 of 33 · 13 not</span>
+    <span class="bar"><i style="width:61%"></i></span>
   </a>
   <a class="check ok" href="../../../d/2027-12-31/governance.html#gaps">
     <span class="chip ok">compliant</span>
@@ -131,12 +131,12 @@
 <table class="grid"><thead><tr><th>Risk</th><th>Why</th><th>Who / what fixes it</th></tr></thead><tbody>
 <tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W11-24H2">Windows 11 Enterprise 24H2</a></td>
 <td class="small">5589 CI(s), past end of life</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
-<td class="small">615 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td class="small">615 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+<td class="small">437 CI(s), past end of life, deprecated</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
 <td class="small">344 CI(s), past end of life, retired</td><td class="small">no work package yet</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
 <td class="small">86 CI(s), past end of life, retired</td><td class="small">Network OS refresh to current releases</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2016">Windows Server 2016</a></td>
-<td class="small">65 CI(s), past end of life, deprecated</td><td class="small">Replace Windows Server 2012 R2 and 2016</td></tr><tr><td><span class="chip bad">high</span> <a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-UBU2204">Ubuntu Server 22.04 LTS</a></td>
-<td class="small">46 CI(s), past end of life, deprecated</td><td class="small">no work package yet</td></tr></tbody></table>
-<p class="muted small">6 more not shown.</p></section>
+<td class="small">65 CI(s), past end of life, deprecated</td><td class="small">Replace Windows Server 2012 R2 and 2016</td></tr></tbody></table>
+<p class="muted small">7 more not shown.</p></section>
 
 </div>
 
@@ -149,7 +149,10 @@
 <tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W11-23H2">Windows 11 Enterprise 23H2</a></td>
 <td><span class="chip bad">retired</span></td>
 <td><span class="chip bad">EoL</span> <span class="muted small">2026-11-10</span></td>
-<td class="num">615</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
+<td class="num">615</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
+<td><span class="chip warn">deprecated</span></td>
+<td><span class="chip bad">EoL</span> <span class="muted small">2027-09-30</span></td>
+<td class="num">437</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10-22H2">Windows 10 22H2</a></td>
 <td><span class="chip bad">retired</span></td>
 <td><span class="chip bad">EoL</span> <span class="muted small">2025-10-14</span></td>
 <td class="num">344</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE179">Cisco IOS XE 17.9</a></td>
@@ -188,10 +191,7 @@
 <td class="num">1,441</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-W10LTSC19">Windows 10 Enterprise LTSC 2019</a></td>
 <td><span class="chip warn">deprecated</span></td>
 <td><span class="chip ok">supported</span> <span class="muted small">2029-01-09</span></td>
-<td class="num">608</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-IOSXE1712">Cisco IOS XE 17.12</a></td>
-<td><span class="chip warn">deprecated</span></td>
-<td><span class="chip ok">supported</span> <span class="muted small">2027-09-30</span></td>
-<td class="num">437</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
+<td class="num">608</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-WS2019">Windows Server 2019</a></td>
 <td><span class="chip warn">deprecated</span></td>
 <td><span class="chip ok">supported</span> <span class="muted small">2029-01-09</span></td>
 <td class="num">161</td><td class="small"></td></tr><tr><td><a href="../../../d/2027-12-31/t/ea/fact_sheet/row.html?id=ITC-RHEL8">Red Hat Enterprise Linux 8</a></td>

@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2026-12-05/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2026-12-05/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2026-12-05/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2026-12-05/deps.html">Dependency views</a>
         <a href="../../../d/2026-12-05/ea/capabilities.html">Business capability map</a><a href="../../../d/2026-12-05/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2026-12-05/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2026-12-05/service-layer.html">Service layer and service management</a><a href="../../../d/2026-12-05/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2026-12-05/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2026-12-05/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2026-12-05/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2026-12-05/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2026-12-05/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2026-12-05/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2026-12-05/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2026-12-05/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,10 +89,17 @@
 <p><b>Rate:</b> <a href="../../../d/2026-12-05/t/ea/service_rate/row/34.html">standard</a> 22.00 EUR/month <span class="small muted">(access point)</span>
 </p>
 <p class="small">Counted from: Members of the collections &lt;LOC&gt;-WLAN (access point CIs). Levers: Coverage (number of access points), guest WLAN. Coverage is the site&#39;s decision; access points are easy to count from the CMDB. <a href="../../../d/2026-12-05/chargeback.html#BB-WLAN">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2026-12-05/service-dependencies__26b3246b26.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2026-12-05/service/BB-DIR.html" title="802.1X via NPS; guest and PSK networks keep working">Directory Service</a> <span class="chip warn">soft</span> <span class="muted">802.1X via NPS; guest and PSK networks keep working</span>; <a href="../../../d/2026-12-05/service/BB-DSW.html" title="access points hang off the distribution switches">Distribution Switching</a> <span class="chip bad">hard</span> <span class="muted">access points hang off the distribution switches</span>
+</p>
+<p class="small"><b>Needed by:</b> <span class="muted">no technology service</span>
+<br><b>Part of:</b> <a href="../../../d/2026-12-05/service/BB-MWC.html">Managed Windows Client</a></p>
+<p class="small"><b>If it fails:</b> 1 service down (Managed Windows Client),
+0 degraded, 0 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2026-12-05/vci/VCI-C7F47BF067.html">SHA-PL-WLAN</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
+<tr><td><a href="../../../d/2026-12-05/vci/VCI-AD2ACFD317.html">SHA-PL-WLAN</a></td><td><a href="../../../d/2026-12-05/locations/SHA-PL.html">Plant Shanghai</a></td>
 <td class="num">40</td><td class="num "></td><td class="small">Network Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>

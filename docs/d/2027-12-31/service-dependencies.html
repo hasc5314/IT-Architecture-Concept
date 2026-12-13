@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Architecture: Service-to-service dependencies · From Architecture to Asset</title>
+<meta property="og:title" content="Architecture: Service-to-service dependencies">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2027-12-31/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../d/2027-12-31/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2027-12-31/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2027-12-31/target-matrix.html">Status matrix: building block × variant</a><a href="../../d/2027-12-31/target-roadmap.html">Architecture roadmap: what replaces what, and when</a><a href="../../d/2027-12-31/lineage.html">Lineage: capability to asset</a><a href="../../d/2027-12-31/import.html">AS-IS import with field mapping</a><a href="../../d/2027-12-31/faq.html">FAQ</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/roles.html"><b>Views by role</b></a><a href="../../d/2027-12-31/panel.html"><b>Control panels</b></a><hr><a href="../../d/2027-12-31/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-12-31/domain/infra.html">IT leadership domains</a><a href="../../d/2027-12-31/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
+        <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
+        <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-12-31/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2027-12-31/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../d/2027-12-31/t/asset/person.html">People</a><a href="../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-12-31/locations.html"><b>All locations</b></a><a href="../../d/2027-12-31/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-12-31/map.html">Locations worldwide (map)</a><a href="../../d/2027-12-31/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2027-12-31/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-12-31/discovery/sources.html">Data sources</a><a href="../../d/2027-12-31/data-quality.html">Data quality dashboard</a><a href="../../d/2027-12-31/import.html">AS-IS import with field mapping</a><a href="../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-12-31/discovery/devices.html">Devices</a><a href="../../d/2027-12-31/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-12-31/vci.html">CI collections</a>
+    <a href="../../d/2027-12-31/rules.html">Mapping rules</a>
+    <a href="../../d/2027-12-31/system-rules.html">System rules</a>
+    <a href="../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<h1>Service-to-service dependencies</h1>
+<p class="lead">Two relations connect services, and they answer different questions. <b>Composed of</b> says what an offering is made of: a business
+or application service and the technology services behind it (<a href="../../d/2027-12-31/service-layer.html">service layer</a>). <b>Depends on</b> says what a technology
+service needs to run: SQL Server needs managed Windows servers, those need the virtualization platform, the directory and DNS.
+Every dependency is <span class="chip bad">hard</span> (it stops when the other one fails) or <span class="chip warn">soft</span> (it keeps running,
+degraded) and says why. A failure travels upwards along hard dependencies and the composition; along soft ones the service runs degraded.</p>
+
+<h2 id="impact">Impact if a service fails</h2>
+<p class="muted small">Ranked by what goes down. Click a service to see the whole chain. Down = stops, degraded = runs without backup, new logons,
+detection or similar. Applications count when they use a service that goes down or degrades.</p>
+
+<table class="grid"><thead><tr><th>Technology service</th><th class="c">Services down</th><th class="c">of them business / application</th><th class="c">Services degraded</th>
+<th class="c">Applications down</th><th class="c">Applications degraded</th><th>Needs directly</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service-dependencies__fe835d64b0.html#impact">Distribution Switching</a></td>
+<td class="c"><b title="AD Forest Recovery, Backup Service, ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), Database Backup, Enterprise Storage (NetApp AFF), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Network Segmentation, OT Network (Shopfloor), Power Platform, R&amp;D Workstation, S3 Object Storage (immutable), Shopfloor Client (LTSC), Virtualization Platform, Wireless LAN">21</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Windows Client, Power Platform, R&amp;D Workstation, Shopfloor Client (LTSC)">6</td>
+<td class="c"><span title="Cloud Data Warehouse, DNS, DHCP &amp; IPAM, Directory Service, Endpoint Management (Intune), Endpoint Protection (Defender), Entra ID &amp; Conditional Access, Microsoft 365 Apps (Office), Remote Access VPN (GlobalProtect)">8</span></td>
+<td class="c">11</td><td class="c">2</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-NCB.html" title="config backup; without it no quick restore after a switch failure">Network Config Backup</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__df301235f0.html#impact">Directory Service</a></td>
+<td class="c"><b title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), DNS, DHCP &amp; IPAM, M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">14</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Windows Client, Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">7</td>
+<td class="c"><span title="Backup Service, Cloud Data Warehouse, Endpoint Management (Intune), Endpoint Protection (Defender), Entra ID &amp; Conditional Access, Microsoft 365 Apps (Office), Virtualization Platform, Wireless LAN">8</span></td>
+<td class="c">11</td><td class="c">2</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-ADBKP.html" title="forest recovery; without it no way back after a ransomware hit">AD Forest Recovery</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__b3b178996b.html#impact">DNS, DHCP &amp; IPAM</a></td>
+<td class="c"><b title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Power Platform, R&amp;D Workstation, Shopfloor Client (LTSC)">12</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Windows Client, Power Platform, R&amp;D Workstation, Shopfloor Client (LTSC)">6</td>
+<td class="c"><span title="Virtualization Platform">1</span></td>
+<td class="c">10</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DIR.html" title="DNS and DHCP run on the domain controllers (AD-integrated zones)">Directory Service</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__3ecd1ee194.html#impact">Enterprise Storage (NetApp AFF)</a></td>
+<td class="c"><b title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform, Virtualization Platform">10</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</td>
+<td class="c"></td>
+<td class="c">10</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DR.html" title="replication to the second data center">DR Replication MUC &lt;-&gt; FRA</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DSW.html" title="NFS and iSCSI over the data center switches">Distribution Switching</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__7b370e0fe7.html#impact">Virtualization Platform</a></td>
+<td class="c"><b title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform">9</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</td>
+<td class="c"></td>
+<td class="c">10</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DDI.html" title="vCenter management needs DNS; running VMs keep running">DNS, DHCP &amp; IPAM</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DSW.html" title="host uplinks and vMotion network">Distribution Switching</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-STO.html" title="datastores on the NetApp">Enterprise Storage (NetApp AFF)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__9e95634c0b.html#impact">Entra ID &amp; Conditional Access</a></td>
+<td class="c"><b title="Client Backup (OneDrive KFM), Cloud Data Warehouse, Endpoint Management (Intune), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Windows Client, Microsoft 365 Apps (Office), Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">10</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Windows Client, Microsoft 365 Apps (Office), Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">8</td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Endpoint Protection (Defender), M365 Backup (Veeam), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM)">7</span></td>
+<td class="c">4</td><td class="c">7</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DIR.html" title="Entra Connect sync; cloud logon keeps working with password hash sync, no new users">Directory Service</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__93a1de5789.html#impact">Managed Windows Server (VM)</a></td>
+<td class="c"><b title="Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed MS SQL Server, Power Platform">5</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</td>
+<td class="c"></td>
+<td class="c">8</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-BKP.html" title="image backup; without it no restore point">Backup Service</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DDI.html" title="name resolution for every client connection">DNS, DHCP &amp; IPAM</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-DIR.html" title="domain join, Kerberos logon of services and admins">Directory Service</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-EDR.html" title="Defender sensor; without it no detection, server keeps running">Endpoint Protection (Defender)</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-VIRT.html" title="Windows VMs run on the virtualization platform">Virtualization Platform</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__0bf1b4774c.html#impact">S3 Object Storage (immutable)</a></td>
+<td class="c"><b title="AD Forest Recovery, Backup Service, Client Backup (OneDrive KFM), Database Backup, M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">7</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Cloud Data Warehouse, DNS, DHCP &amp; IPAM, Directory Service, Endpoint Management (Intune), Endpoint Protection (Defender), Entra ID &amp; Conditional Access, Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Microsoft 365 Apps (Office), R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC), Virtualization Platform, Wireless LAN">18</span></td>
+<td class="c">5</td><td class="c">8</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DSW.html" title="S3 endpoint on the data center network">Distribution Switching</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__19a345bef0.html#impact">Internet Firewall</a></td>
+<td class="c"><b title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Network Segmentation, OT Network (Shopfloor), Power Platform, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">7</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC)">5</td>
+<td class="c"></td>
+<td class="c">3</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-NCB.html" title="config backup">Network Config Backup</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__26e5830e4f.html#impact">Endpoint Management (Intune)</a></td>
+<td class="c"><b title="Client Backup (OneDrive KFM), Managed Windows Client, Microsoft 365 Apps (Office), R&amp;D Workstation, Shopfloor Client (LTSC)">5</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), Managed Windows Client, Microsoft 365 Apps (Office), R&amp;D Workstation, Shopfloor Client (LTSC)">5</td>
+<td class="c"></td>
+<td class="c">3</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-ENTRA.html" title="device enrolment and compliance need Entra ID">Entra ID &amp; Conditional Access</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__c4c1febb10.html#impact">WAN Routing</a></td>
+<td class="c"><b title="DR Replication MUC &lt;-&gt; FRA, Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)">4</b></td>
+<td class="c" title="Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)">3</td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), Enterprise Storage (NetApp AFF), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform, Virtualization Platform">11</span></td>
+<td class="c">2</td><td class="c">8</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-NCB.html" title="config backup">Network Config Backup</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__131de0a3dd.html#impact">Endpoint Protection (Defender)</a></td>
+<td class="c"><b title="Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)">3</b></td>
+<td class="c" title="Managed Windows Client, R&amp;D Workstation, Shopfloor Client (LTSC)">3</td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform">9</span></td>
+<td class="c">2</td><td class="c">8</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-ENTRA.html" title="portal and onboarding; sensors keep protecting">Entra ID &amp; Conditional Access</a> <span class="chip warn">soft</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__88873764bf.html#impact">M365 Backup (Veeam)</a></td>
+<td class="c"><b title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</b></td>
+<td class="c" title="Client Backup (OneDrive KFM), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Power Platform">3</td>
+<td class="c"></td>
+<td class="c">1</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-MWS.html" title="Veeam for M365 runs on a managed Windows server">Managed Windows Server (VM)</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-OBJ.html" title="backup target">S3 Object Storage (immutable)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__b13b77ef27.html#impact">Managed Linux Server (VM)</a></td>
+<td class="c"><b title="ClickHouse Analytics Cluster, Managed Oracle Database">2</b></td>
+<td class="c" title=""></td>
+<td class="c"></td>
+<td class="c">2</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-BKP.html" title="image backup">Backup Service</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DDI.html" title="name resolution">DNS, DHCP &amp; IPAM</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-DIR.html" title="SSSD admin logon; local break-glass accounts still work">Directory Service</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-EDR.html" title="Defender sensor">Endpoint Protection (Defender)</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-VIRT.html" title="Linux VMs run on the virtualization platform">Virtualization Platform</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__411d2f5d19.html#impact">Network Segmentation</a></td>
+<td class="c"><b title="OT Network (Shopfloor), Shopfloor Client (LTSC)">2</b></td>
+<td class="c" title="Shopfloor Client (LTSC)">1</td>
+<td class="c"></td>
+<td class="c">2</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DSW.html" title="VRFs on the distribution switches">Distribution Switching</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-IFW.html" title="inter-zone policy on the firewalls">Internet Firewall</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__c2b9f3124c.html#impact">Backup Service</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform">9</span></td>
+<td class="c">3</td><td class="c">8</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DIR.html" title="console logon; jobs keep running with service accounts">Directory Service</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DSW.html" title="backup network">Distribution Switching</a> <span class="chip bad">hard</span>, <a href="../../d/2027-12-31/service/BB-OBJ.html" title="immutable backup target">S3 Object Storage (immutable)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__7af27a2fe3.html#impact">OT Network (Shopfloor)</a></td>
+<td class="c"><b title="Shopfloor Client (LTSC)">1</b></td>
+<td class="c" title="Shopfloor Client (LTSC)">1</td>
+<td class="c"></td>
+<td class="c">2</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-SEG.html" title="the OT zone is a segment">Network Segmentation</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__eff4743cc3.html#impact">Managed MS SQL Server</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"></td>
+<td class="c">2</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DBBKP.html" title="log and full backups">Database Backup</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-MWS.html" title="SQL Server runs on managed Windows servers">Managed Windows Server (VM)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__6b62b77403.html#impact">Database Backup</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Managed MS SQL Server, Managed Oracle Database">3</span></td>
+<td class="c">1</td><td class="c">3</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-OBJ.html" title="immutable backup target">S3 Object Storage (immutable)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__88b08e2971.html#impact">ClickHouse Analytics Cluster</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"></td>
+<td class="c">1</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DBBKP.html" title="snapshot backups">Database Backup</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-MLS.html" title="ClickHouse nodes are managed Linux servers">Managed Linux Server (VM)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__4eed8856ac.html#impact">Cloud Data Warehouse</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"></td>
+<td class="c">1</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-ENTRA.html" title="single sign-on to Snowflake">Entra ID &amp; Conditional Access</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__51d38d8a65.html#impact">Managed Oracle Database</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"></td>
+<td class="c">1</td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DBBKP.html" title="RMAN backups">Database Backup</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-MLS.html" title="Oracle runs on managed Linux servers">Managed Linux Server (VM)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__26b3246b26.html#impact">Wireless LAN</a></td>
+<td class="c"><b title="Managed Windows Client">1</b></td>
+<td class="c" title="Managed Windows Client">1</td>
+<td class="c"></td>
+<td class="c"></td><td class="c"></td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DIR.html" title="802.1X via NPS; guest and PSK networks keep working">Directory Service</a> <span class="chip warn">soft</span>, <a href="../../d/2027-12-31/service/BB-DSW.html" title="access points hang off the distribution switches">Distribution Switching</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__ddeaeba304.html#impact">Network Config Backup</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"><span title="AD Forest Recovery, Backup Service, ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), Cloud Data Warehouse, DNS, DHCP &amp; IPAM, DR Replication MUC &lt;-&gt; FRA, Database Backup, Directory Service, Distribution Switching, Endpoint Management (Intune), Endpoint Protection (Defender), Enterprise Storage (NetApp AFF), Entra ID &amp; Conditional Access, Internet Firewall, M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Microsoft 365 Apps (Office), Network Segmentation, OT Network (Shopfloor), Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), S3 Object Storage (immutable), Shopfloor Client (LTSC), Virtualization Platform, WAN Routing, Wireless LAN">33</span></td>
+<td class="c"></td><td class="c">13</td>
+<td class="small"><span class="muted">base service</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__8e5e3fc77a.html#impact">AD Forest Recovery</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"><span title="Backup Service, ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), Cloud Data Warehouse, DNS, DHCP &amp; IPAM, Directory Service, Endpoint Management (Intune), Endpoint Protection (Defender), Entra ID &amp; Conditional Access, M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Client, Managed Windows Server (VM), Microsoft 365 Apps (Office), Power Platform, R&amp;D Workstation, Remote Access VPN (GlobalProtect), Shopfloor Client (LTSC), Virtualization Platform, Wireless LAN">23</span></td>
+<td class="c"></td><td class="c">13</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-OBJ.html" title="forest backup target">S3 Object Storage (immutable)</a> <span class="chip bad">hard</span></td></tr><tr><td><a href="../../d/2027-12-31/service-dependencies__21339101d0.html#impact">DR Replication MUC &lt;-&gt; FRA</a></td>
+<td class="c"><span class="muted">0</span></td>
+<td class="c" title=""></td>
+<td class="c"><span title="ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), Enterprise Storage (NetApp AFF), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform, Virtualization Platform">11</span></td>
+<td class="c"></td><td class="c">10</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-WAN.html" title="replication MUC &lt;-&gt; FRA runs over the WAN">WAN Routing</a> <span class="chip bad">hard</span></td></tr>
+</tbody></table>
+
+<h2 id="rules">Rules for dependencies</h2>
+<p class="muted small">Checked live against the data. A finding means the data breaks the rule.</p>
+<table class="grid"><thead><tr><th>Rule</th><th>Statement</th><th>Why</th><th>Check</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><b>SD-1</b></td><td>A runtime dependency runs between technology services. Business and application services use composition.</td><td class="small">Keeps “is made of” (the offering) apart from “needs to run” (operations).</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SD-2</b></td><td>Every dependency is typed hard or soft and says why.</td><td class="small">Hard decides whether a failure travels upwards; the reason makes the link checkable in a review.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SD-3</b></td><td>Composition and hard dependencies have no cycles.</td><td class="small">A cycle means two services can only be started together; impact analysis must terminate.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>SD-4</b></td><td>A service promises no more availability than any service it depends on hard.</td><td class="small">A Gold service on a Silver dependency breaks its service level the first time the dependency fails.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr>
+</tbody></table>
+
+<h2 id="list">All dependencies (44)</h2>
+<p class="muted small">Maintained in the architecture repository as relation <code>relServiceDependsOn</code> with the dependency type; importable with the
+service import (column “Depends on”). Service owners confirm them in the service review.</p>
+<table class="grid"><thead><tr><th>Service</th><th>depends on</th><th>Type</th><th>Why</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-ADBKP.html">AD Forest Recovery</a></td><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">forest backup target</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">console logon; jobs keep running with service accounts</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">backup network</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">immutable backup target</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CH.html">ClickHouse Analytics Cluster</a></td><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">snapshot backups</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CH.html">ClickHouse Analytics Cluster</a></td><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">ClickHouse nodes are managed Linux servers</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CDWH.html">Cloud Data Warehouse</a></td><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">single sign-on to Snowflake</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">DNS and DHCP run on the domain controllers (AD-integrated zones)</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">replication MUC &lt;-&gt; FRA runs over the WAN</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">immutable backup target</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td><td><a href="../../d/2027-12-31/service/BB-ADBKP.html">AD Forest Recovery</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">forest recovery; without it no way back after a ransomware hit</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td><td><a href="../../d/2027-12-31/service/BB-NCB.html">Network Config Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">config backup; without it no quick restore after a switch failure</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MDM.html">Endpoint Management (Intune)</a></td><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">device enrolment and compliance need Entra ID</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></td><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">portal and onboarding; sensors keep protecting</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td><td><a href="../../d/2027-12-31/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">replication to the second data center</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">NFS and iSCSI over the data center switches</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">Entra Connect sync; cloud logon keeps working with password hash sync, no new users</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td><td><a href="../../d/2027-12-31/service/BB-NCB.html">Network Config Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">config backup</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">Veeam for M365 runs on a managed Windows server</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">backup target</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">image backup</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">name resolution</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">SSSD admin logon; local break-glass accounts still work</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">Defender sensor</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">Linux VMs run on the virtualization platform</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></td><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">log and full backups</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></td><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">SQL Server runs on managed Windows servers</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></td><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">RMAN backups</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></td><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">Oracle runs on managed Linux servers</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">image backup; without it no restore point</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">name resolution for every client connection</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">domain join, Kerberos logon of services and admins</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">Defender sensor; without it no detection, server keeps running</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">Windows VMs run on the virtualization platform</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">VRFs on the distribution switches</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></td><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">inter-zone policy on the firewalls</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-OT.html">OT Network (Shopfloor)</a></td><td><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">the OT zone is a segment</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">S3 endpoint on the data center network</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td><td><a href="../../d/2027-12-31/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">vCenter management needs DNS; running VMs keep running</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">host uplinks and vMotion network</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td><td><a href="../../d/2027-12-31/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">datastores on the NetApp</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td><td><a href="../../d/2027-12-31/service/BB-NCB.html">Network Config Backup</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">config backup</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WLAN.html">Wireless LAN</a></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td>
+<td><span class="chip warn" title="Soft: runs degraded when the other one fails">soft</span></td>
+<td class="small">802.1X via NPS; guest and PSK networks keep working</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WLAN.html">Wireless LAN</a></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td>
+<td><span class="chip bad" title="Hard: stops when the other one fails">hard</span></td>
+<td class="small">access points hang off the distribution switches</td></tr>
+</tbody></table>
+<p class="small">Related: <a href="../../d/2027-12-31/service-layer.html">Service layer (composition)</a> · <a href="../../d/2027-12-31/services.html">Service catalog</a> · <a href="../../d/2027-12-31/data-quality.html">Data quality</a></p>
+</main>
+<footer>v0.4.0 · as of Target 2027-12-31 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "service-dependencies.html", "route": "/service-dependencies", "routeFile": "service-dependencies.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>

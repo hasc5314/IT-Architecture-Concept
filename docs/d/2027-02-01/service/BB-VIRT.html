@@ -26,7 +26,7 @@
       <div class="drop">
         <a href="../../../d/2027-02-01/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../../d/2027-02-01/fact-sheets.html">Element types (DE/EN)</a><a href="../../../d/2027-02-01/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../../d/2027-02-01/deps.html">Dependency views</a>
         <a href="../../../d/2027-02-01/ea/capabilities.html">Business capability map</a><a href="../../../d/2027-02-01/ea/trm.html">Technology reference model</a>
-        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../../d/2027-02-01/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../../d/2027-02-01/service-layer.html">Service layer and service management</a><a href="../../../d/2027-02-01/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../../d/2027-02-01/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../../d/2027-02-01/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../../d/2027-02-01/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../../d/2027-02-01/examples.html">Worked examples: three needs through every layer</a><a href="../../../d/2027-02-01/method.html">Method (Architecture Development Method, ADM)</a>
         <a href="../../../d/2027-02-01/ea/lifecycle.html">Lifecycle &amp; technology services</a>
         <a href="../../../d/2027-02-01/ea/obsolescence.html">Obsolescence risk</a>
         <a href="../../../d/2027-02-01/ea/eol-sources.html">EoL sources (endoflife.date)</a>
@@ -89,16 +89,23 @@
 <p><b>Rate:</b> <a href="../../../d/2027-02-01/t/ea/service_rate/row/5.html">RAM</a> 2.50 EUR/month <span class="small muted">(allocated GB RAM)</span> · <a href="../../../d/2027-02-01/t/ea/service_rate/row/4.html">vCPU</a> 9.00 EUR/month <span class="small muted">(allocated vCPU)</span>
 </p>
 <p class="small">Counted from: VIRTUALSYSTEMOS relations from the host CIs to the VMs; vCPU and RAM of the VM CIs. Levers: Overcommit ratio, host generation (PowerEdge R760). Nobody orders a hypervisor. The cost depends on cores, the use on vCPU and RAM; the key in between is the overcommit ratio, which is IT&#39;s lever, not the consumer&#39;s. <a href="../../../d/2027-02-01/chargeback.html#BB-VIRT">All services</a></p></div>
+<div class="card" id="dependencies"><p><b>Service dependencies</b> <a class="small" href="../../../d/2027-02-01/service-dependencies__7b370e0fe7.html#impact">Impact chain</a></p>
+<p class="small"><b>Depends on:</b> <a href="../../../d/2027-02-01/service/BB-DDI.html" title="vCenter management needs DNS; running VMs keep running">DNS, DHCP &amp; IPAM</a> <span class="chip warn">soft</span> <span class="muted">vCenter management needs DNS; running VMs keep running</span>; <a href="../../../d/2027-02-01/service/BB-DSW.html" title="host uplinks and vMotion network">Distribution Switching</a> <span class="chip bad">hard</span> <span class="muted">host uplinks and vMotion network</span>; <a href="../../../d/2027-02-01/service/BB-STO.html" title="datastores on the NetApp">Enterprise Storage (NetApp AFF)</a> <span class="chip bad">hard</span> <span class="muted">datastores on the NetApp</span>
+</p>
+<p class="small"><b>Needed by:</b> <a href="../../../d/2027-02-01/service/BB-MLS.html" title="Linux VMs run on the virtualization platform">Managed Linux Server (VM)</a> <span class="chip bad">hard</span>, <a href="../../../d/2027-02-01/service/BB-MWS.html" title="Windows VMs run on the virtualization platform">Managed Windows Server (VM)</a> <span class="chip bad">hard</span>
+</p>
+<p class="small"><b>If it fails:</b> 9 services down (ClickHouse Analytics Cluster, Client Backup (OneDrive KFM), M365 Backup (Veeam), M365 Collaboration (Exchange, SharePoint, Teams, OneDrive), Managed Linux Server (VM), Managed MS SQL Server, Managed Oracle Database, Managed Windows Server (VM), Power Platform),
+0 degraded, 10 applications down.</p></div>
 <div class="cols">
 <section><h2>CI collections (hardware at the site)</h2>
 <table class="grid"><thead><tr><th>CI collection</th><th>Site</th><th class="num">CIs</th><th class="num">EoL excl.</th><th>Accountable</th></tr></thead><tbody>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-2E298AB08E.html">ASH-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-8ED8DC7B51.html">ASH-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/ASH-DC.html">Datacenter Ashburn</a></td>
 <td class="num">16</td><td class="num "></td><td class="small">Datacenter Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-AB6B8ECCEE.html">FRA-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-784C09B19B.html">FRA-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/FRA-DC.html">Datacenter Frankfurt</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Datacenter Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-1049972464.html">MUC-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-881B251F13.html">MUC-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/MUC-DC.html">Datacenter Munich</a></td>
 <td class="num">2</td><td class="num "></td><td class="small">Datacenter Ops</td></tr>
-<tr><td><a href="../../../d/2027-02-01/vci/VCI-58D9FBB849.html">SIN-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore</a></td>
+<tr><td><a href="../../../d/2027-02-01/vci/VCI-9C4554B24D.html">SIN-DC-VIRT</a></td><td><a href="../../../d/2027-02-01/locations/SIN-DC.html">Datacenter Singapore</a></td>
 <td class="num">14</td><td class="num "></td><td class="small">Datacenter Ops</td></tr>
 </tbody></table>
 <h2>Required components</h2>
