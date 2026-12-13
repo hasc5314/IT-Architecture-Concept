@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<title>Data quality: Target data model · From Architecture to Asset</title>
+<meta property="og:title" content="Data quality: Target data model">
+<meta property="og:site_name" content="From Architecture to Asset">
+<link rel="stylesheet" href="../../static/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../../d/2027-12-31/index.html">Architecture <span>→</span> Asset</a>
+  <nav>
+    <div class="menu"><a href="../../d/2027-12-31/concept.html">Concept ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/index.html"><b>The idea in one picture</b></a><a href="../../d/2027-12-31/concept.html">Concept: layers and rules</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline</a><a href="../../d/2027-12-31/chargeback.html">Chargeback: billing unit and cost driver</a><a href="../../d/2027-12-31/examples.html">Worked examples</a><a href="../../d/2027-12-31/data-requirements.html">Data requirements</a><a href="../../d/2027-12-31/data-model.html">Target data model: tables and checks</a><a href="../../d/2027-12-31/data-quality.html"><b>Data quality dashboard</b></a><a href="../../d/2027-12-31/target-fit.html">Target architecture against AS-IS</a><a href="../../d/2027-12-31/target-matrix.html">Status matrix: building block × variant</a><a href="../../d/2027-12-31/target-roadmap.html">Architecture roadmap: what replaces what, and when</a><a href="../../d/2027-12-31/lineage.html">Lineage: capability to asset</a><a href="../../d/2027-12-31/import.html">AS-IS import with field mapping</a><a href="../../d/2027-12-31/faq.html">FAQ</a><a href="../../d/2027-12-31/dashboard.html">Dashboard: assets and end of life</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/history.html">History ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/history.html"><b>History 2010 to today</b></a><a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a><a href="../../d/2027-12-31/strategy.html">Strategic scenarios to 2036</a></div></div>
+    <div class="menu"><a href="../../d/2027-12-31/roles.html">Roles ▾</a>
+      <div class="drop"><a href="../../d/2027-12-31/roles.html"><b>Views by role</b></a><a href="../../d/2027-12-31/panel.html"><b>Control panels</b></a><hr><a href="../../d/2027-12-31/cockpit.html">Management cockpit</a>
+        <a href="../../d/2027-12-31/domain/infra.html">IT leadership domains</a><a href="../../d/2027-12-31/services.html">Service catalog (service owners)</a>
+        <a href="../../d/2027-12-31/ops.html">Operations and governance</a><a href="../../d/2027-12-31/org.html">Organization and departments</a><a href="../../d/2027-12-31/me.html">My workplace</a></div></div>
+    <div class="menu"><span title="Architecture repository">Repository</span>
+      <div class="drop">
+        <a href="../../d/2027-12-31/ea/metamodel.html">Meta model (TOGAF)</a><a href="../../d/2027-12-31/fact-sheets.html">Element types (DE/EN)</a><a href="../../d/2027-12-31/modelling.html">Modelling guideline: which element type, the chain, the bridge to the CMDB</a><a href="../../d/2027-12-31/deps.html">Dependency views</a>
+        <a href="../../d/2027-12-31/ea/capabilities.html">Business capability map</a><a href="../../d/2027-12-31/ea/trm.html">Technology reference model</a>
+        <a href="../../d/2027-12-31/governance.html">Governance: principles, compliance, dispensations, gaps</a><a href="../../d/2027-12-31/service-layer.html">Service layer and service management</a><a href="../../d/2027-12-31/service-dependencies.html">Service-to-service dependencies and impact</a><a href="../../d/2027-12-31/capability-flows.html">Capability flows: upstream and downstream</a><a href="../../d/2027-12-31/service-kpis.html">Cost and KPIs per service and CI</a><a href="../../d/2027-12-31/compliance.html">Compliance obligations (NIS2, GDPR)</a><a href="../../d/2027-12-31/work-packages.html">Work packages: strategic, tactical, operational</a><a href="../../d/2027-12-31/examples.html">Worked examples: three needs through every layer</a><a href="../../d/2027-12-31/method.html">Method (Architecture Development Method, ADM)</a>
+        <a href="../../d/2027-12-31/ea/lifecycle.html">Lifecycle &amp; technology services</a>
+        <a href="../../d/2027-12-31/ea/obsolescence.html">Obsolescence risk</a>
+        <a href="../../d/2027-12-31/ea/eol-sources.html">EoL sources (endoflife.date)</a>
+        <a href="../../d/2027-12-31/history.html">History 2010 to today</a>
+        <a href="../../d/2027-12-31/adr.html">Architecture Decision Records</a>
+        <a href="../../d/2027-12-31/strategy.html">Strategic scenarios</a>
+        <a href="../../d/2027-12-31/glossary.html">Terms across the standards</a>
+        <hr>
+        <a href="../../d/2027-12-31/t/ea/fact_sheet.html">Architecture elements</a><a href="../../d/2027-12-31/t/ea/fact_sheet_relation.html">Relations</a><a href="../../d/2027-12-31/t/ea/fact_sheet_location.html">Service provided for location</a><a href="../../d/2027-12-31/t/ea/ea_location.html">Locations</a><a href="../../d/2027-12-31/t/ea/service_rate.html">Rates per consumption unit (chargeback)</a><a href="../../d/2027-12-31/t/ea/bb_variant.html">Building block variants (TO-BE status)</a><a href="../../d/2027-12-31/t/ea/adr.html">Architecture Decision Records</a>
+      </div></div>
+    <div class="menu"><span title="Solutions landscape: CMDB">CMDB</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/cmdb/ci.html">Configuration Items</a><a href="../../d/2027-12-31/t/cmdb/ci_computer_system.html">Computer System</a><a href="../../d/2027-12-31/t/cmdb/ci_operating_system.html">Operating System</a><a href="../../d/2027-12-31/t/cmdb/ci_product.html">Product (installed software)</a><a href="../../d/2027-12-31/t/cmdb/ci_virtual_system_enabler.html">Virtual System Enabler</a><a href="../../d/2027-12-31/t/cmdb/ci_physical_location.html">Physical Location</a><a href="../../d/2027-12-31/t/cmdb/ci_concrete_collection.html">CI collections (raw)</a><a href="../../d/2027-12-31/t/cmdb/ci_relationship.html">Relationships</a><a href="../../d/2027-12-31/t/cmdb/change_record.html">Change records (operational)</a><a href="../../d/2027-12-31/t/cmdb/rule_template.html">Rule templates</a></div></div>
+    <div class="menu"><span title="Solutions landscape: Asset management">Assets</span>
+      <div class="drop"><a href="../../d/2027-12-31/t/asset/asset.html">Assets</a><a href="../../d/2027-12-31/t/asset/site.html">Sites</a><a href="../../d/2027-12-31/t/asset/person.html">People</a><a href="../../d/2027-12-31/t/asset/support_group.html">Support groups</a><a href="../../d/2027-12-31/t/asset/asset_people.html">Asset people</a><a href="../../d/2027-12-31/t/asset/contract.html">Contracts</a><a href="../../d/2027-12-31/t/asset/asset_contract.html">Asset contracts</a><a href="../../d/2027-12-31/t/asset/asset_cost.html">Asset costs</a></div></div>
+    <div class="menu"><span>Locations</span>
+      <div class="drop"><a href="../../d/2027-12-31/locations.html"><b>All locations</b></a><a href="../../d/2027-12-31/map.html"><b>World map</b></a><hr>
+        <a href="../../d/2027-12-31/locations/ASH-DC.html">Datacenter Ashburn <span class="muted small">ASH-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/FRA-DC.html">Datacenter Frankfurt <span class="muted small">FRA-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/MUC-DC.html">Datacenter Munich <span class="muted small">MUC-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/SIN-DC.html">Datacenter Singapore <span class="muted small">SIN-DC · Datacenter</span></a><a href="../../d/2027-12-31/locations/BCN-OF.html">Office Barcelona <span class="muted small">BCN-OF · Office</span></a><a href="../../d/2027-12-31/locations/BER-OF.html">Office Berlin <span class="muted small">BER-OF · Office</span></a><a href="../../d/2027-12-31/locations/CHI-OF.html">Office Chicago <span class="muted small">CHI-OF · Office</span></a><a href="../../d/2027-12-31/locations/DXB-OF.html">Office Dubai <span class="muted small">DXB-OF · Office</span></a><a href="../../d/2027-12-31/locations/FRA-OF.html">Office Frankfurt <span class="muted small">FRA-OF · Office</span></a><a href="../../d/2027-12-31/locations/HAM-OF.html">Office Hamburg <span class="muted small">HAM-OF · Office</span></a><a href="../../d/2027-12-31/locations/LON-OF.html">Office London <span class="muted small">LON-OF · Office</span></a><a href="../../d/2027-12-31/locations/MUC-OF.html">Office Munich <span class="muted small">MUC-OF · Office</span></a><a href="../../d/2027-12-31/locations/PAR-OF.html">Office Paris <span class="muted small">PAR-OF · Office</span></a><a href="../../d/2027-12-31/locations/SAO-OF.html">Office Sao Paulo <span class="muted small">SAO-OF · Office</span></a><a href="../../d/2027-12-31/locations/SEL-OF.html">Office Seoul <span class="muted small">SEL-OF · Office</span></a><a href="../../d/2027-12-31/locations/SYD-OF.html">Office Sydney <span class="muted small">SYD-OF · Office</span></a><a href="../../d/2027-12-31/locations/TOR-OF.html">Office Toronto <span class="muted small">TOR-OF · Office</span></a><a href="../../d/2027-12-31/locations/TYO-OF.html">Office Tokyo <span class="muted small">TYO-OF · Office</span></a><a href="../../d/2027-12-31/locations/VIE-OF.html">Office Vienna <span class="muted small">VIE-OF · Office</span></a><a href="../../d/2027-12-31/locations/ZRH-OF.html">Office Zurich <span class="muted small">ZRH-OF · Office</span></a><a href="../../d/2027-12-31/locations/DET-PL.html">Plant Detroit <span class="muted small">DET-PL · Plant</span></a><a href="../../d/2027-12-31/locations/ING-PL.html">Plant Ingolstadt <span class="muted small">ING-PL · Plant</span></a><a href="../../d/2027-12-31/locations/JNB-PL.html">Plant Johannesburg <span class="muted small">JNB-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MIL-PL.html">Plant Milan <span class="muted small">MIL-PL · Plant</span></a><a href="../../d/2027-12-31/locations/MTY-PL.html">Plant Monterrey <span class="muted small">MTY-PL · Plant</span></a><a href="../../d/2027-12-31/locations/SHA-PL.html">Plant Shanghai <span class="muted small">SHA-PL · Plant</span></a><a href="../../d/2027-12-31/locations/WAW-PL.html">Plant Warsaw <span class="muted small">WAW-PL · Plant</span></a><a href="../../d/2027-12-31/locations/BLR-RD.html">R&amp;D Center Bangalore <span class="muted small">BLR-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/GOT-RD.html">R&amp;D Center Gothenburg <span class="muted small">GOT-RD · R&amp;D Lab</span></a><a href="../../d/2027-12-31/locations/MUC-RD.html">R&amp;D Center Munich <span class="muted small">MUC-RD · R&amp;D Lab</span></a>
+      </div></div>
+    <div class="menu"><span>Charts</span>
+      <div class="drop"><a href="../../d/2027-12-31/map.html">Locations worldwide (map)</a><a href="../../d/2027-12-31/graph__a9ada4047c.html">Technology reference model (graphical)</a>
+        <a href="../../d/2027-12-31/graph__a930e45c2a.html">Technology services by location (matrix)</a></div></div>
+    <div class="menu"><span>Discovery</span>
+      <div class="drop"><a href="../../d/2027-12-31/discovery/sources.html">Data sources</a><a href="../../d/2027-12-31/data-quality.html">Data quality dashboard</a><a href="../../d/2027-12-31/import.html">AS-IS import with field mapping</a><a href="../../d/2027-12-31/discovery.html">Client-Funnel</a>
+        <a href="../../d/2027-12-31/discovery/devices.html">Devices</a><a href="../../d/2027-12-31/discovery/software.html">Software → technology reference model (TRM) category</a></div></div>
+    <a href="../../d/2027-12-31/software.html">Software &amp; EoL</a>
+    <a href="../../d/2027-12-31/vci.html">CI collections</a>
+    <a href="../../d/2027-12-31/rules.html">Mapping rules</a>
+    <a href="../../d/2027-12-31/system-rules.html">System rules</a>
+    <a href="../../d/2027-12-31/trace.html">Traceability</a>
+    <a href="../../d/2027-12-31/dictionary.html">Data dictionary</a>
+  </nav>
+  <div class="rolepick" title="Data and pages are filtered for the role you pick">
+    <label for="rolepick">View as</label>
+    <select id="rolepick" onchange="if(this.value)location.href=this.value">
+      <option value="../../r/ceo/index.html" >CEO</option><option value="../../r/site_it/index.html" >Site IT manager, Plant Shanghai</option><option value="../../r/service_owner/index.html" >Service Owner, Managed Windows Client</option><option value="../../r/user/index.html" >a user</option><option value="../../index.html" selected>Senior Enterprise Architect (full data)</option>
+    </select>
+    
+  </div>
+  <div class="evaldate"><label title="All EoL evaluations apply to this date">Architecture state</label>
+    <select id="static-date"><option value="2026-12-05" >Baseline 2026-12-05</option><option value="2027-02-01" >Transition 2027-02-01</option><option value="2027-12-31" selected>Target 2027-12-31</option></select></div>
+  
+</header>
+<div class="demo-banner">Demonstration: all data in this app is randomly generated. Companies, sites, people, devices and figures are fictitious. <span class="ai-badge" title="Concept, code, data and texts were created with the support of AI">Generated with support of AI</span></div>
+<main>
+<h1>Target data model: capability to asset</h1>
+<p class="lead">Twelve changes close the chain from capability to asset (decided 2026-12-13). This page shows each of them on the live data and
+checks the model against it. Masters: the architecture tool for capabilities, services and products; the CMDB for hosts and CI collections;
+asset management for assets, licences and contracts; an own <b>location database</b> as the one master for all sites; an own
+<b>hardware catalogue</b> for manufacturers, models and end-of-life dates. Rates per consumption unit: finance owns the rates, the architecture owns the
+billing unit and the cost driver (<a href="../../d/2027-12-31/chargeback.html">chargeback</a>).</p>
+
+<div class="cards">
+
+<div class="card kpi"><div class="big">21</div><div class="small">capability flows</div></div>
+<div class="card kpi"><div class="big">37</div><div class="small">software products</div></div>
+<div class="card kpi"><div class="big">34</div><div class="small">service levels</div></div>
+<div class="card kpi"><div class="big">11</div><div class="small">hardware models</div></div>
+<div class="card kpi"><div class="big">23</div><div class="small">contract to service links</div></div>
+<div class="card kpi"><div class="big">30</div><div class="small">locations in the master</div></div>
+<div class="card kpi"><div class="big">16,932</div><div class="small">collection member periods</div></div>
+</div>
+
+<h2 id="checks">Checks on the data</h2>
+<table class="grid"><thead><tr><th>Rule</th><th>Statement</th><th>Why</th><th>Check</th></tr></thead><tbody>
+<tr><td style="white-space:nowrap"><b>DM-1</b></td><td>Every service has an owner group and a current service level as data.</td><td class="small">Rules and impact read them from the data, not from code.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-2</b></td><td>Every product version belongs to a software product.</td><td class="small">Counts across releases and licence mapping.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-3</b></td><td>Every hardware asset finds its model in the hardware catalogue.</td><td class="small">Hardware end of life works like software.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-4</b></td><td>Every hardware model has an end-of-life date.</td><td class="small">Without it the model never shows up as a risk.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-5</b></td><td>Licences state metric and entitlement, and consumption stays within it.</td><td class="small">Compliance = consumed against entitled.</td>
+<td class="small"><span class="chip warn">1 finding</span><br>Microsoft Enterprise Agreement (Windows Server DC): 595 of 560</td></tr><tr><td style="white-space:nowrap"><b>DM-6</b></td><td>Every contract hangs on an asset or a service.</td><td class="small">Contracts without CIs (SaaS, support) need the service.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-7</b></td><td>The copies of the locations match the location master.</td><td class="small">One master, the other systems only copy.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr><tr><td style="white-space:nowrap"><b>DM-8</b></td><td>Business and application services name the capabilities they realize.</td><td class="small">The chain from capability to service.</td>
+<td class="small"><span class="chip ok">holds</span></td></tr>
+</tbody></table>
+
+<h2 id="flows">1 Capability flows</h2>
+<p>21 flows between level 2 capabilities; level 1 flows are derived. See <a href="../../d/2027-12-31/capability-flows.html">capability flows</a> for upstream,
+downstream and the business impact of a failing service.</p>
+
+<h2 id="products">2 Software products above the versions</h2>
+<p class="muted small">Table <code>software_product</code>; every product version (solution building block) points to its product with <code>product_id</code>.
+Grouped by the endoflife.date product where one is known.</p>
+<table class="grid"><thead><tr><th>Product</th><th>Kind</th><th>Vendor</th><th>Category</th><th class="c">Versions</th><th>Releases</th><th>Lifecycle source</th></tr></thead><tbody>
+<tr><td>Microsoft 365 Apps for enterprise <span class="muted small">PRD-MICROSOFT365APPS</span></td><td>application</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">Monthly Enterprise Channel</td><td class="small"></td></tr><tr><td>Office LTSC <span class="muted small">PRD-OFFICELTSC</span></td><td>application</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">2021</td><td class="small">office</td></tr><tr><td>Oxidized <span class="muted small">PRD-OXIDIZED</span></td><td>application</td><td>Open Source Community</td>
+<td class="small">Network Management</td><td class="c">1</td><td class="small">0.30</td><td class="small"></td></tr><tr><td>ClickHouse <span class="muted small">PRD-CLICKHOUSE</span></td><td>database</td><td>ClickHouse</td>
+<td class="small">Relational Databases</td><td class="c">2</td><td class="small">25.8 LTS, 26.3 LTS</td><td class="small">clickhouse</td></tr><tr><td>Microsoft SQL Server <span class="muted small">PRD-MICROSOFTSQLSERV</span></td><td>database</td><td>Microsoft</td>
+<td class="small">Relational Databases</td><td class="c">3</td><td class="small">2016, 2019, 2022</td><td class="small">mssqlserver</td></tr><tr><td>Oracle Database <span class="muted small">PRD-ORACLEDATABASE</span></td><td>database</td><td>Oracle</td>
+<td class="small">Relational Databases</td><td class="c">1</td><td class="small">19c</td><td class="small">oracle-database</td></tr><tr><td>Cisco IOS XE <span class="muted small">PRD-CISCOIOSXE</span></td><td>firmware</td><td>Cisco</td>
+<td class="small">Network Operating Systems</td><td class="c">2</td><td class="small">17.9, 17.12</td><td class="small">cisco-ios-xe</td></tr><tr><td>NetApp ONTAP <span class="muted small">PRD-NETAPPONTAP</span></td><td>firmware</td><td>NetApp</td>
+<td class="small">Storage Systems</td><td class="c">1</td><td class="small">9.14.1</td><td class="small">netapp-ontap</td></tr><tr><td>PAN-OS <span class="muted small">PRD-PANOS</span></td><td>firmware</td><td>Palo Alto Networks</td>
+<td class="small">Network Operating Systems</td><td class="c">2</td><td class="small">10.2, 11.1</td><td class="small">panos</td></tr><tr><td>Cisco Catalyst 8300 <span class="muted small">PRD-CISCOCATALYST830</span></td><td>hardware</td><td>Cisco</td>
+<td class="small">Routing &amp; WAN</td><td class="c">1</td><td class="small">Cisco Catalyst 8300</td><td class="small"></td></tr><tr><td>Cisco Catalyst 9136 Access Point <span class="muted small">PRD-CISCOCATALYST913</span></td><td>hardware</td><td>Cisco</td>
+<td class="small">Wireless</td><td class="c">1</td><td class="small">Cisco Catalyst 9136 Access Point</td><td class="small"></td></tr><tr><td>Cisco Catalyst 9300 <span class="muted small">PRD-CISCOCATALYST930</span></td><td>hardware</td><td>Cisco</td>
+<td class="small">Switching</td><td class="c">1</td><td class="small">Cisco Catalyst 9300</td><td class="small"></td></tr><tr><td>Cisco Catalyst 9500 <span class="muted small">PRD-CISCOCATALYST950</span></td><td>hardware</td><td>Cisco</td>
+<td class="small">Switching</td><td class="c">1</td><td class="small">Cisco Catalyst 9500</td><td class="small"></td></tr><tr><td>Cisco Catalyst IE3400 <span class="muted small">PRD-CISCOCATALYSTIE3</span></td><td>hardware</td><td>Cisco</td>
+<td class="small">Switching</td><td class="c">1</td><td class="small">Cisco Catalyst IE3400</td><td class="small"></td></tr><tr><td>Dell Latitude 5450 <span class="muted small">PRD-DELLLATITUDE5450</span></td><td>hardware</td><td>Dell</td>
+<td class="small">Client Hardware</td><td class="c">1</td><td class="small">Dell Latitude 5450</td><td class="small"></td></tr><tr><td>Dell OptiPlex XE4 <span class="muted small">PRD-DELLOPTIPLEXXE4</span></td><td>hardware</td><td>Dell</td>
+<td class="small">Client Hardware</td><td class="c">1</td><td class="small">Dell OptiPlex XE4</td><td class="small"></td></tr><tr><td>Dell PowerEdge R760 <span class="muted small">PRD-DELLPOWEREDGER76</span></td><td>hardware</td><td>Dell</td>
+<td class="small">Server Hardware</td><td class="c">1</td><td class="small">Dell PowerEdge R760</td><td class="small"></td></tr><tr><td>Dell Precision 5860 Tower <span class="muted small">PRD-DELLPRECISION586</span></td><td>hardware</td><td>Dell</td>
+<td class="small">Client Hardware</td><td class="c">1</td><td class="small">Dell Precision 5860 Tower</td><td class="small"></td></tr><tr><td>NetApp AFF A400 <span class="muted small">PRD-NETAPPAFFA400</span></td><td>hardware</td><td>NetApp</td>
+<td class="small">Storage Systems</td><td class="c">1</td><td class="small">NetApp AFF A400</td><td class="small"></td></tr><tr><td>Palo Alto PA-3410 <span class="muted small">PRD-PALOALTOPA3410</span></td><td>hardware</td><td>Palo Alto Networks</td>
+<td class="small">Firewalls &amp; Internet Access</td><td class="c">1</td><td class="small">Palo Alto PA-3410</td><td class="small"></td></tr><tr><td>VMware vSphere ESXi <span class="muted small">PRD-VMWAREVSPHEREESX</span></td><td>middleware</td><td>Broadcom</td>
+<td class="small">Virtualization</td><td class="c">1</td><td class="small">8</td><td class="small">esxi</td></tr><tr><td>Veeam Backup &amp; Replication <span class="muted small">PRD-VEEAMBACKUPREPLI</span></td><td>middleware</td><td>Veeam</td>
+<td class="small">Backup &amp; Recovery</td><td class="c">1</td><td class="small">12</td><td class="small">veeam-backup-and-replication</td></tr><tr><td>Veeam Backup for Microsoft 365 <span class="muted small">PRD-VEEAMBACKUPFORMI</span></td><td>middleware</td><td>Veeam</td>
+<td class="small">Backup &amp; Recovery</td><td class="c">1</td><td class="small">8</td><td class="small">veeam-backup-for-microsoft-365</td></tr><tr><td>Red Hat Enterprise Linux <span class="muted small">PRD-REDHATENTERPRISE</span></td><td>os</td><td>Red Hat</td>
+<td class="small">Operating Systems</td><td class="c">2</td><td class="small">8, 9</td><td class="small">rhel</td></tr><tr><td>Ubuntu Server <span class="muted small">PRD-UBUNTUSERVER</span></td><td>os</td><td>Canonical</td>
+<td class="small">Operating Systems</td><td class="c">1</td><td class="small">22.04 LTS</td><td class="small">ubuntu</td></tr><tr><td>Windows (client) <span class="muted small">PRD-WINDOWSCLIENT</span></td><td>os</td><td>Microsoft</td>
+<td class="small">Operating Systems</td><td class="c">5</td><td class="small">22H2, 23H2, 24H2, 2021, 2019</td><td class="small">windows</td></tr><tr><td>Windows Embedded <span class="muted small">PRD-WINDOWSEMBEDDED</span></td><td>os</td><td>Microsoft</td>
+<td class="small">Operating Systems</td><td class="c">1</td><td class="small">7</td><td class="small">windows-embedded</td></tr><tr><td>Windows Server <span class="muted small">PRD-WINDOWSSERVER</span></td><td>os</td><td>Microsoft</td>
+<td class="small">Operating Systems</td><td class="c">5</td><td class="small">2012 R2, 2016, 2019, 2022, 2025</td><td class="small">windows-server</td></tr><tr><td>Exchange Online <span class="muted small">PRD-EXCHANGEONLINE</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">Exchange Online</td><td class="small"></td></tr><tr><td>Microsoft Defender for Endpoint <span class="muted small">PRD-MICROSOFTDEFENDE</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Endpoint Security</td><td class="c">1</td><td class="small">Microsoft Defender for Endpoint</td><td class="small"></td></tr><tr><td>Microsoft Entra ID <span class="muted small">PRD-MICROSOFTENTRAID</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Identity &amp; Access</td><td class="c">1</td><td class="small">Microsoft Entra ID</td><td class="small"></td></tr><tr><td>Microsoft Intune <span class="muted small">PRD-MICROSOFTINTUNE</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Endpoint Management</td><td class="c">1</td><td class="small">Microsoft Intune</td><td class="small"></td></tr><tr><td>Microsoft Teams <span class="muted small">PRD-MICROSOFTTEAMS</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">Microsoft Teams</td><td class="small"></td></tr><tr><td>OneDrive for Business <span class="muted small">PRD-ONEDRIVEFORBUSIN</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">OneDrive for Business</td><td class="small"></td></tr><tr><td>Power Automate <span class="muted small">PRD-POWERAUTOMATE</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Workflow Automation</td><td class="c">1</td><td class="small">Power Automate</td><td class="small"></td></tr><tr><td>SharePoint Online <span class="muted small">PRD-SHAREPOINTONLINE</span></td><td>saas</td><td>Microsoft</td>
+<td class="small">Productivity &amp; Collaboration Suites</td><td class="c">1</td><td class="small">SharePoint Online</td><td class="small"></td></tr><tr><td>Snowflake Data Cloud <span class="muted small">PRD-SNOWFLAKEDATACLO</span></td><td>saas</td><td>Snowflake</td>
+<td class="small">Analytics Databases</td><td class="c">1</td><td class="small">Snowflake Data Cloud</td><td class="small"></td></tr>
+</tbody></table>
+
+<h2 id="hardware">3 Hardware catalogue</h2>
+<p class="muted small">Own database (<code>hwcatalog.db</code>, table <code>hardware_model</code>), kept apart from asset management. Asset management may look a model
+up (<code>asset.hardware_model_id</code>, matched by manufacturer and model name) but does not have to be integrated. Today's dates are placeholders
+taken from the hardware product versions; verify them with the vendor.</p>
+<table class="grid"><thead><tr><th>Model</th><th>Class</th><th>End of sale</th><th>End of support</th><th>End of life</th><th>Date source</th><th class="c">Assets</th></tr></thead><tbody>
+<tr><td>Dell Latitude 5450 <span class="muted small">HWM-006</span></td><td>laptop</td><td>2027-03-01</td>
+<td>2029-03-01</td><td><span class="chip ok">2029-03-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">6,139</td></tr><tr><td>NetApp AFF A400 <span class="muted small">HWM-010</span></td><td>storage</td><td>2027-01-01</td>
+<td>2030-01-01</td><td><span class="chip ok">2030-01-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">2</td></tr><tr><td>Cisco Catalyst 9300 <span class="muted small">HWM-003</span></td><td>switch</td><td>2027-06-01</td>
+<td>2030-06-01</td><td><span class="chip ok">2030-06-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">274</td></tr><tr><td>Dell OptiPlex XE4 <span class="muted small">HWM-007</span></td><td>industrial_pc</td><td>2027-06-01</td>
+<td>2030-06-01</td><td><span class="chip ok">2030-06-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">3,385</td></tr><tr><td>Cisco Catalyst 9500 <span class="muted small">HWM-004</span></td><td>switch</td><td>2028-01-01</td>
+<td>2031-01-01</td><td><span class="chip ok">2031-01-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">58</td></tr><tr><td>Dell PowerEdge R760 <span class="muted small">HWM-008</span></td><td>server</td><td>2029-02-01</td>
+<td>2031-02-01</td><td><span class="chip ok">2031-02-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">226</td></tr><tr><td>Cisco Catalyst IE3400 <span class="muted small">HWM-005</span></td><td>switch</td><td>2028-06-01</td>
+<td>2031-06-01</td><td><span class="chip ok">2031-06-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">139</td></tr><tr><td>Dell Precision 5860 Tower <span class="muted small">HWM-009</span></td><td>desktop</td><td>2028-06-01</td>
+<td>2031-06-01</td><td><span class="chip ok">2031-06-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">476</td></tr><tr><td>Cisco Catalyst 8300 <span class="muted small">HWM-001</span></td><td>router</td><td>2029-01-01</td>
+<td>2032-01-01</td><td><span class="chip ok">2032-01-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">52</td></tr><tr><td>Cisco Catalyst 9136 <span class="muted small">HWM-002</span></td><td>access_point</td><td>2029-01-01</td>
+<td>2032-01-01</td><td><span class="chip ok">2032-01-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">336</td></tr><tr><td>Palo Alto Networks PA-3410 <span class="muted small">HWM-011</span></td><td>firewall</td><td>2029-06-01</td>
+<td>2032-06-01</td><td><span class="chip ok">2032-06-01</span></td>
+<td class="small">Placeholder, verify with the vendor, checked 2026-12-13</td><td class="c">52</td></tr>
+</tbody></table>
+
+<h2 id="sla">4 and 5 Service level, owner and portfolio stage as data</h2>
+<p class="muted small">Table <code>service_level</code> (valid from, valid until) and the fields <code>owner_group_id</code>, <code>portfolio_stage</code> on the service.
+The pages and rules read them from here, no longer from code.</p>
+<table class="grid"><thead><tr><th>Service</th><th>Type</th><th>Tier</th><th class="c">Availability</th><th>Support hours</th><th class="c">Recovery time</th><th class="c">Recovery point</th><th>Owner group</th><th>Stage</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-ADBKP.html">AD Forest Recovery</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Windows Server Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-BKP.html">Backup Service</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Datacenter Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DDI.html">DNS, DHCP &amp; IPAM</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DR.html">DR Replication MUC &lt;-&gt; FRA</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Datacenter Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DBBKP.html">Database Backup</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Linux &amp; Database Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DIR.html">Directory Service</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Windows Server Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-DSW.html">Distribution Switching</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MDM.html">Endpoint Management (Intune)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-EDR.html">Endpoint Protection (Defender)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Security Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-STO.html">Enterprise Storage (NetApp AFF)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Datacenter Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ENTRA.html">Entra ID &amp; Conditional Access</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Security Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-IFW.html">Internet Firewall</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365BKP.html">M365 Backup (Veeam)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Windows Server Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MLS.html">Managed Linux Server (VM)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Linux &amp; Database Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-ORA.html">Managed Oracle Database</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Linux &amp; Database Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWS.html">Managed Windows Server (VM)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Windows Server Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-NCB.html">Network Config Backup</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SEG.html">Network Segmentation</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-OT.html">OT Network (Shopfloor)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">OT Support Plant</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-OBJ.html">S3 Object Storage (immutable)</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Datacenter Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td><td class="small">business</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">OT Support Plant</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-VIRT.html">Virtualization Platform</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Datacenter Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WAN.html">WAN Routing</a></td><td class="small">technology</td><td>Gold</td>
+<td class="c">99.9 %</td><td class="small">24/7</td><td class="c">4 h</td><td class="c">1 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CH.html">ClickHouse Analytics Cluster</a></td><td class="small">technology</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Linux &amp; Database Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td><td class="small">application</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">Managed MS SQL Server</a></td><td class="small">technology</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Windows Server Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></td><td class="small">business</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td><td class="small">application</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-RDW.html">R&amp;D Workstation</a></td><td class="small">business</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></td><td class="small">business</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-WLAN.html">Wireless LAN</a></td><td class="small">technology</td><td>Silver</td>
+<td class="c">99.5 %</td><td class="small">Mon to Fri 06:00 to 22:00 local</td><td class="c">8 h</td><td class="c">4 h</td>
+<td class="small">Network Ops</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td><td class="small">business</td><td>Bronze</td>
+<td class="c">99.0 %</td><td class="small">Mon to Fri 08:00 to 18:00 local</td><td class="c">24 h</td><td class="c">24 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-CDWH.html">Cloud Data Warehouse</a></td><td class="small">technology</td><td>Bronze</td>
+<td class="c">99.0 %</td><td class="small">Mon to Fri 08:00 to 18:00 local</td><td class="c">24 h</td><td class="c">24 h</td>
+<td class="small">Linux &amp; Database Ops</td><td class="small">Pipeline</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-PP.html">Power Platform</a></td><td class="small">application</td><td>Bronze</td>
+<td class="c">99.0 %</td><td class="small">Mon to Fri 08:00 to 18:00 local</td><td class="c">24 h</td><td class="c">24 h</td>
+<td class="small">Workplace Services</td><td class="small">Service catalogue</td></tr>
+</tbody></table>
+
+<h2 id="licences">6 Licences: consumed against entitled</h2>
+<table class="grid"><thead><tr><th>Licence</th><th>Product</th><th>Metric</th><th class="c">Entitled</th><th class="c">Consumed</th><th>State</th></tr></thead><tbody>
+<tr><td>Microsoft 365 E5</td><td>Microsoft 365 Apps for enterprise</td><td>per user</td><td class="c">12,000</td>
+<td class="c">0</td><td><span class="chip ok">12,000 free</span></td></tr><tr><td>Microsoft Enterprise Agreement (Windows Server DC)</td><td>Windows Server</td><td>per vm</td><td class="c">560</td>
+<td class="c">595</td><td><span class="chip bad">over by 35</span></td></tr><tr><td>Red Hat Enterprise Linux Subscription</td><td>Red Hat Enterprise Linux</td><td>per vm</td><td class="c">520</td>
+<td class="c">179</td><td><span class="chip ok">341 free</span></td></tr><tr><td>Snowflake capacity commitment</td><td>Snowflake Data Cloud</td><td>capacity</td><td class="c">1</td>
+<td class="c">0</td><td><span class="chip ok">1 free</span></td></tr><tr><td>VMware vSphere Subscription</td><td>VMware vSphere ESXi</td><td>per device</td><td class="c">260</td>
+<td class="c">4</td><td><span class="chip ok">256 free</span></td></tr>
+</tbody></table>
+<p class="muted small">Consumed = configuration items linked to the licence (<code>licence_use</code>). Per-user licences are counted on the devices that use them
+until user assignment is imported, so the number is a lower bound.</p>
+
+<h2 id="contracts">7 Contracts behind services</h2>
+<table class="grid"><thead><tr><th>Contract</th><th>Type</th><th>Partner (provider)</th><th class="c">Assets</th><th>Services</th></tr></thead><tbody>
+<tr><td>VMware vSphere Subscription <span class="muted small">CON-BRCM-VCF</span></td><td class="small">Software License</td>
+<td>Broadcom</td><td class="c">5</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-VIRT.html">BB-VIRT</a></td></tr><tr><td>Cisco Smart Net Total Care <span class="muted small">CON-CSCO-SN</span></td><td class="small">Maintenance</td>
+<td>Cisco</td><td class="c">859</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-DSW.html">BB-DSW</a>, <a href="../../d/2027-12-31/service/BB-OT.html">BB-OT</a>, <a href="../../d/2027-12-31/service/BB-WAN.html">BB-WAN</a>, <a href="../../d/2027-12-31/service/BB-WLAN.html">BB-WLAN</a></td></tr><tr><td>Dell ProSupport Plus <span class="muted small">CON-DELL-PS</span></td><td class="small">Warranty</td>
+<td>Dell</td><td class="c">10,226</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-MWC.html">BB-MWC</a>, <a href="../../d/2027-12-31/service/BB-RDW.html">BB-RDW</a>, <a href="../../d/2027-12-31/service/BB-SHOP.html">BB-SHOP</a>, <a href="../../d/2027-12-31/service/BB-VIRT.html">BB-VIRT</a></td></tr><tr><td>Microsoft Enterprise Agreement (Windows Server DC) <span class="muted small">CON-MS-EA</span></td><td class="small">Software License</td>
+<td>Microsoft</td><td class="c">1</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-MSSQL.html">BB-MSSQL</a>, <a href="../../d/2027-12-31/service/BB-MWS.html">BB-MWS</a></td></tr><tr><td>Microsoft 365 E5 <span class="muted small">CON-MS-M365</span></td><td class="small">Software License</td>
+<td>Microsoft</td><td class="c">1</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-EDR.html">BB-EDR</a>, <a href="../../d/2027-12-31/service/BB-ENTRA.html">BB-ENTRA</a>, <a href="../../d/2027-12-31/service/BB-M365A.html">BB-M365A</a>, <a href="../../d/2027-12-31/service/BB-M365C.html">BB-M365C</a>, <a href="../../d/2027-12-31/service/BB-MDM.html">BB-MDM</a>, <a href="../../d/2027-12-31/service/BB-PP.html">BB-PP</a></td></tr><tr><td>NetApp SupportEdge Premium <span class="muted small">CON-NTAP-SE</span></td><td class="small">Maintenance</td>
+<td>NetApp</td><td class="c">2</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-STO.html">BB-STO</a></td></tr><tr><td>Oracle Database Support <span class="muted small">CON-ORCL-SUP</span></td><td class="small">Maintenance</td>
+<td>Oracle</td><td class="c">0</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-ORA.html">BB-ORA</a></td></tr><tr><td>Palo Alto Premium Support <span class="muted small">CON-PAN-SUP</span></td><td class="small">Maintenance</td>
+<td>Palo Alto Networks</td><td class="c">52</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-IFW.html">BB-IFW</a>, <a href="../../d/2027-12-31/service/BB-SEG.html">BB-SEG</a></td></tr><tr><td>Red Hat Enterprise Linux Subscription <span class="muted small">CON-RH-SUB</span></td><td class="small">Software License</td>
+<td>Red Hat</td><td class="c">1</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-MLS.html">BB-MLS</a></td></tr><tr><td>Snowflake capacity commitment <span class="muted small">CON-SNOW-CAP</span></td><td class="small">Software License</td>
+<td>Snowflake</td><td class="c">1</td>
+<td class="small"><a href="../../d/2027-12-31/service/BB-CDWH.html">BB-CDWH</a></td></tr>
+</tbody></table>
+
+<h2 id="locations">8 Location master</h2>
+<p class="muted small">Own database (<code>location.db</code>). The architecture tool (<code>ea_location</code>), the CMDB (<code>ci_physical_location</code>) and asset management
+(<code>site</code>) copy name, type, region and address from it. <span class="chip ok">all copies match the master</span></p>
+
+<table class="grid"><thead><tr><th>Code</th><th>Name</th><th>Type</th><th>Region</th><th>Country</th><th>Serving datacenter</th><th>Site IT team</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/locations/SIN-DC.html">SIN-DC</a></td><td>Datacenter Singapore</td><td>Datacenter</td><td>APAC</td>
+<td>Singapore</td><td class="small">Datacenter Singapore</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../d/2027-12-31/locations/SEL-OF.html">SEL-OF</a></td><td>Office Seoul</td><td>Office</td><td>APAC</td>
+<td>South Korea</td><td class="small">Datacenter Singapore</td><td class="small">Site IT Seoul</td></tr><tr><td><a href="../../d/2027-12-31/locations/SYD-OF.html">SYD-OF</a></td><td>Office Sydney</td><td>Office</td><td>APAC</td>
+<td>Australia</td><td class="small">Datacenter Singapore</td><td class="small">Site IT Sydney</td></tr><tr><td><a href="../../d/2027-12-31/locations/TYO-OF.html">TYO-OF</a></td><td>Office Tokyo</td><td>Office</td><td>APAC</td>
+<td>Japan</td><td class="small">Datacenter Singapore</td><td class="small">Site IT Tokyo</td></tr><tr><td><a href="../../d/2027-12-31/locations/SHA-PL.html">SHA-PL</a></td><td>Plant Shanghai</td><td>Plant</td><td>APAC</td>
+<td>China</td><td class="small">Datacenter Singapore</td><td class="small">Site IT Shanghai</td></tr><tr><td><a href="../../d/2027-12-31/locations/BLR-RD.html">BLR-RD</a></td><td>R&amp;D Center Bangalore</td><td>R&amp;D Lab</td><td>APAC</td>
+<td>India</td><td class="small">Datacenter Singapore</td><td class="small">Site IT Bangalore</td></tr><tr><td><a href="../../d/2027-12-31/locations/ASH-DC.html">ASH-DC</a></td><td>Datacenter Ashburn</td><td>Datacenter</td><td>Americas</td>
+<td>USA</td><td class="small">Datacenter Ashburn</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../d/2027-12-31/locations/CHI-OF.html">CHI-OF</a></td><td>Office Chicago</td><td>Office</td><td>Americas</td>
+<td>USA</td><td class="small">Datacenter Ashburn</td><td class="small">Site IT Chicago</td></tr><tr><td><a href="../../d/2027-12-31/locations/SAO-OF.html">SAO-OF</a></td><td>Office Sao Paulo</td><td>Office</td><td>Americas</td>
+<td>Brazil</td><td class="small">Datacenter Ashburn</td><td class="small">Site IT Sao Paulo</td></tr><tr><td><a href="../../d/2027-12-31/locations/TOR-OF.html">TOR-OF</a></td><td>Office Toronto</td><td>Office</td><td>Americas</td>
+<td>Canada</td><td class="small">Datacenter Ashburn</td><td class="small">Site IT Toronto</td></tr><tr><td><a href="../../d/2027-12-31/locations/DET-PL.html">DET-PL</a></td><td>Plant Detroit</td><td>Plant</td><td>Americas</td>
+<td>USA</td><td class="small">Datacenter Ashburn</td><td class="small">Site IT Detroit</td></tr><tr><td><a href="../../d/2027-12-31/locations/MTY-PL.html">MTY-PL</a></td><td>Plant Monterrey</td><td>Plant</td><td>Americas</td>
+<td>Mexico</td><td class="small">Datacenter Ashburn</td><td class="small">Site IT Monterrey</td></tr><tr><td><a href="../../d/2027-12-31/locations/FRA-DC.html">FRA-DC</a></td><td>Datacenter Frankfurt</td><td>Datacenter</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Frankfurt</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../d/2027-12-31/locations/MUC-DC.html">MUC-DC</a></td><td>Datacenter Munich</td><td>Datacenter</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Datacenter Ops</td></tr><tr><td><a href="../../d/2027-12-31/locations/BCN-OF.html">BCN-OF</a></td><td>Office Barcelona</td><td>Office</td><td>EMEA</td>
+<td>Spain</td><td class="small">Datacenter Munich</td><td class="small">Site IT Barcelona</td></tr><tr><td><a href="../../d/2027-12-31/locations/BER-OF.html">BER-OF</a></td><td>Office Berlin</td><td>Office</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Berlin</td></tr><tr><td><a href="../../d/2027-12-31/locations/DXB-OF.html">DXB-OF</a></td><td>Office Dubai</td><td>Office</td><td>EMEA</td>
+<td>United Arab Emirates</td><td class="small">Datacenter Munich</td><td class="small">Site IT Dubai</td></tr><tr><td><a href="../../d/2027-12-31/locations/FRA-OF.html">FRA-OF</a></td><td>Office Frankfurt</td><td>Office</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Frankfurt</td></tr><tr><td><a href="../../d/2027-12-31/locations/HAM-OF.html">HAM-OF</a></td><td>Office Hamburg</td><td>Office</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Hamburg</td></tr><tr><td><a href="../../d/2027-12-31/locations/LON-OF.html">LON-OF</a></td><td>Office London</td><td>Office</td><td>EMEA</td>
+<td>United Kingdom</td><td class="small">Datacenter Munich</td><td class="small">Site IT London</td></tr><tr><td><a href="../../d/2027-12-31/locations/MUC-OF.html">MUC-OF</a></td><td>Office Munich</td><td>Office</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Munich</td></tr><tr><td><a href="../../d/2027-12-31/locations/PAR-OF.html">PAR-OF</a></td><td>Office Paris</td><td>Office</td><td>EMEA</td>
+<td>France</td><td class="small">Datacenter Munich</td><td class="small">Site IT Paris</td></tr><tr><td><a href="../../d/2027-12-31/locations/VIE-OF.html">VIE-OF</a></td><td>Office Vienna</td><td>Office</td><td>EMEA</td>
+<td>Austria</td><td class="small">Datacenter Munich</td><td class="small">Site IT Vienna</td></tr><tr><td><a href="../../d/2027-12-31/locations/ZRH-OF.html">ZRH-OF</a></td><td>Office Zurich</td><td>Office</td><td>EMEA</td>
+<td>Switzerland</td><td class="small">Datacenter Munich</td><td class="small">Site IT Zurich</td></tr><tr><td><a href="../../d/2027-12-31/locations/ING-PL.html">ING-PL</a></td><td>Plant Ingolstadt</td><td>Plant</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Ingolstadt</td></tr><tr><td><a href="../../d/2027-12-31/locations/JNB-PL.html">JNB-PL</a></td><td>Plant Johannesburg</td><td>Plant</td><td>EMEA</td>
+<td>South Africa</td><td class="small">Datacenter Munich</td><td class="small">Site IT Johannesburg</td></tr><tr><td><a href="../../d/2027-12-31/locations/MIL-PL.html">MIL-PL</a></td><td>Plant Milan</td><td>Plant</td><td>EMEA</td>
+<td>Italy</td><td class="small">Datacenter Munich</td><td class="small">Site IT Milan</td></tr><tr><td><a href="../../d/2027-12-31/locations/WAW-PL.html">WAW-PL</a></td><td>Plant Warsaw</td><td>Plant</td><td>EMEA</td>
+<td>Poland</td><td class="small">Datacenter Munich</td><td class="small">Site IT Warsaw</td></tr><tr><td><a href="../../d/2027-12-31/locations/GOT-RD.html">GOT-RD</a></td><td>R&amp;D Center Gothenburg</td><td>R&amp;D Lab</td><td>EMEA</td>
+<td>Sweden</td><td class="small">Datacenter Munich</td><td class="small">Site IT Gothenburg</td></tr><tr><td><a href="../../d/2027-12-31/locations/MUC-RD.html">MUC-RD</a></td><td>R&amp;D Center Munich</td><td>R&amp;D Lab</td><td>EMEA</td>
+<td>Germany</td><td class="small">Datacenter Munich</td><td class="small">Site IT Munich</td></tr>
+</tbody></table>
+
+<h2 id="environment">9 Environment on host and CI collection</h2>
+<table class="grid"><thead><tr><th>Environment</th><th class="c">Computer systems</th><th class="c">of them virtual</th></tr></thead><tbody>
+<tr><td>Production</td><td class="c">11,821</td><td class="c">682</td></tr><tr><td>Test</td><td class="c">64</td><td class="c">64</td></tr><tr><td>Development</td><td class="c">28</td><td class="c">28</td></tr>
+</tbody></table>
+<p class="muted small">CI collections: 226 production. Counts, cost and target fit
+can now leave test and development out.</p>
+
+<h2 id="history">10 History of the collection members</h2>
+<p class="muted small">Table <code>collection_member</code> (valid from, valid until). <code>MEMBEROFCOLLECTION</code> keeps only the state now; the history moves forward
+with every evaluation and is not rewritten when you look back at an earlier date.</p>
+<table class="grid"><thead><tr><th>CI collection</th><th class="c">Members now</th><th class="c">Left since</th><th>History since</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/vci/VCI-F6D5F97625.html">SHA-PL-SHOP-PROD</a></td><td class="c">641</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-A4541624B7.html">DET-PL-SHOP-PROD</a></td><td class="c">606</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-947D4620B1.html">MTY-PL-SHOP-PROD</a></td><td class="c">490</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-55A4EB718E.html">MIL-PL-SHOP-PROD</a></td><td class="c">474</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-616BD663DA.html">WAW-PL-SHOP-PROD</a></td><td class="c">457</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-971ED43746.html">LON-OF-M365A</a></td><td class="c">424</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-C0F0BA1AA1.html">BLR-RD-M365A</a></td><td class="c">411</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-D3FA9FB9DF.html">LON-OF-MWC-OFFICE</a></td><td class="c">406</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-755429F650.html">SHA-PL-M365A</a></td><td class="c">395</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-A7A46ECE4A.html">CHI-OF-M365A</a></td><td class="c">381</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-FD8E8A9381.html">CHI-OF-MWC-OFFICE</a></td><td class="c">379</td><td class="c">0</td><td>2026-12-13</td></tr><tr><td><a href="../../d/2027-12-31/vci/VCI-EB51C0661D.html">SHA-PL-MWC-OFFICE</a></td><td class="c">377</td><td class="c">0</td><td>2026-12-13</td></tr>
+</tbody></table>
+
+<h2 id="hosttype">11 Host type, derived</h2>
+<p class="muted small">View <code>v_host_type</code> in the CMDB: the host type (MWS, MLS, …) follows from the CI collection a computer system is a member of. It is not
+stored on the host, so it cannot drift.</p>
+<table class="grid"><thead><tr><th>Host type</th><th>Service</th><th class="c">Hosts</th></tr></thead><tbody>
+<tr><td><b>M365A</b></td><td><a href="../../d/2027-12-31/service/BB-M365A.html">BB-M365A</a></td><td class="c">5,309</td></tr><tr><td><b>MWC</b></td><td><a href="../../d/2027-12-31/service/BB-MWC.html">BB-MWC</a></td><td class="c">4,746</td></tr><tr><td><b>SHOP</b></td><td><a href="../../d/2027-12-31/service/BB-SHOP.html">BB-SHOP</a></td><td class="c">2,986</td></tr><tr><td><b>CLIENT-NC</b></td><td><span class="muted small">client class</span></td><td class="c">1,830</td></tr><tr><td><b>MWS</b></td><td><a href="../../d/2027-12-31/service/BB-MWS.html">BB-MWS</a></td><td class="c">534</td></tr><tr><td><b>RDW</b></td><td><a href="../../d/2027-12-31/service/BB-RDW.html">BB-RDW</a></td><td class="c">371</td></tr><tr><td><b>WLAN</b></td><td><a href="../../d/2027-12-31/service/BB-WLAN.html">BB-WLAN</a></td><td class="c">336</td></tr><tr><td><b>DSW</b></td><td><a href="../../d/2027-12-31/service/BB-DSW.html">BB-DSW</a></td><td class="c">284</td></tr><tr><td><b>MLS</b></td><td><a href="../../d/2027-12-31/service/BB-MLS.html">BB-MLS</a></td><td class="c">222</td></tr><tr><td><b>OT</b></td><td><a href="../../d/2027-12-31/service/BB-OT.html">BB-OT</a></td><td class="c">115</td></tr><tr><td><b>MSSQL</b></td><td><a href="../../d/2027-12-31/service/BB-MSSQL.html">BB-MSSQL</a></td><td class="c">58</td></tr><tr><td><b>WAN</b></td><td><a href="../../d/2027-12-31/service/BB-WAN.html">BB-WAN</a></td><td class="c">38</td></tr><tr><td><b>SEG</b></td><td><a href="../../d/2027-12-31/service/BB-SEG.html">BB-SEG</a></td><td class="c">36</td></tr><tr><td><b>VIRT</b></td><td><a href="../../d/2027-12-31/service/BB-VIRT.html">BB-VIRT</a></td><td class="c">34</td></tr><tr><td><b>ORA</b></td><td><a href="../../d/2027-12-31/service/BB-ORA.html">BB-ORA</a></td><td class="c">11</td></tr><tr><td><b>IFW</b></td><td><a href="../../d/2027-12-31/service/BB-IFW.html">BB-IFW</a></td><td class="c">9</td></tr><tr><td><b>DIR</b></td><td><a href="../../d/2027-12-31/service/BB-DIR.html">BB-DIR</a></td><td class="c">4</td></tr><tr><td><b>BKP</b></td><td><a href="../../d/2027-12-31/service/BB-BKP.html">BB-BKP</a></td><td class="c">3</td></tr><tr><td><b>CH</b></td><td><a href="../../d/2027-12-31/service/BB-CH.html">BB-CH</a></td><td class="c">3</td></tr><tr><td><b>STO</b></td><td><a href="../../d/2027-12-31/service/BB-STO.html">BB-STO</a></td><td class="c">2</td></tr><tr><td><b>NCB</b></td><td><a href="../../d/2027-12-31/service/BB-NCB.html">BB-NCB</a></td><td class="c">1</td></tr>
+</tbody></table>
+
+<h2 id="bsvc">12 Business and application services to capabilities</h2>
+<table class="grid"><thead><tr><th>Service</th><th>Type</th><th>Realizes capabilities</th></tr></thead><tbody>
+<tr><td><a href="../../d/2027-12-31/service/BB-CLBKP.html">Client Backup (OneDrive KFM)</a></td><td>business</td><td class="small">Risk &amp; Business Continuity Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365C.html">M365 Collaboration (Exchange, SharePoint, Teams, OneDrive)</a></td><td>application</td><td class="small">Communication, Document &amp; Knowledge Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-MWC.html">Managed Windows Client</a></td><td>business</td><td class="small">Communication, Document &amp; Knowledge Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-M365A.html">Microsoft 365 Apps (Office)</a></td><td>application</td><td class="small">Document &amp; Knowledge Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-PP.html">Power Platform</a></td><td>application</td><td class="small">Document &amp; Knowledge Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-RDW.html">R&amp;D Workstation</a></td><td>business</td><td class="small">Product Engineering, Product Data Management</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-RA.html">Remote Access VPN (GlobalProtect)</a></td><td>business</td><td class="small">Communication</td></tr><tr><td><a href="../../d/2027-12-31/service/BB-SHOP.html">Shopfloor Client (LTSC)</a></td><td>business</td><td class="small">Production Execution, Quality Management</td></tr>
+</tbody></table>
+<p class="small">Related: <a href="../../d/2027-12-31/data-quality.html">Data quality</a> · <a href="../../d/2027-12-31/lineage.html">Lineage</a> · <a href="../../d/2027-12-31/capability-flows.html">Capability flows</a></p>
+</main>
+<footer>v0.4.0 · as of Target 2027-12-31 · Meta model after TOGAF, notation after ArchiMate, CMDB and asset data after IT4IT (see Data dictionary)</footer>
+<script>window.SITE={"root": "../..", "date": "2027-12-31", "file": "data-model.html", "route": "/data-model", "routeFile": "data-model.html", "shell": false, "small": ["asset.contract", "asset.person", "asset.site", "asset.support_group", "cmdb.ci_concrete_collection", "cmdb.ci_physical_location", "cmdb.rule_template", "ea.adr", "ea.bb_variant", "ea.ea_location", "ea.service_rate"]};</script><script src="../../static/static.js"></script>
+
+</body>
+</html>
